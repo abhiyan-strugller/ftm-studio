@@ -1,0 +1,85 @@
+{
+  "slug": "2026-11-28-fed-hike-pce-1700",
+  "title": "Inflation sped up — now a Fed rate hike looms",
+  "source": "Source: U.S. PCE report for October 2026 (released Nov. 25); rate odds per CME FedWatch / prediction markets",
+  "source_line": "Source: U.S. PCE report, Oct. 2026 (released Nov. 25); hike odds per CME FedWatch",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "3.8%",
+      "countup": true,
+      "lines": [
+        "Inflation just sped up again —",
+        "the Fed's main gauge in October."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It's the hottest since 2023,",
+        "and far above the Fed's 2% target."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Headline",
+        "data": [["Target", 2.0], ["Core", 3.3], ["Headline", 3.8]]
+      },
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Markets spent this year betting on cuts.",
+        "Now they're bracing for a hike instead."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Prediction markets put the odds of a",
+        "Dec. 9-10 rate hike near 94%."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Higher rates keep card balances,",
+        "car loans and new mortgages pricey."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The flip side: savers keep winning —",
+        "high-yield savings and CDs stay rich."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take: the 'cuts are coming' story",
+        "just flipped. Cheap borrowing isn't near."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Would a December hike change",
+        "how you borrow or save?"
+      ],
+      "seconds": 4.4
+    }
+  ],
+  "caption": "The Fed's preferred inflation gauge sped up again — prices rose 3.8% in the year to October, with the core measure at 3.3%, its hottest since 2023.\n\nThat's well above the Fed's 2% target. Markets spent this year betting on rate cuts. After this report, prediction markets and CME FedWatch now put the odds of a rate hike at the Dec. 9-10 meeting near 94%.\n\nHere's the money part. Higher rates keep credit-card APRs, car loans and new mortgages expensive — while savers keep earning more on high-yield savings and CDs.\n\nMy take: the 'cuts are coming' story just flipped. Cheaper borrowing isn't on the way, so the bill falls on anyone carrying a balance.\n\nWould a December rate hike change how you borrow or save? 👇\n\nSource: U.S. PCE report for October 2026 (released Nov. 25, 2026); rate odds per CME FedWatch / prediction markets\nEducational only — not financial advice.\n\n#FederalReserve #Inflation #InterestRates #PCE #Fed #PersonalFinance #Mortgages #CreditCards #Savings #Economy #StockMarket #FollowTheMoney"
+}

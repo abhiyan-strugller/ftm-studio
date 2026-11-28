@@ -1,35 +1,7 @@
 {
   "date": "2026-11-28",
-  "posts": [
-    {
-      "id": "1400",
-      "template": "plain",
-      "palette": "night",
-      "accent": "gold",
-      "tag": "Crypto",
-      "big": "-23%",
-      "big_note": "Bitcoin's drop in November through Friday — its worst month since 2022, about six times the S&P 500's decline",
-      "headline": "Bitcoin just had its worst month since 2022 — down about 23% in November, six times the S&P 500 drop — its first big slide since crypto entered U.S. 401(k) plans.",
-      "source": "Source: Opening Bell Daily (Phil Rosen), Nov. 28, 2026",
-      "source_url": "https://www.openingbelldailynews.com/p/bitcoin-price-nov-28-2026",
-      "caption": "Bitcoin is ending November down about 23% — its worst month since 2022.\n\nIt finished October above $77,000. On Friday it closed just under $60,000, a level it hadn't seen since October 2024. Per Opening Bell Daily, that 22.7% drop is roughly six times the S&P 500's 3.7% decline this month.\n\nHere's the money part. A 2025 executive order and a 2026 Labor Department rule opened U.S. 401(k) plans to crypto. So for the first time, a swing like this can land in a retirement account, not just a trading app.\n\nMy take: a 23% month is normal for bitcoin and that's the whole point. Fine for money you can lose, hard to stomach on the account you retire on.\n\nWould you ever hold crypto in your 401(k)? 👇\n\nSource: Opening Bell Daily (Nov. 28, 2026)\nEducational only — not financial advice.\n\n#Bitcoin #Crypto #401k #Retirement #PersonalFinance #FollowTheMoney",
-      "chart": {
-        "type": "rank",
-        "unit": "%",
-        "highlight": "Bitcoin",
-        "data": [["Bitcoin", -22.7], ["S&P 500", -3.7]]
-      },
-      "data": {
-        "paragraphs": [
-          "Bitcoin is on pace for its worst month since 2022, down about 22.7% in November through Friday, per Opening Bell Daily. It ended October above $77,000 and closed Friday just under $60,000 — its lowest since October 2024.",
-          "That monthly drop is roughly six times the S&P 500's 3.7% decline over the same stretch, a reminder of how much harder crypto swings than the broad stock market.",
-          "A 2025 executive order and a 2026 Labor Department rule opened U.S. 401(k) plans to digital assets — so this is the first steep slide since a crash like this could reach a retirement account."
-        ]
-      },
-      "scheduled_at": "2026-11-28T20:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-11-28-bitcoin-worst-month-1400", "scheduled_at": "2026-11-28T20:00:00.000Z" }
+    { "slug": "2026-11-28-fed-hike-pce-1700", "scheduled_at": "2026-11-28T23:00:00.000Z" }
   ]
 }
