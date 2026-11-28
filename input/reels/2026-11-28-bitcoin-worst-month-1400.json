@@ -1,0 +1,84 @@
+{
+  "slug": "2026-11-28-bitcoin-worst-month-1400",
+  "title": "Bitcoin just had its worst month since 2022",
+  "source": "Source: Opening Bell Daily (Phil Rosen), Nov. 28 2026; 401(k) crypto access per 2025 order & 2026 Labor Dept. rule",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "23%",
+      "countup": true,
+      "lines": [
+        "Bitcoin's drop in November —",
+        "its worst month since 2022."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It ended October above $77,000.",
+        "Friday it closed just under $60,000."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That fall is about six times",
+        "the S&P 500's 3.7% drop this month."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Bitcoin",
+        "data": [["Bitcoin", -22.7], ["S&P 500", -3.7]]
+      },
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It's the lowest level",
+        "since October 2024."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "New this year: crypto is allowed",
+        "in U.S. 401(k) retirement plans."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "So a 23% month isn't just",
+        "a traders' problem anymore."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take: swings like this are fine",
+        "for money you can lose — not your retirement."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Would you hold crypto",
+        "in your retirement account?"
+      ],
+      "seconds": 4.4
+    }
+  ],
+  "caption": "Bitcoin is ending November down about 23% — its worst month since 2022.\n\nIt finished October above $77,000. On Friday it closed just under $60,000, a level it hadn't touched since October 2024. Per Opening Bell Daily, that 22.7% drop is roughly six times the S&P 500's 3.7% decline this month.\n\nHere's the money part. A 2025 executive order and a 2026 Labor Department rule opened U.S. 401(k) plans to crypto. So for the first time, a swing like this can land in a retirement account, not just a trading app.\n\nMy take: a 23% month is normal for bitcoin — that's the whole point. Fine for money you can afford to lose, hard to stomach on the account you retire on.\n\nWould you ever hold crypto in your 401(k)? 👇\n\nSource: Opening Bell Daily (Nov. 28, 2026)\nEducational only — not financial advice.\n\n#Bitcoin #Crypto #401k #Retirement #Investing #PersonalFinance #StockMarket #Money #Economy #CryptoNews #FollowTheMoney"
+}
