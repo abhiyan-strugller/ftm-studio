@@ -1,0 +1,83 @@
+{
+  "slug": "2026-11-28-bank-failure-1000",
+  "title": "The biggest U.S. bank failure in two years",
+  "source": "Source: OCC & FDIC, Nov. 27-28, 2026; CNN, Just the News, TFTC",
+  "style": {
+    "accent": "green",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$5.9B",
+      "countup": true,
+      "lines": [
+        "A U.S. bank just failed —",
+        "the biggest in over two years."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Regulators shut United Fidelity Bank",
+        "of Evansville, Indiana, Friday night."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It held $5.9 billion in assets",
+        "and $4.5 billion in deposits."
+      ],
+      "chart": {
+        "type": "rank",
+        "highlight": "FDIC bill",
+        "data": [["Assets", 5.9], ["Deposits", 4.5], ["FDIC bill", 1.83]]
+      },
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The FDIC's insurance fund",
+        "takes a $1.83 billion hit."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "No taxpayer bailout — that fund",
+        "is filled by fees every bank pays."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "If your bank fails, insured deposits",
+        "up to $250,000 stay safe."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take: the system worked —",
+        "but 7 banks have fallen in 2026."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Do you know if your deposits",
+        "are fully FDIC-insured?"
+      ],
+      "seconds": 4.4
+    }
+  ],
+  "caption": "The biggest U.S. bank failure in more than two years just happened — quietly, on a Friday night.\n\nRegulators shut United Fidelity Bank of Evansville, Indiana, on Nov. 27. It held about $5.9 billion in assets and $4.5 billion in deposits (as of Sept. 30). North Carolina's First Citizens Bank stepped in and took over the deposits, so every customer automatically became a First Citizens customer and kept their full balance — no one lost insured money.\n\nThe FDIC estimates the collapse will cost its Deposit Insurance Fund about $1.83 billion. That fund isn't taxpayer money — it's filled by fees every U.S. bank pays, and a hit this size is one the whole industry shares. It's the 7th U.S. bank failure of 2026, and the largest since April 2024.\n\nMy take: this is the system doing its job — insured depositors protected, a buyer lined up overnight. But seven failures in a year is worth watching. The quiet lesson: know whether your money sits under the $250,000 insured limit, per depositor, per bank.\n\nIs all of your money actually FDIC-insured, or have you ever checked? 👇\n\n#BankFailure #FDIC #Banking #PersonalFinance #Money #Savings #FinancialNews #Economy #SmallBusiness #Deposits #FollowTheMoney"
+}
