@@ -1,0 +1,17 @@
+{
+  "slug": "sample-aware-phone-scam",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "How the fake bank alert scam works",
+  "audio_seed": 7712,
+  "style": { "accent": "gold", "first": "dark" },
+  "slides": [
+    { "kind": "hook", "big": "Urgent!", "lines": ["A text says your bank account is locked.", "It is a trap, and it is built to rush you."] },
+    { "kind": "body", "lines": ["The message pushes you to click a link and verify your details right now.", "That link leads to a fake page that copies your login."] },
+    { "kind": "body", "scene": "scam", "lines": ["Scammers use urgency on purpose.", "A rushed person stops checking."] },
+    { "kind": "body", "scene": "shield", "lines": ["Protect yourself in three steps:", "Do not click. Call the number on your card. Report it."] },
+    { "kind": "take", "lines": ["My take:", "A real bank will never rush you to share a password or a code."] },
+    { "kind": "end", "scene": "shield", "lines": ["Have you seen a text like this?", "Report scams to the FTC or the Canadian Anti-Fraud Centre."] }
+  ],
+  "source_line": "Pattern based on public guidance from the FTC and the Canadian Anti-Fraud Centre. General education."
+}

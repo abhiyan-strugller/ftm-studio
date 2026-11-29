@@ -140,3 +140,12 @@ in the doc.
 CARDS are painted too now (see CLAUDE.md): a card doc may carry `accent`
 (gold/green), an optional `chart` (same schema as below) and an optional `big`
 stat, and render-card-paint.py draws it in the same watercolour style.
+
+## Story engine (education + awareness reels, since 2026-11-29)
+
+Education and awareness reels render with `sh engines/run.sh story input/reels/<slug>.json`: a recurring original
+cartoon character in animated scenes (boulder of debt, compounding stairs, leaking jar, scam phone, shield), a
+themed background per content type, Kokoro narration and the procedural bed. Add `"type":"education"` or
+`"type":"awareness"` (news reels use `"news"`) and optionally `"scene"` per reel or slide. Full field list in
+engines/story/README.md. Write it story-first: hook, tiny story with a named stand-in character, twist, source/assumptions on screen.
+Never invent a number: computed figures state their assumptions in `source_line`.

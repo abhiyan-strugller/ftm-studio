@@ -10,7 +10,7 @@ if ! pkg-config --exists pangocairo 2>/dev/null; then
 fi
 # 2. python venv
 if [ ! -x "$HERE/.venv/bin/python" ]; then python3 -m venv "$HERE/.venv"; fi
-"$HERE/.venv/bin/pip" -q install --disable-pip-version-check kokoro-onnx soundfile numpy scipy soxr manim >/dev/null
+"$HERE/.venv/bin/pip" -q install --disable-pip-version-check kokoro-onnx soundfile numpy scipy soxr manim playwright >/dev/null
 # 3. Kokoro model + voices (Apache-2.0), from the kokoro-onnx GitHub release
 B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -s "$C/kokoro/kokoro-v1.0.onnx" ] || curl -sSL -o "$C/kokoro/kokoro-v1.0.onnx" "$B/kokoro-v1.0.onnx"
