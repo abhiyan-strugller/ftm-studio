@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "posts": [
+    {
+      "id": "0800",
+      "template": "plain",
+      "palette": "night",
+      "accent": "gold",
+      "tag": "Debt",
+      "big": "$136.2B",
+      "big_note": "Canada's record credit card balance — heading into Black Friday weekend",
+      "headline": "Canadians are heading into Black Friday weekend already owing a record $136.2 billion on their credit cards — and this is the time of year those balances usually peak.",
+      "source": "Source: Equifax Canada Q3 2026 Market Pulse (Nov. 24); Adobe Analytics (Nov. 28)",
+      "source_url": "https://www.globenewswire.com/news-release/2026/11/24/3409066/0/en/rising-interest-rates-could-put-nearly-1-in-4-mortgage-holders-at-risk-of-added-financial-stress-as-mortgage-delinquencies-reach-13-year-high.html",
+      "caption": "Canadians are heading into Black Friday weekend already carrying a record amount on their credit cards.\n\nCredit card balances hit $136.2 billion in the third quarter — a new high, up 4.82% from a year earlier (Equifax Canada, Q3 2026, released Nov. 24). That sits on top of $2.74 trillion in total consumer debt, and it lands at the time of year card balances usually peak, with interest rates rising rather than falling.\n\nWho feels it: as of September, 62.3% of cardholders paid in full each month, but 34.6% carried part forward and 3.1% paid only the minimum — more than a third rolling debt into a pricier new year.\n\nSouth of the border, US shoppers set their own record: $13.1 billion spent online on Black Friday, up 11.1% (Adobe Analytics, Nov. 28).\n\nMy take: a record sale season stacked on record debt and rising rates means the real price shows up on the January statement, not at the register.\n\nPaying cash this weekend, or putting it on the card? 👇\n\nSource: Equifax Canada Q3 2026 Market Pulse (Nov. 24); Adobe Analytics (Nov. 28)\n\n#CreditCardDebt #Canada #BlackFriday #FollowTheMoney",
+      "data": {
+        "paragraphs": [
+          "Credit card balances in Canada hit $136.2 billion in Q3 2026 — a record, up 4.82% from a year earlier — on top of $2.74 trillion in total consumer debt (Equifax Canada, released Nov. 24).",
+          "As of September, 62.3% of cardholders paid in full each month, but 34.6% carried a balance forward and 3.1% paid only the minimum, so more than a third are rolling debt into a holiday season with rising rates.",
+          "In the US, shoppers spent a record $13.1 billion online on Black Friday, up 11.1% from last year (Adobe Analytics, Nov. 28)."
+        ]
+      },
+      "scheduled_at": "2026-11-29T14:00:00.000Z"
+    }
+  ],
+  "reels": [
+    { "slug": "2026-11-29-canada-credit-card-debt-0800", "scheduled_at": "2026-11-29T14:00:00.000Z" }
+  ]
+}
