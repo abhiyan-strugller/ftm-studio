@@ -1,0 +1,63 @@
+{
+  "slug": "2026-11-29-bitcoin-below-peak-1200",
+  "title": "Bitcoin is back near $59,000 — about 39% below its January peak",
+  "audio_seed": 112912,
+  "style": { "accent": "gold", "first": "dark" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$58,905",
+      "countup": true,
+      "lines": [
+        "Bitcoin quietly slipped back near $59,000 this weekend.",
+        "That's about 39% below where it peaked in January."
+      ]
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "On January 14, Bitcoin hit a 2026 high above $97,000.",
+        "On Sunday it traded around $58,905. (Coinbase, Nov. 29)"
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Nov 29",
+        "data": [["Jan 14", 97000], ["Nov 29", 58905]]
+      }
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "November has been rough for crypto.",
+        "Spot Bitcoin ETFs saw about $3.5 billion pulled out —",
+        "the biggest monthly outflow since February. (The Block, Nov. 2026)"
+      ]
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Ether slipped too, trading near $1,634.",
+        "Anyone who bought near the January high is deep in the red today.",
+        "That's a real year of savings, not just a screen number."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "A 39% drop is the reminder crypto moves both ways.",
+        "The gains and the losses are both real money."
+      ]
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Holding crypto through this, or staying out?",
+        "Follow for the money trail."
+      ]
+    }
+  ],
+  "source_line": "Source: Coinbase price data (Nov. 29, 2026); Jan. 14 peak & Nov. ETF outflows per The Block",
+  "caption": "Bitcoin has quietly fallen back to where it started the year.\n\nOn January 14, Bitcoin hit a 2026 high above $97,000. This weekend it traded around $58,905 (Coinbase, Nov. 29) — about 39% below that January peak. Ether slipped alongside it, near $1,634.\n\nThe drop isn't just a chart. Spot Bitcoin ETFs saw roughly $3.5 billion pulled out this month, the biggest monthly outflow since February, per The Block. Anyone who bought near the January high is sitting on a real loss right now, not just a lower number on a screen.\n\nMy take: a 39% slide is the reminder that crypto moves both ways. The gains everyone talks about on the way up and the losses nobody posts on the way down are both real money.\n\nHolding crypto through this, or staying out? 👇\n\nSource: Coinbase price data (Nov. 29, 2026); Jan. 14 peak & Nov. ETF outflows per The Block\nEducational only — not financial advice.\n\n#Bitcoin #Crypto #BTC #Ethereum #CryptoMarket #Investing #PersonalFinance #MoneyTok #ETF #Markets #FollowTheMoney"
+}
