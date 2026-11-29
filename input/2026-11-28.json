@@ -1,7 +1,29 @@
 {
   "date": "2026-11-28",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "accent": "gold",
+      "tag": "Labor",
+      "big": "$5",
+      "big_note": "up to, per order — Amazon's warning on NYC's driver-pay bill",
+      "headline": "A New York fight over who pays delivery drivers could add up to $5 to every Amazon order — and Amazon has walked away before.",
+      "source": "Source: Forbes & Fox Business (Nov. 2026); Fortune & CBC on Quebec (Jan. 2025)",
+      "source_url": "https://www.forbes.com/sites/nathangoldman/2026/11/20/mamdani-amazon-fight-comes-with-a-5-per-order-surcharge-warning/",
+      "caption": "A fight in New York City could land on your next Amazon order.\n\nNYC is weighing a bill that would make Amazon put its delivery drivers on its own payroll — instead of hiring them through contractor fleets — with guaranteed minimum pay. Amazon's response: it warns the rule could add up to $5 per order for New York shoppers, and says thousands of local jobs are at risk.\n\nThis isn't just a threat. In January 2025, after a warehouse in Quebec unionized, Amazon shut all 7 of its Quebec sites and cut about 1,700 jobs. Amazon said the closures weren't about the union; the union disagreed.\n\nMy take: when the cost of a labor rule goes up, a giant retailer tends to pass it to shoppers, pull out, or both. \"Who protects the worker\" quietly turns into \"who pays at checkout.\"\n\nWould a $5-per-order fee change how you shop online? 👇\n\nSource: Amazon statements via Forbes and Fox Business (Nov. 2026); Fortune and CBC on the Quebec closures (Jan. 2025)\n\n#Amazon #Jobs #NYC #Canada #FollowTheMoney",
+      "data": {
+        "paragraphs": [
+          "NYC is weighing a bill that would force Amazon to put its delivery drivers on its own payroll — rather than hiring them through contractor fleets — with guaranteed minimum pay.",
+          "Amazon warns the rule could add up to $5 per order for New York shoppers and says thousands of local jobs are at risk. The $5 figure is Amazon's estimate, not a certainty.",
+          "It has pulled out before: in January 2025, after a Quebec warehouse unionized, Amazon closed all 7 of its Quebec sites and cut about 1,700 jobs."
+        ]
+      },
+      "scheduled_at": "2026-11-29T02:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-11-28-fed-hike-pce-1700", "scheduled_at": "2026-11-28T23:00:00.000Z" }
+    { "slug": "2026-11-28-amazon-nyc-delivery-fee-2000", "scheduled_at": "2026-11-29T02:00:00.000Z" }
   ]
 }
