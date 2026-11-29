@@ -1,0 +1,19 @@
+{
+  "slug": "2026-11-29-package-text-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The fake package delivery text scam",
+  "audio_seed": 112926,
+  "style": { "accent": "gold", "first": "dark" },
+  "slides": [
+    { "kind": "hook", "big": "$470M", "lines": ["That “package on hold” text?", "Scams that start with a text took $470M last year."] },
+    { "kind": "body", "scene": "scam", "bubbles": ["Package on hold", "Pay $1.99 fee", "Verify now"], "lines": ["Marc's phone buzzes: your delivery is stuck.", "Pay a small fee at this link to release it."] },
+    { "kind": "body", "lines": ["The page looks just like the courier's.", "It isn't. It's built to copy his card number."] },
+    { "kind": "body", "lines": ["FTC: text scams took $470M in 2024.", "Fake package texts were among the most reported."] },
+    { "kind": "body", "scene": "shield", "lines": ["Protect yourself in three steps:", "Don't tap the link. Open the carrier's app. Report it."] },
+    { "kind": "take", "lines": ["My take:", "A real carrier never texts for a fee to free a package."] },
+    { "kind": "end", "scene": "shield", "lines": ["Gotten one of these texts?", "Report scams to the FTC or the Canadian Anti-Fraud Centre."] }
+  ],
+  "source_line": "FTC Data Spotlight, “Top text scams of 2024” (Apr. 2025); Canadian Anti-Fraud Centre. General education.",
+  "caption": "That “package on hold” text is not from the post office — and it's everywhere right now.\n\nThe trick: a text says your delivery is stuck (wrong address, tiny unpaid fee) with a link to “fix” it. The link opens a fake carrier page built to steal your card number and personal info. Some even ask for a $1.99 “redelivery fee” — the real prize is the card you type in.\n\nThe FTC says Americans reported losing $470 million to scams that started with a text in 2024, and fake package texts were among the most reported kinds. The Canadian Anti-Fraud Centre is warning of the same wave.\n\nProtect yourself: don't tap links in delivery texts, never enter card details to “release” a package, and forward the text to 7726 (SPAM). Report it at ReportFraud.ftc.gov or to the Canadian Anti-Fraud Centre.\n\nMy take: real carriers never text you for a fee to free a package. If a text makes you rush, that rush is the scam.\n\nGotten one of these texts this week? 👇\n\n#ScamAlert #Smishing #CyberMonday #HolidayShopping #PackageScam #PersonalFinance #FraudPrevention #MoneyTips #Canada #ConsumerProtection #FollowTheMoney"
+}
