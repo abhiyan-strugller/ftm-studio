@@ -1,0 +1,62 @@
+{
+  "slug": "2026-11-29-compound-headstart-1700",
+  "type": "education",
+  "scene": "growth",
+  "title": "The ten-year head start that beats thirty years of saving",
+  "audio_seed": 112917,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$421,453",
+      "countup": true,
+      "lines": [
+        "This is what Sam has at 65 — and he stopped investing at 35.",
+        "His friend Marc invested three times as long, and ends up with less."
+      ]
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Both put $300 a month into the same index fund, earning about 7% a year.",
+        "Sam started at 25 and stopped at 35 — just ten years of saving."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "growth",
+      "lines": [
+        "Marc waited until 35, then invested every month to 65 — thirty years straight.",
+        "Sam put in $36,000. Marc put in $108,000 — three times as much."
+      ]
+    },
+    {
+      "kind": "body",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Sam",
+        "data": [["Sam", 421453], ["Marc", 365991]]
+      },
+      "lines": [
+        "The twist: at 65, Sam's ten-year head start still wins."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "Time does the heavy lifting, not the amount you save."
+      ]
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "If you could start investing today, would you?",
+        "Illustrative: $300/mo at 7% a year. Not financial advice."
+      ]
+    }
+  ],
+  "source_line": "Illustrative: $300/month, 7% average annual return, ages 25–65. General education, not financial advice.",
+  "caption": "He invested for ten years, then stopped — and still beat his friend who saved for thirty.\n\nSam put $300 a month into an index fund from age 25 to 35, then never added another dollar. His friend Marc waited until 35, then invested the same $300 a month all the way to 65.\n\nSam put in $36,000. Marc put in $108,000 — three times as much. Yet assuming about a 7% average annual return, Sam retires with roughly $421,453 and Marc with $365,991.\n\nThe difference isn't the money. It's the ten-year head start, and the extra decade of compounding that Sam's money got to do on its own.\n\nMy take: time does the heavy lifting, not the size of the payment. A small amount started early can beat a bigger amount started late.\n\nIf you could start investing today, would you? 👇\n\nSource: Illustrative example — $300/month, 7% average annual return, ages 25–65. General education, not financial advice.\n\n#CompoundInterest #Investing #PersonalFinance #RetirementSavings #MoneyTok #FinancialFreedom #StartEarly #IndexFunds #WealthBuilding #MoneyTips #FollowTheMoney"
+}

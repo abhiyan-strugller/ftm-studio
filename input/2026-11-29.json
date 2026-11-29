@@ -1,29 +1,7 @@
 {
   "date": "2026-11-29",
-  "posts": [
-    {
-      "id": "1400",
-      "template": "plain",
-      "palette": "night",
-      "accent": "gold",
-      "tag": "Scam Alert",
-      "big": "$470M",
-      "big_note": "lost to text-message scams in 2024 — fake package texts were among the most reported (FTC)",
-      "headline": "That “package on hold” text is a trap: a fake delivery notice with a link built to steal your card — and it's surging into Cyber Monday.",
-      "source": "Source: FTC, Top text scams of 2024 (Apr. 2025); Canadian Anti-Fraud Centre.",
-      "source_url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2025/04/top-text-scams-2024",
-      "caption": "That “package on hold” text is not from the post office.\n\nThe trick: a text says your delivery is stuck — a wrong address, a small unpaid fee — with a link to “fix” it. The link opens a fake carrier page built to grab your card number and personal info. Some ask for a $1.99 “redelivery fee”; the real target is the card you type in.\n\nThe FTC says Americans reported losing $470 million to scams that started with a text in 2024 — and fake package-delivery texts were among the most reported. The Canadian Anti-Fraud Centre is warning of the same wave north of the border.\n\nMy take: real carriers — USPS, UPS, FedEx, Canada Post — never text you for a fee or your card to release a package. If a text creates a rush, that rush is the scam.\n\nProtect yourself: 1) Don't tap links in delivery texts — open the carrier's own app or type the site yourself. 2) Never enter card details to “release” a package. 3) Delete it and forward the text to 7726 (SPAM). Report it at ReportFraud.ftc.gov in the US, or to the Canadian Anti-Fraud Centre.\n\nGotten one of these texts this week? 👇\n\nSource: FTC Data Spotlight, “Top text scams of 2024” (Apr. 2025); Canadian Anti-Fraud Centre.\n\n#ScamAlert #Smishing #CyberMonday #FollowTheMoney",
-      "data": {
-        "paragraphs": [
-          "A text says your package is stuck — a wrong address or a small unpaid fee — with a link to “fix” it. The link opens a fake carrier page built to steal your card number and personal details.",
-          "The FTC says Americans reported losing $470 million to scams that started with a text in 2024, and fake package-delivery texts were among the most reported. The Canadian Anti-Fraud Centre warns of the same wave.",
-          "Real carriers never text for a fee or your card to release a package. Don't tap the link, never enter card details, and forward the text to 7726 (SPAM). Report it at ReportFraud.ftc.gov or the Canadian Anti-Fraud Centre."
-        ]
-      },
-      "scheduled_at": "2026-11-29T20:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-11-29-package-text-scam-1400", "scheduled_at": "2026-11-29T20:00:00.000Z" }
+    { "slug": "2026-11-29-compound-headstart-1700", "scheduled_at": "2026-11-29T23:00:00.000Z" }
   ]
 }
