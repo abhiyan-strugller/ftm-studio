@@ -56,6 +56,21 @@ PENT_DARK = [0, 1, 3, 7, 8]
 STYLES["rage"] = dict(scale=PENT_DARK, lead=0.17, bassg=0.0, padg=0.05, swing=0.0,
                       kick="1000000100100000", hat="1010101010101010", clap="0000000010000000",
                       hatg=0.07, leadoct=2, timbre="rage", r808="1000001000100110", g808=0.62)
+# Rage variants: each reel gets different drum/808 patterns, root note and riff,
+# so the beds do not all sound like the same loop sped up or slowed down.
+RAGE_ROOTS = [41.2, 43.65, 46.25, 49.0, 51.9, 55.0]
+RAGE_RIFFS = [
+    [0, None, None, 1, None, 0, None, 3, None, None, 4, None, 3, None, 1, None],
+    [4, None, 4, None, 3, None, None, 1, 0, None, None, 1, None, 3, None, None],
+    [0, 0, None, None, 2, None, 1, None, None, 3, None, None, 4, 3, None, 1],
+    [None, 2, None, 0, None, None, 1, None, 3, None, 2, None, None, 4, None, 0],
+]
+RAGE_VARIANTS = [
+    dict(kick="1000000100100000", r808="1000001000100110", hat="1010101010101010", clap="0000000010000000", roll=6),
+    dict(kick="1000001000100010", r808="1001000010010010", hat="1011101110111011", clap="0000000010000000", roll=3),
+    dict(kick="1010000100100001", r808="1000010000101000", hat="1111111111111111", clap="0000000010000010", roll=7),
+    dict(kick="1000000010001000", r808="1000000100000110", hat="1010101110101011", clap="0000000010000000", roll=5),
+]
 STYLE_NAMES = list(STYLES.keys())
 
 
@@ -104,6 +119,9 @@ def main():
     style_name = args.style if args.style in STYLES else "rage"
     st = STYLES[style_name]
     riff = RIFFS[(args.seed // 7) % len(RIFFS)]
+    if style_name == "rage":
+        st = dict(st, **RAGE_VARIANTS[(args.seed // 3) % len(RAGE_VARIANTS)])
+        riff = RAGE_RIFFS[(args.seed // 5) % len(RAGE_RIFFS)]
     scale = st["scale"]
 
     n = int(SR * args.seconds)
@@ -111,6 +129,8 @@ def main():
     beat = 60.0 / args.bpm
     step = beat / 4.0                       # sixteenth note
     root = args.root
+    if style_name == "rage" and args.root == 55.0:
+        root = RAGE_ROOTS[args.seed % len(RAGE_ROOTS)]
     # bass walks a short loop among scale tones; melody sits 2-3 octaves up
     bass_loop = [0, 0, len(scale), len(scale) - 2]  # root, root, octave, 5th-ish
     lead_base_oct = st["leadoct"]
@@ -138,6 +158,15 @@ def main():
             if bar % 4 == 3 and bar_step >= 12:
                 add_hat(mix, n, t + step / 2, st["hatg"] * 0.9, rng)
                 add_hat(mix, n, t + step / 4, st["hatg"] * 0.6, rng)
+            if bar % 2 == 1 and bar_step == st["roll"]:        # hat roll fill
+                for k in range(1, 4):
+                    add_hat(mix, n, t + step * k / 4, st["hatg"] * (0.5 + 0.15 * k), rng)
+            if bar % 8 == 7 and bar_step >= 8:                  # snare-roll build every 8 bars
+                add_clap(mix, n, t, 0.07 + 0.02 * (bar_step - 8), rng)
+                add_clap(mix, n, t + step / 2, 0.06 + 0.02 * (bar_step - 8), rng)
+            if bar % 8 == 0 and bar_step == 0 and bar > 0:      # phrase restart: big hit
+                add_kick(mix, n, t, 1.0)
+                add_808(mix, n, t, scale_freq(root, scale, 0, 0), beat * 2.0, st["g808"])
 
         # --- bass on quarter notes
         if st["bassg"] > 0 and bar_step % 4 == 0:
@@ -147,7 +176,11 @@ def main():
 
         # --- melody riff
         deg = riff[bar_step]
+        if st.get("r808") and bar % 8 in (0, 4):               # breathe: drop the lead on phrase starts
+            deg = None
         if deg is not None:
+            if st.get("r808") and bar % 4 == 3:                 # lift an octave on every 4th bar
+                deg += len(scale)
             freq = scale_freq(root, scale, deg, lead_base_oct)
             add_note(mix, n, t, freq, step * 1.8, st["lead"], st["timbre"], rng)
 
