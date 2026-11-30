@@ -1,0 +1,65 @@
+{
+  "slug": "2026-11-30-mortgage-extra-payment-1000",
+  "type": "education",
+  "scene": "boulder",
+  "label": "$500K",
+  "title": "How an extra $200 a month pays off a mortgage years early",
+  "audio_seed": 113000,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$50,764",
+      "countup": true,
+      "lines": [
+        "Priya has a $500,000 mortgage in Canada.",
+        "She starts paying $200 more a month. This is what she saves."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "boulder",
+      "lines": [
+        "Her rate is 5%, paid over 25 years.",
+        "Early on, most of each $2,923 payment is just interest."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "boulder",
+      "lines": [
+        "She adds $200 a month, straight to the principal.",
+        "The debt boulder starts shrinking faster than the bank planned."
+      ]
+    },
+    {
+      "kind": "body",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "No extra",
+        "data": [["No extra", 376885], ["+$200/mo", 326121]]
+      },
+      "lines": [
+        "The twist: her total interest drops by over $50,000,",
+        "and the mortgage is clear almost 3 years early."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "Extra principal is interest you simply never pay again."
+      ]
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Could you add $200 a month to your mortgage?",
+        "Illustrative: $500,000, 5%, 25-year amortization. Not financial advice."
+      ]
+    }
+  ],
+  "source_line": "Illustrative: $500,000 mortgage, 5% rate, 25-year amortization, $200/month extra. Figures computed; general education, not financial advice.",
+  "caption": "A $200-a-month top-up saved Priya over $50,000 on her mortgage.\n\nShe has a $500,000 mortgage at 5%, paid over 25 years — about $2,923 a month. In the early years, most of that is interest, not principal.\n\nBy adding just $200 a month, every extra dollar goes straight to the principal. Her total interest falls from about $376,885 to $326,121 — a saving of $50,764 — and the mortgage is clear almost 3 years sooner.\n\nMy take: a small, steady top-up quietly rewrites a schedule the bank built around its own interest. Extra principal is interest you simply never pay again.\n\nCould you add $200 a month to yours? 👇\n\nSource: Illustrative example — $500,000 mortgage, 5% rate, 25-year amortization, $200/month extra. Figures computed; general education, not financial advice.\n\n#MortgageTips #PersonalFinance #MoneyTok #Canada #Homeownership #DebtFreeJourney #FinancialFreedom #RealEstate #MoneyTips #Mortgage #FollowTheMoney"
+}
