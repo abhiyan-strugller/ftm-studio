@@ -26,8 +26,10 @@ for s in tl["slides"]:
 env = uniform_filter1d(uniform_filter1d(env, int(.08 * sr)), int(.08 * sr))
 sos = butter(2, [300, 4000], btype="band", fs=sr, output="sos")
 band = np.stack([sosfilt(sos, mus[:, 0]), sosfilt(sos, mus[:, 1])], 1)
-mus = mus * (1 - 0.3 * env[:, None]) - band * (0.45 * env[:, None])
-mix = mus * 0.9 + voice[:, None] * 1.0
+mus = mus * (1 - 0.78 * env[:, None]) - band * (0.55 * env[:, None])   # background: duck hard under speech
+mix = mus * 0.8 + voice[:, None] * 1.0
+_db = lambda a: 20 * np.log10(np.sqrt(np.mean(a ** 2)) + 1e-9); _m = env > 0.5
+if _m.any(): print("levels dB  voice %.1f  music-under-voice %.1f" % (_db(voice[_m]), _db((mus * 0.8)[_m])))
 mix = np.tanh(mix * 1.1) * 0.92
 f = int(1.0 * sr); mix[-f:] *= np.linspace(1, 0, f)[:, None]
 sf.write(os.path.join(work, "mix.wav"), mix.astype(np.float32), sr, subtype="FLOAT"); print("mix ok bpm", bpm)
