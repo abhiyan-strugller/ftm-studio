@@ -1,0 +1,20 @@
+{
+  "slug": "2026-11-30-task-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The fake online job that empties your account",
+  "audio_seed": 11301,
+  "style": { "accent": "gold", "first": "dark" },
+  "bubbles": ["Easy $30/hr", "Withdraw $18", "Deposit to unlock"],
+  "slides": [
+    { "kind": "hook", "big": "$220M", "lines": ["Stolen from people chasing online jobs —", "in just the first half of 2024."] },
+    { "kind": "body", "scene": "scam", "lines": ["It starts with a text out of nowhere:", "'Easy work from home. Get paid to like videos.'"] },
+    { "kind": "body", "scene": "scam", "lines": ["The app pays you a few real dollars at first.", "Then it says: deposit your own money to earn more."] },
+    { "kind": "body", "lines": ["That deposit — often paid in crypto — never comes back.", "The job was the bait. Your cash was the prize."] },
+    { "kind": "body", "scene": "shield", "lines": ["Protect yourself in three steps:", "Don't reply. Never pay to get paid.", "Report it to the FTC or the Canadian Anti-Fraud Centre."] },
+    { "kind": "take", "lines": ["My take:", "No real job ever asks you to deposit money first."] },
+    { "kind": "end", "scene": "shield", "lines": ["Seen one of these texts?", "How did you spot it?"] }
+  ],
+  "source_line": "Source: FTC Data Spotlight on gamified job scams, Dec. 2024 ($220M in job-scam losses in the first half of 2024). General awareness, not financial advice.",
+  "caption": "That \"easy online job\" text could cost you thousands.\n\nThe FTC says people reported losing $220 million to job scams in just the first half of 2024 — and \"task scams\" (get paid to like videos or \"optimize\" apps) were the fastest-growing type.\n\nHow it works: a stranger texts you an easy remote gig. The app pays you a little at first. Then, to \"unlock\" bigger commissions, it tells you to deposit your own money — usually in crypto. That deposit is the scam. It never comes back.\n\nMy take: no real employer recruits by random text, and no real job asks you to pay to get paid. If money has to leave your pocket first, it's a trap.\n\nSeen a \"get paid to like videos\" message? How did you spot it?\n\nSource: FTC Data Spotlight, gamified job scams, Dec. 2024.\n\n#JobScams #TaskScam #ScamAlert #FraudPrevention #PersonalFinance #MoneyTips #WorkFromHome #FTC #Canada #ConsumerProtection #FollowTheMoney"
+}
