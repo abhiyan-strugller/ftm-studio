@@ -56,6 +56,22 @@ PENT_DARK = [0, 1, 3, 7, 8]
 STYLES["rage"] = dict(scale=PENT_DARK, lead=0.17, bassg=0.0, padg=0.05, swing=0.0,
                       kick="1000000100100000", hat="1010101010101010", clap="0000000010000000",
                       hatg=0.07, leadoct=2, timbre="rage", r808="1000001000100110", g808=0.62)
+# More original hard styles so reels rotate between distinct tastes.
+STYLES["phonk"] = dict(scale=PENT_DARK, lead=0.14, bassg=0.0, padg=0.04, swing=0.05,
+                       kick="1000000010100000", hat="0010001000100010", clap="0000100000001000",
+                       hatg=0.06, leadoct=2, timbre="rage", r808="1001000000100100", g808=0.66,
+                       cow="1001001010010010", bpm_mul=0.92)
+STYLES["drill"] = dict(scale=PENT_MIN, lead=0.16, bassg=0.0, padg=0.05, swing=0.0,
+                       kick="1000000000100000", hat="1010101010101010", clap="0000000010000000",
+                       hatg=0.06, leadoct=3, timbre="pluck", r808="1000010000001010", g808=0.7, bpm_mul=1.0)
+STYLES["hype"] = dict(scale=PENT_MIN, lead=0.22, bassg=0.45, padg=0.06, swing=0.0,
+                      kick="1000100010001000", hat="0010001000100010", clap="0000100000001000",
+                      hatg=0.08, leadoct=3, timbre="bright", bpm_mul=0.9)
+STYLES["dread"] = dict(scale=PENT_DARK, lead=0.12, bassg=0.35, padg=0.12, swing=0.0,
+                       kick="1000000000001000", hat="0000000000000000", clap="0000000000000000",
+                       hatg=0.0, leadoct=3, timbre="soft", r808="1000000000000000", g808=0.6, bpm_mul=0.5)
+HARD_STYLES = ["rage", "phonk", "drill", "hype", "dread"]
+
 # Rage variants: each reel gets different drum/808 patterns, root note and riff,
 # so the beds do not all sound like the same loop sped up or slowed down.
 RAGE_ROOTS = [41.2, 43.65, 46.25, 49.0, 51.9, 55.0]
@@ -116,20 +132,21 @@ def main():
 
     rng = random.Random(args.seed)
     # default sound is "rage" (hard 808 trap); other styles only when asked for by name
-    style_name = args.style if args.style in STYLES else "rage"
+    style_name = args.style if args.style in STYLES else HARD_STYLES[(args.seed // 11) % len(HARD_STYLES)]
     st = STYLES[style_name]
     riff = RIFFS[(args.seed // 7) % len(RIFFS)]
     if style_name == "rage":
         st = dict(st, **RAGE_VARIANTS[(args.seed // 3) % len(RAGE_VARIANTS)])
+    if style_name in HARD_STYLES:
         riff = RAGE_RIFFS[(args.seed // 5) % len(RAGE_RIFFS)]
     scale = st["scale"]
 
     n = int(SR * args.seconds)
     mix = [0.0] * n
-    beat = 60.0 / args.bpm
+    beat = 60.0 / (args.bpm * st.get("bpm_mul", 1.0))
     step = beat / 4.0                       # sixteenth note
     root = args.root
-    if style_name == "rage" and args.root == 55.0:
+    if style_name in HARD_STYLES and args.root == 55.0:
         root = RAGE_ROOTS[args.seed % len(RAGE_ROOTS)]
     # bass walks a short loop among scale tones; melody sits 2-3 octaves up
     bass_loop = [0, 0, len(scale), len(scale) - 2]  # root, root, octave, 5th-ish
@@ -150,6 +167,9 @@ def main():
         if st["clap"][bar_step] == "1":
             add_clap(mix, n, t, 0.16, rng)
 
+        if st.get("cow") and st["cow"][bar_step] == "1":       # phonk cowbell
+            add_cowbell(mix, n, t, 0.11 if bar_step % 4 else 0.15)
+
         # --- rage: distorted gliding 808 + hat rolls at the end of every 4th bar
         if st.get("r808"):
             if st["r808"][bar_step] == "1":
@@ -158,7 +178,7 @@ def main():
             if bar % 4 == 3 and bar_step >= 12:
                 add_hat(mix, n, t + step / 2, st["hatg"] * 0.9, rng)
                 add_hat(mix, n, t + step / 4, st["hatg"] * 0.6, rng)
-            if bar % 2 == 1 and bar_step == st["roll"]:        # hat roll fill
+            if bar % 2 == 1 and bar_step == st.get("roll", 6):        # hat roll fill
                 for k in range(1, 4):
                     add_hat(mix, n, t + step * k / 4, st["hatg"] * (0.5 + 0.15 * k), rng)
             if bar % 8 == 7 and bar_step >= 8:                  # snare-roll build every 8 bars
@@ -232,6 +252,16 @@ def main():
     print(f"bed: {args.out} ({args.seconds:.1f}s, seed {args.seed}, style {style_name}, "
           f"bpm {args.bpm:.0f}, root {args.root:.1f}Hz, riff {(args.seed//7)%len(RIFFS)}, "
           f"{len(cuts)} cuts, numpy-free)")
+
+
+def add_cowbell(mix, n, t, g):
+    s = int(t * SR)
+    for j in range(min(int(0.22 * SR), n - s)):
+        if s + j < 0:
+            continue
+        tt = j / SR
+        v = math.copysign(1.0, math.sin(TWO_PI * 587 * tt)) + math.copysign(1.0, math.sin(TWO_PI * 845 * tt))
+        mix[s + j] += g * 0.35 * v * math.exp(-tt * 18)
 
 
 def add_808(mix, n, t, freq, dur, g):
