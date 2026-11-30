@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "posts": [
+    {
+      "id": "0800",
+      "template": "plain",
+      "palette": "night",
+      "accent": "gold",
+      "tag": "NEWS",
+      "big": "$3.52",
+      "big_note": "U.S. national average for a gallon of gas — down 71¢ in a month as oil slides (AAA, Nov. 29, 2026)",
+      "headline": "Gas just fell to a $3.52 national average — down 71 cents a gallon in a month — as oil heads for its first monthly drop since June.",
+      "source": "Source: AAA (Nov. 29, 2026) & CNBC (Nov. 30, 2026)",
+      "source_url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "chart": { "type": "bars", "unit": "$", "highlight": "Now", "data": [["Month ago", 4.23], ["Week ago", 3.64], ["Now", 3.52]] },
+      "caption": "There's a raise hiding at the gas pump this week.\n\nAAA puts the U.S. national average at $3.52 a gallon as of Sunday — down from $3.64 a week ago and $4.23 a month ago. That's about 71 cents a gallon cheaper in a single month.\n\nThe reason is oil. Brent and WTI crude are down roughly 20% in November and set for their first monthly decline since June. Cheaper crude works its way to the pump with a lag, so the fall has been steady rather than sudden. Canadian drivers are feeling it too — some Calgary stations dipped under $1 a litre this month.\n\nMy take: a 71-cent drop is a quiet raise for anyone who drives to work. On a 14-gallon fill that's about $10 back in your pocket every tank. The move that actually builds something: leave your fill-up budget where it was and let the difference pile up, instead of spending gas you didn't burn.\n\nWho wins, who pays? Drivers and anyone shipping goods win; oil producers — U.S. shale and Alberta — are the ones taking the hit.\n\nHave you noticed cheaper gas in your town yet? 👇\n\nSource: AAA national average (Nov. 29, 2026) and CNBC oil market report (Nov. 30, 2026).\n\n#GasPrices #OilPrices #Inflation #CostOfLiving #PersonalFinance #MoneyTips #Budgeting #Canada #Gas #Energy #FollowTheMoney",
+      "data": {
+        "paragraphs": [
+          "AAA puts the U.S. national average at $3.52 a gallon as of Sunday — down from $3.64 a week ago and $4.23 a month ago, about 71 cents cheaper in a month.",
+          "The driver is oil: Brent and WTI crude are down roughly 20% in November and set for their first monthly decline since June. Cheaper crude reaches the pump with a lag.",
+          "Canadian drivers are seeing relief too — some Calgary stations dipped under $1 a litre this month. Drivers win; oil producers in U.S. shale and Alberta take the hit."
+        ]
+      },
+      "scheduled_at": "2026-11-30T14:00:00.000Z"
+    }
+  ],
+  "reels": [
+    { "slug": "2026-11-30-oil-gas-drop-0800", "scheduled_at": "2026-11-30T14:00:00.000Z" }
+  ]
+}
