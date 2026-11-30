@@ -195,7 +195,7 @@ def main():
 
     # ---- audio bed (procedural, seeded per slug so each reel sounds different)
     seed = seed_of(doc)
-    bpm = 88 + (seed % 9) * 3          # 88-112, varied per reel
+    bpm = 138 + (seed % 9) * 1.5        # 138-150, hard-beat tempo; each style scales it
     root = 46 + (seed % 6) * 2.5         # 46-58.5 Hz
     cuts, acc = [], 0.0
     for d in durs[:-1]:
