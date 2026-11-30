@@ -7,7 +7,7 @@ from scipy.signal import butter, sosfilt
 from scipy.ndimage import uniform_filter1d
 work = sys.argv[1]; tl = json.load(open(os.path.join(work, "timeline.json")))
 seed = int(sys.argv[3]) if len(sys.argv) > 3 else int(hashlib.sha256(tl["slug"].encode()).hexdigest()[:6], 16)
-bpm = float(sys.argv[2]) if len(sys.argv) > 2 else 92 + seed % 24
+bpm = float(sys.argv[2]) if len(sys.argv) > 2 else 138 + seed % 13  # rage trap tempo
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 bed = os.path.join(work, "bed.wav")
 cuts = ",".join(str(s["start"]) for s in tl["slides"][1:])

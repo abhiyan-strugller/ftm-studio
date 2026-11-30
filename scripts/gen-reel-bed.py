@@ -51,6 +51,11 @@ STYLES = {
                    kick="1000001000100000", hat="0010101000101010", clap="0000100000001000",
                    hatg=0.06, leadoct=3, timbre="bright"),
 }
+# Dark minor with a flat 2nd: the "rage" sound (hard 808s, rolling hats, stabs)
+PENT_DARK = [0, 1, 3, 7, 8]
+STYLES["rage"] = dict(scale=PENT_DARK, lead=0.17, bassg=0.0, padg=0.05, swing=0.0,
+                      kick="1000000100100000", hat="1010101010101010", clap="0000000010000000",
+                      hatg=0.07, leadoct=2, timbre="rage", r808="1000001000100110", g808=0.62)
 STYLE_NAMES = list(STYLES.keys())
 
 
@@ -70,9 +75,9 @@ def add_note(mix, n, start, freq, dur, gain, timbre, rng):
         return
     phase = 0.0
     # pluck/bright add harmonics; soft is near-sine
-    h2 = {"soft": 0.12, "pluck": 0.5, "bright": 0.7}.get(timbre, 0.3)
-    h3 = {"soft": 0.03, "pluck": 0.22, "bright": 0.4}.get(timbre, 0.12)
-    dec = {"soft": 4.5, "pluck": 7.5, "bright": 5.5}.get(timbre, 6.0)
+    h2 = {"soft": 0.12, "pluck": 0.5, "bright": 0.7, "rage": 0.9}.get(timbre, 0.3)
+    h3 = {"soft": 0.03, "pluck": 0.22, "bright": 0.4, "rage": 0.6}.get(timbre, 0.12)
+    dec = {"soft": 4.5, "pluck": 7.5, "bright": 5.5, "rage": 8.5}.get(timbre, 6.0)
     vib = 0.004 if timbre == "bright" else 0.0
     for j in range(min(ln, n - s)):
         tt = j / SR
@@ -95,7 +100,8 @@ def main():
     args = ap.parse_args()
 
     rng = random.Random(args.seed)
-    style_name = args.style if args.style in STYLES else STYLE_NAMES[args.seed % len(STYLE_NAMES)]
+    # default sound is "rage" (hard 808 trap); other styles only when asked for by name
+    style_name = args.style if args.style in STYLES else "rage"
     st = STYLES[style_name]
     riff = RIFFS[(args.seed // 7) % len(RIFFS)]
     scale = st["scale"]
@@ -124,8 +130,17 @@ def main():
         if st["clap"][bar_step] == "1":
             add_clap(mix, n, t, 0.16, rng)
 
+        # --- rage: distorted gliding 808 + hat rolls at the end of every 4th bar
+        if st.get("r808"):
+            if st["r808"][bar_step] == "1":
+                d808 = bass_loop[(bar * 2 + bar_step // 8) % len(bass_loop)]
+                add_808(mix, n, t, scale_freq(root, scale, d808, 0), beat * 0.95, st["g808"])
+            if bar % 4 == 3 and bar_step >= 12:
+                add_hat(mix, n, t + step / 2, st["hatg"] * 0.9, rng)
+                add_hat(mix, n, t + step / 4, st["hatg"] * 0.6, rng)
+
         # --- bass on quarter notes
-        if bar_step % 4 == 0:
+        if st["bassg"] > 0 and bar_step % 4 == 0:
             bdeg = bass_loop[(bar * 4 + bar_step // 4) % len(bass_loop)]
             add_note(mix, n, t, scale_freq(root, scale, bdeg, 1), beat * 0.9,
                      st["bassg"], "soft", rng)
@@ -184,6 +199,21 @@ def main():
     print(f"bed: {args.out} ({args.seconds:.1f}s, seed {args.seed}, style {style_name}, "
           f"bpm {args.bpm:.0f}, root {args.root:.1f}Hz, riff {(args.seed//7)%len(RIFFS)}, "
           f"{len(cuts)} cuts, numpy-free)")
+
+
+def add_808(mix, n, t, freq, dur, g):
+    """Heavy sub with a quick downward glide, long tail, then driven through tanh for grit."""
+    s = int(t * SR)
+    ln = int(dur * SR)
+    phase = 0.0
+    for j in range(min(ln, n - s)):
+        if s + j < 0:
+            continue
+        tt = j / SR
+        f = freq * (1.0 + 1.2 * math.exp(-tt * 40))
+        phase += TWO_PI * f / SR
+        env = math.exp(-tt * 3.2) * (1 - math.exp(-tt * 400))
+        mix[s + j] += g * math.tanh(3.2 * math.sin(phase)) * env * 0.55
 
 
 def add_kick(mix, n, t, g):
