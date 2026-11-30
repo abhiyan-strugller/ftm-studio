@@ -1,0 +1,62 @@
+{
+  "slug": "2026-11-30-fund-fees-mer-1700",
+  "type": "education",
+  "scene": "leak",
+  "title": "The 2% fund fee that quietly costs you $88,000",
+  "audio_seed": 113017,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$88,000",
+      "countup": true,
+      "lines": [
+        "That's what a 2% fund fee quietly takes from Priya over 30 years.",
+        "Same savings, same market — one number she never sees on a statement."
+      ]
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Priya puts $300 a month into a fund for 30 years — $108,000 of her own money.",
+        "Her fund charges a 2% MER. A low-cost index fund charges about 0.25%."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "lines": [
+        "That gap sounds tiny. It isn't.",
+        "The fee comes out every year, whether the fund wins or loses."
+      ]
+    },
+    {
+      "kind": "body",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "2% fund",
+        "data": [["Low fee", 316000], ["2% fund", 228000]]
+      },
+      "lines": [
+        "Same $300 a month, same returns — only the fee is different."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "Check your fund's MER before its past returns. It's the one cost you control."
+      ]
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Do you know what your funds charge you?",
+        "Illustrative: $300/mo, 30 yrs, 6.5% gross. Not financial advice."
+      ]
+    }
+  ],
+  "source_line": "Illustrative: $300/month for 30 years, 6.5% gross return, MER 2.0% vs 0.25%. Fee context: Ontario Securities Commission. General education, not financial advice.",
+  "caption": "A 2% fund fee sounds like nothing. Over 30 years it can quietly cost you about $88,000.\n\nSay Priya puts $300 a month into a fund for 30 years — $108,000 of her own money. Her fund charges a 2% MER (management expense ratio). A low-cost index fund might charge about 0.25%.\n\nAssuming the same ~6.5% gross return, the low-fee fund grows to roughly $316,000 (CAD). The 2% fund? About $228,000. The fee alone — not bad luck, not a market crash — takes around $88,000.\n\nThat fee comes out every single year, whether your fund beats the market or trails it.\n\nMy take: check your fund's MER before you check its past returns. It's printed on the fund facts sheet, and it's the one cost you actually control.\n\nDo you know what your funds charge you? 👇\n\nSource: Illustrative example; Canadian fund-fee context from the Ontario Securities Commission (getsmarteraboutmoney.ca). General education, not financial advice.\n\n#MER #InvestingCanada #PersonalFinance #TFSA #IndexFunds #MoneyTok #FinancialLiteracy #MutualFunds #FeesMatter #WealthBuilding #MoneyTips #FollowTheMoney"
+}

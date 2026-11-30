@@ -1,29 +1,7 @@
 {
   "date": "2026-11-30",
-  "posts": [
-    {
-      "id": "1400",
-      "template": "plain",
-      "palette": "night",
-      "accent": "gold",
-      "tag": "WATCH OUT",
-      "big": "$220M",
-      "big_note": "lost to online job scams in just the first half of 2024 (FTC) — fast-growing \"task scams\" led the surge",
-      "headline": "A fake online job can drain your account: people reported losing $220 million to job scams in six months — \"task scams\" that pay you to like videos, then demand a deposit.",
-      "source": "Source: FTC Data Spotlight, gamified job scams (Dec. 2024)",
-      "source_url": "https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2024/12/paying-get-paid-gamified-job-scams-drive-record-losses",
-      "caption": "That \"easy remote job\" in your texts could empty your account instead of filling it.\n\nThe FTC says people reported losing $220 million to job scams in just the first half of 2024, and the fastest-growing kind — \"task scams\" — now makes up a large share of them. You're offered easy online work: like videos, \"optimize\" apps, rate products. The app pays you a few real dollars first. Then it asks you to deposit your own money, often in crypto, to \"unlock\" bigger commissions. That deposit is the whole point, and it never comes back.\n\nMy take: no real job recruits by random text, and no real job asks you to pay to get paid.\n\nProtect yourself: ignore unsolicited job texts, never deposit money to earn money, and report it to the FTC at reportfraud.ftc.gov or the Canadian Anti-Fraud Centre.\n\nEver gotten one of these texts? 👇\n\nSource: FTC Data Spotlight, gamified job scams (Dec. 2024).",
-      "data": {
-        "paragraphs": [
-          "The FTC says people reported losing $220 million to job scams in just the first half of 2024 — and \"task scams\" were the fastest-growing kind.",
-          "You're offered easy online work. The app pays you a few real dollars first, then tells you to deposit your own money — often in crypto — to \"unlock\" bigger pay.",
-          "That deposit is the scam, and it never comes back. Protect yourself: ignore unsolicited job texts, never pay to get paid, and report it to the FTC or the Canadian Anti-Fraud Centre."
-        ]
-      },
-      "scheduled_at": "2026-11-30T20:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-11-30-task-scam-1400", "scheduled_at": "2026-11-30T20:00:00.000Z" }
+    { "slug": "2026-11-30-fund-fees-mer-1700", "scheduled_at": "2026-11-30T23:00:00.000Z" }
   ]
 }
