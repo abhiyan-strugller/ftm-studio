@@ -1,0 +1,19 @@
+{
+  "slug": "2026-11-29-black-friday-record-2000",
+  "type": "news",
+  "title": "Black Friday 2026 sets a $13.1B online record",
+  "audio_seed": 112926,
+  "style": { "accent": "gold", "first": "dark" },
+  "slides": [
+    { "kind": "hook", "big": "$13.1B", "lines": ["Black Friday just broke the record.", "Americans spent $13.1 billion online in one day."] },
+    { "kind": "body", "lines": ["Adobe says that's up about 11% from a year ago.", "Carts filled with electronics, toys and deals."],
+      "chart": { "type": "bars", "unit": "$", "highlight": "2026", "data": [["2024", 10.8], ["2025", 11.8], ["2026", 13.1]] } },
+    { "kind": "body", "lines": ["But here's the quieter number.", "A growing slice went on Buy Now, Pay Later."] },
+    { "kind": "body", "lines": ["On Cyber Monday last year, Adobe clocked", "over $1 billion in BNPL buys in a single day."] },
+    { "kind": "body", "lines": ["The gifts arrive now.", "The four payments arrive in January."] },
+    { "kind": "take", "lines": ["My take:", "\"Pay in 4\" splits the price, not the cost."] },
+    { "kind": "end", "lines": ["Did you tap Buy Now, Pay Later this weekend?", "Tell us below."] }
+  ],
+  "source_line": "Adobe Analytics: Black Friday 2026 online sales $13.1B, up ~11% (Nov. 29, 2026); BNPL figure from Adobe Cyber Monday 2025. General education.",
+  "caption": "Black Friday just set another record — and some of it will show up on your January statement.\n\nAdobe says U.S. shoppers spent a record $13.1 billion online on Black Friday 2026, up about 11% from $11.8 billion last year and $10.8 billion in 2024. Electronics and toys led the deals.\n\nThe quieter number: a growing share went on Buy Now, Pay Later. On Cyber Monday 2025, Adobe counted over $1 billion in BNPL purchases in a single day. The gifts arrive now; the payments arrive in January.\n\nMy take: a record isn't free money. \"Pay in 4\" splits the price but not the cost — and a missed payment in January can mean a late fee. Buying what you'd buy anyway is fine; stretching because it's split isn't.\n\nDid you use Buy Now, Pay Later on anything this weekend? 👇\n\n#BlackFriday #CyberMonday #BuyNowPayLater #HolidayShopping #PersonalFinance #MoneyTips #Budgeting #Canada #ConsumerSpending #Debt #FollowTheMoney #SmartMoney"
+}
