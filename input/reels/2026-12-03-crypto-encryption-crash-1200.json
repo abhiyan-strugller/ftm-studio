@@ -1,0 +1,71 @@
+{
+  "slug": "2026-12-03-crypto-encryption-crash-1200",
+  "title": "Why a warning about encryption just crashed crypto",
+  "type": "news",
+  "audio_seed": 1203120,
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$2B",
+      "countup": true,
+      "lines": [
+        "in leveraged crypto bets erased in a day —",
+        "after a warning about encryption."
+      ],
+      "seconds": 3.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The trigger: Washington and Big Tech urged",
+        "a faster switch to 'quantum-safe' encryption."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Crypto's total value fell below $2 trillion.",
+        "Bitcoin sank to its lowest in two years."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The catch: the warning never said any",
+        "coin was cracked. It's a future risk, not today."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The real damage was leverage: borrowed bets",
+        "got force-sold as prices fell."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "A fear about tomorrow's math became today's margin call."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Would an alarm you can't fully verify change what you'd do?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Sources: Reuters, The Block, CoinDesk — Dec. 3, 2026. Not financial advice.",
+  "caption": "A warning most people can't even picture just knocked hundreds of billions off crypto.\n\nOn Dec. 3, the U.S. government and several Big Tech companies urged a faster move to \"quantum-safe\" encryption — the worry being that advances in AI and quantum computing could one day break the math that protects digital systems. Crypto took it personally: the total market value fell below $2 trillion (Reuters), Bitcoin dropped to its lowest level in two years, and more than $2 billion in leveraged positions were liquidated in 24 hours (The Block, CryptoBriefing).\n\nThe part worth slowing down for: the warning never said any coin or wallet had actually been cracked (CoinDesk). It flagged a future risk and asked firms to prepare — not a break that happened today. What turned a vague fear into real losses was leverage: borrowed bets get force-sold the moment prices fall, which pushes prices down further.\n\nMy take: this was less a quantum story than a leverage story. A headline nobody could fully verify became a very real margin call for people who were betting with borrowed money.\n\nWould an alarm you can't fully verify change what you'd do with your money? 👇\n\nSources: Reuters (crypto market cap below $2T), The Block & CryptoBriefing (liquidations over $2B), CoinDesk — all Dec. 3, 2026. Educational only, not financial advice.\n\n#Bitcoin #Crypto #Cryptocurrency #Quantum #Encryption #StockMarket #Investing #PersonalFinance #MoneyTok #WallStreet #Markets #FollowTheMoney"
+}
