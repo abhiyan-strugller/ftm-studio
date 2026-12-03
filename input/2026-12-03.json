@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "posts": [
+    {
+      "id": "0800",
+      "template": "plain",
+      "palette": "night",
+      "accent": "gold",
+      "tag": "NEWS",
+      "big": "75,321",
+      "big_note": "US job cuts announced in November — a four-year high for the month, up 71% from October, with AI now blamed for 28% of them",
+      "headline": "US employers announced 75,321 job cuts in November — the most since 2022 — and AI is now the stated reason behind more than 1 in 4, up from 1 in 20 a year ago.",
+      "source": "Source: Challenger, Gray & Christmas, report released Dec. 3, 2026",
+      "source_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Nov '26",
+        "data": [
+          ["2025", 5],
+          ["2026 YTD", 21],
+          ["Nov '26", 28]
+        ]
+      },
+      "caption": "The pink slips are back for the holidays — and increasingly the paycheck is being handed to a machine.\n\nU.S. employers announced 75,321 job cuts in November, up 71% from October and the highest November total since 2022 (Challenger, Gray & Christmas, released Dec. 3). What's really changed is the REASON: AI was blamed for 20,992 of those cuts — about 28%, more than one in four. Across all of 2026, AI's share of layoffs is roughly 21%, up from just 5% in 2025.\n\nHere's the honest part most headlines skip: total layoffs for the year are actually DOWN about 41% from 2025. This isn't a historic firing wave — it's a shift in why people are let go. \"Restructuring\" now often means software.\n\nWho gains: companies trimming labor costs and leaning on automation. Who pays: workers in tech, back-office and support roles who hear \"AI\" in the exit meeting.\n\nMy take: AI stopped being a buzzword on earnings calls and started showing up on layoff notices. The move isn't to panic — it's to become the person who USES the tools in your job before you're the line item they replace.\n\nHas AI touched your job yet — made it easier, or made you nervous? 👇\n\nSource: Challenger, Gray & Christmas November 2026 job-cut report, released Dec. 3, 2026.\n\n#Layoffs #AI #Jobs #JobMarket #CareerAdvice #PersonalFinance #MoneyTips #Economy #Tech #FutureOfWork #FollowTheMoney",
+      "data": {
+        "paragraphs": [
+          "U.S. employers announced 75,321 job cuts in November 2026 — up 71% from October's 43,994 and the highest November total since 2022, per Challenger, Gray & Christmas (released Dec. 3).",
+          "AI was the stated reason behind 20,992 of those cuts — about 28%. For all of 2026, AI's share of layoffs is roughly 21%, up from just 5% in 2025.",
+          "The nuance headlines skip: total 2026 layoffs are down about 41% from 2025. The story isn't more firing — it's that 'restructuring' increasingly means automation."
+        ]
+      },
+      "scheduled_at": "2026-12-03T14:00:00.000Z"
+    }
+  ],
+  "reels": [
+    {
+      "slug": "2026-12-03-ai-job-cuts-0800",
+      "scheduled_at": "2026-12-03T14:00:00.000Z"
+    }
+  ]
+}
