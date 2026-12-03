@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-03-emergency-fund-1000",
+  "type": "education",
+  "scene": "growth",
+  "label": "$9,600",
+  "title": "Why a 3-month emergency fund is really about the interest you never pay",
+  "audio_seed": 1203100,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$9,600",
+      "countup": true,
+      "lines": [
+        "Layoffs just hit their highest November since 2022.",
+        "One lost job can leave a hole this big."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "growth",
+      "lines": [
+        "Marc's essentials — rent, food, utilities — run $3,200 a month.",
+        "Three months with no paycheck means $9,600 to cover."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "boulder",
+      "lines": [
+        "With no savings, that gap goes on a credit card at 22%.",
+        "Paying $300 a month, it takes 49 months to clear."
+      ]
+    },
+    {
+      "kind": "body",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Borrowed",
+        "data": [["Saved", 9600], ["Borrowed", 14590]]
+      },
+      "lines": [
+        "The twist: the card turns a $9,600 gap into $14,590.",
+        "That's about $4,990 in interest — for the same emergency."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "An emergency fund isn't idle cash. It's interest you never pay."
+      ]
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Could you cover one month with no paycheck right now?",
+        "Illustrative: $3,200/mo expenses, 22% APR, $300/mo. Not financial advice."
+      ]
+    }
+  ],
+  "source_line": "Illustrative: $3,200/mo essentials, $9,600 three-month gap, 22% APR credit card, $300/mo payment. Figures computed; general education, not financial advice.",
+  "caption": "Layoffs just hit their highest November since 2022 — and the quiet lesson is about the money you don't have to borrow.\n\nSay Marc's essentials — rent, food, utilities — run $3,200 a month, so three months without a paycheck is a $9,600 gap. With savings, he covers it and moves on. With no savings, it goes on a credit card at 22% APR. Paying $300 a month, it takes about 49 months to clear and costs roughly $14,590 — about $4,990 in interest for the exact same emergency.\n\nMy take: an emergency fund isn't idle cash sitting there doing nothing. It's about $4,990 of interest you simply never pay. And you don't need it overnight — even $400 a month gets you to a 3-month buffer in two years.\n\nCould you cover one month with no paycheck right now? 👇\n\nSource: Illustrative example — $3,200/mo essentials, $9,600 gap, 22% APR, $300/mo payment. Figures computed; general education, not financial advice.\n\n#EmergencyFund #PersonalFinance #MoneyTips #Savings #Budgeting #Layoffs #FinancialFreedom #DebtFree #MoneyTok #SaveMoney #FollowTheMoney"
+}
