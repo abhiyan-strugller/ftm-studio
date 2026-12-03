@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-03-gift-card-draining-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The gift card draining scam",
+  "audio_seed": 120314,
+  "style": { "accent": "gold", "first": "dark" },
+  "slides": [
+    { "kind": "hook", "big": "$212M", "lines": ["That sealed gift card can be empty before you give it.", "Americans lost $212M to gift card scams last year."] },
+    { "kind": "body", "scene": "leak", "lines": ["The trick is called draining.", "Thieves lift cards off the store rack and copy the code and PIN."] },
+    { "kind": "body", "scene": "leak", "lines": ["They reseal the pack and wait.", "You load $100 at the till — bots drain it to $0 in minutes."] },
+    { "kind": "body", "lines": ["FTC: people reported losing $212 million", "paying scammers with gift cards in 2024."] },
+    { "kind": "body", "scene": "shield", "lines": ["Protect yourself, three steps:", "Check the packaging. Buy from behind the counter. Keep the receipt."] },
+    { "kind": "take", "lines": ["My take:", "If a card's PIN is already showing, it isn't a gift — it's bait."] },
+    { "kind": "end", "scene": "shield", "lines": ["Buying gift cards this month?", "Report fraud to the FTC or the Canadian Anti-Fraud Centre."] }
+  ],
+  "source_line": "FTC Consumer Sentinel Network Data Book 2024 (gift cards as payment method); National Cybersecurity Alliance. General education.",
+  "caption": "Before you drop a gift card in a stocking, check it — it may already be empty.\n\nThe scam is called “draining.” Thieves take gift cards off the store rack, copy the code and PIN (sometimes under a peeled-back sticker), reseal the package, and put it back. The card looks untouched. The moment you load $100 on it at the register, bots that have been watching that number drain the balance to zero — often within minutes.\n\nThe FTC says people reported losing $212 million paying scammers with gift cards in 2024. Gift card draining off the shelf is one of the fastest-growing versions, and it peaks during the holidays.\n\nProtect yourself: inspect the packaging for tampering (peeling stickers, a scratched or exposed PIN, a resealed pack), buy cards from behind the counter or straight from the store's website, keep your receipt, and have the recipient spend the balance soon. Report fraud at ReportFraud.ftc.gov or to the Canadian Anti-Fraud Centre.\n\nMy take: a real gift card never shows its PIN on the rack. If the code is already exposed, that's not a deal — it's bait, and the money is gone before the wrapping comes off.\n\nHave you ever bought a gift card that turned out to be empty? 👇\n\n#ScamAlert #GiftCardScam #HolidayShopping #GiftCardDraining #PersonalFinance #FraudPrevention #ConsumerProtection #MoneyTips #Canada #BBB #FollowTheMoney"
+}

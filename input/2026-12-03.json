@@ -1,10 +1,32 @@
 {
   "date": "2026-12-03",
-  "posts": [],
+  "posts": [
+    {
+      "id": "1400",
+      "template": "plain",
+      "palette": "night",
+      "accent": "green",
+      "tag": "WATCH OUT",
+      "big": "$212M",
+      "big_note": "lost to gift card scams in 2024 — some cards are drained before you ever give them (FTC)",
+      "headline": "That sealed gift card can be empty before it's opened: thieves copy the code off the rack, reseal it, and drain it the moment you load it. $212M lost to gift card scams in 2024.",
+      "source": "Source: FTC Consumer Sentinel Network Data Book 2024; National Cybersecurity Alliance",
+      "source_url": "https://consumer.ftc.gov/articles/gift-card-scams",
+      "caption": "Before you drop a gift card in a stocking, check it — it may already be empty.\n\nThe scam is called “draining.” Thieves take gift cards off the store rack, copy the code and PIN (sometimes under a peeled-back sticker), reseal the package, and put it back. The card looks untouched. The moment you load $100 on it at the register, bots that have been watching that number drain the balance to zero — often within minutes.\n\nThe FTC says people reported losing $212 million paying scammers with gift cards in 2024. Gift card draining off the shelf is one of the fastest-growing versions, and it peaks during the holidays.\n\nProtect yourself: inspect the packaging for tampering, buy cards from behind the counter or straight from the store's website, keep your receipt, and have the recipient spend the balance soon. Report fraud at ReportFraud.ftc.gov or to the Canadian Anti-Fraud Centre.\n\nMy take: a real gift card never shows its PIN on the rack. If the code is already exposed, that's not a deal — it's bait, and the money is gone before the wrapping comes off.\n\nHave you ever bought a gift card that turned out to be empty? 👇\n\nSource: FTC Consumer Sentinel Network Data Book 2024; National Cybersecurity Alliance.\n\n#ScamAlert #GiftCardScam #HolidayShopping #PersonalFinance #FraudPrevention #ConsumerProtection #MoneyTips #Canada #FollowTheMoney",
+      "data": {
+        "paragraphs": [
+          "The scam is called “draining”: thieves take gift cards off the store rack, copy the code and PIN (often under a peeled-back sticker), reseal the package and put it back. The card looks untouched.",
+          "The moment you load money on it at the register, bots that have been watching that card number drain the balance to zero — often within minutes. The FTC says people reported losing $212 million paying scammers with gift cards in 2024.",
+          "Protect yourself: check the packaging for tampering, buy from behind the counter or the store's own website, keep your receipt, and have the recipient spend it soon. Report fraud at ReportFraud.ftc.gov or the Canadian Anti-Fraud Centre."
+        ]
+      },
+      "scheduled_at": "2026-12-03T20:00:00.000Z"
+    }
+  ],
   "reels": [
     {
-      "slug": "2026-12-03-crypto-encryption-crash-1200",
-      "scheduled_at": "2026-12-03T18:00:00.000Z"
+      "slug": "2026-12-03-gift-card-draining-1400",
+      "scheduled_at": "2026-12-03T20:00:00.000Z"
     }
   ]
 }
