@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-02-treasury-yield-above-5-2000",
+  "title": "The 10-year Treasury yield above 5% and your mortgage rate",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "5%",
+      "countup": true,
+      "lines": [
+        "The number that sets your mortgage",
+        "rate just pushed back above 5%."
+      ],
+      "seconds": 3.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The U.S. 10-year Treasury yield hit about",
+        "5.07% — near its highest in weeks."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Dec 2",
+        "data": [
+          ["Nov 10", 4.98],
+          ["Nov 19", 5.05],
+          ["Dec 2", 5.07]
+        ]
+      },
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That yield quietly sets borrowing costs —",
+        "so the 30-year mortgage is still near 7.2%."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "After strong jobs data, traders now bet",
+        "the Fed RAISES rates next week, not cuts."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Savers win: close to 5% on cash.",
+        "Borrowers pay: homes, cards, car loans."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "\"Higher for longer\" is now the plan."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Waiting for rates to fall before you borrow?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: U.S. 10-year Treasury yield, Trading Economics & Morningstar; Freddie Mac (Nov.–Dec. 2026)",
+  "caption": "The number that sets your mortgage rate just pushed back above 5% — and the Fed is now expected to make borrowing MORE expensive, not less.\n\nThe U.S. 10-year Treasury yield sat around 5.07% on Dec. 2, near its highest in weeks, after strong jobs and manufacturing data. That benchmark quietly sets long-term borrowing costs, so the 30-year mortgage is still stuck near 7.2% (Freddie Mac). And traders now price roughly a 90% chance the Fed hikes rates 25 basis points at next week's meeting.\n\nWho gains: savers finally earn close to 5% on cash and bonds. Who pays: homebuyers, anyone carrying a credit-card balance, anyone shopping for a car loan.\n\nMy take: \"higher for longer\" stopped being a warning and became the plan. If you've been waiting for rates to drop before buying a home or paying down a card, act on the rate you can get, not the one you wish for.\n\nAre you waiting for rates to fall before you borrow? 👇\n\nSource: U.S. 10-year Treasury yield via Trading Economics and Morningstar; Freddie Mac weekly mortgage survey (Nov.–Dec. 2026).\nEducational only — not financial advice.\n\n#InterestRates #Mortgage #FederalReserve #TreasuryYields #HousingMarket #PersonalFinance #MoneyTips #Savings #Economy #Canada #FollowTheMoney"
+}
