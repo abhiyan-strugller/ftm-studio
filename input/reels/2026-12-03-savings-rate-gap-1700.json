@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-03-savings-rate-gap-1700",
+  "type": "education",
+  "scene": "growth",
+  "label": "$405",
+  "title": "The savings account gap: what your bank quietly isn't paying you",
+  "audio_seed": 1203170,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$405",
+      "countup": true,
+      "lines": [
+        "Your big-bank savings account may pay you almost nothing.",
+        "This gap is what it quietly costs you in a year."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "lines": [
+        "Nadia keeps $15,000 in a regular bank savings account.",
+        "At 0.05%, that earns about $7.50 — for the whole year."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "growth",
+      "chart": {
+        "type": "rank",
+        "unit": "$",
+        "highlight": "High-interest",
+        "data": [["Big bank", 7.5], ["High-interest", 412.5]]
+      },
+      "lines": [
+        "A high-interest account near 2.75% pays $412.50 on the same money.",
+        "Same cash, same safety — just a different account."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "lines": [
+        "The gap is $405 a year, for identical money.",
+        "Left five years, that's about $2,140 you never saw."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "Idle cash isn't 'safe' at a bad rate — your bank keeps the spread."
+      ]
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "What is your savings account actually paying you?",
+        "Illustrative rates; BoC policy rate 2.5%. Not financial advice."
+      ]
+    }
+  ],
+  "source_line": "Illustrative: C$15,000 at 0.05% vs 2.75%; one-year and five-year figures computed. Bank of Canada policy rate 2.5% (Oct 28, 2026). General education, not financial advice.",
+  "caption": "Most big-bank savings accounts in Canada pay almost nothing — often around 0.05%.\n\nOn $15,000, that's about $7.50 of interest for an entire year. A high-interest savings account near 2.75% would pay $412.50 on the same money — a $405 gap, for identical cash just sitting in a different account. Leave it five years and the difference compounds to roughly $2,140.\n\nThe rate isn't random: the Bank of Canada's policy rate is 2.5% (set Oct 28, 2026), so solid savings accounts pay a few percent while legacy accounts still pay close to zero.\n\nMy take: 'safe' idle cash isn't safe from a bad rate — switching accounts is free and takes minutes. Takeaway: check what your savings account actually pays this week.\n\nWhat's your savings account really paying you? 👇\n\nSource: Illustrative example — C$15,000 at 0.05% vs 2.75%, figures computed; rate context from the Bank of Canada (policy rate 2.5%, Oct 28, 2026). General education, not financial advice.\n\n#PersonalFinance #Savings #HISA #Canada #BankofCanada #MoneyTips #FinancialLiteracy #MoneyTok #SavingsAccount #SmartMoney #FollowTheMoney"
+}
