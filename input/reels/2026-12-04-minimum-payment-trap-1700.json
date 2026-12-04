@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-04-minimum-payment-trap-1700",
+  "type": "education",
+  "scene": "boulder",
+  "label": "$",
+  "title": "The real cost of paying only the minimum on a holiday credit card balance",
+  "audio_seed": 1704,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$1,586", "countup": true, "lines": ["Priya owes $2,400 CAD after holiday shopping.", "Paying $60 a month, this is the interest she adds."] },
+    { "kind": "body", "scene": "boulder", "lines": ["Her card charges 19.99%.", "Each payment, interest grows the balance back almost as fast."] },
+    { "kind": "body", "scene": "boulder", "lines": ["At $60 a month, she is not free for 5.6 years.", "The boulder barely shrinks."] },
+    { "kind": "body", "chart": { "type": "bars", "unit": "$", "highlight": "Total paid", "data": [["Borrowed", 2400], ["Total paid", 3986]] }, "lines": ["The twist: she pays back $3,986 to borrow $2,400."] },
+    { "kind": "take", "lines": ["My take:", "Pay just $60 more a month and she is out in 2 years — saving over $1,000 in interest."] },
+    { "kind": "end", "lines": ["What is on your card after the holidays?", "Illustrative: $2,400, 19.99% APR, $60/month. General education, not financial advice."] }
+  ],
+  "source_line": "Illustrative: $2,400 balance, 19.99% APR, fixed $60 payment, no new purchases. Not financial advice.",
+  "caption": "Paying only the minimum on a holiday balance is how a $2,400 bill becomes nearly $4,000.\n\nAt 19.99% interest and $60 a month, Priya needs 5.6 years to clear $2,400 CAD — and pays $1,586 in interest on top.\n\nBump the payment to $120 a month and she is done in about 2 years, with roughly $1,000 less interest. Same card, same rate — just a bigger payment.\n\nMy take: the minimum payment is designed to keep you paying. Even $20 above it changes the math in your favour.\n\nWhat is sitting on your card after this holiday season?\n\nGeneral education, not financial advice.\n\n#PersonalFinance #CreditCardDebt #MoneyTips #DebtFreeJourney #CanadaFinance #Budgeting #MoneyTok #FinancialLiteracy #HolidayDebt #FollowTheMoney"
+}

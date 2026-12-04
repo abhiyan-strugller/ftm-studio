@@ -1,29 +1,7 @@
 {
   "date": "2026-12-04",
-  "posts": [
-    {
-      "id": "1400",
-      "template": "plain",
-      "palette": "night",
-      "tag": "WATCH OUT",
-      "accent": "gold",
-      "headline": "That “failed package delivery” text was the most-reported text scam of 2024 — part of $470M stolen.",
-      "source": "Source: FTC, Apr 16 2025 release (text scam losses, 2024)",
-      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/04/new-ftc-data-show-top-text-message-scams-2024-overall-losses-text-scams-hit-470-million",
-      "big": "$470M",
-      "big_note": "lost to text scams in 2024 — FTC",
-      "caption": "That “we couldn’t deliver your package” text is a scam, and it peaks the week your real gifts are in transit.\n\nPosing as USPS, FedEx, UPS or Canada Post, it claims a wrong address or a small redelivery fee. The link opens a fake tracking page that copies your card number and logins.\n\nThe FTC says consumers reported losing $470 million to scams that started with a text in 2024 — five times the 2020 total — and fake package delivery was the single most-reported type.\n\nMy take: a real carrier never texts you a link to pay a fee. If money or a login is one tap away, it is bait.\n\nProtect yourself: don’t tap the link, track only in the carrier’s own app, and report at ReportFraud.ftc.gov or the Canadian Anti-Fraud Centre.\n\nGot a delivery-problem text this month?\n\n#ScamAlert #Smishing #HolidayShopping #FollowTheMoney",
-      "data": {
-        "paragraphs": [
-          "The pretext is a held parcel, a wrong address, or a tiny redelivery fee — anything to make you tap the link in a hurry.",
-          "The page looks like a real carrier and harvests your card number and logins. Forward scam texts to 7726 (SPAM), then report them.",
-          "Carriers do not text you a link to pay a fee. Track shipments only in the carrier’s own app or typed-in website."
-        ]
-      },
-      "scheduled_at": "2026-12-04T20:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-04-package-delivery-scam-1400", "scheduled_at": "2026-12-04T20:00:00.000Z" }
+    { "slug": "2026-12-04-minimum-payment-trap-1700", "scheduled_at": "2026-12-04T23:00:00.000Z" }
   ]
 }
