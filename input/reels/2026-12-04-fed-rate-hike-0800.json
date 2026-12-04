@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-04-fed-rate-hike-0800",
+  "title": "The Fed is about to hike rates — your credit card follows",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "87.5%",
+      "countup": true,
+      "lines": [
+        "The market's odds the Fed",
+        "HIKES rates next week."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Wall Street spent 2026 waiting",
+        "for rate CUTS. Now it's a hike."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The reason: inflation won't cool.",
+        "So borrowing stays expensive."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Your credit card follows fast —",
+        "the average APR is 19.77%, still rising."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Dec",
+        "data": [["Sep", 19.56], ["Oct", 19.65], ["Nov", 19.71], ["Dec", 19.77]]
+      },
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A quarter-point hike lifts the Fed's",
+        "range from 3.75-4% to 4-4.25%."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Who wins, who pays: savers earn more,",
+        "borrowers keep paying up."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "The cheap-money comeback",
+        "just got cancelled."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Parking cash in savings,",
+        "or waiting to borrow?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: CME FedWatch, Dec. 4, 2026; avg. card APR per Bankrate, Dec. 2, 2026.",
+  "caption": "Everyone spent this year waiting for the Fed to cut rates. It's about to do the opposite.\n\nMarkets have now all but fully priced a rate hike at next week's Dec. 9 meeting — CME's FedWatch tool put the odds of a quarter-point move at 87.5% on Thursday, with the rest betting on an even bigger half-point jump. The reason is simple: inflation hasn't cooled, so the Fed is leaning on the brakes instead of easing off.\n\nHere's where it hits home. Most credit cards carry a variable rate tied to the Fed, so a hike passes through within a billing cycle or two. The average card APR is already 19.77% and has climbed every month since summer. Mortgages and car loans stay expensive too.\n\nThe flip side: savers keep winning. High-yield savings and money-market accounts hold their fat payouts as long as rates stay up.\n\nMy take: the \"cheap money is coming back\" bet just got cancelled. If you're carrying a card balance, knocking it down beats almost any return you'll earn this year.\n\nParking cash in savings, or waiting to borrow? 👇\n\nSource: CME FedWatch tool (Dec. 4, 2026); average credit card APR per Bankrate (Dec. 2, 2026). Fed meets Dec. 8-9.\nEducational only — not financial advice.\n\n#FederalReserve #InterestRates #CreditCardDebt #PersonalFinance #Inflation #Savings #MoneyTips #Fed #Budgeting #Economy #WallStreet #FollowTheMoney"
+}

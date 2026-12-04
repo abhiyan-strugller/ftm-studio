@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-04",
+  "posts": [
+    {
+      "id": "0800",
+      "template": "plain",
+      "palette": "night",
+      "accent": "gold",
+      "tag": "Rates",
+      "big": "87.5%",
+      "big_note": "the market's odds the Fed HIKES rates on Dec. 9 — not cuts",
+      "headline": "Wall Street has all but fully priced a Federal Reserve rate hike next week — an 87.5% chance of a quarter-point move on Dec. 9 — as inflation refuses to cool.",
+      "source": "Source: CME FedWatch (Dec. 4, 2026); avg. card APR per Bankrate (Dec. 2, 2026)",
+      "source_url": "https://marketspeaker.com/briefs/dollar-rises-december-fed-hike-fully-priced-dec4/",
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Dec",
+        "data": [["Sep", 19.56], ["Oct", 19.65], ["Nov", 19.71], ["Dec", 19.77]]
+      },
+      "caption": "Everyone spent this year waiting for the Fed to cut rates. It's about to do the opposite.\n\nMarkets have now all but fully priced a rate hike at next week's Dec. 9 meeting — CME's FedWatch tool put the odds of a quarter-point move at 87.5% on Thursday, with the rest betting on an even bigger half-point jump. The reason is simple: inflation hasn't cooled, so the Fed is leaning on the brakes instead of easing off.\n\nHere's where it hits home. Most credit cards carry a variable rate tied to the Fed, so a hike passes through within a billing cycle or two. The average card APR is already 19.77% and has climbed every month since summer.\n\nThe flip side: savers keep winning. High-yield savings and money-market accounts hold their fat payouts as long as rates stay up.\n\nMy take: the \"cheap money is coming back\" bet just got cancelled. If you're carrying a card balance, knocking it down beats almost any return you'll earn this year.\n\nParking cash in savings, or waiting to borrow? 👇\n\nSource: CME FedWatch tool (Dec. 4, 2026); average credit card APR per Bankrate (Dec. 2, 2026). Fed meets Dec. 8-9.\nEducational only — not financial advice.\n\n#FederalReserve #InterestRates #CreditCardDebt #PersonalFinance #Inflation",
+      "data": {
+        "paragraphs": [
+          "Markets have all but fully priced a rate hike at next week's Dec. 9 Fed meeting — CME's FedWatch tool put the odds of a quarter-point move at 87.5% on Thursday. Inflation hasn't cooled, so the Fed is leaning on the brakes instead of easing.",
+          "Most credit cards carry a variable rate tied to the Fed, so a hike passes through within a billing cycle or two. The average card APR is already 19.77% and has climbed every month since summer.",
+          "The flip side: savers keep winning. High-yield savings and money-market accounts hold their fat payouts as long as rates stay elevated."
+        ]
+      },
+      "scheduled_at": "2026-12-04T14:00:00.000Z"
+    }
+  ],
+  "reels": [
+    {
+      "slug": "2026-12-04-fed-rate-hike-0800",
+      "scheduled_at": "2026-12-04T14:00:00.000Z"
+    }
+  ]
+}
