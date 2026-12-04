@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-04-package-delivery-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The fake package delivery text scam",
+  "audio_seed": 120414,
+  "style": { "accent": "gold", "first": "dark" },
+  "label": "FEE",
+  "bubbles": ["Delivery failed", "Pay $1.99 fee", "Verify address"],
+  "slides": [
+    { "kind": "hook", "big": "$470M", "lines": ["A text says your package is stuck — tap to fix it.", "It is the most common scam text in America."] },
+    { "kind": "body", "scene": "scam", "lines": ["It looks like USPS, FedEx, UPS or Canada Post.", "It claims a wrong address or a tiny fee — pay now."] },
+    { "kind": "body", "scene": "scam", "lines": ["The link opens a fake tracking page.", "It quietly copies your card number and login."] },
+    { "kind": "body", "lines": ["The FTC says text scams took $470 million in 2024.", "Fake delivery texts were the most reported of all."] },
+    { "kind": "body", "scene": "shield", "lines": ["Protect yourself in three steps:", "Don't tap. Track in the carrier's own app. Delete it."] },
+    { "kind": "take", "lines": ["My take:", "A real carrier never texts a link to pay a fee."] },
+    { "kind": "end", "scene": "shield", "lines": ["Got a delivery-problem text lately?", "Report it to the FTC or Canadian Anti-Fraud Centre."] }
+  ],
+  "source_line": "FTC, Apr 16 2025 release: US consumers reported losing $470M to text scams in 2024; fake package delivery was the most-reported type. General education.",
+  "caption": "That “we couldn’t deliver your package” text is built for this exact week — when half the country is waiting on a box.\n\nThe scam, called smishing, sends a fake alert posing as USPS, FedEx, UPS or Canada Post: a wrong address, a held parcel, a small redelivery fee. The link opens a tracking page that looks real and quietly harvests your card number and logins.\n\nThe FTC says consumers reported losing $470 million to scams that started with a text in 2024 — five times the 2020 total — and fake package delivery was the single most-reported type.\n\nProtect yourself: don’t tap links in delivery texts, track shipments only inside the carrier’s own app or typed-in website, and delete it. Forward scam texts to 7726 (SPAM), then report at ReportFraud.ftc.gov or to the Canadian Anti-Fraud Centre.\n\nMy take: a real carrier never texts you a link to pay a fee. If money or a login is one tap away, it’s bait.\n\nGot a delivery-problem text this month? 👇\n\n#ScamAlert #Smishing #PackageScam #HolidayShopping #TextScam #FraudPrevention #PersonalFinance #ConsumerProtection #Canada #USPS #FollowTheMoney"
+}
