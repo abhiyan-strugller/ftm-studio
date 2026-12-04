@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-03-food-price-report-2027-2000",
+  "title": "Canada's grocery cart gets pricier again in 2027",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$603",
+      "countup": true,
+      "lines": [
+        "More for a family of four's grocery",
+        "cart in Canada next year (CAD)."
+      ],
+      "seconds": 3.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Canada's Food Price Report 2027 came",
+        "out today — food prices up 1.5% to 3.5%."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A family of four is set to spend up to",
+        "$17,826 on food — about $50 more a month."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Meat leads the climb; bread is the mild one."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Meat",
+        "data": [
+          ["Meat", 5],
+          ["Vegetables", 4.5],
+          ["All food", 3.5]
+        ]
+      },
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The one break: this rise is smaller than",
+        "last year's, and below 2026's 3.92%."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "The sticker shock isn't ending — just slowing."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "What's climbed most in your cart lately?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: Canada's Food Price Report 2027, Dalhousie University Agri-Food Analytics Lab (Dec. 3, 2026). Figures in CAD.",
+  "caption": "A family of four in Canada is set to pay up to $603 more for food in 2027 — the 17th year running that the grocery bill climbs.\n\nCanada's Food Price Report 2027, from Dalhousie University's Agri-Food Analytics Lab, came out today. It forecasts overall food prices rising 1.5% to 3.5% next year, pushing a family of four's annual food spend up to about $17,826 (CAD) — roughly $50 more a month.\n\nMeat is expected to rise the most, 3% to 5%, with vegetables 2.5% to 4.5%. Bakery is the mildest at 0.5% to 2.5%.\n\nThe small mercy: this increase is smaller than last year's forecast and below 2026's actual 3.92% food inflation. It's slower, not cheaper — prices are still going up, just less steeply.\n\nMy take: a smaller raise on an already-painful bill isn't relief. The win this winter is at the shelf — swap the category rising fastest, build the list around what's on sale, and waste less.\n\nWhat's climbed the most in your cart lately? 👇\n\nSource: Canada's Food Price Report 2027, Dalhousie University Agri-Food Analytics Lab (released Dec. 3, 2026). Figures in CAD.\n\n#Groceries #FoodPrices #Inflation #CostOfLiving #Canada #PersonalFinance #MoneyTips #Budgeting #Loonie #GroceryHaul #FollowTheMoney"
+}

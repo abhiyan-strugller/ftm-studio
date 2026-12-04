@@ -1,10 +1,38 @@
 {
   "date": "2026-12-03",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "accent": "gold",
+      "tag": "Groceries",
+      "big": "$603",
+      "big_note": "more for a family of four's groceries in Canada in 2027 (CAD)",
+      "headline": "Canada's grocery cart is set to cost a family of four up to $603 more next year — with meat prices leading the climb.",
+      "source": "Source: Canada's Food Price Report 2027, Dalhousie University (Dec. 3, 2026)",
+      "source_url": "https://www.dal.ca/news/2026/12/03/canada-food-price-report-prices.html",
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Meat",
+        "data": [["Meat", 5], ["Vegetables", 4.5], ["All food", 3.5]]
+      },
+      "caption": "The grocery bill goes up again — the 17th year in a row.\n\nCanada's Food Price Report 2027, released today by Dalhousie University's Agri-Food Analytics Lab, forecasts overall food prices rising 1.5% to 3.5% next year. That pushes a family of four's annual food spend up to about $17,826 (CAD) — up to $603 more than 2026, or roughly $50 more a month.\n\nWhere it bites hardest: meat is projected to climb the most, 3% to 5%, with vegetables 2.5% to 4.5%. Bakery is the mildest, 0.5% to 2.5%.\n\nThe one break: this increase is smaller than last year's forecast and below 2026's actual 3.92% food inflation. Prices are still rising — just less steeply.\n\nMy take: a smaller raise on an already-painful bill is not relief. The real win this winter is at the shelf — swap out the category rising fastest, build the cart around what's on sale, and cut what spoils.\n\nWhat's gone up the most in your cart this year? 👇\n\nSource: Canada's Food Price Report 2027, Dalhousie University Agri-Food Analytics Lab (released Dec. 3, 2026). Figures in CAD.\n\n#Groceries #FoodPrices #Inflation #Canada",
+      "data": {
+        "paragraphs": [
+          "Canada's Food Price Report 2027 forecasts overall food prices rising 1.5% to 3.5% next year — pushing a family of four's annual food spend up to about $17,826 (CAD), roughly $603 more than 2026, or about $50 a month.",
+          "Meat is projected to rise the most at 3% to 5%, with vegetables 2.5% to 4.5%. Bakery is the mildest at 0.5% to 2.5%.",
+          "The one break: this increase is smaller than last year's forecast and below 2026's actual food inflation of 3.92%. Prices keep rising, just less steeply."
+        ]
+      },
+      "scheduled_at": "2026-12-04T02:00:00.000Z"
+    }
+  ],
   "reels": [
     {
-      "slug": "2026-12-03-savings-rate-gap-1700",
-      "scheduled_at": "2026-12-03T23:00:00.000Z"
+      "slug": "2026-12-03-food-price-report-2027-2000",
+      "scheduled_at": "2026-12-04T02:00:00.000Z"
     }
   ]
 }
