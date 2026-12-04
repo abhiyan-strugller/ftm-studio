@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-04-subscription-leak-1000",
+  "type": "education",
+  "scene": "leak",
+  "label": "$47/mo",
+  "title": "The subscriptions you forgot are quietly draining your savings",
+  "audio_seed": 1204100,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$5,640",
+      "countup": true,
+      "lines": [
+        "The price of subscriptions you",
+        "forgot you're paying — over 10 years."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "lines": [
+        "Priya checks her statements.",
+        "A dead gym. Two streaming apps. A trial that never ended."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "lines": [
+        "It adds up to $47 a month she never uses.",
+        "That feels like nothing — but it's $564 a year, gone."
+      ]
+    },
+    {
+      "kind": "body",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Year 10",
+        "data": [["Year 1", 564], ["Year 5", 2820], ["Year 10", 5640]]
+      },
+      "lines": [
+        "Left on autopilot, that leak keeps growing.",
+        "Ten years later, $5,640 has drained out."
+      ]
+    },
+    {
+      "kind": "body",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Spent",
+        "data": [["Spent", 5640], ["Invested", 8135]]
+      },
+      "lines": [
+        "The twist: cancel it, auto-invest the same $47.",
+        "At an illustrative 7%, in 10 years it's about $8,135."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "It's not the $47. It's the autopilot that costs you."
+      ]
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "When did you last read your",
+        "statements line by line?"
+      ]
+    }
+  ],
+  "source_line": "Illustrative: $47/mo in unused subscriptions, 7% annual return, 10 years of monthly investing. Figures computed; general education, not financial advice.",
+  "caption": "The subscriptions you forgot about aren't a few dollars — over ten years they're thousands.\n\nSay Priya reads her statements and finds a dead gym, two streaming apps and a free trial that quietly turned paid: $47 a month she never uses. That feels like nothing, but it's $564 a year leaving her account. Left on autopilot, that leak drains about $5,640 over ten years. Cancel it instead and auto-invest the exact same $47 at an illustrative 7%, and in ten years it's about $8,135.\n\nMy take: it's never really the $47. It's the autopilot — money moving every month while you're not looking. One afternoon reading your statements line by line is one of the best-paid hours you'll work all year.\n\nWhen did you last read your own statements line by line? 👇\n\nSource: Illustrative example — $47/mo unused subscriptions, 7% annual return, 10 years monthly investing. Figures computed; general education, not financial advice.\n\n#Subscriptions #PersonalFinance #MoneyTips #Budgeting #Savings #MoneyTok #FinancialFreedom #SaveMoney #Investing #MoneyManagement #FollowTheMoney"
+}
