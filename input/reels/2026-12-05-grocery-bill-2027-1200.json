@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-05-grocery-bill-2027-1200",
+  "title": "The grocery cart just got $600 heavier for 2027",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$603",
+      "countup": true,
+      "lines": [
+        "More a family of four will pay",
+        "to fill the grocery cart in 2027."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Canada's Food Price Report says",
+        "food prices rise 1.5% to 3.5% next year."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That lifts the average family's",
+        "food bill to about $17,826 a year."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The twist: that jump is smaller",
+        "than last year's $994 forecast."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "2027",
+        "data": [["+$994 (2026)", 994], ["+$603 (2027)", 603]]
+      },
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But prices don't fall — they just",
+        "climb slower. 2026 food inflation hit 3.9%."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "'Only' $600 more still lands on",
+        "a paycheck that's already stretched."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "What's climbed the most",
+        "in your cart this year?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: Canada's Food Price Report 2027, Dalhousie Agri-Food Analytics Lab & partner universities (released Dec. 3, 2026). Figures in CAD.",
+  "caption": "The cart's getting heavier — again.\n\nCanada's Food Price Report 2027, out December 3, forecasts food prices will rise 1.5% to 3.5% next year. For the average family of four, that's up to $603 more over the year, pushing the annual food bill to about $17,826 (CAD).\n\nHere's the surprising part: that increase is actually smaller than last year's forecast of up to $994. But a smaller increase doesn't mean cheaper groceries — prices just keep climbing on top of an already-high base. Food inflation still ran about 3.9% in 2026. BC, New Brunswick and Newfoundland & Labrador are expected to run above the national average.\n\nMy take: \"only\" $600 more still comes out of the same paycheck that's already stretched thin. A slower climb is still a climb — and nobody's grocery bill is going back to what it was.\n\nWhat's climbed the most in your cart this year? 👇\n\nSource: Canada's Food Price Report 2027, Dalhousie University Agri-Food Analytics Lab and partner universities (released Dec. 3, 2026). All figures in CAD.\n\n#Groceries #FoodPrices #CanadaFinance #CostOfLiving #Inflation #PersonalFinance #Budgeting #MoneyTips #Canada #GroceryBill #FollowTheMoney"
+}
