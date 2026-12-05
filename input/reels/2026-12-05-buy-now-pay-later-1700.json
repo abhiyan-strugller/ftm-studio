@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-05-buy-now-pay-later-1700",
+  "type": "education",
+  "scene": "leak",
+  "title": "The hidden cost of buy now, pay later this holiday season",
+  "audio_seed": 1205170,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$102",
+      "countup": true,
+      "lines": [
+        "Sam split a $600 holiday haul into easy payments.",
+        "The hidden add-on cost him about this much."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "lines": [
+        "Pay in 4 looks free: $150, four times, 0% if you're on time.",
+        "The catch is it nudges you to buy more than cash would."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "12-mo plan",
+        "data": [["Sticker price", 600], ["12-mo plan", 702]]
+      },
+      "lines": [
+        "Can't clear it in four? You roll to a longer plan.",
+        "At 30% APR over 12 months, $600 becomes about $702."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "lines": [
+        "And 38% of holiday shoppers using it expect to miss a payment.",
+        "Miss one, and late fees and overdrafts stack on top."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "Pay later isn't free money. It's a loan in a friendly coat."
+      ]
+    },
+    {
+      "kind": "end",
+      "scene": "growth",
+      "lines": [
+        "Do you use buy now, pay later for gifts?",
+        "Clear it in four, or skip it."
+      ]
+    }
+  ],
+  "source_line": "Illustrative: $600 financed 12 months at 30% APR. Affirm plans run 0-36% APR (NerdWallet, 2026). Survey: LendingTree, Nov 2026. Figures computed; general education, not financial advice.",
+  "caption": "Buy now, pay later feels free. For a lot of holiday shoppers, it isn't.\n\nSam split a $600 gift haul into \"4 easy payments.\" Pay-in-4 is usually 0% if you're on time, but it quietly nudges you to spend more than cash would. And if you can't clear it in four, you roll into a longer plan: Affirm plans run 0-36% APR, so $600 financed over 12 months at 30% becomes about $702 (roughly $102 extra). On top of that, LendingTree found 38% of holiday shoppers using BNPL expect to miss a payment this season, where late fees and overdrafts pile up.\n\nMy take: \"pay later\" isn't free money, it's a loan in a friendly coat. It's fine when you clear it in four payments, costly the moment you don't.\n\nDo you use buy now, pay later for gifts? 👇\n\nSource: Illustrative example ($600, 30% APR, 12 months); Affirm rates via NerdWallet, 2026; LendingTree holiday survey, Nov 2026. Figures computed; general education, not financial advice.\n\n#PersonalFinance #MoneyTips #BuyNowPayLater #BNPL #HolidayShopping #Debt #CreditCards #FinancialLiteracy #MoneyTok #Budgeting #SmartMoney #FollowTheMoney"
+}
