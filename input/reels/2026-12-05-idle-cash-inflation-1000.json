@@ -1,0 +1,64 @@
+{
+  "slug": "2026-12-05-idle-cash-inflation-1000",
+  "type": "education",
+  "scene": "leak",
+  "title": "The quiet way cash loses money while it sits still",
+  "audio_seed": 1205100,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$1,374",
+      "countup": true,
+      "lines": [
+        "Priya didn't spend a single dollar in 5 years.",
+        "She still lost this much."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "lines": [
+        "She left $10,000 in a no-interest account.",
+        "Safe, she figured. Just sitting there, untouched."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "leak",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Year 5",
+        "data": [["Today", 10000], ["Year 3", 9151], ["Year 5", 8626]]
+      },
+      "lines": [
+        "At about 3% inflation, the same $10,000 buys less every year."
+      ]
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Same dollars on the statement.",
+        "Less groceries, gas and rent they can actually buy."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "Idle cash isn't resting — it's quietly melting."
+      ]
+    },
+    {
+      "kind": "end",
+      "scene": "growth",
+      "lines": [
+        "How much cash is sitting idle in your account right now?",
+        "Illustrative: $10,000 at 0%, 3% inflation, 5 years. Not financial advice."
+      ]
+    }
+  ],
+  "source_line": "Illustrative: $10,000 CAD held at 0% interest, 3% annual inflation, over 5 years. Purchasing power, not account dollars. Figures computed; general education, not financial advice.",
+  "caption": "Priya left $10,000 CAD in a no-interest account and didn't spend a cent in 5 years. She still came out behind.\n\nAt roughly 3% inflation, that same $10,000 buys about $9,151 worth of goods after 3 years and just $8,626 after 5 — a quiet loss of about $1,374. The number on her statement never changed. What it could buy did.\n\nMy take: idle cash isn't resting, it's slowly melting. Money you won't need in the next month or two should at least earn enough to keep pace with prices, so inflation isn't eating it while it sits.\n\nHow much cash is sitting idle in your account right now? 👇\n\nSource: Illustrative example — $10,000 at 0% interest, 3% annual inflation, 5 years. Figures computed; general education, not financial advice.\n\n#PersonalFinance #MoneyTips #Inflation #Savings #CanadaFinance #FinancialLiteracy #MoneyTok #Budgeting #SmartMoney #InterestRates #FollowTheMoney"
+}

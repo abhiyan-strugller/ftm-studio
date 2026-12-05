@@ -1,37 +1,7 @@
 {
   "date": "2026-12-05",
-  "posts": [
-    {
-      "id": "0800",
-      "template": "plain",
-      "palette": "night",
-      "tag": "NEWS",
-      "accent": "gold",
-      "headline": "The US economy lost jobs last month — and your paycheck is losing to prices.",
-      "source": "Source: U.S. Bureau of Labor Statistics (Nov. 2026 employment report, Dec. 4, 2026)",
-      "source_url": "https://www.bls.gov/news.release/empsit.htm",
-      "big": "–6,000",
-      "big_note": "jobs the US economy LOST in November — economists expected a gain of 90,000",
-      "chart": {
-        "type": "bars",
-        "unit": "%",
-        "highlight": "Prices",
-        "data": [
-          ["Your raise", 3.0],
-          ["Prices", 3.8]
-        ]
-      },
-      "data": {
-        "paragraphs": [
-          "Payrolls fell by 6,000 — the weakest forecast on Wall Street was still a gain of 70,000, so this missed the entire range.",
-          "And September and October were quietly revised down a combined 78,000 jobs. Pay rose just 3.0% over the year, the smallest raise since 2021 — behind the 3.8% climb in prices."
-        ]
-      },
-      "caption": "The number everyone watches just went the wrong way.\n\nThe US economy didn't just slow last month — it shed jobs. Payrolls fell by 6,000 in November, the Labor Department said Friday, when economists had penciled in a gain of about 90,000. Even the gloomiest forecast on Wall Street was +70,000, so the print missed by a mile.\n\nIt gets quieter and worse: September and October were revised down a combined 78,000 jobs, and pay rose just 3.0% over the past year — the smallest raise since 2021, trailing the 3.8% rise in prices.\n\nUnemployment actually \"dipped\" to 4.0% — but mostly because people stopped looking, not because anyone was hiring.\n\nMy take: a 4.0% jobless rate sounds fine until you notice the raises aren't keeping up with the checkout line. If your pay didn't beat 3.8% this year, you took a pay cut in disguise.\n\nDid your raise keep up with your grocery bill this year? 👇\n\nSource: U.S. Bureau of Labor Statistics, November 2026 employment report (released Dec. 4, 2026); inflation per BEA PCE (3.8% y/y).\nEducational only — not financial advice.\n\n#JobsReport #Economy #Inflation #PersonalFinance #Wages #JobMarket #CostOfLiving #Paycheck #MoneyTips #FollowTheMoney",
-      "scheduled_at": "2026-12-05T14:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-05-jobs-report-fell-0800", "scheduled_at": "2026-12-05T14:00:00.000Z" }
+    { "slug": "2026-12-05-idle-cash-inflation-1000", "scheduled_at": "2026-12-05T16:00:00.000Z" }
   ]
 }
