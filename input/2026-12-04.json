@@ -1,7 +1,39 @@
 {
   "date": "2026-12-04",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "AI was blamed for 1 in 4 US layoffs last month.",
+      "source": "Source: Challenger, Gray & Christmas (Nov. 2026 report, Dec. 4, 2026)",
+      "source_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "big": "75,321",
+      "big_note": "jobs cut in November — up 71% from October, the most since 2022",
+      "chart": {
+        "type": "rank",
+        "highlight": "Consumer brands",
+        "data": [
+          ["Consumer brands", 16807],
+          ["Health care", 7345],
+          ["Technology", 6949],
+          ["Entertainment", 6327],
+          ["Insurance", 5711]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "A quarter of them — 20,992 cuts — were pinned on AI, the most since spring.",
+          "And it's spreading past tech: consumer brands and insurers led the cuts, not Silicon Valley. Tech layoffs were actually down 44% from a year ago."
+        ]
+      },
+      "caption": "The robots-are-coming-for-your-job story stopped being a prediction last month.\n\nUS employers announced 75,321 job cuts in November — up 71% from October and the most for any November since 2022, per the Challenger, Gray & Christmas report out this morning. About 1 in 4 of those cuts (20,992) were blamed directly on AI.\n\nHere's the part that should get your attention: it's no longer a tech story. Consumer-brand companies led all industries with 16,807 cuts, followed by health care at 7,345 — while tech was down 44% from a year ago.\n\nMy take: \"AI will take your job\" has quietly moved from a headline to a line item. The move that protects you isn't panic — it's being the person who uses the tool, not the one it replaces.\n\nIs AI a real threat to your job, or just a convenient reason to cut? 👇\n\nSource: Challenger, Gray & Christmas November 2026 job-cut report, released Dec. 4, 2026.\nEducational only — not financial advice.\n\n#Layoffs #AI #JobMarket #JobCuts #PersonalFinance #Economy #FutureOfWork #MoneyTips #Jobs #FollowTheMoney",
+      "scheduled_at": "2026-12-05T02:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-04-minimum-payment-trap-1700", "scheduled_at": "2026-12-04T23:00:00.000Z" }
+    { "slug": "2026-12-04-ai-layoffs-november-2000", "scheduled_at": "2026-12-05T02:00:00.000Z" }
   ]
 }

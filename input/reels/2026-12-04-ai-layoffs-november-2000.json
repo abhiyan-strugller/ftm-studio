@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-04-ai-layoffs-november-2000",
+  "title": "US job cuts jumped 71% in November — and AI got the blame for 1 in 4",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "75,321",
+      "countup": true,
+      "lines": [
+        "US employers announced this many",
+        "job cuts in November."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That's up 71% from October —",
+        "the worst November since 2022."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A quarter of them — 20,992 cuts —",
+        "were blamed on AI."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "And it's not just tech anymore.",
+        "Look who's cutting the most:"
+      ],
+      "chart": {
+        "type": "rank",
+        "highlight": "Consumer brands",
+        "data": [
+          ["Consumer brands", 16807],
+          ["Health care", 7345],
+          ["Technology", 6949],
+          ["Entertainment", 6327],
+          ["Insurance", 5711]
+        ]
+      },
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The flip side: hiring plans rose too —",
+        "but mostly seasonal, from a few giants."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "'AI will take your job' stopped being",
+        "a forecast. It's on the layoff notice."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Is AI a real threat to your job,",
+        "or an excuse for the cuts?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: Challenger, Gray & Christmas, November 2026 report (released Dec. 4, 2026).",
+  "caption": "The robots-are-coming-for-your-job story stopped being a prediction last month.\n\nUS employers announced 75,321 job cuts in November — up 71% from October and the most for any November since 2022, according to the Challenger, Gray & Christmas report out this morning. Of those, 20,992 cuts, about 1 in 4, were blamed directly on AI.\n\nHere's the part that should get your attention: it's no longer a tech story. Consumer-brand companies led all industries with 16,807 cuts, followed by health care (7,345), with tech actually down 44% from a year ago. AI showing up in the layoff math at insurers and consumer-goods makers is new.\n\nThe flip side: companies also announced 22,884 new hiring plans in November, up 152% — but Challenger notes most of that is seasonal work from a handful of big employers like Amazon.\n\nMy take: \"AI will take your job\" has quietly moved from a headline to a line item. The move that protects you isn't panic — it's being the person who uses the tool, not the one it replaces.\n\nIs AI a real threat to your job, or just a convenient reason to cut? 👇\n\nSource: Challenger, Gray & Christmas November 2026 job-cut report, released Dec. 4, 2026.\nEducational only — not financial advice.\n\n#Layoffs #AI #JobMarket #JobCuts #PersonalFinance #CareerAdvice #Economy #FutureOfWork #MoneyTips #Jobs #Hiring #FollowTheMoney"
+}
