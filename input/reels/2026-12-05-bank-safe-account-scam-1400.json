@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-05-bank-safe-account-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The bank 'safe account' phone scam",
+  "audio_seed": 120514,
+  "style": { "accent": "gold", "first": "dark" },
+  "label": "$",
+  "bubbles": ["Fraud alert", "Verify now", "Move your money"],
+  "slides": [
+    { "kind": "hook", "big": "$3.5B", "lines": ["A caller says your bank account is being hacked.", "Americans lost $3.5 billion to scams like this in 2025."] },
+    { "kind": "body", "scene": "scam", "lines": ["The caller ID shows your bank's real name.", "They say hackers are inside and you must act right now."] },
+    { "kind": "body", "scene": "scam", "lines": ["\"Move your money to a safe account,\" they say.", "\"Read me the code. Wire it to protect it.\""] },
+    { "kind": "body", "lines": ["That safe account is theirs.", "Once the wire clears, the bank rarely gets it back."] },
+    { "kind": "body", "scene": "shield", "lines": ["Protect yourself in three steps:", "Hang up. Call the number on your card. Never rush."] },
+    { "kind": "take", "lines": ["My take:", "The urgency IS the scam. A real bank can wait for you."] },
+    { "kind": "end", "scene": "shield", "lines": ["Has a 'fraud department' ever called you?", "Report it: FTC, or the Canadian Anti-Fraud Centre."] }
+  ],
+  "source_line": "FTC (June 2026): US consumers reported losing $3.5B to imposter scams in 2025, a record. Canadian Anti-Fraud Centre: $351M lost in H1 2026. General education.",
+  "caption": "The call looks completely real — your bank's name right there on the caller ID — and that is exactly why it works.\n\nThe pitch is always the same: someone from the \"fraud department\" says hackers are in your account and you must move your money to a \"safe account\" to protect it, or read back a one-time code, or wire it right now. No real bank ever does this. Your money is already protected where it sits; they will never ask you to move it or share a code.\n\nThe FTC says Americans reported losing $3.5 billion to imposter scams in 2025 — a record, and the ninth year in a row imposters topped the list. In Canada, the Anti-Fraud Centre logged $351 million in fraud losses in just the first half of 2026.\n\nProtect yourself: hang up, call the number on the back of your own card, and never act on a surprise call. Once money is wired to a scammer, it is almost never recovered.\n\nMy take: the urgency is the scam. A real bank can always wait for you to call back.\n\nHas a fake \"fraud alert\" ever reached you? 👇\n\nReport it at ReportFraud.ftc.gov (US) or to the Canadian Anti-Fraud Centre at 1-888-495-8501.\n\n#ScamAlert #BankScam #ImposterScam #FraudPrevention #SafeAccount #PhoneScam #PersonalFinance #ConsumerProtection #Canada #FTC #FollowTheMoney"
+}

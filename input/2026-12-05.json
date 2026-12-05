@@ -1,7 +1,29 @@
 {
   "date": "2026-12-05",
-  "posts": [],
+  "posts": [
+    {
+      "id": "1400",
+      "template": "plain",
+      "palette": "night",
+      "tag": "WATCH OUT",
+      "accent": "green",
+      "headline": "Your \"bank\" calls about fraud. The call is the fraud.",
+      "source": "Source: FTC, June 2026 report",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+      "big": "$3.5B",
+      "big_note": "lost by Americans to imposter scams in 2025 — a record, per the FTC",
+      "data": {
+        "paragraphs": [
+          "The script is always the same: a caller claiming to be your bank's fraud team says hackers are in your account, and you must move your money to a \"safe account\" to protect it.",
+          "No real bank works this way. They never ask you to wire funds, share a one-time code, or move money to keep it safe — your cash is already protected right where it sits.",
+          "Three steps: hang up, call the number on the back of your card, and never act on a surprise call. In Canada, $351M was lost to fraud in just the first half of 2026."
+        ]
+      },
+      "caption": "That call looks completely real — your bank's name right on the caller ID — and that's exactly why it works.\n\nThe pitch never changes: someone from the \"fraud department\" says hackers are in your account and you must move your money to a \"safe account\" to protect it, read back a one-time code, or wire it right now. No real bank ever does this. Your money is already protected where it sits.\n\nThe FTC says Americans reported losing $3.5 billion to imposter scams in 2025 — a record, and the ninth year running that imposters topped the list. In Canada, the Anti-Fraud Centre logged $351 million in losses in just the first half of 2026.\n\nProtect yourself: hang up, call the number on the back of your own card, and never act on a surprise call. Once money is wired to a scammer, it's almost never recovered.\n\nMy take: the urgency is the scam. A real bank can always wait for you to call back.\n\nHas a fake \"fraud alert\" ever reached you? 👇\n\nReport it at ReportFraud.ftc.gov (US) or to the Canadian Anti-Fraud Centre, 1-888-495-8501.\n\n#ScamAlert #BankScam #ImposterScam #FraudPrevention #PhoneScam #FollowTheMoney",
+      "scheduled_at": "2026-12-05T20:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-05-grocery-bill-2027-1200", "scheduled_at": "2026-12-05T18:00:00.000Z" }
+    { "slug": "2026-12-05-bank-safe-account-scam-1400", "scheduled_at": "2026-12-05T20:00:00.000Z" }
   ]
 }
