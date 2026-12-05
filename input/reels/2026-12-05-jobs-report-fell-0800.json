@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-05-jobs-report-fell-0800",
+  "title": "US jobs fell — and your paycheck is losing to prices",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "90,000",
+      "countup": true,
+      "lines": [
+        "The jobs Wall Street",
+        "expected last month."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Instead, the economy LOST jobs —",
+        "payrolls fell by 6,000."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Even the gloomiest forecast",
+        "was still a gain of 70,000."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "And your raise isn't keeping up.",
+        "Pay rose 3.0%; prices, 3.8%."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Prices",
+        "data": [["Pay", 3.0], ["Prices", 3.8]]
+      },
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Sept and Oct were quietly cut,",
+        "too — 78,000 fewer jobs."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Unemployment 'fell' to 4.0% —",
+        "mostly people giving up the search."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "4% sounds fine until your raise",
+        "loses to the checkout line."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Did your raise beat",
+        "your grocery bill this year?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: U.S. Bureau of Labor Statistics, Nov. 2026 jobs report (Dec. 4, 2026); prices per BEA PCE.",
+  "caption": "The number everyone watches just went the wrong way.\n\nThe US economy lost 6,000 jobs in November — when Wall Street expected a gain of about 90,000. Even the lowest forecast was +70,000, so the report missed the entire range. September and October were revised down a combined 78,000 jobs on top of that.\n\nHere's the part that hits home: pay rose just 3.0% over the past year, the smallest raise since 2021 — and prices climbed 3.8%. So even with a job and a raise, you're quietly falling behind the checkout line. Unemployment \"dipped\" to 4.0%, but mostly because people stopped looking, not because anyone was hiring.\n\nMy take: a 4% jobless rate sounds healthy until you notice the raises aren't beating inflation. If your pay didn't top 3.8% this year, you took a pay cut in disguise.\n\nDid your raise beat your grocery bill this year? 👇\n\nSource: U.S. Bureau of Labor Statistics, November 2026 employment report (Dec. 4, 2026); inflation per BEA PCE.\nEducational only — not financial advice.\n\n#JobsReport #Economy #Inflation #PersonalFinance #Wages #JobMarket #CostOfLiving #Paycheck #MoneyTips #WallStreet #Budgeting #FollowTheMoney"
+}
