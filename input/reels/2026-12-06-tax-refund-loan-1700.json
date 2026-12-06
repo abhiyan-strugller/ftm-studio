@@ -1,0 +1,60 @@
+{
+  "slug": "2026-12-06-tax-refund-loan-1700",
+  "type": "education",
+  "scene": "growth",
+  "title": "Why a big tax refund is really your own money coming back",
+  "audio_seed": 1206170,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$3,600",
+      "countup": true,
+      "lines": [
+        "Priya gets a $3,600 refund every spring.",
+        "She calls it her bonus. It was never a bonus."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "growth",
+      "lines": [
+        "A refund just means you overpaid tax all year.",
+        "About $300 too much came off every paycheque."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "growth",
+      "lines": [
+        "So that $3,600 was your own money the whole time.",
+        "You lent it to the government at 0% for a year."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "growth",
+      "lines": [
+        "Keep that $300 instead, in a 3% savings account,",
+        "and by spring you'd have it back plus about $50."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "A big refund isn't a win. It's a year without your own cash."
+      ]
+    },
+    {
+      "kind": "end",
+      "scene": "growth",
+      "lines": [
+        "Big refund in spring, or more each payday?",
+        "Tweak your TD1 or W-4."
+      ]
+    }
+  ],
+  "source_line": "Illustrative: ~$300/month overpaid, 3% savings, monthly compounding -> about $50 in a year. General education, not financial advice.",
+  "caption": "That tax refund you love? It was your money the whole time.\n\nA refund just means too much tax came off your pay all year. If about $300 extra was withheld every paycheque, your $3,600 \"refund\" is simply your own cash handed back, after you lent it to the government at 0% for a full year. Keep that $300 instead and park it in a 3% savings account, and by spring you'd have it back plus roughly $50 in interest, with access to the cash the whole time.\n\nMy take: a big refund isn't a win, it's a year without your own money working for you. I'd take a little more on every payday over a lump sum that was mine all along.\n\nWould you rather a big refund in spring, or more cash each payday? 👇\n\nSource: Illustrative example (~$300/month overpaid, 3% savings, monthly compounding). General education, not financial advice.\n\n#PersonalFinance #MoneyTips #TaxRefund #TaxSeason #Paycheck #Budgeting #FinancialLiteracy #MoneyTok #CanadaMoney #SmartMoney #Savings #FollowTheMoney"
+}
