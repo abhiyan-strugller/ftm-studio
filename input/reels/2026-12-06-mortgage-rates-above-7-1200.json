@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-06-mortgage-rates-above-7-1200",
+  "title": "Mortgage rates are stuck above 7% — what it costs a homebuyer",
+  "type": "news",
+  "audio_seed": 1206120,
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$271",
+      "countup": true,
+      "lines": [
+        "Extra a buyer pays each month now",
+        "vs a year ago — same house loan."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Mortgage rates are stuck above 7%.",
+        "Freddie Mac's 30-year fixed held at 7.21% this week."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A year ago that same rate was 6.19%.",
+        "One point higher — on the biggest loan most of us take."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Now",
+        "data": [["Yr ago", 6.19], ["Now", 7.21], ["2027 est", 7.1]]
+      },
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "On a $400,000 mortgage, that jump",
+        "adds about $271 a month."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That's roughly $3,250 a year —",
+        "near $97,000 over a 30-year loan."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Redfin now predicts 2027 averages 7.1% —",
+        "it says that'd be the highest yearly rate since 2000."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the rate is the headline, but the",
+        "monthly payment on the same house is the story."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Has 7% changed your plans",
+        "to buy or refinance?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: Freddie Mac PMMS (30-yr fixed, released Dec. 3, 2026). Payment figures: author's calc on a $400,000, 30-year loan. 2027 forecast per Redfin.",
+  "caption": "The rate barely moved — but the price of waiting a year is real.\n\nFreddie Mac's 30-year fixed mortgage held at 7.21% in the survey released December 3, unchanged on the week. A year ago that same rate was 6.19%.\n\nThat one-point jump isn't abstract. On a $400,000, 30-year loan, going from 6.19% to 7.21% adds about $271 to the monthly payment — roughly $3,250 a year, and close to $97,000 over the life of the loan. (Author's calculation; principal and interest only.)\n\nAnd relief may not be quick: Redfin now predicts the 30-year averages 7.1% in 2027, which it says would be the highest annual rate since 2000. Other forecasters are split — Realtor.com sees closer to 6.9%.\n\nMy take: the headline rate gets the attention, but the number that actually hits you is the payment on the same house. A point doesn't sound like much until it's $271 every month.\n\nHas 7% changed your plans to buy or refinance? 👇\n\nSource: Freddie Mac Primary Mortgage Market Survey (released Dec. 3, 2026); 2027 forecast per Redfin. Payment figures are the author's calculation on a $400,000, 30-year loan (principal and interest only).\nEducational only — not financial advice.\n\n#MortgageRates #Housing #Homebuyers #Mortgage #RealEstate #PersonalFinance #InterestRates #HousingMarket #MoneyTips #FirstTimeBuyer #Refinance #FollowTheMoney"
+}
