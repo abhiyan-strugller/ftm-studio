@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-06-credit-score-factors-1000",
+  "type": "education",
+  "scene": "growth",
+  "title": "How your credit score is actually built — and the one habit that controls most of it",
+  "audio_seed": 1206100,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "35%",
+      "countup": true,
+      "lines": [
+        "One habit controls more than",
+        "a third of your credit score."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "growth",
+      "lines": [
+        "Marc earns well, but his score is stuck.",
+        "He figures lenders just need to see his paycheck."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "growth",
+      "lines": [
+        "They can't. Your income isn't in the score at all.",
+        "It's built from five things — and they're not equal."
+      ]
+    },
+    {
+      "kind": "body",
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Payment history",
+        "data": [
+          ["Payment history", 35],
+          ["Amounts owed", 30],
+          ["Length", 15],
+          ["New credit", 10],
+          ["Credit mix", 10]
+        ]
+      },
+      "lines": [
+        "Paying on time is the heavyweight: 35%.",
+        "How much of your limit you use is next, at 30%."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "growth",
+      "lines": [
+        "The twist: the two biggest — 65% — are yours to control.",
+        "Pay on time. Keep balances low. That's the engine."
+      ]
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "Income doesn't build credit. Habits do."
+      ]
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "What's one bill you could put",
+        "on autopay this week?"
+      ]
+    }
+  ],
+  "source_line": "FICO score factor weights per myFICO (Fair Isaac Corp). General education, not financial advice.",
+  "caption": "Your credit score isn't a mystery, and it isn't about how much you earn.\n\nSay Marc pulls in a solid salary but his score won't budge. He assumes lenders just need to see his paycheck — but income isn't in the score at all. A FICO score is built from five things, and they carry very different weight. Paying your bills on time is the heavyweight at 35%. How much of your available credit you're using is next at 30%. Length of history is 15%, new credit 10%, and credit mix 10% (per myFICO).\n\nThe part most people miss: the two biggest factors — 65% together — are the two you fully control. Pay on time, every time. Keep your card balances low against the limit. That's the engine.\n\nMy take: income doesn't build credit; habits do. Setting one bill to autopay so you never miss a due date is one of the cheapest score-boosters there is.\n\nWhat's one bill you could put on autopay this week? 👇\n\nSource: FICO score factor weights, myFICO (Fair Isaac Corporation). General education, not financial advice.\n\n#CreditScore #CreditTips #PersonalFinance #MoneyTips #FICO #Budgeting #DebtFree #MoneyTok #FinancialLiteracy #CreditCards #MoneyManagement #FollowTheMoney"
+}
