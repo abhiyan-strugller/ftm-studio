@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-05-holiday-record-split-2000",
+  "title": "Americans set an all-time shopping cart record — Canada hit the brakes",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$15.6B",
+      "countup": true,
+      "lines": [
+        "Americans spent this much online",
+        "in a single day."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Cyber Monday just became the biggest",
+        "online shopping day in history."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The whole week set records.",
+        "Online sales, in $ billions:"
+      ],
+      "chart": {
+        "type": "bars",
+        "highlight": "Cyber Monday",
+        "data": [
+          ["Thanksgiving", 7.1],
+          ["Black Friday", 13.1],
+          ["Cyber Monday", 15.6]
+        ]
+      },
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That's $48.6 billion in five days —",
+        "up about 10% from last year."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But cross the border and it flips.",
+        "Canada is pulling back."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Deloitte says Canadians will spend 14% less —",
+        "about $1,305 each, a record low."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "A record isn't everyone winning —",
+        "it can be fewer people charging more."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Were you the record,",
+        "or the pullback?"
+      ],
+      "seconds": 3.6
+    }
+  ],
+  "source_line": "Source: Adobe Analytics, US Cyber Week 2026 (released Dec. 1) & Deloitte Canada 2026 Holiday Retail Outlook.",
+  "caption": "Americans just set the all-time record for online shopping — in the same week Canadians decided to spend less.\n\nUS shoppers spent $15.6 billion online on Cyber Monday, the biggest online shopping day ever, capping a record $48.6 billion Cyber Week, up about 10% from a year ago (Adobe Analytics).\n\nNorth of the border, the mood flipped. Deloitte Canada expects total holiday spending to fall 14% to about $1,305 a person, the lowest since it began tracking, with nearly 1 in 3 Canadians planning to cut back.\n\nMy take: same continent, two different economies. A record isn't proof everyone is doing fine — it can also mean a smaller group is charging more, faster. The receipts come in December; the credit-card bills come in January.\n\nWere you part of the record, or the pullback? 👇\n\nSource: Adobe Analytics US Cyber Week report (released Dec. 1, 2026) and Deloitte Canada 2026 Holiday Retail Outlook.\nEducational only — not financial advice.\n\n#HolidayShopping #CyberMonday #BlackFriday #Retail #PersonalFinance #Economy #Canada #Inflation #MoneyTips #ConsumerSpending #FollowTheMoney"
+}

@@ -1,7 +1,37 @@
 {
   "date": "2026-12-05",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "US shoppers filled the cart to a record. Canada hit the brakes.",
+      "source": "Source: Adobe Analytics & Deloitte Canada, 2026 holiday reports",
+      "source_url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+      "big": "$15.6B",
+      "big_note": "spent online on Cyber Monday — the biggest online shopping day ever (Adobe)",
+      "chart": {
+        "type": "bars",
+        "highlight": "Cyber Monday",
+        "data": [
+          ["Thanksgiving", 7.1],
+          ["Black Friday", 13.1],
+          ["Cyber Monday", 15.6]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "US shoppers spent a record $15.6B online on Cyber Monday and $48.6B across Cyber Week, up about 10% from last year (Adobe Analytics). The chart shows online sales in $ billions.",
+          "North of the border it flipped: Deloitte Canada expects holiday spending to fall 14% to about $1,305 a person, a record low, with nearly 1 in 3 Canadians planning to cut back."
+        ]
+      },
+      "caption": "Americans just set the all-time record for online shopping — in the same week Canadians decided to spend less.\n\nUS shoppers spent $15.6 billion online on Cyber Monday, the biggest online shopping day ever, capping a record $48.6 billion Cyber Week, up about 10% from a year ago (Adobe Analytics).\n\nNorth of the border, the mood flipped. Deloitte Canada expects total holiday spending to fall 14% to about $1,305 a person, the lowest since it began tracking, with nearly 1 in 3 Canadians planning to cut back.\n\nMy take: same continent, two different economies. A record isn't proof everyone is doing fine — it can also mean a smaller group is charging more, faster. The receipts come in December; the credit-card bills come in January.\n\nWere you part of the record, or the pullback? 👇\n\nSource: Adobe Analytics US Cyber Week report (released Dec. 1, 2026) and Deloitte Canada 2026 Holiday Retail Outlook.\nEducational only — not financial advice.\n\n#HolidayShopping #CyberMonday #BlackFriday #Retail #PersonalFinance #Economy #Canada #Inflation #MoneyTips #FollowTheMoney",
+      "scheduled_at": "2026-12-06T02:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-05-buy-now-pay-later-1700", "scheduled_at": "2026-12-05T23:00:00.000Z" }
+    { "slug": "2026-12-05-holiday-record-split-2000", "scheduled_at": "2026-12-06T02:00:00.000Z" }
   ]
 }
