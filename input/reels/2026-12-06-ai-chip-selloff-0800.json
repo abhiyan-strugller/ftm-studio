@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-06-ai-chip-selloff-0800",
+  "title": "An AI chip selloff hit Wall Street — and your 401(k)",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "7.8%",
+      "countup": true,
+      "lines": [
+        "How far Nvidia fell",
+        "in a single day."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It dragged the whole market down:",
+        "the S&P 500 lost 1.47% Friday."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The AI trade wobbled — chip stocks",
+        "fell 6.4%, the Nasdaq 2.37%."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Nvidia",
+        "data": [
+          ["Nvidia", -7.8],
+          ["Chip index", -6.4],
+          ["Nasdaq", -2.4],
+          ["S&P 500", -1.5]
+        ]
+      },
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "One bad day for AI chips erased",
+        "the market's gains for the week."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Why it hits YOU: about 35% of",
+        "the S&P 500 is just 7 giants."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Own an index fund or a 401(k)?",
+        "You own a lot of those 7."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "'Diversified' can quietly mean",
+        "betting big on one AI story."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Do you know how much of your",
+        "savings rides on AI?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: AP market data, Fri. Dec. 4, 2026; S&P 500 concentration ~35% per Motley Fool / FactSet, 2026.",
+  "caption": "Friday's selloff wasn't just a Wall Street story — it's a your-retirement story.\n\nNvidia dropped 7.8% in a single day, the Philadelphia chip index fell 6.4%, the Nasdaq lost 2.37% and the S&P 500 slid 1.47% to 7,297.07 (AP). The Dow shed nearly 400 points, and one bad day for AI chips erased the market's gains for the whole week.\n\nHere's the part most people miss: about 35% of the S&P 500 is now just seven companies, most riding the same AI trade. So if you own an index fund or a workplace 401(k), you probably hold a lot more Nvidia and its peers than you realize.\n\nMy take: \"diversified\" has quietly started to mean \"betting big on one AI story.\" One red day isn't a reason to panic — but it's worth knowing how much of your future is tied to a handful of chip stocks.\n\nDo you know how much of your savings rides on AI? 👇\n\nSource: AP market data for Friday, Dec. 4, 2026; S&P 500 concentration (~35%) per Motley Fool / FactSet, 2026.\nEducational only — not financial advice.\n\n#StockMarket #Nvidia #AI #Investing #401k #Retirement #SP500 #Nasdaq #WallStreet #PersonalFinance #MoneyTips #FollowTheMoney"
+}
