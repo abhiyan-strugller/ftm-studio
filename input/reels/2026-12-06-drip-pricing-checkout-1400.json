@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-06-drip-pricing-checkout-1400",
+  "type": "awareness",
+  "scene": "leak",
+  "title": "Drip pricing: the hidden fee at checkout",
+  "audio_seed": 120614,
+  "style": { "accent": "amber", "first": "dark" },
+  "label": "$",
+  "slides": [
+    { "kind": "hook", "big": "$1.50", "lines": ["The fee that looked too small to matter."] },
+    { "kind": "body", "scene": "leak", "lines": ["Cineplex slipped a $1.50 online booking fee", "in at checkout, after the price you saw."] },
+    { "kind": "body", "scene": "leak", "lines": ["Canada's Competition Tribunal called it", "drip pricing and fined them $38.9 million."] },
+    { "kind": "body", "lines": ["The trick: the ad price isn't the real price.", "Mandatory fees drip in, one by one."] },
+    { "kind": "body", "lines": ["New US rule since May 2025:", "tickets and hotels must show all-in prices."] },
+    { "kind": "take", "scene": "shield", "lines": ["My take:", "Judge the total at checkout, not the sticker.", "Read the final price. Compare all-in. Report hidden fees."] },
+    { "kind": "end", "scene": "shield", "lines": ["What's the sneakiest fee you've been hit with?", "Report hidden fees to the FTC."] }
+  ],
+  "source_line": "Competition Tribunal: Cineplex fined $38.9M for its $1.50 online booking fee (Nov 2024; Federal Court of Appeal affirmed Jan 2026). FTC junk-fees rule in force since May 12, 2025. General education.",
+  "caption": "The price on the screen almost never matches the price you pay. That gap has a name: drip pricing.\n\nHere's how it works. A seller advertises one number, then adds mandatory fees one at a time as you move through checkout, a booking fee, a service fee, a resort fee, a processing fee, so the real total only shows up at the very end, when you've already decided to buy.\n\nIn Canada it got expensive for the seller. Cineplex added a $1.50 online booking fee on top of its advertised ticket prices. The Competition Tribunal ruled that was drip pricing and fined the company $38.9 million (November 2024), and the Federal Court of Appeal upheld the penalty in January 2026.\n\nIn the US, the FTC's junk-fees rule has required all-in pricing for live-event tickets and short-term lodging since May 12, 2025, so the first price you see for a concert or hotel must now include mandatory fees.\n\nProtect yourself: read the final total before you pay, compare the all-in price across sellers rather than the sticker, and report hidden ticket or hotel fees to the FTC at ReportFraud.ftc.gov (US) or to Canada's Competition Bureau.\n\nMy take: judge the number at checkout, never the one in the ad. A fee that feels too small to argue over is exactly the one they're counting on.\n\nWhat's the sneakiest fee you've ever been hit with? 👇\n\n#DripPricing #JunkFees #HiddenFees #ConsumerProtection #FTC #Cineplex #Canada #PersonalFinance #MoneyTips #Shopping #ConsumerRights #FollowTheMoney"
+}

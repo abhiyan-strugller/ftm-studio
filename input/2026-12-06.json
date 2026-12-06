@@ -1,7 +1,28 @@
 {
   "date": "2026-12-06",
-  "posts": [],
+  "posts": [
+    {
+      "id": "1400",
+      "template": "plain",
+      "palette": "night",
+      "tag": "WATCH OUT",
+      "accent": "green",
+      "headline": "The $1.50 checkout fee that cost one company $38.9M",
+      "source": "Source: Competition Bureau / Competition Tribunal (Cineplex) & U.S. FTC junk-fees rule",
+      "source_url": "https://www.canada.ca/en/competition-bureau/news/2024/09/competition-bureau-wins-deceptive-marketing-case-against-cineplex.html",
+      "big": "$38.9M",
+      "big_note": "penalty for a $1.50 fee slipped into the cart at checkout (Cineplex, Competition Tribunal)",
+      "data": {
+        "paragraphs": [
+          "Drip pricing: a seller advertises one price, then adds mandatory fees at the cart, so the real total shows up only at checkout. Cineplex added a $1.50 online booking fee; Canada's Competition Tribunal fined it $38.9M (Nov 2024).",
+          "The Federal Court of Appeal upheld the penalty in Jan 2026. In the US, the FTC's junk-fees rule has required all-in pricing for event tickets and hotels since May 12, 2025."
+        ]
+      },
+      "caption": "The price on the screen almost never matches the price you pay — and that gap has a name: drip pricing.\n\nA seller shows one number, then adds mandatory fees one at a time as you check out: a booking fee, a service fee, a resort fee. In Canada, Cineplex added a $1.50 online booking fee on top of its advertised ticket prices. The Competition Tribunal ruled that was drip pricing and fined the company $38.9 million (Nov 2024), and the Federal Court of Appeal upheld it in Jan 2026.\n\nIn the US, the FTC's junk-fees rule has required all-in pricing for event tickets and hotels since May 12, 2025.\n\nMy take: judge the total at checkout, never the number in the ad. A fee that feels too small to argue over is exactly the one they are counting on.\n\nProtect yourself: read the final total before you pay, compare the all-in price across sellers, and report hidden ticket or hotel fees to the FTC at ReportFraud.ftc.gov (US) or Canada's Competition Bureau.\n\nWhat's the sneakiest fee you've been hit with? 👇\n\nSource: Competition Bureau of Canada (Cineplex, $38.9M, Nov 2024; Federal Court of Appeal, Jan 2026) and the U.S. FTC junk-fees rule (in force May 12, 2025).\nGeneral education, not financial advice.\n\n#DripPricing #JunkFees #HiddenFees #ConsumerProtection #FTC #Canada #PersonalFinance #MoneyTips #FollowTheMoney",
+      "scheduled_at": "2026-12-06T20:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-06-mortgage-rates-above-7-1200", "scheduled_at": "2026-12-06T18:00:00.000Z" }
+    { "slug": "2026-12-06-drip-pricing-checkout-1400", "scheduled_at": "2026-12-06T20:00:00.000Z" }
   ]
 }
