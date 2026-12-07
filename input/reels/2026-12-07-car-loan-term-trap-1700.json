@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-07-car-loan-term-trap-1700",
+  "type": "education",
+  "scene": "boulder",
+  "label": "$50K",
+  "title": "The hidden cost of stretching a car loan to lower the payment",
+  "audio_seed": 5017,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$236", "countup": true, "lines": ["This car payment is $236 a month cheaper.", "So why does it cost thousands MORE?"], "seconds": 4.8 },
+    { "kind": "body", "scene": "boulder", "lines": ["Marc finances a $50,000 vehicle at 6.5%.", "The dealer offers 60 months — or 84."], "seconds": 4.8 },
+    { "kind": "body", "lines": ["The 84-month plan cuts the payment", "from $978 to $742 — $236 less a month."], "seconds": 5.0 },
+    { "kind": "body", "chart": { "type": "bars", "unit": "$", "highlight": "84-month", "data": [["60-month", 8700], ["84-month", 12370]] }, "lines": ["Over 60 months, interest runs about $8,700.", "Over 84 months, it climbs to $12,370."], "seconds": 6.0 },
+    { "kind": "body", "scene": "boulder", "lines": ["That's about $3,670 MORE in interest —", "for a car worth less every year."], "seconds": 5.0 },
+    { "kind": "take", "lines": ["My take:", "A smaller payment isn't a cheaper car.", "It's a longer, costlier loan."], "seconds": 5.0 },
+    { "kind": "end", "scene": "growth", "lines": ["Shortest term you can afford wins.", "What term is your car loan?"], "seconds": 4.2 }
+  ],
+  "source_line": "Illustrative: $50,000 financed at 6.5% (StatCan avg new-car loan rate, Oct 2025, via WOWA), 60 vs 84 months, CAD. General education, not financial advice.",
+  "caption": "A longer car loan looks like a win: the monthly payment drops. The sticker price never changes — but what you actually pay for the car quietly goes up.\n\nSay Marc finances a $50,000 vehicle at 6.5% (the average new-car loan rate in Canada as of October 2025, per Statistics Canada via WOWA). Over 60 months the payment is about $978 and the interest totals roughly $8,700. Stretch the same loan to 84 months and the payment falls to about $742 — a tempting $236 less a month.\n\nBut those two extra years of interest add up: about $12,370 total, roughly $3,670 more than the 5-year loan — for a vehicle that's worth less every year you keep paying for it.\n\nMy take: a smaller payment isn't a cheaper car. It just spreads a bigger cost over more time, and keeps you underwater on the loan longer. Pick the shortest term you can comfortably afford.\n\nWhat's the term on your car loan — and would the shorter one still fit your budget? 👇\n\nGeneral education, not financial advice.\n\n#PersonalFinance #CarLoan #AutoLoan #MoneyTips #Canada #DebtFree #FinancialLiteracy #Budgeting #CarBuying #MoneyTok #SmartMoney #FollowTheMoney"
+}
