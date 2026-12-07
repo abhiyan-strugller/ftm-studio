@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-07-worst-november-2008-1200",
+  "title": "US stocks just had their worst November since 2008 — and your 401(k) felt it",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "3.1%",
+      "countup": true,
+      "lines": [
+        "How far the S&P 500 fell",
+        "in November."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It was the worst November for",
+        "US stocks since 2008."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The Nasdaq dropped 3.8%,",
+        "the Dow slipped 1.8%."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Nasdaq",
+        "data": [
+          ["Nasdaq", -3.8],
+          ["S&P 500", -3.1],
+          ["Dow", -1.8]
+        ]
+      },
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But 2008 was far worse —",
+        "that November the S&P fell 7.5%."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The twist: even after the drop,",
+        "all three indexes are still up in 2026."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "one ugly month isn't a crash —",
+        "but your 401(k) rides the whole market."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Did you check your 401(k) in",
+        "November, or look away?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: J.P. Morgan Wealth Management (Chase) November 2026 market recap, published Dec. 4, 2026. Nov. 2008 figure from same report.",
+  "caption": "Your 401(k) just had its worst November in 18 years — and most people didn't notice.\n\nUS stocks fell across the board last month: the S&P 500 dropped 3.1%, the Nasdaq 3.8% and the Dow 1.8% — the worst November for the S&P 500 and Nasdaq since 2008.\n\nHere's the context that matters. In November 2008, at the depth of the financial crisis, the S&P fell 7.5% — more than double last month's drop. And even after November's losses, all three indexes are still up for 2026.\n\nMy take: one ugly month is not a crash. The headline is scary, but if you own an index fund or a workplace 401(k), you ride the entire market — good months and bad. The move that matters is checking your plan, not the daily score.\n\nDid you check your 401(k) in November, or look away? 👇\n\nSource: J.P. Morgan Wealth Management (Chase) November 2026 market recap, published Dec. 4, 2026.\nEducational only — not financial advice.\n\n#StockMarket #Investing #401k #Retirement #SP500 #Nasdaq #WallStreet #PersonalFinance #MoneyTips #StockMarketNews #FollowTheMoney"
+}
