@@ -1,7 +1,37 @@
 {
   "date": "2026-12-06",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Bitcoin crashed to a near 3-year low this week — then words brought it back",
+      "source": "Source: FXStreet, financefeeds, fxdailyreport & The Motley Fool, Dec. 1-6, 2026",
+      "source_url": "https://fxdailyreport.com/bitcoin-rebounds-to-47246-after-hitting-40893-low/",
+      "big": "26%",
+      "big_note": "of bitcoin's value gone in a single week, to a low near $40,900 (financefeeds, Dec. 6, 2026)",
+      "chart": {
+        "type": "bars",
+        "highlight": "Week low",
+        "data": [
+          ["Dec 1", 60],
+          ["Week low", 41],
+          ["Dec 6", 47]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "Bitcoin entered December near $60,000 (FXStreet), then fell about 26% in a week to a low near $40,900 — its lowest in nearly three years. The chart shows the price in $ thousands.",
+          "The trigger was fear, not fundamentals: reports that AI and quantum computers might one day crack crypto's encryption. It bounced back near $47,200 on Dec. 6 after OpenAI and Anthropic said the threat isn't close (The Motley Fool)."
+        ]
+      },
+      "caption": "Bitcoin lost about a quarter of its value in a single week — then clawed much of it back in a day. Not because anything was built or broken, but because of what people believed.\n\nIt entered December near $60,000 (FXStreet), then slid roughly 26% to a low near $40,900 — its lowest price in nearly three years. The spark: reports that advances in AI and quantum computing could someday break the cryptography that protects crypto wallets.\n\nThen on Dec. 6, after OpenAI and Anthropic jointly said that threat isn't imminent, bitcoin rebounded to about $47,200 (The Motley Fool, fxdailyreport).\n\nMy take: a trillion-dollar asset swung 25% on a rumor about technology that doesn't fully exist yet. That's not a price discovering value — that's a mood. Tens of millions of North Americans hold crypto, often inside ETFs and retirement accounts, and a week like this is a reminder of how fast a number on a screen can move in both directions.\n\nDo you check your crypto more when it's falling, or when it's climbing? 👇\n\nSources: Bitcoin near $60K on Dec. 1 (FXStreet); ~26% weekly drop and $40,893 low (financefeeds, fxdailyreport); rebound to ~$47,246 on Dec. 6 (The Motley Fool, FinScans, fxdailyreport), 2026.\nEducational only — not financial advice.\n\n#Bitcoin #Crypto #BTC #QuantumComputing #Investing #CryptoNews #PersonalFinance #Markets #Savings #MoneyTips #Economy #FollowTheMoney",
+      "scheduled_at": "2026-12-07T02:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-06-tax-refund-loan-1700", "scheduled_at": "2026-12-06T23:00:00.000Z" }
+    { "slug": "2026-12-06-bitcoin-quantum-crash-2000", "scheduled_at": "2026-12-07T02:00:00.000Z" }
   ]
 }

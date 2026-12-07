@@ -1,0 +1,90 @@
+{
+  "slug": "2026-12-06-bitcoin-quantum-crash-2000",
+  "title": "Bitcoin fell 26% in a week on a fear about the future",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "26%",
+      "countup": true,
+      "lines": [
+        "How much bitcoin fell",
+        "in a single week."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It started December near $60,000.",
+        "By this week it was near $41,000."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That's its lowest price",
+        "in nearly three years."
+      ],
+      "chart": {
+        "type": "bars",
+        "highlight": "Week low",
+        "data": [
+          ["Dec 1", 60],
+          ["Week low", 41],
+          ["Dec 6", 47]
+        ]
+      },
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The trigger wasn't a crash in profits.",
+        "It was a fear about the future."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Reports said AI and quantum computers",
+        "might one day crack crypto's locks."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Then OpenAI and Anthropic said",
+        "that threat isn't close.",
+        "Bitcoin bounced back near $47,000."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "a trillion-dollar asset moved 25%",
+        "on a rumor about future tech."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Do you watch crypto more",
+        "when it falls, or when it climbs?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: $60K on Dec 1 (FXStreet); ~26% weekly drop & $40,893 low (financefeeds, fxdailyreport); rebound ~$47,246 Dec 6 after OpenAI-Anthropic statement (The Motley Fool, FinScans), 2026.",
+  "caption": "Bitcoin lost about a quarter of its value in a single week — then clawed much of it back in a day, on nothing but what people believed.\n\nIt entered December near $60,000 (FXStreet), slid roughly 26% to a low near $40,900 — its lowest in nearly three years — on reports that AI and quantum computing could someday break the cryptography protecting crypto wallets. Then on Dec. 6, after OpenAI and Anthropic jointly said the threat isn't imminent, it rebounded to about $47,200 (The Motley Fool, fxdailyreport).\n\nMy take: that's not a price discovering value — that's a mood. Tens of millions of North Americans hold crypto, often inside ETFs and retirement accounts, and this week is a reminder of how fast a number on a screen can move both ways.\n\nDo you watch your crypto more when it's falling, or when it's climbing? 👇\n\nEducational only — not financial advice.\n\n#Bitcoin #Crypto #BTC #QuantumComputing #Investing #CryptoNews #PersonalFinance #Markets #Savings #MoneyTips #Economy #FollowTheMoney"
+}
