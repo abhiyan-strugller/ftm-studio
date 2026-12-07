@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-07-task-job-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The 'easy money' job text that pays first, then drains your bank",
+  "audio_seed": 120714,
+  "style": { "accent": "gold", "first": "dark" },
+  "label": "$",
+  "bubbles": ["Earn $200/day", "You earned $40!", "Deposit to unlock"],
+  "slides": [
+    { "kind": "hook", "big": "$220M", "lines": ["A text offers easy money for liking videos.", "Americans lost $220M to job scams in just 6 months."] },
+    { "kind": "body", "scene": "scam", "lines": ["It starts with a text you never signed up for.", "\"Earn $200 a day. Just rate products in our app.\""] },
+    { "kind": "body", "scene": "scam", "lines": ["At first it actually pays — small amounts land.", "That early payout is the hook. Now you trust it."] },
+    { "kind": "body", "lines": ["Reports of this 'task scam' jumped 4x in a year.", "Crypto is the currency of choice — hard to trace."], "chart": { "type": "bars", "highlight": "2024 H1", "data": [["2023", 5000], ["2024 H1", 20000]] } },
+    { "kind": "body", "scene": "scam", "lines": ["Then it flips: deposit your OWN money to 'unlock' tasks.", "That cash — and your 'earnings' — are never real."] },
+    { "kind": "body", "scene": "shield", "lines": ["Protect yourself:", "No real job pays you, then asks you to pay it."] },
+    { "kind": "take", "lines": ["My take:", "If you must deposit to get paid, it's a trap. Walk away."] },
+    { "kind": "end", "scene": "shield", "lines": ["Ever gotten a fake 'task' job text?", "Report it to the FTC or your anti-fraud centre."] }
+  ],
+  "source_line": "FTC Data Spotlight (Dec 2024): job-scam losses topped $220M in H1 2024; task-scam reports rose from ~5,000 in 2023 to ~20,000 in H1 2024. Also FTC alert, Aug 2025; Canadian Anti-Fraud Centre, 2025. General education.",
+  "caption": "The text looks harmless: \"Earn $200 a day from home — just rate products or like videos in our app.\" You didn't apply for it, but the job sounds easy, so you try it.\n\nAt first, it works. Small payments actually land in the app, and that early payout is the whole trick — it makes the system feel real and gets you to trust it. This is a \"task scam,\" and the FTC says reports of it jumped from about 5,000 in all of 2023 to about 20,000 in just the first half of 2024. Overall, Americans reported losing more than $220 million to job scams in those same six months, with crypto the scammers' payment of choice because it's so hard to trace.\n\nThen the app flips the script: to \"unlock\" your next batch of tasks or withdraw your balance, you have to deposit your own money first. That deposit — and the \"earnings\" on your screen — were never real, and you don't get them back.\n\nProtect yourself three ways: ignore surprise job texts and WhatsApp messages; never pay a fee or deposit to get paid; and never \"charge up\" an account in crypto to earn more. A real employer pays you — you never pay them.\n\nMy take: any job that pays you first and then asks you to put money in is running a trap. The moment the word \"deposit\" appears, you walk away.\n\nHave you gotten one of these \"rate products for $200\" texts? 👇\n\nReport it at ReportFraud.ftc.gov (US) or to the Canadian Anti-Fraud Centre at 1-888-495-8501.\n\n#ScamAlert #JobScam #TaskScam #WorkFromHome #FraudPrevention #CryptoScam #PersonalFinance #ConsumerProtection #FTC #Canada #FollowTheMoney"
+}
