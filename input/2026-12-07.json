@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-07",
+  "posts": [
+    {
+      "id": "0800",
+      "template": "plain",
+      "palette": "cream",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Canada's inflation is stuck at 3.1% — and that's why cheaper money isn't coming",
+      "source": "Source: Statistics Canada, October CPI released Nov. 16, 2026",
+      "source_url": "https://www.advisor.ca/economy/economic-indicators/inflation-unchanged-at-3-1-in-october/",
+      "big": "3.1%",
+      "big_note": "Canada's inflation rate in October 2026 — above the Bank of Canada's 2% target for a third straight month (Statistics Canada)",
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Oct",
+        "data": [
+          ["Aug", 3.0],
+          ["Sep", 3.1],
+          ["Oct", 3.1],
+          ["Target", 2.0]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "Canadian prices rose 3.1% in October from a year earlier, unchanged from September and still a full point above the Bank of Canada's 2% target (Statistics Canada). Gas and grocery prices did most of the lifting.",
+          "The Bank of Canada makes its last rate decision of 2026 this Wednesday, Dec. 9. It has held its key rate at 2.25% all year — and with inflation stuck above target, a cut looks unlikely, so cheaper mortgages and loans stay out of reach."
+        ]
+      },
+      "caption": "Canadian inflation won't budge — and that's the real story before Wednesday.\n\nPrices rose 3.1% in October from a year earlier, unchanged from September and above the Bank of Canada's 2% target for a third month running (Statistics Canada). Higher gas and grocery prices kept it elevated while some other costs cooled.\n\nThe Bank of Canada sets rates this Wednesday, Dec. 9 — its last decision of 2026. It has parked its key rate at 2.25% all year, and with inflation still running hot, most economists expect it to stay put.\n\nMy take: for anyone with a variable mortgage, a HELOC or a car loan, \"no cut\" is the quiet headline. The relief a lot of households were counting on for 2027 keeps getting pushed down the road — and groceries and gas are still doing the squeezing in the meantime. The one upside: savers still earn a real return on GICs and high-interest accounts while rates stay up.\n\nAre you feeling the 3.1% more at the pump or at the checkout? 👇\n\nSources: October CPI 3.1%, unchanged from September, above the 2% target (Statistics Canada via advisor.ca, boereport, The Hub); BoC key rate 2.25%, decision Dec. 9, 2026.\nEducational only — not financial advice.\n\n#Canada #Inflation #BankofCanada #Mortgage #CostOfLiving #Groceries #GasPrices #PersonalFinance #CAD #Economy #MoneyTips #FollowTheMoney",
+      "scheduled_at": "2026-12-07T14:00:00.000Z"
+    }
+  ],
+  "reels": [
+    { "slug": "2026-12-07-canada-inflation-stuck-0800", "scheduled_at": "2026-12-07T14:00:00.000Z" }
+  ]
+}
