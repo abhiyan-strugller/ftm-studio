@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-07-fund-fees-expense-ratio-1000",
+  "type": "education",
+  "scene": "leak",
+  "label": "fees",
+  "title": "How a small investment fund fee quietly eats your savings",
+  "audio_seed": 1207,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$96,000", "countup": true, "lines": ["Same money in. Same market.", "Why does one fund pay $96,000 more?"], "seconds": 4.6 },
+    { "kind": "body", "scene": "growth", "lines": ["Sam puts $500 a month into a fund.", "7% a year, for 30 years."], "seconds": 4.4 },
+    { "kind": "body", "scene": "leak", "lines": ["Fund A charges 0.1%. Fund B charges 1%.", "Barely a rounding error — right?"], "seconds": 4.8 },
+    { "kind": "body", "chart": { "type": "bars", "unit": "$", "highlight": "1% fee", "data": [["0.1% fee", 598000], ["1% fee", 502000]] }, "lines": ["Wrong. Same $180,000 in, 30 years later:"], "seconds": 5.2 },
+    { "kind": "body", "scene": "leak", "lines": ["That 0.9% quietly ate $96,000 —", "about 16% of the whole nest egg."], "seconds": 4.8 },
+    { "kind": "take", "lines": ["My take:", "A fund's fee is the one market risk", "you fully control."], "seconds": 5.0 },
+    { "kind": "end", "lines": ["Check your fund's fee tonight.", "What is it costing you?"], "seconds": 4.0 }
+  ],
+  "source_line": "Illustrative: $500/month, 30 yrs, 7% return before fees; fees 0.1% vs 1%. US equity funds averaged 0.40% in 2025 (ICI). Not financial advice.",
+  "caption": "A fund fee of 1% instead of 0.1% doesn't sound like much. Over a lifetime it can cost you about $96,000.\n\nSay Sam invests $500 a month for 30 years and earns 7% a year before fees — $180,000 in, all told. In a fund charging 0.1%, that grows to about $598,000. In a near-identical fund charging 1%, it's about $502,000. Same deposits, same market: the fee alone quietly took roughly $96,000 — about 16% of the balance.\n\nFor context, the average US equity fund charged 0.40% in 2025 (ICI), but plenty of funds still charge 1% or more.\n\nMy take: you can't control what the market returns, but you can control the fee you pay to be in it. It's the cheapest raise most investors never claim — one you give yourself by reading a single line on a statement.\n\nWhat's the expense ratio on your biggest fund? Worth a look tonight. 👇\n\nGeneral education, not financial advice.\n\n#PersonalFinance #Investing #IndexFunds #ExpenseRatio #RetirementPlanning #MoneyTips #FinancialLiteracy #401k #MoneyTok #CompoundInterest #FollowTheMoney"
+}
