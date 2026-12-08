@@ -1,7 +1,40 @@
 {
   "date": "2026-12-08",
-  "posts": [],
+  "posts": [
+    {
+      "id": "1400",
+      "template": "plain",
+      "palette": "night",
+      "tag": "WATCH OUT",
+      "accent": "green",
+      "motif": "bank",
+      "headline": "The fake delivery text that empties your card during the holidays",
+      "source": "Source: FTC text-scam data for 2024 (released Apr. 2025)",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/04/new-ftc-data-show-top-text-message-scams-2024-overall-losses-text-scams-hit-470-million",
+      "big": "$470M",
+      "big_note": "lost to scams that started with a text in 2024 — fake package-delivery was the most-reported type (FTC)",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "2024",
+        "data": [
+          ["2020", 94],
+          ["2024", 470]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "A text says a package can't be delivered and gives a link to 'confirm your address.' In December, you really are waiting on a box — so the message feels real and you tap.",
+          "The link opens a fake copy of the carrier's site and asks for a small 'redelivery fee,' often just $2. The fee is bait; your card number and address are what they're actually after.",
+          "The FTC says fake delivery texts were the most-reported text scam of 2024, part of $470M lost to text scams that year — about 5x the 2020 level (shown in $ millions).",
+          "Protect yourself: don't tap links in surprise delivery texts, check the order in the carrier's real app, and forward the scam text to 7726. Report it at ReportFraud.ftc.gov."
+        ]
+      },
+      "caption": "\"USPS: your package can't be delivered — confirm your address to reschedule.\" It arrives as a text with a link, and in December you really are expecting a package, so it's easy to tap.\n\nThe link opens a fake copy of the carrier's site and asks you to pay a tiny \"redelivery fee\" — often just $2. The $2 is not the point. Entering your card number and address is, and that's what the scammers walk away with.\n\nThe FTC says fake package-delivery texts were the single most-reported text scam of 2024, and that people lost $470 million to scams that started with a text that year — roughly five times the 2020 level. These spike over the holidays, because that's the one time a \"missed delivery\" message actually seems plausible.\n\nMy take: the trick isn't clever technology, it's timing — they hit you in the month you're expecting a box. Ten seconds of checking the carrier's real app instead of the link is all it takes to beat it.\n\nGotten a \"delivery failed\" text this season? What did it ask you for? 👇\n\nReport it at ReportFraud.ftc.gov (US) or to the Canadian Anti-Fraud Centre at 1-888-495-8501.\n\n#ScamAlert #PackageScam #Smishing #HolidayScams #FraudPrevention #PersonalFinance #ConsumerProtection #FollowTheMoney",
+      "scheduled_at": "2026-12-08T20:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-08-gas-prices-drop-1200", "scheduled_at": "2026-12-08T18:00:00.000Z" }
+    { "slug": "2026-12-08-package-delivery-text-scam-1400", "scheduled_at": "2026-12-08T20:00:00.000Z" }
   ]
 }
