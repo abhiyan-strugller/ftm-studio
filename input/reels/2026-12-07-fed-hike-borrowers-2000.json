@@ -1,0 +1,90 @@
+{
+  "slug": "2026-12-07-fed-hike-borrowers-2000",
+  "title": "The Fed is set to raise rates again — right at holiday-bill season",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "4.25%",
+      "countup": true,
+      "lines": [
+        "The Fed's expected new top rate,",
+        "due this Wednesday."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Prices still aren't cooling.",
+        "So instead of cutting, the Fed is raising."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Inflation ran 3.8% in October —",
+        "nearly double the 2% target."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "One 0.25-point hike, extra a year,",
+        "by credit-card balance:"
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "$",
+        "highlight": "$10k",
+        "data": [
+          ["$10k", 25],
+          ["$5k", 12.5],
+          ["$1k", 2.5]
+        ]
+      },
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A new $300,000 mortgage?",
+        "About $600 more a year."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Savers can gain a little too —",
+        "but banks don't have to pass it on."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "cheap money is on pause.",
+        "The bill lands on borrowers first."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Are higher rates changing",
+        "how you carry a balance?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: 25 bp hike to 4.00-4.25% expected Dec 9 (Reuters survey of 93 economists via Profile News). Oct PCE 3.8% (BEA). 30-yr fixed 7.21% (Freddie Mac, Dec 3). Card & mortgage cost examples illustrative, full pass-through assumed.",
+  "caption": "The Fed isn't cutting rates this week. It's expected to raise them.\n\nAt its meeting Tuesday and Wednesday, with the decision due Dec. 9, the Fed is widely expected to lift its target range a quarter point to 4.00%-4.25%. Every one of the 93 economists in a Reuters survey expects a hike (Profile News). The reason: inflation ran 3.8% in October, still nearly double the 2% target (BEA).\n\nHigher rates ripple straight to what you pay to borrow. One 0.25-point rise adds roughly $25 a year on a $10,000 credit-card balance, and a new $300,000 mortgage near the current 7.21% average would cost about $600 more a year (Freddie Mac, Dec. 3; examples illustrative).\n\nMy take: this is the opposite of the relief most people were hoping for by the holidays. Savers gain a little if their bank passes it on, but the people carrying a balance into January pay first.\n\nAre higher rates changing how you carry a balance? 👇\n\nEducational only — not financial advice.\n\n#FederalReserve #InterestRates #FOMC #CreditCard #Mortgage #Inflation #PersonalFinance #Money #Economy #Savings #Debt #WallStreet #FollowTheMoney"
+}
