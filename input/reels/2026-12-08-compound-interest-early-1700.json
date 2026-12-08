@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-08-compound-interest-early-1700",
+  "type": "education",
+  "scene": "growth",
+  "label": "$",
+  "title": "Why starting to invest early beats investing more later",
+  "audio_seed": 2608,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$281,000", "countup": true, "lines": ["Two people invest the exact same $200 a month.", "One retires $281,000 richer. Here's why."], "seconds": 4.8 },
+    { "kind": "body", "scene": "growth", "lines": ["Sam starts at 25. Marc waits until 35.", "Both invest $200 a month until age 65."], "seconds": 5.0 },
+    { "kind": "body", "lines": ["The catch: Marc puts in LESS overall —", "$72,000, while Sam puts in $96,000."], "seconds": 5.2 },
+    { "kind": "body", "chart": { "type": "bars", "unit": "$", "highlight": "Start at 35", "data": [["Start at 35", 243994], ["Start at 25", 524963]] }, "lines": ["But Sam's money had 10 more years to grow.", "Sam ends near $525,000. Marc, near $244,000."], "seconds": 6.0 },
+    { "kind": "body", "scene": "growth", "lines": ["That gap — about $281,000 —", "came from time, not bigger deposits."], "seconds": 5.0 },
+    { "kind": "take", "lines": ["My take:", "You can't out-save a late start.", "The best day to begin was years ago."], "seconds": 5.0 },
+    { "kind": "end", "scene": "growth", "lines": ["The second best day is today.", "When did you start investing — or when will you?"], "seconds": 4.5 }
+  ],
+  "source_line": "Illustrative: $200/month, 7% average annual return compounded monthly, age 25-65 vs 35-65, no withdrawals. General education, not financial advice.",
+  "caption": "Two people invest the exact same $200 a month. One retires with about $281,000 more — and it's not because they earned more or picked better investments.\n\nSam starts at 25. Marc waits until 35. Both invest $200 a month until age 65. Here's the twist: Marc actually puts in LESS overall — about $72,000 versus Sam's $96,000.\n\nBut Sam's money had ten extra years to compound. By 65, Sam has roughly $525,000 and Marc about $244,000 — a gap of around $281,000, built almost entirely out of time. (Illustrative: $200/month, 7% average annual return, compounded monthly, no withdrawals.)\n\nMy take: you can't out-save a late start nearly as easily as you can out-wait it. The amount matters, but the years matter more — which is why even $50 a month started now can beat a bigger amount started 'someday.'\n\nWhen did you start investing — or when will you? 👇\n\nGeneral education, not financial advice.\n\n#PersonalFinance #Investing #CompoundInterest #RetirementSavings #MoneyTips #FinancialFreedom #WealthBuilding #StartEarly #MoneyTok #CompoundGrowth #FollowTheMoney"
+}
