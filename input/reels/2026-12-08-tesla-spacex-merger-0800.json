@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-08-tesla-spacex-merger-0800",
+  "title": "Tesla lost $175 billion in a day — and it's in your retirement savings",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$175B",
+      "countup": true,
+      "lines": [
+        "Gone from Tesla in a single day —",
+        "Monday, Dec. 7."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Tesla stock closed down about 10.4%.",
+        "Its worst day since July."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Friday to Monday close,",
+        "per share:"
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Mon",
+        "data": [
+          ["Fri", 410.65],
+          ["Mon", 368.12]
+        ]
+      },
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The trigger: Tesla and Musk's SpaceX",
+        "called off merger talks over valuation."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Why it's your money too:",
+        "Tesla is a top S&P 500 holding."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Own an index fund or a 401(k)?",
+        "A slice of that drop was yours."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "one-day swings are the price",
+        "of owning the whole market."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Did you feel this one",
+        "in your portfolio?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: Tesla −10.4% to $368.12 on Mon Dec 7, ~$175B erased by midday (CEO Economy citing Benzinga; Electrek). Merger talks ended over valuation per Tesla 8-K.",
+  "caption": "Tesla just had its worst day since July — and most people who lost money never bought a single share.\n\nTesla stock closed down about 10.4% Monday, Dec. 7, falling from $410.65 Friday to $368.12. The trigger: its talks to merge with Elon Musk's SpaceX fell apart after the two sides couldn't agree on valuation (company 8-K). Roughly $175 billion in market value vanished by midday (CEO Economy, citing Benzinga; Electrek).\n\nWhy it's your money too: Tesla is one of the largest companies in the S&P 500. If you hold an index fund or a 401(k), a slice of that drop was yours.\n\nMy take: one-day swings like this are the price of owning the whole market. Tesla had climbed about 14% after Musk floated the deal in October, then gave much of it back in a session.\n\nDid you feel this one in your portfolio? 👇\n\nEducational only — not financial advice.\n\n#Tesla #StockMarket #SpaceX #ElonMusk #Investing #Retirement #IndexFunds #PersonalFinance #WallStreet #Nasdaq #Economy #FollowTheMoney"
+}
