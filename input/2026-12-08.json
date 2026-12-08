@@ -1,37 +1,7 @@
 {
   "date": "2026-12-08",
-  "posts": [
-    {
-      "id": "0800",
-      "template": "plain",
-      "palette": "night",
-      "tag": "NEWS",
-      "accent": "gold",
-      "headline": "Tesla lost about $175 billion in a day — and it's probably in your retirement savings",
-      "source": "Source: CEO Economy (citing Benzinga), Electrek & company 8-K filing, Dec. 7, 2026",
-      "source_url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
-      "big": "$175B",
-      "big_note": "wiped from Tesla's market value by midday Monday, Dec. 7, after its talks to merge with Elon Musk's SpaceX collapsed over valuation (CEO Economy, citing Benzinga)",
-      "chart": {
-        "type": "bars",
-        "unit": "$",
-        "highlight": "Mon",
-        "data": [
-          ["Fri", 410.65],
-          ["Mon", 368.12]
-        ]
-      },
-      "data": {
-        "paragraphs": [
-          "Tesla stock closed down about 10.4% Monday, Dec. 7 — from $410.65 to $368.12 — its worst day since July, after it and SpaceX called off merger talks over valuation (CEO Economy citing Benzinga; Electrek; Tesla 8-K).",
-          "Here's why it's your money too. Tesla is one of the biggest companies in the S&P 500, so if you hold an index fund or a 401(k), a slice of that one-day drop was yours — even if you never bought a share."
-        ]
-      },
-      "caption": "Tesla just had its worst day since July — and most people who lost money never bought a single share.\n\nTesla stock closed down about 10.4% Monday, Dec. 7, falling from $410.65 Friday to $368.12. The trigger: its talks to merge with Elon Musk's SpaceX fell apart after the two sides couldn't agree on valuation (company 8-K). Roughly $175 billion in market value vanished by midday (CEO Economy, citing Benzinga; Electrek).\n\nWhy it's your money too: Tesla is one of the largest companies in the S&P 500. If you hold an index fund or a 401(k), a slice of that drop was yours.\n\nMy take: one-day swings like this are the price of owning the whole market. Tesla had climbed about 14% after Musk floated the deal in October, then gave much of it back in a session. What matters isn't the headline — it's whether you were counting on that money soon.\n\nDid you feel this one in your portfolio? 👇\n\nSources: Tesla −10.4% to $368.12 on Mon, Dec. 7; ~$175B erased by midday (CEO Economy citing Benzinga; Electrek); merger talks ended over valuation per Tesla 8-K.\nEducational only — not financial advice.\n\n#Tesla #StockMarket #SpaceX #ElonMusk #Investing #Retirement #IndexFunds #PersonalFinance #WallStreet #FollowTheMoney",
-      "scheduled_at": "2026-12-08T14:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-08-tesla-spacex-merger-0800", "scheduled_at": "2026-12-08T14:00:00.000Z" }
+    { "slug": "2026-12-08-tfsa-tax-free-account-1000", "scheduled_at": "2026-12-08T16:00:00.000Z" }
   ]
 }
