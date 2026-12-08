@@ -1,0 +1,74 @@
+{
+  "slug": "2026-12-08-gas-prices-drop-1200",
+  "title": "Gas just dropped 62 cents a gallon — your holiday fill-up is about $9 cheaper",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$9",
+      "countup": true,
+      "lines": [
+        "What a holiday driver now saves",
+        "on a single tank of gas."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Gas fell to about $3.48 a gallon —",
+        "down 62 cents from a month ago."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Now",
+        "data": [
+          ["A year ago", 2.98],
+          ["A month ago", 4.10],
+          ["Now", 3.48]
+        ]
+      },
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A 15-gallon fill-up runs about $52 now,",
+        "versus roughly $61 a month ago."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The catch: gas is still about",
+        "50 cents a gallon above last December."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "this is real relief at the pump —",
+        "just not all the way back yet."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "What did your last",
+        "fill-up cost you?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: AAA national average, regular gasoline, reported Dec. 5-7, 2026. Month-ago ($4.10) and year-ago ($2.98) figures per AAA.",
+  "caption": "Filling up for the holidays just got about $9 cheaper.\n\nGas fell to about $3.48 a gallon in early December — down 62 cents from $4.10 a month ago, per AAA. A 15-gallon tank now runs about $52, versus roughly $61 a month ago. That's about $9 back in your pocket every fill-up, or around $12 on a 500-mile holiday drive.\n\nThe catch: gas is still about 50 cents a gallon higher than last December, when the national average was $2.98.\n\nMy take: this is genuine relief right as Christmas travel kicks in — the kind of drop you actually feel at the pump. But a cheaper tank this month doesn't mean your yearly fuel budget is back to normal.\n\nWhat did your last fill-up cost you? 👇\n\nSource: AAA national average (regular), reported Dec. 5-7, 2026.\nEducational only — not financial advice.\n\n#GasPrices #Gas #CostOfLiving #Inflation #PersonalFinance #MoneyTips #HolidayTravel #Budgeting #Fuel #Savings #FollowTheMoney"
+}
