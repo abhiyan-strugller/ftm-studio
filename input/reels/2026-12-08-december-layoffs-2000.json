@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-08-december-layoffs-2000",
+  "title": "4,000+ US paychecks are being cut this December — but the real number surprised me",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "4,000+",
+      "countup": true,
+      "lines": [
+        "US workers set to lose their jobs",
+        "this December."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Employers filed WARN notices —",
+        "the legal heads-up before mass layoffs."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "December's biggest filings, by jobs:"
+      ],
+      "chart": {
+        "type": "rank",
+        "highlight": "Dreyer's",
+        "data": [
+          ["Dreyer's", 2346],
+          ["Comcast", 875],
+          ["Alaska Air", 121],
+          ["Amazon", 95]
+        ]
+      },
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Behind each one is a paycheck",
+        "that stops in January."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But here's the part nobody expects:",
+        "2026 cuts are DOWN 44% from 2025."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "617,189 cuts Jan–Oct 2026,",
+        "vs 1,099,500 a year earlier."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the layoffs are real and painful —",
+        "but the trend is cooler than the headlines."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Is your industry hiring",
+        "or cutting right now?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: 4,000+ Dec. layoffs in WARN notices (top: Dreyer's 2,346, Comcast 875); 617,189 US job cuts Jan–Oct 2026, down 44% vs 2025 (Challenger, Gray & Christmas) — via Newsweek, Nov. 30, 2026.",
+  "caption": "More than 4,000 Americans are scheduled to lose their jobs this December — and the names behind the cuts might surprise you.\n\nEmployers have filed federal and state WARN notices (the legal heads-up required before mass layoffs) for over 4,000 December job cuts. The biggest filings: Dreyer's Grand Ice Cream (2,346 jobs), Comcast (875), Alaska Airlines (121) and Amazon (95 in Washington) — reported by Newsweek on Nov. 30.\n\nBut zoom out and the story flips: US employers announced 617,189 job cuts from January through October 2026 — down 44% from 1,099,500 in the same stretch of 2025 (Challenger, Gray & Christmas).\n\nMy take: the layoffs hitting families this month are real and painful, and no year-over-year chart softens that if it's your job. But the wider trend is cooler than the headlines suggest — 2026 has been a lighter layoff year, not a heavier one.\n\nIs your industry hiring or cutting right now? 👇\n\nEducational only — not financial advice.\n\n#Layoffs #Jobs #Economy #WARN #Amazon #Comcast #JobMarket #PersonalFinance #WallStreet #Recession #Hiring #Money #FollowTheMoney"
+}
