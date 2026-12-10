@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-10-fed-hikes-again-0800",
+  "title": "The Fed hiked again - the bank prime rate behind your credit card just hit about 7.25%",
+  "type": "news",
+  "motif": "bank",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "7.25%",
+      "countup": true,
+      "lines": [
+        "The new U.S. prime rate",
+        "after the Fed hiked again."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The Fed raised rates a quarter point",
+        "to 4.00%-4.25% - its last move of 2026."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The surprise: U.S. employers cut",
+        "about 6,000 jobs in November -",
+        "and the Fed hiked anyway."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Why? Inflation is still near 3.8%.",
+        "Savers earn; borrowers pay."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "$",
+        "highlight": "Owe on $10k card",
+        "data": [
+          ["Earn on $10k saved", 437],
+          ["Owe on $10k card", 2119]
+        ]
+      },
+      "seconds": 5.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the Fed picked fighting inflation",
+        "over protecting jobs -",
+        "and your debt got pricier."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Higher debt or higher savings -",
+        "which side are you on?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: Fed FOMC decision, Dec. 9, 2026 - range raised to 4.00%-4.25%. Card APR 21.19% (Fed G.19, Aug 2026); 3-mo T-bill 4.37% (Dec. 7). Chart illustrative: $10,000 at each rate for a year.",
+  "caption": "The Fed just made borrowing more expensive again - right before the holidays.\n\nOn Dec. 9 the Federal Reserve raised its benchmark rate a quarter point to 4.00%-4.25%, a unanimous 12-0 vote and its final move of 2026. The U.S. prime rate most credit cards follow climbs to about 7.25%.\n\nThe surprise: the Fed hiked even though U.S. employers shed about 6,000 jobs in November - because inflation is still near 3.8%. Savers keep winning (a 3-month T-bill yields ~4.37%); anyone carrying a balance pays more, with the average card APR already 21.19% in August.\n\nMy take: the Fed chose fighting inflation over cushioning a soft job market. Every dollar of variable-rate debt just got a little pricier to carry.\n\nHigher debt or higher savings - which side of this are you on? 👇\n\n#FederalReserve #InterestRates #CreditCards #Inflation #PersonalFinance #MoneyTok #Savings #Economy #Mortgage #WallStreet #FollowTheMoney"
+}
