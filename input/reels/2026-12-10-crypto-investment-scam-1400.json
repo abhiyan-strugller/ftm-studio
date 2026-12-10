@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-10-crypto-investment-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The friendly stranger and the fake crypto app: the $5.7B scam",
+  "audio_seed": 121014,
+  "style": { "accent": "gold", "first": "dark" },
+  "label": "$",
+  "bubbles": ["Let me help you invest", "Your profit: +$8,400", "Pay 20% tax to withdraw"],
+  "slides": [
+    { "kind": "hook", "big": "$5.7B", "lines": ["A friendly stranger online. A 'can't-miss' crypto app.", "Americans lost $5.7B to investment scams in 2024."] },
+    { "kind": "body", "scene": "scam", "lines": ["It starts small: a chat, a wrong-number text, a new 'friend.'", "Weeks of trust come first. The money ask comes later."] },
+    { "kind": "body", "scene": "scam", "lines": ["They steer you to a slick trading app showing fast gains.", "You add more. The screen just keeps climbing."] },
+    { "kind": "body", "lines": ["Investment scams were the #1 fraud loss of 2024.", "In Canada, $224M went to crypto scams that year too."], "chart": { "type": "rank", "highlight": "Investment", "data": [["Investment", 5.7], ["Imposter", 2.95], ["Gov't imposter", 0.79]] } },
+    { "kind": "body", "scene": "shield", "lines": ["Protect yourself, three ways:", "No 'guaranteed' returns. Never pay to withdraw. Verify the firm."] },
+    { "kind": "take", "lines": ["My take:", "If you can't cash out without paying a 'tax' first, it's already gone."] },
+    { "kind": "end", "scene": "shield", "lines": ["Been offered a 'sure thing' online?", "Report it to the FTC or Anti-Fraud Centre."] }
+  ],
+  "source_line": "FTC Consumer Sentinel (Mar 2025, 2024 data): $5.7B lost to investment scams — the #1 fraud category, up 24% from 2023. Canada: $224M to crypto investment scams in 2024 (Canadian Anti-Fraud Centre, via CTV). General education.",
+  "caption": "It starts friendly. A wrong-number text, a dating match, a new online \"friend.\" Weeks of chatting build trust — and then comes the \"can't-miss\" crypto opportunity on a slick trading app.\n\nThe app shows your money growing fast, so you put in more. When you finally try to withdraw, you're told to pay a \"tax\" or \"fee\" first. You pay it. The money was never really there.\n\nThe FTC says Americans lost $5.7 billion to investment scams in 2024 — more than any other kind of fraud, and up 24% from the year before. In Canada, $224 million went to crypto investment scams that same year, per the Canadian Anti-Fraud Centre.\n\nProtect yourself three ways: treat any \"guaranteed\" return as a lie; never pay a fee or \"tax\" to unlock your own money; and verify any firm or advisor with your securities regulator before sending a cent.\n\nMy take: the tell is the withdrawal. A real investment never makes you pay to get your money back out.\n\nHas a stranger online ever pitched you a \"sure thing\"? What did it look like? 👇\n\nReport it at ReportFraud.ftc.gov (US) or the Canadian Anti-Fraud Centre at 1-888-495-8501.\n\n#ScamAlert #InvestmentScam #CryptoScam #PigButchering #FraudPrevention #PersonalFinance #ConsumerProtection #FTC #Canada #OnlineSafety #MoneyTips #FollowTheMoney"
+}

@@ -1,7 +1,31 @@
 {
   "date": "2026-12-10",
-  "posts": [],
+  "posts": [
+    {
+      "id": "1400",
+      "template": "plain",
+      "palette": "night",
+      "tag": "WATCH OUT",
+      "accent": "gold",
+      "headline": "A stranger, a fake crypto app, and your coins gone",
+      "big": "$5.7B",
+      "big_note": "Lost to US investment scams in 2024 — the #1 fraud (FTC).",
+      "source": "Source: FTC Consumer Sentinel 2024 · Canadian Anti-Fraud Centre",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024",
+      "scheduled_at": "2026-12-10T20:00:00.000Z",
+      "data": {
+        "paragraphs": [
+          "A stranger messages you. A wrong number, a dating match, a new 'friend.' Weeks later comes a 'can't-miss' crypto app.",
+          "The screen shows your money growing, so you add more. Then you try to withdraw — and they demand a 'tax' or 'fee' first.",
+          "Americans lost $5.7B to investment scams in 2024, the #1 fraud (FTC). In Canada, $224M went to crypto scams (Anti-Fraud Centre).",
+          "My take: a real investment never charges you a fee to get your own money out.",
+          "Guaranteed returns are a lie. Never pay to withdraw. Verify any firm with your regulator before you send a cent."
+        ]
+      },
+      "caption": "A stranger messages you — a wrong number, a dating match, a new online \"friend.\" Weeks later they share a \"can't-miss\" crypto app. The numbers on screen keep climbing, so you add more. Then you try to withdraw, and you're told to pay a \"tax\" or \"fee\" first. The money was never really there.\n\nThe FTC says Americans lost $5.7 billion to investment scams in 2024 — more than any other kind of fraud, and up 24% from the year before. In Canada, $224 million went to crypto investment scams that same year, per the Canadian Anti-Fraud Centre.\n\nMy take: the tell is the withdrawal. A real investment never makes you pay a fee to get your own money back out.\n\nProtect yourself: treat \"guaranteed returns\" as a lie, never pay to withdraw, and verify any firm with your securities regulator first. Been pitched a \"sure thing\" by someone online? 👇\n\nReport it at ReportFraud.ftc.gov (US) or the Canadian Anti-Fraud Centre at 1-888-495-8501.\n\n#ScamAlert #InvestmentScam #CryptoScam #FollowTheMoney"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-10-ai-datacenter-pause-1200", "scheduled_at": "2026-12-10T18:00:00.000Z" }
+    { "slug": "2026-12-10-crypto-investment-scam-1400", "scheduled_at": "2026-12-10T20:00:00.000Z" }
   ]
 }
