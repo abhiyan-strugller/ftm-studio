@@ -1,38 +1,7 @@
 {
   "date": "2026-12-10",
-  "posts": [
-    {
-      "id": "0800",
-      "template": "plain",
-      "palette": "night",
-      "tag": "NEWS",
-      "accent": "gold",
-      "motif": "bank",
-      "headline": "The Fed raised rates again — and the prime rate behind your credit card just climbed to about 7.25%",
-      "source": "Source: U.S. Federal Reserve FOMC decision, Dec. 9, 2026",
-      "source_url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-      "big": "7.25%",
-      "big_note": "The U.S. prime rate after the Fed's Dec. 9 hike — 3 points above its new 4.00%-4.25% target range. Most credit card APRs track prime.",
-      "chart": {
-        "type": "rank",
-        "unit": "$",
-        "highlight": "Owe on $10k card",
-        "data": [
-          ["Earn on $10k saved", 437],
-          ["Owe on $10k card", 2119]
-        ]
-      },
-      "data": {
-        "paragraphs": [
-          "The Federal Reserve raised its benchmark rate a quarter point on Dec. 9 to a target range of 4.00%-4.25% - its final decision of 2026, on a unanimous 12-0 vote. That lifts the U.S. prime rate most credit cards track to about 7.25%.",
-          "The twist: the Fed hiked even as U.S. payrolls fell about 6,000 in November, because inflation is still near 3.8%. Savers earn ~4.37% on a 3-month T-bill; borrowers pay more (avg card APR 21.19%, Fed G.19, August)."
-        ]
-      },
-      "caption": "The Fed just made borrowing more expensive again - right before the holidays.\n\nOn Dec. 9 the Federal Reserve raised its benchmark rate a quarter point to 4.00%-4.25%, a unanimous 12-0 vote and its last move of 2026. The U.S. prime rate most credit cards follow climbs to about 7.25%.\n\nThe surprise: the Fed hiked even though U.S. employers shed about 6,000 jobs in November - because inflation is still near 3.8%. Savers keep winning (a 3-month T-bill yields ~4.37%); anyone carrying a balance pays more.\n\nMy take: the Fed chose fighting inflation over cushioning a soft job market - a tough call with jobs slipping. Either way, every dollar of variable-rate debt just got a little pricier to carry.\n\nAre you feeling higher rates on your debt, or finally earning something on your savings? 👇\n\nSource: U.S. Federal Reserve FOMC decision, Dec. 9, 2026; card APR 21.19% (Fed G.19, Aug 2026).\nEducational only - not financial advice.\n\n#FederalReserve #InterestRates #CreditCards #Inflation #PersonalFinance #Money #Savings #FollowTheMoney",
-      "scheduled_at": "2026-12-10T14:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-10-fed-hikes-again-0800", "scheduled_at": "2026-12-10T14:00:00.000Z" }
+    { "slug": "2026-12-10-mortgage-extra-payment-1000", "scheduled_at": "2026-12-10T16:00:00.000Z" }
   ]
 }
