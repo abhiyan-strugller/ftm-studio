@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-09",
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Americans owe a record $1.29 trillion on credit cards — and the holiday bills are just landing",
+      "source": "Source: NY Fed Household Debt & Credit, Q3 2026; card APRs LendingTree, Nov. 2026",
+      "source_url": "https://www.newyorkfed.org/microeconomics/hhdc",
+      "big": "$1.29T",
+      "big_note": "Total US credit card debt — an all-time record (New York Fed, Q3 2026)",
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Carry a balance",
+        "data": [
+          ["New card offer", 24.0],
+          ["Carry a balance", 22.36],
+          ["All accounts", 21.19]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "US credit card balances rose $22 billion last quarter (+1.7%) to a record $1.29 trillion, and total household debt hit $19.1 trillion — New York Fed, Q3 2026, released Nov. 10.",
+          "Cards are the most expensive debt most households carry. The average rate on balances carried is 22.36% (Fed data, Q3 2026), and new card offers average 24.00% (LendingTree, November) — far above a mortgage or car loan."
+        ]
+      },
+      "caption": "Americans now owe a record $1.29 trillion on credit cards — and the bills are landing right as holiday spending peaks.\n\nCard balances rose $22 billion last quarter, a 1.7% jump, pushing the total to an all-time high (New York Fed, Q3 2026, released Nov. 10). Total household debt reached $19.1 trillion.\n\nHere's the sting: credit cards are the most expensive debt most households carry. The average rate on accounts carrying a balance is 22.36% (Fed data, Q3 2026), and new card offers now average 24.00% (LendingTree, November) — far above a mortgage or car loan.\n\nMy take: a record balance at 22% interest is a quiet tax on working families. The money vanishes into interest before it ever touches what you actually borrowed, and the holidays make it worse, not better.\n\nHow are you handling credit card bills this holiday season? 👇\n\nSources: credit card debt a record $1.29T, up $22B in Q3; household debt $19.1T (NY Fed, Q3 2026, released Nov. 10); card APRs 22.36% on balances carried and 24.00% on new offers (LendingTree / Fed G.19, Nov. 2026).\nEducational only — not financial advice.\n\n#CreditCardDebt #CreditCards #PersonalFinance #Debt #HolidaySpending #Money #Inflation #WallStreet #FollowTheMoney",
+      "scheduled_at": "2026-12-10T02:00:00.000Z"
+    }
+  ],
+  "reels": [
+    { "slug": "2026-12-09-credit-card-debt-record-2000", "scheduled_at": "2026-12-10T02:00:00.000Z" }
+  ]
+}
