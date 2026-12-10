@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-10-ai-datacenter-pause-1200",
+  "title": "The $45B AI data center and chip trade that just got paused - and dragged your 401k down",
+  "type": "news",
+  "motif": "chip",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$45B",
+      "countup": true,
+      "lines": [
+        "The AI data center",
+        "that just got paused."
+      ],
+      "seconds": 4.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A UK firm, Nscale, paused its $45B",
+        "data center for Anthropic in",
+        "West Virginia - still hunting for cash."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The catch: Nscale signed $103B in deals -",
+        "but only $2.6B was live in August."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Live Aug ($B)",
+        "data": [
+          ["Signed ($B)", 103],
+          ["Live Aug ($B)", 2.6]
+        ]
+      },
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "One delay, and the whole AI trade sank:",
+        "Nvidia -4%, CoreWeave -5%,",
+        "Nebius -6.5%, bitcoin down over 6%."
+      ],
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "You likely own Nvidia and the AI names",
+        "through a 401(k), RRSP or index fund.",
+        "A deal a continent away moved your money."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the AI boom is built on",
+        "borrowed money and big promises -",
+        "when financing thins, we all feel it."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Is the AI build-out",
+        "too big to finance?"
+      ],
+      "seconds": 3.6
+    }
+  ],
+  "source_line": "Source: Nscale statement, Dec. 9, 2026 - ~$45B, 6-yr Anthropic commitment, Monarch Compute, West Virginia. $103B contracted / $2.6B active: Nscale S-1 (Aug 2026). Stock & crypto moves: Yahoo Finance, morning of Dec. 10, 2026.",
+  "caption": "A single data center just rattled the entire AI market.\n\nOn Dec. 9, UK \"neocloud\" Nscale began winding down construction on the Monarch Compute campus in Point Pleasant, West Virginia - a site tied to a roughly $45 billion, six-year commitment from Anthropic - saying work will pause while it lines up financing. It expects the money to close in early 2027.\n\nThe part that should make you look twice: Nscale has signed about $103 billion in future contracts, but only $2.6 billion of that was active as of August, per its own S-1 filing. The AI boom is being built largely on borrowed money and promises.\n\nMarkets flinched fast. On the morning of Dec. 10, Nvidia fell about 4%, AI-cloud peers CoreWeave and Nebius dropped 5-6.5%, and bitcoin slid more than 6%. If you hold an index fund, a 401(k) or an RRSP, you own a slice of this trade.\n\nMy take: when the financing behind the AI build-out gets this thin, it stops being a Silicon Valley story and starts being your retirement balance.\n\nIs the AI build-out too big to finance? 👇\n\n#Nvidia #Anthropic #AI #StockMarket #Investing #PersonalFinance #401k #RRSP #Bitcoin #WallStreet #DataCenters #FollowTheMoney"
+}
