@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-10-employer-401k-match-1700",
+  "type": "education",
+  "scene": "growth",
+  "label": "$",
+  "title": "The free money in your paycheck most people walk right past",
+  "audio_seed": 1210170,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$18,000", "countup": true, "lines": ["Priya's boss offered her $18,000 in free money.", "She turned it down without even knowing."], "seconds": 4.8 },
+    { "kind": "body", "scene": "growth", "lines": ["Priya earns $60,000. Her job has a 401(k) match —", "50 cents for every dollar she saves, up to 6% of pay."], "seconds": 5.4 },
+    { "kind": "body", "scene": "growth", "lines": ["Money felt tight, so she put in $0.", "Her match? Also $0 — you only get it if you add."], "seconds": 5.0 },
+    { "kind": "body", "scene": "growth", "chart": { "type": "bars", "unit": "$", "highlight": "Boss adds", "data": [["You add", 36000], ["Boss adds", 18000]] }, "lines": ["Put in 6% — $3,600 a year — and the boss drops in $1,800.", "Over 10 years, that's $18,000 free."], "seconds": 6.2 },
+    { "kind": "body", "scene": "growth", "lines": ["That's a guaranteed 50% return before markets move.", "Invested at 7%, the match alone grows near $25,000."], "seconds": 5.4 },
+    { "kind": "take", "lines": ["My take:", "A match is the closest thing to free money.", "Contribute at least enough to grab all of it."], "seconds": 5.0 },
+    { "kind": "end", "scene": "growth", "lines": ["Are you grabbing your full match?"], "seconds": 4.2 }
+  ],
+  "source_line": "Illustrative: $60,000 salary, employer matches 50% up to 6% of pay ($1,800/yr), 7% average annual return over 10 years. General education, not financial advice.",
+  "caption": "Your employer may be offering you free money every payday — and most people leave some of it on the table.\n\nSay Priya earns $60,000 and her job offers a 401(k) match: 50 cents for every dollar she saves, up to 6% of her pay. Money feels tight, so she contributes $0 — and her match is also $0, because a match only lands if you put something in.\n\nIf she instead puts in 6% ($3,600 a year), her employer drops in $1,800 — free — every single year. Over 10 years that's $18,000 she'd otherwise skip, and invested at a 7% average return the match alone grows to roughly $25,000. (Illustrative: $60,000 salary, 50% match up to 6%, 7% average annual return over 10 years.)\n\nMy take: a company match is a guaranteed 50% return on your own money before the market does anything — nothing else in investing comes close. Even if you can only spare a little, contribute at least enough to capture the full match first. In Canada, many group RRSPs work the same way.\n\nDoes your job match retirement savings — and are you grabbing every dollar? 👇\n\nGeneral education, not financial advice.\n\n#PersonalFinance #401k #RetirementSavings #FreeMoney #Investing #EmployerMatch #MoneyTips #FinancialLiteracy #GroupRRSP #WealthBuilding #MoneyTok #FollowTheMoney"
+}
