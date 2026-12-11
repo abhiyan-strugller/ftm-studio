@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-11-idle-cash-high-yield-1700",
+  "type": "education",
+  "scene": "growth",
+  "title": "Idle cash in a big-bank savings account costs you real money",
+  "audio_seed": 5171,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$2,161", "countup": true, "lines": ["Marc has $10,000 in savings.", "This is what the account he picked costs him."] },
+    { "kind": "body", "lines": ["His big-bank savings account pays 0.01%.", "In five years that cash earns about $5."] },
+    { "kind": "body", "scene": "growth", "chart": { "type": "bars", "unit": "$", "highlight": "Year 5", "data": [["Start", 10000], ["Year 1", 10400], ["Year 3", 11249], ["Year 5", 12167]] }, "lines": ["A high-yield savings account pays near 4%.", "Same cash. Same deposit insurance."] },
+    { "kind": "body", "lines": ["After 5 years: $12,167 instead of $10,005.", "That gap is $2,161 for moving money once."] },
+    { "kind": "take", "lines": ["My take:", "Idle cash is a quiet fee. The bank earns on it, not you."] },
+    { "kind": "end", "lines": ["When did you last check your savings rate?", "General education, not financial advice."] }
+  ],
+  "source_line": "Illustrative: $10,000 at 4.00% vs 0.01% APY, compounded yearly, 5 years. Rates vary; not financial advice.",
+  "caption": "$2,161. That is the gap one savings account choice can make.\n\nMarc keeps $10,000 in a big-bank savings account paying 0.01%. Over five years it earns about $5.\n\nMove the same money to a high-yield savings account near 4% and it grows to about $12,167 instead of $10,005. Same cash, same deposit insurance (FDIC in the US, CDIC in Canada), almost no effort.\n\nHigh-yield accounts are paying up to ~5% right now while most big-bank savings sit near zero.\n\nMy take: idle cash is a quiet fee. The bank earns on money you leave parked; you can earn it instead by checking your rate once.\n\nWhen did you last look at what your savings account actually pays?\n\nIllustrative: $10,000, 4.00% vs 0.01% APY, compounded yearly, 5 years. General education, not financial advice.\n\n#PersonalFinance #Savings #HighYieldSavings #MoneyTips #Investing #FinancialLiteracy #InterestRates #MoneyTok #Banking #Canada #FollowTheMoney"
+}
