@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-11-boc-rate-hike-1200",
+  "title": "Bank of Canada hiked again to 2.75% - the first back-to-back rate hikes in years, and it lands straight on mortgage renewals and variable loans",
+  "type": "news",
+  "motif": "house",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "2.75%",
+      "countup": true,
+      "lines": [
+        "The Bank of Canada",
+        "just hiked rates again."
+      ],
+      "seconds": 4.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A quarter-point rise on Dec. 9 -",
+        "the SECOND hike in a row."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "After sitting at 2.25% most of the year,",
+        "the Bank turned and hiked twice.",
+        "The policy rate, in %:"
+      ],
+      "chart": {
+        "type": "bars",
+        "highlight": "Dec",
+        "data": [
+          ["Held", 2.25],
+          ["Oct", 2.50],
+          ["Dec", 2.75]
+        ]
+      },
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Higher rates mean higher payments:",
+        "variable mortgages, HELOCs",
+        "and renewals all get pricier."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Macklem's reason? Inflation at 3.1%",
+        "is still \"too high\" -",
+        "even as many are already",
+        "struggling with the cost of living."
+      ],
+      "seconds": 5.8
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the Bank is tightening the screws",
+        "to cool prices -",
+        "but borrowers pay first."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Renewing a mortgage in 2027?",
+        "How much is this costing you?"
+      ],
+      "seconds": 4.0
+    }
+  ],
+  "source_line": "Source: Bank of Canada rate decision, Dec. 9, 2026 - overnight rate raised 25 bps to 2.75% (second consecutive hike). CPI inflation 3.1% in October 2026.",
+  "caption": "The Bank of Canada just raised its key interest rate again - up a quarter-point to 2.75% on December 9. It's the second hike in a row, after the Bank sat at 2.25% for most of the year before turning in late October.\n\nWhy it matters to you: when the Bank's rate goes up, so does the cost of anything with a variable rate. Variable-rate mortgages, home equity lines of credit and lines of credit reprice fast - and anyone renewing a fixed mortgage in 2027 is likely to face a higher rate than they signed at.\n\nGovernor Tiff Macklem said inflation, at 3.1% in October, is still \"too high,\" even as he acknowledged \"many Canadians are already having trouble keeping up with the cost of living.\"\n\nMy take: the Bank is tightening to cool prices, but it's borrowers - not the economy in the abstract - who feel the bill first. Markets now put the odds of a January hold at about 76%.\n\nAre you renewing a mortgage or carrying a variable loan into 2027? How much more is this costing you? 👇\n\nEducational only - not financial advice.\n\n#BankOfCanada #InterestRates #Mortgage #Canada #HELOC #CostOfLiving #PersonalFinance #MoneyTok #Inflation #Macklem #CAD #FollowTheMoney"
+}
