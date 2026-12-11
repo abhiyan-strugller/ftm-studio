@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-11-hidden-ticket-fees-1400",
+  "type": "awareness",
+  "scene": "leak",
+  "title": "The hidden 'junk fees' trick at checkout",
+  "audio_seed": 12114,
+  "style": { "accent": "gold", "first": "dark" },
+  "slides": [
+    { "kind": "hook", "big": "$10M", "lines": ["StubHub just paid it — for hiding ticket fees."] },
+    { "kind": "body", "scene": "leak", "lines": ["It's called 'drip pricing.'", "A low price up front, then fees drip on at checkout."] },
+    { "kind": "body", "scene": "leak", "lines": ["Resort fees. 'Service' fees. 'Convenience' fees.", "By the last screen, the total has jumped."] },
+    { "kind": "body", "lines": ["Since May 2025 that's illegal for tickets and hotels.", "The FTC says the all-in price must show first."] },
+    { "kind": "body", "lines": ["Chasing the real total wastes real time.", "Up to 53 million hours a year, the FTC estimates."] },
+    { "kind": "take", "scene": "shield", "lines": ["Protect yourself:", "Check the all-in total. Watch the last screen. Screenshot the first price."] },
+    { "kind": "end", "scene": "shield", "lines": ["Hit a surprise fee at checkout?", "Report it at ReportFraud.ftc.gov."] }
+  ],
+  "source_line": "FTC Junk Fees Rule, in effect May 12, 2025; FTC v. StubHub $10M settlement announced Apr. 9, 2026; FTC estimate of 53M hours/yr. General awareness.",
+  "source_url": "https://www.ftc.gov/news-events/news/press-releases/2024/12/federal-trade-commission-announces-bipartisan-rule-banning-junk-ticket-hotel-fees",
+  "caption": "That $60 ticket is never really $60.\n\nIt's a trick called 'drip pricing': a low number up front, then 'service,' 'convenience' and 'facility' fees added one screen at a time until the total jumps at checkout. Hotels do it with 'resort fees' too.\n\nSince May 12, 2025 the FTC's Junk Fees Rule makes it illegal for live-event tickets and short-term lodging to hide those mandatory fees — the all-in price has to show first. On April 9, 2026 the FTC announced StubHub agreed to pay $10 million for advertising ticket prices without the all-in total up front. The FTC estimates the hidden-fee hunt wastes consumers up to 53 million hours a year.\n\nProtect yourself: check the all-in total before you pay, watch the final screen for fees that weren't there before, and screenshot the first price you were shown. Report violations at ReportFraud.ftc.gov.\n\nMy take: the headline price was bait all along — the only number that matters is the one on the last screen.\n\nWhen did a 'cheap' ticket or room balloon on you at checkout? 👇\n\n#JunkFees #DripPricing #ConcertTickets #StubHub #FTC #ConsumerProtection #PersonalFinance #MoneyTips #Scams #HiddenFees #FollowTheMoney"
+}
