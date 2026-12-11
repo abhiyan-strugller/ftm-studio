@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-11-cpi-gas-vs-groceries-0800",
+  "title": "Inflation held at 3.7% - but cheaper gas is the only reason prices dipped, while groceries and rent kept rising",
+  "type": "news",
+  "motif": "fuel",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "3.7%",
+      "countup": true,
+      "lines": [
+        "Inflation \"held steady\"",
+        "at 3.7% in November."
+      ],
+      "seconds": 4.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But prices actually FELL 0.1%",
+        "- the first monthly drop since June."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The reason? Gas.",
+        "Pump prices plunged 8.6% on the month -",
+        "the biggest driver of the dip."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But the bills you can't skip",
+        "kept climbing."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Gasoline",
+        "data": [
+          ["Gasoline", -8.6],
+          ["Used cars", -1.6],
+          ["Shelter", 0.4],
+          ["Groceries", 0.6]
+        ]
+      },
+      "seconds": 5.8
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "cheap gas is hiding the real pain -",
+        "groceries and rent",
+        "are still going up."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Gas or groceries -",
+        "which hit your budget harder?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: U.S. Bureau of Labor Statistics CPI, November 2026 (released Dec. 10). Headline +3.7% y/y, -0.1% m/m; gasoline -8.6% m/m; groceries +0.6% m/m; shelter +0.4% m/m.",
+  "caption": "Inflation \"held steady\" at 3.7% in November - but that headline hides what's really happening to your wallet.\n\nPrices paid by U.S. consumers actually fell 0.1% from October - the first monthly drop since June - almost entirely because gasoline plunged 8.6% on the month.\n\nThe catch: the stuff you buy every week kept climbing. Groceries rose 0.6% in November (up 3.1% over the year) and shelter rose 0.4%. The pump got cheaper; the checkout line and the rent cheque did not.\n\nMy take: a falling gas price is doing a lot of quiet work to make inflation look calmer than it feels - because food and rent, the bills you can't skip, are still going up.\n\nWhat's moved more on your budget this year - gas, or groceries? 👇\n\n#Inflation #CPI #Groceries #GasPrices #CostOfLiving #PersonalFinance #MoneyTok #Economy #Rent #FedWatch #FollowTheMoney"
+}

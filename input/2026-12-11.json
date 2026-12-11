@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-11",
+  "posts": [
+    {
+      "id": "0800",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Inflation held at 3.7% in November — but cheaper gas is the only reason prices dipped, while groceries and rent kept rising",
+      "source": "Source: U.S. Bureau of Labor Statistics, CPI for November 2026 (released Dec. 10, 2026)",
+      "source_url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "big": "3.7%",
+      "big_note": "U.S. annual inflation in November — unchanged from September — even though overall prices fell 0.1% on the month as gasoline plunged (BLS, released Dec. 10, 2026)",
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Gasoline",
+        "data": [
+          ["Gasoline", -8.6],
+          ["Used cars", -1.6],
+          ["Shelter", 0.4],
+          ["Groceries", 0.6]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "November CPI held at 3.7% over the year, but consumer prices actually fell 0.1% from October — the first monthly drop since June. The reason: gasoline fell 8.6% on the month, the biggest driver of the dip (BLS, Dec. 10).",
+          "The bills you can't skip kept climbing: groceries rose 0.6% in November (up 3.1% over the year) and shelter rose 0.4%. So the pump got cheaper while the checkout line and the rent cheque did not."
+        ]
+      },
+      "caption": "Inflation \"held steady\" at 3.7% in November — but that headline hides what's really happening to your wallet.\n\nPrices paid by U.S. consumers actually fell 0.1% from October — the first monthly drop since June — almost entirely because gasoline plunged 8.6% on the month, the biggest single reason the overall figure went negative.\n\nHere's the catch: the stuff you buy every week kept climbing. Groceries rose 0.6% in November and are up 3.1% over the year; rent and shelter rose 0.4%. So the pump got cheaper while the checkout line and the rent cheque did not.\n\nMy take: a falling gas price is doing a lot of quiet work to make inflation look calmer than it feels — because food and rent, the bills you can't skip, are still going up.\n\nWhat's moved more on your budget this year — gas, or groceries? 👇\n\nSource: U.S. Bureau of Labor Statistics, CPI report for November 2026, released Dec. 10 (headline +3.7% year-over-year, -0.1% month-over-month; gasoline -8.6% m/m; groceries +0.6% m/m and +3.1% y/y; shelter +0.4% m/m).\nEducational only — not financial advice.\n\n#Inflation #CPI #Groceries #GasPrices #CostOfLiving #PersonalFinance #FollowTheMoney",
+      "scheduled_at": "2026-12-11T14:00:00.000Z"
+    }
+  ],
+  "reels": [
+    { "slug": "2026-12-11-cpi-gas-vs-groceries-0800", "scheduled_at": "2026-12-11T14:00:00.000Z" }
+  ]
+}
