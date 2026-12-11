@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-11-minimum-payment-trap-1000",
+  "type": "education",
+  "scene": "boulder",
+  "label": "$5,000",
+  "title": "Why paying only the minimum on a credit card never ends",
+  "audio_seed": 1211100,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$12,317", "countup": true, "lines": ["A $5,000 credit card balance.", "Pay only the minimum, and you repay $12,317."], "seconds": 4.8 },
+    { "kind": "body", "scene": "boulder", "lines": ["Dev owes $5,000 at a 20% APR —", "right around the U.S. average card rate today."], "seconds": 5.2 },
+    { "kind": "body", "scene": "boulder", "lines": ["His minimum is interest plus 1% — about $133.", "He pays it on time, every single month."], "seconds": 5.2 },
+    { "kind": "body", "scene": "boulder", "chart": { "type": "bars", "unit": "$", "highlight": "Only minimum", "data": [["Only minimum", 7317], ["$200/month", 1522]] }, "lines": ["But the payoff takes almost 19 years,", "and $7,317 of it is pure interest."], "seconds": 6.2 },
+    { "kind": "body", "scene": "growth", "lines": ["Fix the payment at $200 instead?", "Gone in under 3 years — just $1,522 in interest."], "seconds": 5.4 },
+    { "kind": "take", "lines": ["My take:", "The minimum is built to keep you paying, not to free you.", "Set one fixed amount above it and never lower it."], "seconds": 5.6 },
+    { "kind": "end", "lines": ["Could you add even $50 over your minimum?"], "seconds": 4.2 }
+  ],
+  "source_line": "Illustrative: $5,000 balance, 20% APR (near the U.S. average, Bankrate wk of Dec 2, 2026); minimum = interest + 1% of balance (~$133 to start) vs a fixed $200/month. Interest computed, not a forecast. General education, not financial advice.",
+  "caption": "Paying the minimum on a credit card feels responsible — but it's the slowest, most expensive way out of debt there is.\n\nSay Dev owes $5,000 at a 20% APR (right around the current U.S. average card rate). His minimum payment is interest plus 1% of the balance — about $133 to start — and he pays it faithfully every month.\n\nThe problem: almost all of it goes to interest, so the balance barely moves. At that pace it takes nearly 19 years to clear, and $7,317 of what he repays is pure interest — more than the original $5,000.\n\nNow change one thing. He fixes the payment at $200 a month instead. Same card, same rate — but it's gone in under 3 years, with just $1,522 in interest. That single move saves him about $5,800 and 16 years. (Illustrative: $5,000 at 20% APR, interest + 1% minimum vs a flat $200/month; interest computed.)\n\nMy take: the minimum payment is designed to keep you paying, not to get you free. Pick a fixed dollar amount above your minimum, set it on autopay, and never lower it as the balance drops — that's what actually kills the debt. In Canada, the math on a 19.99% card works exactly the same way.\n\nCould you add even $50 over your minimum this month? 👇\n\nGeneral education, not financial advice.\n\n#PersonalFinance #CreditCardDebt #DebtFreeJourney #MoneyTips #CreditCards #FinancialLiteracy #DebtPayoff #BudgetingTips #MoneyTok #APR #FollowTheMoney"
+}
