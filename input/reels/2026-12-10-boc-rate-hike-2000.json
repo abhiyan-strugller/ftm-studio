@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-10-boc-rate-hike-2000",
+  "title": "Canada's rate hike just added $1,008 a year to a typical variable mortgage",
+  "type": "news",
+  "motif": "house",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$1,008",
+      "countup": true,
+      "lines": [
+        "More a year on a typical",
+        "Canadian variable mortgage."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The Bank of Canada raised its rate",
+        "a quarter point to 2.75% on Dec. 9 -",
+        "its second hike since October."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The climb: from 2.25% a year ago",
+        "to 2.75% in just two decisions."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Dec",
+        "data": [
+          ["Last yr", 2.25],
+          ["Oct", 2.50],
+          ["Dec", 2.75]
+        ]
+      },
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A typical $629K variable mortgage:",
+        "$3,194 goes to $3,278 a month.",
+        "That's $84 more, every month."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "$",
+        "highlight": "After hike",
+        "data": [
+          ["Before", 3194],
+          ["After hike", 3278]
+        ]
+      },
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Why hike now? Inflation is still 3.1%,",
+        "even with unemployment near 6.5%.",
+        "The loonie slipped too."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "two hikes in six weeks means",
+        "variable-rate borrowers are paying",
+        "for Canada's inflation fight."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Variable or fixed -",
+        "which side caught you this year?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: Bank of Canada, Dec. 9, 2026 - overnight rate raised 25 bps to 2.75% (CPI 3.1%, Oct). Mortgage illustrative: lowest 5-yr variable 3.65%->3.90%, $629,658 loan, 25-yr amortization (MoneySense / Ratehub.ca, Dec. 9, 2026).",
+  "caption": "Canada just made it more expensive to carry a mortgage - for the second time since October.\n\nOn Dec. 9 the Bank of Canada raised its benchmark rate a quarter point to 2.75%, after a year sitting at 2.25%. It hiked even though unemployment is near 6.5%, because inflation is still 3.1% (October).\n\nHere's who pays: on a typical $629,658 variable mortgage, the lowest advertised 5-year variable rate rising from 3.65% to 3.90% lifts the payment from $3,194 to $3,278 a month - about $84 more every month, or $1,008 a year (MoneySense / Ratehub.ca illustration). The Canadian dollar also slipped against a strong U.S. dollar.\n\nMy take: variable-rate borrowers are quietly paying the bill for Canada's inflation fight - and most won't notice until the next statement lands.\n\nVariable or fixed - which side caught you this year? 👇\n\nEducational only - not financial advice.\n\n#BankOfCanada #Mortgage #InterestRates #Canada #PersonalFinance #Inflation #Housing #RealEstate #MoneyTok #Loonie #FollowTheMoney"
+}
