@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-12-unemployment-cyberattack-1200",
+  "title": "Cyberattacks hit unemployment systems in 17 states - the benefits that pay rent went dark",
+  "type": "news",
+  "motif": "paycheck",
+  "audio_seed": 12121200,
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "17",
+      "countup": true,
+      "lines": [
+        "17 states' unemployment",
+        "systems hit by a cyberattack."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "These are the sites that pay",
+        "jobless benefits - and they went dark."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "chart": {
+        "type": "rank",
+        "highlight": "Still offline",
+        "data": [
+          ["States hit", 17],
+          ["Still offline", 7]
+        ]
+      },
+      "lines": [
+        "At least 7 are still down.",
+        "Maryland declared a state of emergency."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "No working site means no new claims.",
+        "For many, that is the rent money."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Officials say attackers used AI to file",
+        "fake claims - some in dead people's names."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "When the safety net goes dark,",
+        "the people who need it wait longest."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Could you cover a month",
+        "if your benefits froze?"
+      ],
+      "seconds": 4.0
+    }
+  ],
+  "source_line": "Sources: Associated Press; StateScoop (Dec 10, 2026). At least 17 states affected, 7+ systems offline; Maryland state of emergency Dec 12, 2026.",
+  "caption": "The websites that pay out unemployment benefits just went dark in much of the country.\n\nCyberattacks have hit the unemployment systems of at least 17 states, according to the Associated Press. At least 7 were still offline this week, and Maryland's governor declared a state of emergency over it.\n\nHere's why it lands on real money: when the portal is down, people who just lost a job can't file a claim or get their weekly check. That's rent, groceries and a car payment sitting in limbo while the systems come back up.\n\nOfficials say the attacks appear to have been powered by AI - including a spike in fake claims filed in the names of dead people, and unusual changes to claimants' email and banking details.\n\nMy take: a benefits system is critical infrastructure, same as the power grid. When it fails, the people with the least cushion are the ones who wait longest for money they're owed.\n\nIf your income stopped tomorrow, how many weeks could you cover before a benefit check had to arrive? 👇\n\n#PersonalFinance #Unemployment #Cybersecurity #MoneyNews #Benefits #Layoffs #EmergencyFund #Jobs #FinancialLiteracy #MoneyTok #FollowTheMoney"
+}
