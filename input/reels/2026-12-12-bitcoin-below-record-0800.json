@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-12-bitcoin-below-record-0800",
+  "title": "Bitcoin has fallen to about $47,600 - roughly 62% below its $126,080 record high",
+  "type": "news",
+  "motif": "coin",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "-62%",
+      "countup": true,
+      "lines": [
+        "Bitcoin is now about 62%",
+        "below its record high."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It peaked at $126,080",
+        "back in October 2025."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "On Friday it traded",
+        "around $47,600."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Dec 2026",
+        "data": [
+          ["Oct 2025", 126080],
+          ["Oct 2026", 85300],
+          ["Dec 2026", 47600]
+        ]
+      },
+      "seconds": 5.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A $10,000 bet at the top",
+        "is worth about $3,775 today."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "And it's not just wallets -",
+        "Bitcoin ETFs now sit in",
+        "brokerage and retirement accounts."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "'in your retirement account'",
+        "doesn't make an asset safe."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Did this drop touch",
+        "anything you hold?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: Bitcoin ~$47,600 on Dec. 12, 2026 (crypto market data via Wisevoter); $126,080 record high Oct. 2025 and ~$85,300 one year later (Gate / FinanceFeeds); spot-Bitcoin ETF outflows (24/7 Wall St., Oct. 2026).",
+  "caption": "Bitcoin just slid to about $47,600 - roughly 62% below the $126,080 record high it set in October 2025.\n\nA year after that peak it was still near $85,300. The real damage has come in the last two months, with the price down about 44% since October.\n\nHere's who pays: regular savers, not just traders. A $10,000 stake placed at the all-time high would be worth about $3,775 today. And this isn't only a crypto-wallet story anymore - spot-Bitcoin ETFs now sit inside ordinary brokerage and retirement accounts, and they've bled hundreds of millions in a single recent week.\n\nMy take: a 62% drawdown is a brutal reminder that 'in your retirement account' doesn't make an asset safe - it just means more people are exposed when it falls.\n\nDid this selloff touch anything you hold? 👇\n\n#Bitcoin #Crypto #BTC #Investing #Retirement #ETF #CryptoCrash #PersonalFinance #Savings #MoneyTok #Economy #FollowTheMoney"
+}
