@@ -1,38 +1,7 @@
 {
   "date": "2026-12-12",
-  "posts": [
-    {
-      "id": "0800",
-      "template": "plain",
-      "palette": "night",
-      "tag": "NEWS",
-      "accent": "gold",
-      "headline": "Bitcoin has fallen to about $47,600 — roughly 62% below its $126,080 record, and anyone who bought near the top is deep underwater",
-      "source": "Source: Wisevoter crypto data, Dec. 12, 2026; $126,080 record, Oct. 2025",
-      "source_url": "https://wisevoter.com/world/2026/12/12/bitcoin-falls-weekly-47649-dec-12",
-      "big": "-62%",
-      "big_note": "How far Bitcoin trades below its $126,080 all-time high (set Oct. 2025), as of Dec. 12, 2026",
-      "chart": {
-        "type": "bars",
-        "unit": "$",
-        "highlight": "Dec 2026",
-        "data": [
-          ["Oct 2025", 126080],
-          ["Oct 2026", 85300],
-          ["Dec 2026", 47600]
-        ]
-      },
-      "data": {
-        "paragraphs": [
-          "Bitcoin traded around $47,600 on Friday, roughly 62% below the $126,080 record high it set in October 2025. A year after that peak it was still near $85,300 — the slide has deepened fast, down about 44% in the last two months alone.",
-          "Who pays: anyone who bought near the top. A $10,000 stake at the record is worth about $3,775 today. Spot-Bitcoin ETFs now sit in ordinary retirement accounts, and have bled hundreds of millions in recent weeks (24/7 Wall St.)."
-        ]
-      },
-      "caption": "Bitcoin just slid to about $47,600 — and if you bought anywhere near the top, this one stings.\n\nThat's roughly 62% below the $126,080 record high it hit back in October 2025. A full year after the peak it was still holding near $85,300; the real damage has come in the last two months, with the price down about 44% since October.\n\nHere's who pays: not traders in the abstract, but regular savers. A $10,000 bet placed at the all-time high would be worth about $3,775 now. And this isn't only a crypto-wallet story anymore — spot-Bitcoin ETFs sit inside ordinary brokerage and retirement accounts today, and they've bled hundreds of millions of dollars in a single recent week (24/7 Wall St.). Canadians feel it too: Canada listed some of the first Bitcoin ETFs, so TFSA and RRSP holders are riding the same drop.\n\nMy take: a 62% drawdown is a brutal reminder that 'in your retirement account' doesn't make an asset safe — it just means more people are exposed when it falls.\n\nDid this selloff touch anything you hold? 👇\n\nSources: Bitcoin near $47,600 on Dec. 12, 2026 (crypto market data via Wisevoter); $126,080 record high, Oct. 2025, and ~$85,300 one year later (Gate / FinanceFeeds); spot-Bitcoin ETF weekly outflows (24/7 Wall St., Oct. 2026).\nEducational only — not financial advice.\n\n#Bitcoin #Crypto #BTC #Investing #Retirement #ETF #PersonalFinance #CryptoCrash #Savings #FollowTheMoney",
-      "scheduled_at": "2026-12-12T14:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-12-bitcoin-below-record-0800", "scheduled_at": "2026-12-12T14:00:00.000Z" }
+    { "slug": "2026-12-12-rent-vs-buy-maths-1000", "scheduled_at": "2026-12-12T16:00:00.000Z" }
   ]
 }

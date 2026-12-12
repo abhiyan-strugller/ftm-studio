@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-12-rent-vs-buy-maths-1000",
+  "type": "education",
+  "scene": "city",
+  "label": "mortgage",
+  "title": "Renting isn't 'throwing money away' — run the year-one maths on buying a home",
+  "audio_seed": 1212,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$3,550", "countup": true, "lines": ["Priya's new home costs $3,550 a month", "that builds zero equity. More than rent."], "seconds": 5.0 },
+    { "kind": "body", "scene": "boulder", "chart": { "type": "rank", "unit": "$", "highlight": "Interest", "data": [["Interest", 2400], ["Builds equity", 693]] }, "lines": ["Her mortgage is $3,093 a month.", "In year one, $2,400 is just interest."], "seconds": 5.4 },
+    { "kind": "body", "scene": "leak", "lines": ["Then the costs renters never pay:", "tax, upkeep, insurance — $1,150 more."], "seconds": 5.0 },
+    { "kind": "body", "scene": "city", "chart": { "type": "rank", "unit": "$", "highlight": "Owning, no equity", "data": [["Owning, no equity", 3550], ["Rent", 2400]] }, "lines": ["Add it up: $3,550 a month gone,", "builds nothing. Rent nearby is $2,400."], "seconds": 5.4 },
+    { "kind": "body", "scene": "growth", "lines": ["Owning does build equity over time.", "But renting isn't just 'money gone' either."], "seconds": 5.0 },
+    { "kind": "take", "lines": ["My take:", "Compare the full picture —", "not rent against the mortgage alone."], "seconds": 5.2 },
+    { "kind": "end", "lines": ["Rent or buy — which maths won for you?"], "seconds": 4.0 }
+  ],
+  "source_line": "Illustrative: $600,000 home, 20% down, $480,000 mortgage at 6% over 25 yrs; property tax and upkeep ~1% of value each, insurance $1,800/yr; nearby rent $2,400/mo. Year-one figures. General education, not financial advice.",
+  "caption": "You've heard it a hundred times: renting is throwing money away. So let's actually run the year-one maths on buying.\n\nSay Priya buys a $600,000 home with 20% down. Her mortgage is about $3,093 a month — but in the first year roughly $2,400 of that is pure interest, and only about $693 actually builds equity. Then come the costs a renter never touches: property tax, upkeep and insurance, around $1,150 more a month.\n\nAdd it up and about $3,550 a month leaves her account building zero equity. A comparable rental nearby? $2,400. In year one, the 'wasted' money is bigger for the owner, not the renter.\n\nNone of this means buying is a bad deal — owning builds equity over time and locks in your housing cost. The point is simpler: rent vs buy isn't rent vs the mortgage payment. Compare the full cost on both sides before anyone tells you one is obviously smarter.\n\nMy take: buying can be the right call — but 'renting is throwing money away' is a slogan, not a calculation. Run your own numbers for your own city.\n\nRent or buy — which one actually won the maths for you? 👇\n\nIllustrative figures; a 6% rate and the cost assumptions are examples, not quotes. General education, not financial advice.\n\n#PersonalFinance #RentVsBuy #Mortgage #HousingMarket #RealEstate #HomeBuying #Renting #MoneyTips #FinancialLiteracy #CanadaFinance #MoneyTok #FollowTheMoney"
+}
