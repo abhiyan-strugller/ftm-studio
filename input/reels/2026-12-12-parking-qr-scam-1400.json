@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-12-parking-qr-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The fake parking-meter QR code that drains your card",
+  "audio_seed": 12144,
+  "style": { "accent": "gold", "first": "dark" },
+  "bubbles": ["Scan to pay", "Pay here", "Enter card"],
+  "slides": [
+    { "kind": "hook", "big": "$2,000", "lines": ["One driver lost it — to a parking meter."] },
+    { "kind": "body", "scene": "scam", "lines": ["Scammers cover the real QR code", "with a sticker of their own."] },
+    { "kind": "body", "scene": "scam", "lines": ["It opens a fake 'pay here' page.", "You type your card. The scammer gets paid — not the city."] },
+    { "kind": "body", "lines": ["New Westminster, B.C.: one driver out $2,000.", "Asheville, N.C.: about 20 fake stickers found downtown."] },
+    { "kind": "take", "scene": "shield", "lines": ["Protect yourself:", "Check for a sticker stuck over another.", "Pay at the meter, or the city's own app."] },
+    { "kind": "body", "scene": "shield", "lines": ["Scanned a bad code?", "Report it at ReportFraud.ftc.gov, or Canada's Anti-Fraud Centre."] },
+    { "kind": "end", "scene": "shield", "lines": ["When did you last scan a QR code to pay?"] }
+  ],
+  "source_line": "FTC consumer alert, Sept. 3, 2026 ('See a QR code parked somewhere? Don't scan it…yet'); $2,000 loss per New Westminster, BC police and ~20 stickers in Asheville, NC via Reader's Digest, Sept. 2026. General awareness.",
+  "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet",
+  "caption": "That QR code on the parking meter might not go to the city.\n\nIt's a scam the FTC warned about on Sept. 3, 2026: fraudsters stick their own QR code right over the real one on the meter. Scan it and you land on a fake 'pay here' page that looks legit. You enter your card — and the money goes to the scammer, not your parking.\n\nThe cost is real. Police in New Westminster, B.C. said a driver who scanned a fake 'scan to pay' sticker lost $2,000. In Asheville, N.C., the city found about 20 fake stickers on downtown meters — and it doesn't use QR codes for parking at all.\n\nProtect yourself:\n1. Look before you scan — if a sticker seems pasted over another or looks out of place, skip it.\n2. Pay at the meter directly, or open the city's official parking app or website yourself.\n3. Check the link for misspelled or switched letters before you ever enter a card.\n\nIf you already scanned one, change any reused passwords and watch your card and bank statements. Report it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre.\n\nMy take: a QR code hides where it's really sending you — at a meter, the safest 'scan' is no scan at all.\n\nWhen did you last pay for something by scanning a QR code? 👇\n\n#QRCodeScam #Quishing #ParkingScam #FTC #ScamAlert #ConsumerProtection #PersonalFinance #MoneyTips #FraudPrevention #CanadianAntiFraudCentre #FollowTheMoney"
+}

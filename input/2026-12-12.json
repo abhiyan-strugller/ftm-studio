@@ -1,7 +1,28 @@
 {
   "date": "2026-12-12",
-  "posts": [],
+  "posts": [
+    {
+      "id": "1400",
+      "template": "plain",
+      "palette": "night",
+      "tag": "WATCH OUT",
+      "accent": "green",
+      "headline": "Scammers are pasting fake QR codes over parking meters — one driver's bank card was drained of $2,000",
+      "source": "Source: FTC consumer alert, Sept. 3, 2026 (via Reader's Digest)",
+      "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet",
+      "big": "$2,000",
+      "big_note": "What one B.C. driver lost to a fake 'scan to pay' sticker (police, via Reader's Digest)",
+      "data": {
+        "paragraphs": [
+          "The FTC warned Sept. 3, 2026 that scammers cover a meter's real QR code with their own sticker. Scan it and a fake page steals your card details. One B.C. driver lost $2,000; Asheville, NC found ~20 fake stickers downtown.",
+          "Protect yourself: skip stickers that look pasted over another, pay at the meter or the city's own app, and check the link before typing a card. Already scanned one? Change reused passwords, watch statements, report at ReportFraud.ftc.gov."
+        ]
+      },
+      "caption": "That QR code on the parking meter might not go to the city.\n\nThe FTC warned on Sept. 3, 2026 about a scam where fraudsters stick their own QR code right over the real one on a meter. Scan it and you land on a fake 'pay here' page — you enter your card, and the money goes to the scammer, not your parking.\n\nThe cost is real: police in New Westminster, B.C. said a driver lost $2,000 to a fake 'scan to pay' sticker, and Asheville, N.C. found about 20 fake stickers on downtown meters (the city doesn't use QR codes for parking at all).\n\nProtect yourself: skip any sticker that looks pasted over another, pay at the meter directly or open the city's official app yourself, and check the link for misspelled or switched letters before entering a card. If you already scanned one, change any reused passwords and watch your card and bank statements. Report it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre.\n\nMy take: a QR code hides where it's really sending you — at a meter, the safest scan is no scan at all.\n\nWhen did you last pay for something by scanning a QR code? 👇\n\n#QRCodeScam #Quishing #ParkingScam #FTC #ScamAlert #ConsumerProtection #FollowTheMoney",
+      "scheduled_at": "2026-12-12T20:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-12-unemployment-cyberattack-1200", "scheduled_at": "2026-12-12T18:00:00.000Z" }
+    { "slug": "2026-12-12-parking-qr-scam-1400", "scheduled_at": "2026-12-12T20:00:00.000Z" }
   ]
 }
