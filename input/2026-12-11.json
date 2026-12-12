@@ -1,7 +1,38 @@
 {
   "date": "2026-12-11",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Wall Street just had its worst week in months — the S&P 500 fell about 3.2%, and every stock-heavy 401(k) took the hit",
+      "source": "Source: CNBC / Yahoo Finance market close, Dec. 11, 2026",
+      "source_url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "big": "-3.2%",
+      "big_note": "The S&P 500's loss for the week ending Dec. 11, 2026 — its broadest selloff of the year (CNBC / Yahoo Finance)",
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Nasdaq",
+        "data": [
+          ["Nasdaq", 1.09],
+          ["S&P 500", 0.28],
+          ["Dow", -0.31]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "Wall Street closed its worst week in months: the S&P 500 fell about 3.2%, its broadest selloff of the year, after the Dow dropped 1,587 points on Thursday alone — on AI-financing fears and the Fed's latest rate hike.",
+          "Friday bounced back (Nasdaq +1.1% as chips rebounded, oil -6%), but one green day couldn't save the week. On a stock-heavy $50,000 retirement account, a 3.2% week is about $1,580 on paper (illustration)."
+        ]
+      },
+      "caption": "Wall Street just closed its worst week in months — and if you have a 401(k), you felt it.\n\nThe S&P 500 fell about 3.2% for the week, its broadest selloff of the year, after a brutal Thursday that saw the Dow drop 1,587 points in a single day on AI-financing fears and the Fed's latest rate hike.\n\nFriday bounced — the Nasdaq rose 1.1% as chip stocks rebounded and oil plunged nearly 6% — but one green day couldn't rescue the week. North of the border, Canada's energy-heavy TSX slid to a two-week low as crude sold off.\n\nHere's who pays: ordinary savers. On a stock-heavy $50,000 retirement account, a 3.2% week works out to about $1,580 — on paper (illustration: $50,000 fully in S&P 500 stocks).\n\nMy take: weeks like this are a paper hit, not a realized one — but a 'quiet' index number is real money sitting in millions of retirement accounts.\n\nDid this week's drop move anything for you? 👇\n\nSources: S&P 500 -3.16% on the week and the Dow's 1,587-point Thursday drop (CNBC / Yahoo Finance market close, Dec. 11, 2026); Friday closes S&P +0.28%, Dow -0.31%, Nasdaq +1.09%.\nEducational only — not financial advice.\n\n#StockMarket #SP500 #401k #Investing #WallStreet #Retirement #PersonalFinance #FollowTheMoney",
+      "scheduled_at": "2026-12-12T02:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-11-idle-cash-high-yield-1700", "scheduled_at": "2026-12-11T23:00:00.000Z" }
+    { "slug": "2026-12-11-market-worst-week-2000", "scheduled_at": "2026-12-12T02:00:00.000Z" }
   ]
 }
