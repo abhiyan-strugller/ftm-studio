@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-13-oil-crash-cheaper-gas-0800",
+  "title": "Oil crashed to a 4-month low — and the government now expects gas to be cheaper next year than this year",
+  "type": "news",
+  "motif": "fuel",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$77",
+      "countup": true,
+      "lines": [
+        "Oil just crashed",
+        "to a 4-month low."
+      ],
+      "seconds": 4.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "U.S. crude fell nearly 6% Friday -",
+        "its biggest drop since summer."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Why it hits your wallet:",
+        "cheaper oil means cheaper gas."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "And pump prices are already sliding."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Dec 7",
+        "data": [
+          ["Nov 23", 3.64],
+          ["Nov 30", 3.51],
+          ["Dec 7", 3.46]
+        ]
+      },
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The government now sees gas at",
+        "$3.52 a gallon in 2027 -",
+        "cheaper than this year's $3.84."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "with rates rising on everything else,",
+        "a cheaper tank is the rare win."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Paying less to fill up -",
+        "or not feeling it yet?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: U.S. EIA Short-Term Energy Outlook & weekly fuel update (Dec. 8, 2026); oil via Yahoo Finance (Dec. 11, 2026). WTI ~$77, Brent ~$83 a barrel; U.S. regular gas $3.46/gal on Dec. 7; 2027 forecast $3.52/gal vs $3.84 in 2026.",
+  "caption": "Almost everything got more expensive this week - except the one thing you pump into your car.\n\nOn Friday oil crashed nearly 6%: U.S. WTI crude fell to about $77 a barrel and Brent to roughly $83, the lowest in four months, as traders bet on easing Middle East tensions and more oil supply next year.\n\nThat flows to the pump. The U.S. average for regular gas was $3.46 a gallon on Dec. 7, already down from $3.64 three weeks earlier, and the government now expects a $3.52 average in 2027 - cheaper than this year's $3.84 (EIA, Dec. 8, 2026).\n\nMy take: with card rates, mortgages and borrowing all climbing after this week's Fed hike, a cheaper tank of gas is one of the few breaks families get heading into the holidays.\n\nPaying less to fill up this month - or not feeling it yet? 👇\n\n#GasPrices #Oil #Gasoline #CostOfLiving #PersonalFinance #Inflation #Fuel #Economy #MoneyTok #Canada #FollowTheMoney"
+}

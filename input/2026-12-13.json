@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "posts": [
+    {
+      "id": "0800",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Oil just crashed to a 4-month low — and gas at the pump is now expected to be cheaper next year than this year",
+      "source": "Source: EIA Short-Term Energy Outlook, Dec. 8, 2026; oil via Yahoo Finance",
+      "source_url": "https://www.eia.gov/outlooks/steo/",
+      "big": "$3.52",
+      "big_note": "What the U.S. government now forecasts a gallon of regular gas will average in 2027 — down from $3.84 this year, and cut from the $3.73 it predicted just a month ago (EIA, Dec. 8, 2026)",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Dec 7",
+        "data": [
+          ["Nov 23", 3.64],
+          ["Nov 30", 3.51],
+          ["Dec 7", 3.46]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "On Friday, Dec. 11, oil tumbled nearly 6% — WTI crude fell to about $77 a barrel and Brent to roughly $83, the lowest in four months — as traders bet on easing Middle East tensions and more supply in 2027.",
+          "At the pump, regular averaged $3.46 a gallon on Dec. 7, down from $3.64 three weeks earlier. The EIA now sees a $3.52 average in 2027 — cheaper than this year's $3.84, the rare bill set to fall as the Fed keeps hiking."
+        ]
+      },
+      "caption": "Almost everything got more expensive this week — except the one thing you pump into your car.\n\nOn Friday oil crashed nearly 6%: U.S. WTI crude fell to about $77 a barrel and Brent to roughly $83, the lowest level in four months, as traders bet on easing Middle East tensions and more oil supply next year (Yahoo Finance, Dec. 11, 2026).\n\nThat flows to the pump. The U.S. national average for regular gas was $3.46 a gallon on Dec. 7 — already down from $3.64 three weeks earlier — and the government's Energy Information Administration now expects it to average $3.52 in 2027, cheaper than this year's $3.84 and well below the $3.73 it had forecast just a month ago (EIA Short-Term Energy Outlook, Dec. 8, 2026).\n\nOil is a global price, so Canadian drivers feel the same pull at the pump. One caveat: gas is still about 52 cents higher than a year ago, and the EIA sees prices ticking back up next summer before easing again.\n\nMy take: with card rates, mortgages and borrowing all climbing after this week's Fed hike, a cheaper tank of gas is one of the few places families actually catch a break heading into the holidays.\n\nAre you paying less to fill up this month — or not feeling it yet? 👇\n\nSources: WTI ~$77 and Brent ~$83 a barrel, down nearly 6% on Dec. 11 (Yahoo Finance); U.S. regular gas $3.46/gal on Dec. 7 and 2027 forecast $3.52/gal vs $3.84 in 2026 (EIA Short-Term Energy Outlook, Dec. 8, 2026).\nEducational only — not financial advice.\n\n#GasPrices #Oil #CostOfLiving #Gasoline #PersonalFinance #Inflation #Fuel #Economy #Canada #FollowTheMoney",
+      "scheduled_at": "2026-12-13T14:00:00.000Z"
+    }
+  ],
+  "reels": [
+    { "slug": "2026-12-13-oil-crash-cheaper-gas-0800", "scheduled_at": "2026-12-13T14:00:00.000Z" }
+  ]
+}
