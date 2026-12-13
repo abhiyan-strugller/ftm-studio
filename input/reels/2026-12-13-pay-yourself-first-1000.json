@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-13-pay-yourself-first-1000",
+  "type": "education",
+  "scene": "growth",
+  "title": "Pay yourself first: the saving habit that beats willpower",
+  "audio_seed": 7314,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$16,599", "countup": true, "lines": ["Maya saved this in 5 years.", "Same paycheck as her coworker — one habit."] },
+    { "kind": "body", "scene": "growth", "lines": ["Maya and a coworker both take home $4,000 a month.", "Her coworker saves whatever is left at month-end."] },
+    { "kind": "body", "lines": ["Most months, nothing is left.", "Maya flips the order and pays herself first."] },
+    { "kind": "body", "scene": "growth", "chart": { "type": "bars", "unit": "$", "highlight": "Year 5", "data": [["Year 1", 3065], ["Year 3", 9566], ["Year 5", 16599]] }, "lines": ["$250 moves to savings the day she is paid.", "Then she lives on the rest."] },
+    { "kind": "take", "lines": ["My take:", "Automate it, so willpower never has to win."] },
+    { "kind": "end", "lines": ["Could you auto-save your first $100 this payday?"] }
+  ],
+  "source_line": "Illustrative: $250 auto-saved monthly into a 4% APY account, 5 years. Deposits grow $15,000 to $16,599. Not financial advice.",
+  "caption": "Two coworkers, the same $4,000 paycheck. Five years later, one has $16,599 saved and the other has almost nothing. The only difference was the order.\n\nMaya's coworker saves \"whatever is left\" at the end of the month — and most months, nothing is left.\n\nMaya flips it. The day she is paid, $250 moves to savings automatically, before she can spend it. She lives on the rest. At about 4% APY that grows to roughly $3,065 after year one, $9,566 by year three and $16,599 by year five — $15,000 she set aside plus $1,599 in interest.\n\nThis works the same whether it is a US high-yield savings account or a Canadian one.\n\nMy take: budgets fail because they rely on willpower at the end of the month. Paying yourself first turns saving into a default you never have to decide again.\n\nCould you auto-save your first $100 this payday?\n\nIllustrative: $250 auto-saved monthly at 4% APY, 5 years. General education, not financial advice.\n\n#PersonalFinance #Saving #MoneyHabits #PayYourselfFirst #FinancialLiteracy #BudgetingTips #MoneyTok #HighYieldSavings #EmergencyFund #Canada #FollowTheMoney"
+}
