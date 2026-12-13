@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-13-safe-account-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The 'safe account' call: fake bank fraud teams that drain your money",
+  "audio_seed": 13144,
+  "style": { "accent": "gold", "first": "dark" },
+  "bubbles": ["Account at risk!", "Act now", "Move your money"],
+  "slides": [
+    { "kind": "hook", "big": "$1B", "lines": ["Americans lost nearly this much to fake 'bank' callers in 2025."] },
+    { "kind": "body", "scene": "scam", "lines": ["A caller says they're your bank's fraud team.", "Your account's been hacked, they say — act fast."] },
+    { "kind": "body", "scene": "scam", "lines": ["They tell you to move your money", "to a 'safe account' to protect it."] },
+    { "kind": "body", "scene": "scam", "lines": ["That account is theirs.", "In Canada, $28.6M vanished this way in just six months."] },
+    { "kind": "take", "scene": "shield", "lines": ["Protect yourself:", "A real bank never asks you to move money to 'keep it safe.'", "Hang up — then call the number on your card."] },
+    { "kind": "body", "scene": "shield", "lines": ["Never read out a code, password or PIN.", "Report it: ReportFraud.ftc.gov, or Canada's Anti-Fraud Centre."] },
+    { "kind": "end", "scene": "shield", "lines": ["Has a 'bank fraud team' ever called you?"] }
+  ],
+  "source_line": "FTC data (June 2026): Americans reported ~$1B in bank-impostor losses in 2025, part of $3.5B in imposter scams. Canada: ~$28.6M in bank-investigator fraud, first half of 2026 (Canadian Anti-Fraud Centre). General awareness.",
+  "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+  "caption": "The caller says they're from your bank's fraud department — and it's a scam.\n\nHere's how it runs: someone phones or texts claiming your account has been hacked. They sound calm and official, maybe quote the last digits of your card, and tell you the only way to protect your money is to move it right now to a 'safe account.' That account belongs to the scammer. Once the transfer clears, the money is almost never coming back.\n\nThe cost is staggering. Americans reported losing nearly $1 billion to bank impersonators in 2025 — part of $3.5 billion lost to imposter scams overall, according to the FTC. In Canada, the Anti-Fraud Centre logged about $28.6 million in 'bank investigator' fraud in just the first half of 2026.\n\nProtect yourself:\n1. A real bank will never ask you to move your money to 'keep it safe.' That request alone is the scam.\n2. Hang up and call the number printed on your own card — never a number the caller gives you.\n3. Never read out a one-time code, password or PIN. No legitimate bank needs it over the phone.\n\nIf it already happened, call your bank immediately and report it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre.\n\nMy take: the pressure to act 'right now' is the whole trick — a real fraud team wants you to slow down, not speed up.\n\nHas a 'bank fraud team' ever called you? 👇\n\n#SafeAccountScam #BankImpersonation #ImposterScam #FTC #ScamAlert #FraudPrevention #PersonalFinance #MoneyTips #ConsumerProtection #CanadianAntiFraudCentre #FollowTheMoney"
+}
