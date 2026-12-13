@@ -1,28 +1,7 @@
 {
   "date": "2026-12-13",
-  "posts": [
-    {
-      "id": "1400",
-      "template": "plain",
-      "palette": "night",
-      "tag": "WATCH OUT",
-      "accent": "green",
-      "headline": "A caller says they're your bank's fraud team — then tells you to move your money to a 'safe account.' It's a scam that cost $1 billion.",
-      "source": "Source: FTC 2025 imposter-scam data (June 2026); Canadian Anti-Fraud Centre",
-      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
-      "big": "$1B",
-      "big_note": "Reported lost to bank impostors in 2025 (FTC), part of $3.5B in imposter scams",
-      "data": {
-        "paragraphs": [
-          "The scam: a caller claims to be your bank's fraud team, says your account is hacked, and pressures you to move money to a 'safe account' — theirs. Americans lost ~$1B to bank impostors in 2025 (FTC); Canada ~$28.6M in six months (CAFC).",
-          "Protect yourself: a real bank never asks you to move money to 'keep it safe.' Hang up and call the number on your card. Never read out a code, password or PIN. If it happened, report at ReportFraud.ftc.gov or the Canadian Anti-Fraud Centre."
-        ]
-      },
-      "caption": "The caller says they're from your bank's fraud department — and it's a scam.\n\nHere's how it runs: someone phones or texts claiming your account has been hacked. They sound official, maybe quote the last digits of your card, and say the only way to protect your money is to move it now to a 'safe account.' That account belongs to the scammer, and once the transfer clears the money rarely comes back.\n\nThe cost is staggering. Americans reported losing nearly $1 billion to bank impersonators in 2025 — part of $3.5 billion lost to imposter scams overall, according to the FTC. In Canada, the Anti-Fraud Centre logged about $28.6 million in 'bank investigator' fraud in just the first half of 2026.\n\nProtect yourself: a real bank will never ask you to move your money to 'keep it safe' — that request alone is the scam. Hang up and call the number printed on your own card, never one the caller gives you. And never read out a one-time code, password or PIN. If it already happened, call your bank immediately and report it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre.\n\nMy take: the pressure to act 'right now' is the whole trick — a real fraud team wants you to slow down, not speed up.\n\nHas a 'bank fraud team' ever called you? 👇\n\n#SafeAccountScam #BankImpersonation #FTC #ScamAlert #FollowTheMoney",
-      "scheduled_at": "2026-12-13T20:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-13-safe-account-scam-1400", "scheduled_at": "2026-12-13T20:00:00.000Z" }
+    { "slug": "2026-12-13-buy-now-pay-later-trap-1700", "scheduled_at": "2026-12-13T23:00:00.000Z" }
   ]
 }

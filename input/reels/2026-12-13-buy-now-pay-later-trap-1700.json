@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-13-buy-now-pay-later-trap-1700",
+  "type": "education",
+  "scene": "leak",
+  "label": "$",
+  "title": "The hidden cost of buy now, pay later this holiday season",
+  "audio_seed": 1713,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$21.3B", "countup": true, "lines": ["Americans will put $21.3 billion on 'buy now, pay later' this holiday.", "Here's what '4 easy payments' hides."], "seconds": 5.0 },
+    { "kind": "body", "scene": "leak", "lines": ["Meet Dana. $600 of holiday gifts,", "split into 4 'interest-free' payments."], "seconds": 5.0 },
+    { "kind": "body", "chart": { "type": "rank", "unit": "$", "highlight": "Actually owed", "data": [["Feels like", 150], ["Actually owed", 600]] }, "lines": ["At checkout it feels like $150 — not $600.", "So saying yes again gets easy."], "seconds": 6.0 },
+    { "kind": "body", "scene": "leak", "lines": ["Do it on three sites and the plans stack —", "all auto-debiting near the same payday."], "seconds": 5.0 },
+    { "kind": "body", "lines": ["It's catching people: just over 1 in 4 users", "paid a BNPL bill late last year. 17% got a fee."], "seconds": 5.5 },
+    { "kind": "take", "lines": ["My take:", "Pay-in-4 isn't free money.", "It's a bill in disguise."], "seconds": 5.0 },
+    { "kind": "end", "scene": "growth", "lines": ["Add up every open plan before you tap 'pay later.'", "How many split-payments are you juggling now?"], "seconds": 4.5 }
+  ],
+  "source_line": "Illustrative: $600 of gifts in one 'pay-in-4' plan = 4 payments of $150. Holiday BNPL spend: Adobe, Nov-Dec 2026. Late-payment data: U.S. Federal Reserve, 2025 household survey. General education, not financial advice.",
+  "caption": "'4 easy payments, interest-free' is the most tempting line at checkout this month. Americans are expected to put a record $21.3 billion on buy now, pay later in November and December, up about 6.6% from last year, according to Adobe.\n\nHere's what the split hides. Say Dana puts $600 of gifts on a 'pay-in-4' plan. At checkout it feels like $150, not $600 — so saying yes again gets easy. Do it across three sites and the plans stack, all auto-debiting near the same payday.\n\nPay-in-4 usually charges no interest, so the real risk isn't a rate — it's losing track and missing a payment. The Federal Reserve found just over 1 in 4 BNPL users paid a bill late in the prior year, and 17% were charged a late fee (2025 household survey).\n\nMy take: pay-in-4 isn't free money — it's a bill in disguise. If you can't pay cash in full today, the gift isn't really in your budget yet; the split just moves the problem to January.\n\nHow many split-payments are you juggling right now? 👇\n\nGeneral education, not financial advice.\n\n#BuyNowPayLater #BNPL #PersonalFinance #HolidayShopping #MoneyTips #Budgeting #DebtFree #CreditCardDebt #MoneyTok #FinancialLiteracy #FollowTheMoney"
+}
