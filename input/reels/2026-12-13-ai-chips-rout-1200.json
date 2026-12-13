@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-13-ai-chips-rout-1200",
+  "title": "The chip that cracked the market",
+  "type": "news",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "32%",
+      "countup": true,
+      "lines": [
+        "That's how far Nvidia has fallen in 2026 — the chip behind the AI boom."
+      ],
+      "seconds": 3.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Thursday the AI trade cracked.",
+        "Chip stocks fell hard across the board."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Nvidia",
+        "data": [
+          ["Nebius", -9],
+          ["AMD", -7],
+          ["Nvidia", -5.5],
+          ["CoreWeave", -5],
+          ["Alphabet", -4]
+        ]
+      },
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "All 11 S&P 500 sectors dropped.",
+        "The market slipped within a point of a correction."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Here's the hidden part:",
+        "index funds now lean on a few AI names.",
+        "When they wobble, your 401(k) wobbles."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Then Friday the fear eased — and stocks bounced back."
+      ],
+      "seconds": 3.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "The risk isn't one rough week.",
+        "It's how much of 'the market' now rides on a handful of chips."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Do you know how much of your 401(k) is in tech?"
+      ],
+      "seconds": 3.6
+    }
+  ],
+  "source_line": "Source: Morningstar, U.S. market (Dec. 11, 2026); Friday rebound via Reuters (Dec. 12)",
+  "caption": "Nvidia — the chipmaker at the heart of the AI boom — is down about 32% this year.\n\nThursday the whole AI trade cracked: chip stocks fell across the board, all 11 S&P 500 sectors dropped, and the market slipped within a point of a correction. Then Friday the fear eased and stocks bounced back.\n\nWhy it's your money: index funds now lean heavily on a few AI names, so when they wobble, your 401(k) feels it.\n\nMy take: the risk isn't one rough week — it's how much of 'the market' now rides on a handful of chips.\n\nDo you know how much of your 401(k) is in tech? 👇\n\nSource: Morningstar (Dec. 11, 2026); Reuters (Dec. 12)\nEducational only — not financial advice.\n\n#StockMarket #Nvidia #AIStocks #401k #Investing #WallStreet #Nasdaq #TechStocks #PersonalFinance #Retirement #MoneyTok #FollowTheMoney"
+}
