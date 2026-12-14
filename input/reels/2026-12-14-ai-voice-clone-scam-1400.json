@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-14-ai-voice-clone-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The phone call in your family's voice that is faked",
+  "audio_seed": 14201,
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "bubbles": [
+    "It's me",
+    "I'm in jail",
+    "Don't tell Mom"
+  ],
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$2.95B",
+      "lines": [
+        "Lost to imposter scams in 2024.",
+        "Now the caller sounds like your family."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "The phone rings. It's your grandchild —",
+        "crying, arrested, needs bail tonight."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "But the voice is cloned.",
+        "A few seconds of audio is all it takes."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "Imposter scams were the top",
+        "reported fraud of 2024."
+      ]
+    },
+    {
+      "kind": "take",
+      "scene": "shield",
+      "lines": [
+        "My take: hang up and call back",
+        "on their real number. Agree a family safe word today."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "shield",
+      "lines": [
+        "Never pay a surprise call in gift cards,",
+        "wire or crypto. Verify first, every time."
+      ]
+    },
+    {
+      "kind": "end",
+      "scene": "shield",
+      "lines": [
+        "Does your family have a safe word?"
+      ]
+    }
+  ],
+  "source_line": "Source: FTC Consumer Sentinel Network Data Book 2024 (released Mar 2025): imposter scams were the most-reported fraud, $2.95B lost; phone was the #2 contact method. Report at ReportFraud.ftc.gov or Canada's Anti-Fraud Centre. General awareness.",
+  "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024",
+  "caption": "That panicked call from your grandchild might not be your grandchild.\n\nScammers now clone a familiar voice from just a few seconds of audio pulled off a video or voicemail. Then they call: it's your grandkid or your kid, crying, in jail or in a crash, needing bail or a lawyer right now — and begging you not to tell the rest of the family.\n\nThe pressure and the secrecy are the scam. Imposter scams were the single most-reported fraud to the FTC in 2024, with $2.95 billion lost (FTC Consumer Sentinel data, released March 2025). Phone calls were the second most common way scammers made contact.\n\nProtect yourself:\n1. Hang up and call the person back on the number you already have for them — or check with another family member.\n2. Agree on a family 'safe word' today that a real emergency caller must say.\n3. Never pay a surprise call in gift cards, wire transfer or crypto. Those are the scammer's favorites.\n\nIf you've been targeted, report it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre.\n\nMy take: the voice is no longer proof it's really them. A 10-second safe word beats a $10,000 mistake.\n\nDoes your family have a safe word yet? 👇\n\n#VoiceCloning #AIScam #GrandparentScam #ImposterScam #FTC #ScamAlert #ElderFraud #ConsumerProtection #PersonalFinance #FraudPrevention #CanadianAntiFraudCentre #FollowTheMoney"
+}
