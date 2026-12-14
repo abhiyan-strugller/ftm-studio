@@ -1,0 +1,91 @@
+{
+  "slug": "2026-12-14-bitcoin-dollar-slide-1200",
+  "title": "Bitcoin just slipped below $47,000 - and the reason isn't crypto, it's the U.S. dollar and the Fed",
+  "type": "news",
+  "motif": "coin",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$46,800",
+      "countup": true,
+      "lines": [
+        "Bitcoin just slipped",
+        "below $47,000."
+      ],
+      "seconds": 4.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It's down about 21% in two weeks -",
+        "and 47% so far this year."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But this isn't a crypto scandal.",
+        "It's the U.S. dollar."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A stronger dollar - its index near 106 -",
+        "pulls cash out of risky bets."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "You can see the money leaving:",
+        "Bitcoin ETF holdings fell to $55B",
+        "from $84B a month ago."
+      ],
+      "chart": {
+        "type": "bars",
+        "highlight": "Now",
+        "data": [
+          ["A month ago", 84],
+          ["Now", 55]
+        ]
+      },
+      "seconds": 5.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Why now? Markets see an 85% chance",
+        "the Fed hikes rates again in January.",
+        "Safe cash is paying more to wait."
+      ],
+      "seconds": 5.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "when cash pays you to wait,",
+        "speculation gets expensive."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Holding crypto through this -",
+        "or sitting it out in cash?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: CoinDesk & 24/7 Wall St (Dec. 14, 2026); CME FedWatch. Bitcoin ~$46,800, down ~2% in 24h, ~21% in two weeks, ~47% YTD; U.S. dollar index near 106; spot Bitcoin ETF assets ~$55B, down from ~$84B in mid-November. Educational only - not financial advice.",
+  "caption": "Bitcoin just dropped below $47,000 - and the reason isn't really crypto. It's the U.S. dollar.\n\nBitcoin is trading near $46,800 - down about 2% in a day, roughly 21% over two weeks, and 47% so far this year (CoinDesk, 24/7 Wall St, Dec. 14).\n\nHere's the money part: a stronger U.S. dollar - its index pushing toward 106 - pulls cash out of risky bets. And markets now price an 85% chance the Fed raises rates again in January, after last week's hike (CME FedWatch). When safe cash pays more, speculative assets have to work harder to compete.\n\nYou can watch it in the flows: spot Bitcoin ETFs hold about $55 billion today, down from roughly $84 billion in mid-November - billions pulled out in a single month.\n\nMy take: this isn't a crypto story, it's a dollar-and-rates story. When cash finally pays you to wait, the cost of gambling goes up.\n\nDo you hold any crypto through a stretch like this - or are you sitting it out in cash? 👇\n\nEducational only - not financial advice.\n\n#Bitcoin #Crypto #BTC #Investing #StockMarket #FederalReserve #InterestRates #PersonalFinance #Savings #DollarIndex #Ethereum #FollowTheMoney"
+}
