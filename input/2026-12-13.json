@@ -1,7 +1,41 @@
 {
   "date": "2026-12-13",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Americans will spend a record $1.013 trillion this holiday season - much of it on credit cards charging nearly 20%",
+      "source": "Source: National Retail Federation; Bankrate (Dec. 2, 2026); Accredited Debt Relief",
+      "source_url": "https://time.news/holiday-spending-hits-record-1-013-trillion-as-household-debt-climbs/",
+      "big": "$1.013T",
+      "big_note": "Projected US holiday retail sales, Nov-Dec 2026, up 4.2% (National Retail Federation)",
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Gen Z",
+        "data": [
+          ["Gen Z", 67],
+          ["Millennials", 55],
+          ["Boomers", 28]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "NRF projects record US holiday retail sales of $1.013 trillion for Nov-Dec 2026, up 4.2%. The average card charges 19.77% (Bankrate, Dec. 2), and 45% of shoppers say they've taken on debt to pay for it (Accredited Debt Relief).",
+          "The gift is opened in December, but at nearly 20% interest the balance can still be there in spring - and the card issuer collects the interest either way. Share planning holiday debt skews young: 67% of Gen Z vs 28% of boomers (via Time)."
+        ]
+      },
+      "caption": "Americans are set to spend a record $1.013 trillion this holiday season - and a lot of it is going on credit cards.\n\nThe National Retail Federation projects US retail sales of $1.013 trillion for November and December, up 4.2% from last year - the most ever. The catch is how it's paid for: the average credit card now charges 19.77% interest (Bankrate, Dec. 2), and a December survey from Accredited Debt Relief found 45% of holiday shoppers have already taken on debt or plan to.\n\nHere's who pays: the gift is opened this month, but at nearly 20% interest the balance can still be sitting there in spring - and the card issuer collects the interest the whole way.\n\nMy take: a present bought on a 20% card is still being paid for long after it's been forgotten. Spending what you have beats financing a memory.\n\nAre you paying cash or card for gifts this year? 👇\n\n#HolidayShopping #CreditCardDebt #PersonalFinance #Christmas #FollowTheMoney",
+      "scheduled_at": "2026-12-14T02:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-13-buy-now-pay-later-trap-1700", "scheduled_at": "2026-12-13T23:00:00.000Z" }
+    {
+      "slug": "2026-12-13-record-holiday-spending-2000",
+      "scheduled_at": "2026-12-14T02:00:00.000Z"
+    }
   ]
 }

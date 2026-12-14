@@ -1,0 +1,87 @@
+{
+  "slug": "2026-12-13-record-holiday-spending-2000",
+  "title": "Americans will spend a record $1.013 trillion this holiday season - much of it on credit cards",
+  "type": "news",
+  "motif": "cart",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$1.013T",
+      "countup": true,
+      "lines": [
+        "Americans will spend a record",
+        "$1.013 trillion this holiday season."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That's up 4.2% from last year -",
+        "the most ever, the National",
+        "Retail Federation says."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But a lot of it goes on plastic.",
+        "The average credit card now",
+        "charges 19.77% interest."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "And 45% of holiday shoppers",
+        "say they'll take on debt",
+        "to pay for it."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Gen Z",
+        "data": [
+          ["Gen Z", 67],
+          ["Millennials", 55],
+          ["Boomers", 28]
+        ]
+      },
+      "seconds": 6.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The gift is opened in December.",
+        "At nearly 20% interest, the bill",
+        "can still be there in spring."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the card companies collect",
+        "the interest either way."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Cash or card for gifts",
+        "this year?"
+      ],
+      "seconds": 3.6
+    }
+  ],
+  "source_line": "Source: US holiday retail sales projected at $1.013 trillion for Nov-Dec 2026, up 4.2% (National Retail Federation); average credit card rate 19.77% as of Dec. 2, 2026 (Bankrate); 45% plan to take on holiday debt, generational split as reported (Accredited Debt Relief Dec. 2026 survey, via Time).",
+  "caption": "Americans are set to spend a record $1.013 trillion this holiday season - and a lot of it is going on credit cards.\n\nThe National Retail Federation projects US retail sales of $1.013 trillion for November and December, up 4.2% from last year - the most ever. The catch is how it's paid for: the average credit card now charges 19.77% interest (Bankrate, Dec. 2), and a December survey from Accredited Debt Relief found 45% of holiday shoppers have already taken on debt or plan to.\n\nHere's who pays: the gift is opened this month, but at nearly 20% interest the balance can still be sitting there in spring - and the card issuer collects the interest the whole way.\n\nMy take: a present bought on a 20% card is still being paid for long after it's been forgotten. Spending what you have beats financing a memory.\n\nAre you paying cash or card for gifts this year? 👇\n\n#HolidayShopping #CreditCardDebt #PersonalFinance #Money #Debt #Christmas #Budgeting #Spending #MoneyTok #Economy #Consumer #FollowTheMoney"
+}
