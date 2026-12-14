@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-14-save-half-your-raise-1700",
+  "type": "education",
+  "scene": "growth",
+  "title": "Save half your raise: the habit that turns a pay bump into real savings",
+  "audio_seed": 4817,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$9,945", "countup": true, "lines": ["Marc's raise could become this.", "Or vanish completely. His call."] },
+    { "kind": "body", "scene": "growth", "lines": ["Marc's take-home pay rose $300 a month.", "Nice — until his spending rose $300 too."] },
+    { "kind": "body", "lines": ["Bigger rent, newer phone, more takeout.", "A year later he'd saved none of the raise."] },
+    { "kind": "body", "scene": "growth", "chart": { "type": "bars", "unit": "$", "highlight": "Year 5", "data": [["Year 1", 1833], ["Year 3", 5727], ["Year 5", 9945]] }, "lines": ["So he split it: half to live, half to save.", "$150 a month, moved automatically."] },
+    { "kind": "take", "lines": ["My take:", "A raise only counts if some never gets spent."] },
+    { "kind": "end", "lines": ["Next raise — could you bank half before you feel it?"] }
+  ],
+  "source_line": "Illustrative: $150/month (half a $300 take-home raise) into a 4% APY savings account, no withdrawals. Grows to $1,833 in year 1 and $9,945 in 5 years. Not financial advice.",
+  "caption": "You got a raise. A year later, you've saved none of it. Where did it go?\n\nIt's called lifestyle creep. Take-home pay rises $300 a month, and spending quietly rises to match — a bigger place, a newer phone, more takeout — so nothing is left over.\n\nMarc fixed it with one rule: split every raise in half. Half he could enjoy, half went straight to savings the day it hit — $150 a month, automatic. At an illustrative 4% APY that's about $1,833 after one year, $5,727 after three, and $9,945 after five — $9,000 he set aside plus roughly $945 in interest.\n\nThe spend-it-all version? $0.\n\nMy take: a raise you fully absorb into your lifestyle isn't really a raise. Catch half of it before it becomes your new normal, and future-you gets paid too.\n\nWhat would you do with your next raise?\n\nIllustrative: $150/month at 4% APY, 5 years. General education, not financial advice.\n\n#PersonalFinance #Saving #MoneyHabits #LifestyleCreep #FinancialLiteracy #BudgetingTips #MoneyTok #HighYieldSavings #PayRaise #SavingsGoals #FollowTheMoney"
+}

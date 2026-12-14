@@ -1,51 +1,10 @@
 {
   "date": "2026-12-14",
-  "posts": [
-    {
-      "id": "1400",
-      "template": "plain",
-      "palette": "night",
-      "accent": "green",
-      "tag": "WATCH OUT",
-      "headline": "A phone call in your grandchild's voice, begging for bail money, can now be faked from a few seconds of audio.",
-      "big": "$2.95B",
-      "big_note": "lost to imposter scams in 2024 — the #1 reported fraud (FTC)",
-      "source": "Source: FTC Consumer Sentinel Network Data Book 2024, released Mar 2025",
-      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024",
-      "chart": {
-        "type": "rank",
-        "unit": "$",
-        "highlight": "Imposter",
-        "data": [
-          [
-            "Investment",
-            5.7
-          ],
-          [
-            "Imposter",
-            2.95
-          ],
-          [
-            "Gov't imposter",
-            0.79
-          ]
-        ]
-      },
-      "caption": "That panicked call from your grandchild might not be your grandchild.\n\nScammers now clone a familiar voice from just a few seconds of audio pulled off a video or voicemail, then call pretending to be your kid or grandkid — crying, in jail or in a crash, needing bail right now, and begging you not to tell anyone else.\n\nThe pressure and the secrecy are the scam. Imposter scams were the single most-reported fraud to the FTC in 2024, with $2.95 billion lost (FTC Consumer Sentinel data, released March 2025). Phone calls were the second most common way scammers reached people.\n\nProtect yourself:\n1. Hang up and call the person back on a number you already have, or check with another family member.\n2. Agree on a family 'safe word' today that any real emergency caller must say.\n3. Never pay a surprise call in gift cards, wire or crypto.\n\nReport it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre.\n\nMy take: the voice is no longer proof it's really them. A 10-second safe word beats a $10,000 mistake.\n\nDoes your family have a safe word yet?\n\n#VoiceCloning #ScamAlert #ImposterScam #FollowTheMoney",
-      "data": {
-        "paragraphs": [
-          "Scammers clone a voice from a few seconds of audio taken from a video or voicemail, then call posing as a relative in crisis who needs cash immediately.",
-          "The FTC reported $2.95 billion lost to imposter scams in 2024 — the most-reported fraud category — and phone calls were the second most common contact method.",
-          "Hang up and call back on a known number, set a family safe word, and never pay a surprise call in gift cards, wire or crypto. Report at ReportFraud.ftc.gov or Canada's Anti-Fraud Centre."
-        ]
-      },
-      "scheduled_at": "2026-12-14T20:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
     {
-      "slug": "2026-12-14-ai-voice-clone-scam-1400",
-      "scheduled_at": "2026-12-14T20:00:00.000Z"
+      "slug": "2026-12-14-save-half-your-raise-1700",
+      "scheduled_at": "2026-12-14T23:00:00.000Z"
     }
   ]
 }
