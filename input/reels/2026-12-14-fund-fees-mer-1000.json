@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-14-fund-fees-mer-1000",
+  "type": "education",
+  "scene": "leak",
+  "title": "How a tiny fund fee quietly drains your savings",
+  "audio_seed": 1214,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$74,000", "countup": true, "lines": ["Priya invests $50,000 for 25 years.", "The same market. One fund quietly costs her $74,000."] },
+    { "kind": "body", "lines": ["Both funds earn about 6% a year before fees.", "The only real difference is the fee each one charges."] },
+    { "kind": "body", "scene": "leak", "lines": ["Her bank mutual fund takes a 2.1% MER.", "An index ETF takes 0.22%. Feels tiny, right?"] },
+    { "kind": "body", "chart": { "type": "bars", "unit": "$", "highlight": "Bank fund", "data": [["Bank fund", 130000], ["Index ETF", 204000]] }, "lines": ["After 25 years: the bank fund ends near $130,000.", "The low-fee ETF ends near $204,000 (CAD)."] },
+    { "kind": "take", "lines": ["My take:", "A fee hides as a small percent, then eats a house-sized chunk. Check the MER before you buy."] },
+    { "kind": "end", "lines": ["Do you know the MER on your funds?", "Illustrative: $50,000, 6%/yr before fees, 25 years. General education, not financial advice."] }
+  ],
+  "source_line": "Illustrative: $50,000 invested, 6% annual return before fees, 25 years, 2.1% MER vs 0.22% fee (CAD). Morningstar fee studies have long ranked Canadian fund fees among the world's highest. General education, not financial advice.",
+  "caption": "A 2% fund fee sounds like nothing. Over 25 years it can quietly cost you about $74,000.\n\nMeet Priya. She puts $50,000 into two funds that both earn roughly 6% a year before fees. The only difference is the fee.\n\nHer bank mutual fund charges a 2.1% MER (management expense ratio). A plain index ETF charges 0.22%. A gap of under 2 points — easy to ignore.\n\nBut fees compound against you. After 25 years the bank fund ends near $130,000, while the low-fee ETF ends near $204,000 (CAD). That invisible fee quietly kept about $74,000 of her own money.\n\nMorningstar's fee studies have long ranked Canadian fund fees among the highest in the world, so this gap is very real north of the border.\n\nMy take: fees are the one investing cost you can actually control. Look up the MER on every fund you own before you look at anything else.\n\nDo you know the MER on your funds? 👇\n\nIllustrative example, general education, not financial advice.\n\n#InvestingTips #MutualFunds #IndexFunds #ETFs #PersonalFinance #MoneyTips #Canada #TFSA #RRSP #FinancialLiteracy #SaveMoney #FollowTheMoney"
+}

@@ -1,40 +1,10 @@
 {
   "date": "2026-12-14",
-  "posts": [
-    {
-      "id": "0800",
-      "template": "plain",
-      "palette": "night",
-      "tag": "NEWS",
-      "accent": "gold",
-      "headline": "The Fed raised rates last week - but the average 30-year mortgage just fell for a 3rd straight day, to 7.14%",
-      "source": "Source: Forbes Advisor / Mortgage Research Center (Dec. 14, 2026)",
-      "source_url": "https://www.forbes.com/advisor/mortgages/mortgage-rates-12-14-26/",
-      "big": "7.14%",
-      "big_note": "Average 30-year fixed mortgage rate, Dec. 14, 2026 - down 0.12 pt in a week (Forbes Advisor / Mortgage Research Center)",
-      "chart": {
-        "type": "bars",
-        "unit": "%",
-        "highlight": "Today",
-        "data": [
-          ["Last week", 7.26],
-          ["Today", 7.14]
-        ]
-      },
-      "data": {
-        "paragraphs": [
-          "On Dec. 9 the Federal Reserve raised its benchmark rate a quarter point. Yet the average 30-year fixed mortgage has fallen three days running, to 7.14% on Dec. 14 - down 0.12 point in a week (Forbes Advisor / Mortgage Research Center).",
-          "Mortgage rates track inflation and bond yields, not the Fed's overnight rate. On a $400,000 30-year loan, a drop from 7.26% to 7.14% trims the payment about $32 a month - near $11,700 over the loan's life."
-        ]
-      },
-      "caption": "The Fed raised interest rates last week. So why did the mortgage rate just drop?\n\nOn Dec. 9 the Federal Reserve lifted its benchmark rate by a quarter point. But the average 30-year fixed mortgage has now fallen three days in a row, to 7.14% on Dec. 14 - down about 0.12 point from a week earlier (Forbes Advisor / Mortgage Research Center).\n\nHere's the part people miss: mortgage rates don't follow the Fed's overnight rate. They track inflation expectations and bond yields, so they often move before the Fed acts. After last week's inflation report landed with few surprises, those rates eased - even as the Fed was hiking.\n\nWhat it means for you: on an illustrative $400,000 30-year loan, a move from 7.26% to 7.14% shaves about $32 off the monthly payment - roughly $390 a year, and close to $11,700 over the life of the loan.\n\nMy take: the headline rate the Fed sets and the rate on your mortgage are two different animals. If you're shopping or thinking of refinancing, watch the bond market and the inflation prints, not just the Fed.\n\nAre you watching mortgage rates right now - buying, refinancing, or just waiting? 👇\n\n#MortgageRates #Housing #Mortgage #Homebuying #Refinance #InterestRates #Fed #PersonalFinance #Inflation #RealEstate #FollowTheMoney",
-      "scheduled_at": "2026-12-14T14:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
     {
-      "slug": "2026-12-14-mortgage-rates-fall-0800",
-      "scheduled_at": "2026-12-14T14:00:00.000Z"
+      "slug": "2026-12-14-fund-fees-mer-1000",
+      "scheduled_at": "2026-12-14T16:00:00.000Z"
     }
   ]
 }
