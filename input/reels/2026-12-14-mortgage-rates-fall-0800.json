@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-14-mortgage-rates-fall-0800",
+  "title": "The Fed raised rates last week - so why did the 30-year mortgage rate just fall to 7.14%?",
+  "type": "news",
+  "motif": "house",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "7.14%",
+      "countup": true,
+      "lines": [
+        "The 30-year mortgage",
+        "just fell again."
+      ],
+      "seconds": 4.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The Fed raised rates last week.",
+        "Mortgages went the other way."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The average 30-year fixed has",
+        "now dropped 3 days straight."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Today",
+        "data": [
+          ["Last week", 7.26],
+          ["Today", 7.14]
+        ]
+      },
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The reason: mortgage rates track",
+        "inflation and bonds - not the Fed."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "On a $400,000 loan, that 0.12-point",
+        "slip saves about $32 a month -",
+        "nearly $11,700 over the loan."
+      ],
+      "seconds": 5.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the Fed's rate and your mortgage",
+        "rate are two different animals."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Watching rates right now -",
+        "buying, refinancing, or waiting?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: Forbes Advisor / Mortgage Research Center (Dec. 14, 2026); U.S. Federal Reserve rate decision (Dec. 9, 2026). 30-year fixed avg 7.14%, down ~0.12 pt in a week. Payment example illustrative: $400,000 30-year loan.",
+  "caption": "The Fed raised interest rates last week. So why did the mortgage rate just drop?\n\nOn Dec. 9 the Federal Reserve lifted its benchmark rate by a quarter point. But the average 30-year fixed mortgage has now fallen three days in a row, to 7.14% on Dec. 14 - down about 0.12 point from a week earlier (Forbes Advisor / Mortgage Research Center).\n\nHere's the part people miss: mortgage rates don't follow the Fed's overnight rate. They track inflation expectations and bond yields, so they often move before the Fed acts. After last week's inflation report landed with few surprises, those rates eased - even as the Fed was hiking.\n\nWhat it means for you: on an illustrative $400,000 30-year loan, a move from 7.26% to 7.14% shaves about $32 off the monthly payment - roughly $390 a year, and close to $11,700 over the life of the loan.\n\nMy take: the headline rate the Fed sets and the rate on your mortgage are two different animals. If you're shopping or refinancing, watch the bond market and the inflation prints, not just the Fed.\n\nAre you watching mortgage rates right now - buying, refinancing, or just waiting? 👇\n\n#MortgageRates #Housing #Mortgage #Homebuying #Refinance #InterestRates #Fed #PersonalFinance #Inflation #RealEstate #FollowTheMoney"
+}
