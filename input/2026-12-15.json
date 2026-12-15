@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-15",
+  "posts": [
+    {
+      "id": "0800",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Canada's inflation cooled sharply to 2.4% in November as pump prices dropped and grocery inflation eased",
+      "source": "Source: Statistics Canada, Consumer Price Index, November 2026 (released Dec. 14, 2026)",
+      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+      "big": "2.4%",
+      "big_note": "Canada's annual inflation rate in November, down from 3.1% in October",
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Nov",
+        "data": [
+          ["Oct", 3.1],
+          ["Nov", 2.4]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "Statistics Canada said Dec. 14 that consumer prices rose 2.4% year over year in November, down sharply from 3.1% in October. Prices fell 0.6% on the month - the largest monthly decline since December 2022.",
+          "The driver was gasoline: pump prices fell 13.6% in a single month. Grocery inflation eased too, with store food up just 1.5% over the year. The catch: grocery prices are still about 33% higher than five years ago."
+        ]
+      },
+      "caption": "Canada's inflation just cooled to 2.4% - and for once, it's your gas tank doing the heavy lifting.\n\nStatistics Canada reported Dec. 14 that the Consumer Price Index rose 2.4% year over year in November, down sharply from 3.1% in October. The main reason: gasoline. Pump prices fell 13.6% in a single month - the largest monthly drop since April 2020 - and overall prices fell 0.6% on the month, the biggest monthly decline since December 2022.\n\nGroceries are easing too. Food bought from stores was up just 1.5% over the year, down from 2.0% in October, with beef still up 5.1% but chicken down 1.2%.\n\nHere's the catch: a slower rate of increase isn't a rollback. Grocery prices are still about 33% higher than they were five years ago - the pace of the climb slowed, the prices did not come back down.\n\nMy take: a cheaper fill-up is genuine, spendable relief this month. But don't confuse cooling inflation with falling prices - the shelf isn't going back to 2020.\n\nAre you feeling any relief at the pump or the grocery till yet? 👇\n\n#Inflation #Canada #CostOfLiving #Groceries #GasPrices #BankOfCanada #CAD #PersonalFinance #FollowTheMoney",
+      "scheduled_at": "2026-12-15T14:00:00.000Z"
+    }
+  ],
+  "reels": [
+    {
+      "slug": "2026-12-15-canada-inflation-cools-0800",
+      "scheduled_at": "2026-12-15T14:00:00.000Z"
+    }
+  ]
+}
