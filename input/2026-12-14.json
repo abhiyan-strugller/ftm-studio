@@ -1,10 +1,31 @@
 {
   "date": "2026-12-14",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Boeing is laying off 835 workers in Washington state as it slows production of its 737 jets",
+      "source": "Source: WA State WARN notice (Dec. 10); FlightGlobal, Fox 13 Seattle (Dec. 14)",
+      "source_url": "https://www.flightglobal.com/airframers/2026/12/boeing-to-cut-835-jobs-in-washington-state-as-part-of-broader-commercial-aircraft-layoffs",
+      "big": "835",
+      "big_note": "Boeing jobs cut in Washington state, effective early 2027",
+      "data": {
+        "paragraphs": [
+          "A Dec. 10 WARN notice says Boeing will permanently lay off 835 workers at its Washington state sites in Jan-Feb 2027. Boeing says it slowed 737 output after wing bottlenecks and is now 'overstaffed.'",
+          "It's part of a plan disclosed Nov. 9 to cut about 5% of the commercial-airplane workforce. The jets still have buyers - but 835 Puget Sound paychecks end right after the holidays so payroll matches the slower line."
+        ]
+      },
+      "caption": "Boeing is cutting 835 jobs in Washington state - and the reason is that it's building planes more slowly, not faster.\n\nIn a Dec. 10 notice to Washington State regulators, Boeing said 835 Puget Sound workers will be permanently laid off in January and February 2027. The head of Boeing Commercial Airplanes, Stephanie Pope, told staff the company had to \"reset the pace\" of its 737 production after wing bottlenecks pushed its output targets into 2027 - leaving it \"overstaffed.\" It's part of a plan, first disclosed Nov. 9, to cut about 5% of the commercial-airplane workforce.\n\nHere's who pays: 835 families lose a paycheck right after the holidays, so the company's payroll can match the slower line.\n\nMy take: when a factory slows down, it's the people on the floor who absorb it first - not the order book. A strong 2027 backlog doesn't help the worker let go in February.\n\nWere you expecting more layoffs or fewer heading into 2027? 👇\n\n#Boeing #Layoffs #Jobs #FollowTheMoney",
+      "scheduled_at": "2026-12-15T02:00:00.000Z"
+    }
+  ],
   "reels": [
     {
-      "slug": "2026-12-14-save-half-your-raise-1700",
-      "scheduled_at": "2026-12-14T23:00:00.000Z"
+      "slug": "2026-12-14-boeing-835-layoffs-2000",
+      "scheduled_at": "2026-12-15T02:00:00.000Z"
     }
   ]
 }
