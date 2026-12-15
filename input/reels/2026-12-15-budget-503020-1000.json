@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-15-budget-503020-1000",
+  "type": "education",
+  "scene": "growth",
+  "title": "The 50/30/20 rule: where your paycheck should actually go",
+  "audio_seed": 121510,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$4,000", "countup": true, "lines": ["Sam takes home $4,000 a month.", "By the 20th, it's somehow all gone."] },
+    { "kind": "body", "lines": ["There's a simple map for a paycheck:", "the 50/30/20 rule."] },
+    { "kind": "body", "scene": "growth", "chart": { "type": "rank", "unit": "$", "highlight": "Future", "data": [["Needs", 2000], ["Wants", 1200], ["Future", 800]] }, "lines": ["50% needs, 30% wants,", "20% your future: $800 a month."] },
+    { "kind": "body", "lines": ["The catch is the order.", "Most treat that 20% as leftover - and by month's end there's rarely any left."] },
+    { "kind": "take", "lines": ["My take:", "Move the $800 the day you're paid, then live on the rest. Future first, not last."] },
+    { "kind": "end", "lines": ["What would your 50/30/20 split look like?", "Illustrative: $4,000 take-home, 50/30/20 split. General education, not financial advice."] }
+  ],
+  "source_line": "Illustrative: $4,000 monthly take-home pay, split 50% needs / 30% wants / 20% savings ($2,000 / $1,200 / $800). General education, not financial advice.",
+  "caption": "Where does your paycheck actually go? Here's a map that fits on a napkin.\n\nMeet Sam. He takes home $4,000 a month, and by the 20th it's somehow all gone. Sound familiar?\n\nThe 50/30/20 rule gives every dollar a job:\n- 50% to needs - rent, groceries, utilities, transport: $2,000\n- 30% to wants - dining, subscriptions, fun: $1,200\n- 20% to your future - savings and debt payoff: $800\n\nThe catch is the order. Most people treat that last 20% as whatever's left over, and by month's end there usually isn't any.\n\nMy take: flip it. Move the $800 out the day you're paid, then live on the rest. Your future shouldn't be the line item that only gets funded in a good month.\n\nIt's a starting point, not a straitjacket - high rent might push your needs past 50%, and that's fine. The point is knowing the split instead of guessing.\n\nWhat would your 50/30/20 split look like? 👇\n\nIllustrative example, general education, not financial advice.\n\n#Budgeting #PersonalFinance #MoneyTips #BudgetingTips #BudgetRule #PaycheckToPaycheck #SaveMoney #FinancialLiteracy #MoneyManagement #FollowTheMoney"
+}
