@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-16",
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "The Fed raised rates again - and your credit card is about to get more expensive",
+      "source": "Source: Federal Reserve, Dec. 9; NY Fed Q3 2026; Detroit Free Press, Dec. 11",
+      "source_url": "https://www.inkfreenews.com/2026/12/11/the-fed-raises-rates-what-consumers-can-expect-to-pay-after-new-hike/",
+      "big": "21.19%",
+      "big_note": "Average US credit card rate (Q3 2026) - and card APRs reset off the Fed within a billing cycle or two",
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "2026",
+        "data": [["2021", 14.6], ["2024", 21.58], ["2026", 21.19]]
+      },
+      "data": {
+        "paragraphs": [
+          "On Dec. 9 the Fed lifted its target range a quarter point to 4%-4.25%, its second hike of 2026, with inflation still hot at 3.7%. Credit card rates are tied to the Fed and usually reset within a billing cycle or two.",
+          "The average card already charges 21.19% (Fed data, Q3 2026), up from 14.6% in 2021. Americans owe a record $1.29T on cards (NY Fed). The year's two hikes add about $252 in interest over a typical minimum payment, per analyst Ted Rossman."
+        ]
+      },
+      "caption": "The Fed raised interest rates again on Dec. 9 - and the first place most people will feel it is their credit card.\n\nThe central bank lifted its target range a quarter point to 4%-4.25%, its second hike of 2026, as inflation runs hot at 3.7%. Card rates are tied to the Fed, so they typically reset within a billing cycle or two.\n\nThe average card already charges 21.19% (Federal Reserve data, Q3 2026), up from 14.6% in 2021. Americans owe a record $1.29 trillion on cards (New York Fed, Q3), on an average balance of $6,714 (TransUnion, October).\n\nWho pays: analyst Ted Rossman estimates the year's two hikes add only about $3 to a typical minimum payment - but roughly $252 in extra interest over the life of those minimum payments. And the Fed's own projections now point to higher rates in 2027.\n\nMy take: the Fed fights inflation by making borrowing hurt, and the people carrying a balance feel it first - long before anyone at the top does.\n\nAre you carrying a card balance into 2027? 👇\n\nEducational only - not financial advice.\n\n#CreditCard #FederalReserve #InterestRates #FollowTheMoney",
+      "scheduled_at": "2026-12-17T02:00:00.000Z"
+    }
+  ],
+  "reels": [
+    {
+      "slug": "2026-12-16-fed-hike-credit-cards-2000",
+      "scheduled_at": "2026-12-17T02:00:00.000Z"
+    }
+  ]
+}

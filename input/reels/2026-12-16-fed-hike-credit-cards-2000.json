@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-16-fed-hike-credit-cards-2000",
+  "title": "The Fed just raised rates again, and your credit card is about to get more expensive",
+  "type": "news",
+  "motif": "bank",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "21.19%",
+      "countup": true,
+      "lines": [
+        "The average US credit card",
+        "now charges 21.19%."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "On Dec. 9 the Fed raised",
+        "rates again, its second",
+        "hike of 2026."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Card rates are priced off",
+        "the Fed, so most reprice",
+        "within a billing cycle or two."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "2026",
+        "data": [["2021", 14.6], ["2024", 21.58], ["2026", 21.19]]
+      },
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Americans owe a record",
+        "$1.29 trillion on cards.",
+        "The average balance: $6,714."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "On that balance, the year's",
+        "two hikes add about $252",
+        "in interest over time."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the Fed fights inflation,",
+        "but cardholders pay first."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Carrying a balance",
+        "into 2027?"
+      ],
+      "seconds": 3.4
+    }
+  ],
+  "source_line": "Source: Fed raised its target range to 4%-4.25% on Dec. 9, 2026 (2nd hike of 2026; projections now point higher for 2027). Average card APR 21.19% in Q3 2026 (Federal Reserve data); up from 14.6% in 2021. Record $1.29T owed, NY Fed Q3 2026. Avg balance $6,714, TransUnion Oct 2026. +$252 lifetime min-payment interest est. per Ted Rossman. Reported by Detroit Free Press, Dec. 11, 2026.",
+  "caption": "The Fed raised interest rates again on Dec. 9 - and the first place most people will feel it is their credit card.\n\nThe central bank lifted its target range a quarter point to 4%-4.25%, its second hike of 2026, as inflation runs hot at 3.7%. Card rates are tied to the Fed, so they typically reset within a billing cycle or two.\n\nThe average card already charges 21.19% (Federal Reserve data, Q3 2026), up from 14.6% in 2021. Americans owe a record $1.29 trillion on cards (New York Fed, Q3), on an average balance of $6,714 (TransUnion, October).\n\nWho pays: analyst Ted Rossman estimates the year's two hikes add only about $3 to a typical minimum payment - but roughly $252 in extra interest over the life of those minimum payments. And the Fed's own projections now point to higher rates in 2027.\n\nMy take: the Fed fights inflation by making borrowing hurt, and the people carrying a balance feel it first - long before anyone at the top does.\n\nAre you carrying a card balance into 2027? 👇\n\nEducational only - not financial advice.\n\n#CreditCard #FederalReserve #InterestRates #Debt #PersonalFinance #Inflation #Money #Economy #CreditCardDebt #Budgeting #WallStreet #FollowTheMoney"
+}
