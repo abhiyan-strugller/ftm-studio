@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-17-oil-jump-gas-pump-1200",
+  "title": "Gas is the cheapest it's been in a month - but oil just jumped and that's the first thing that moves the pump",
+  "type": "news",
+  "motif": "fuel",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$3.39",
+      "countup": true,
+      "lines": [
+        "Gas just fell to $3.39 a gallon,",
+        "the cheapest in a month."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That's down about 43 cents",
+        "from a month ago - real relief",
+        "every time you fill up."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Dec 15",
+        "data": [
+          ["Nov 15", 3.82],
+          ["Dec 15", 3.39]
+        ]
+      },
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But today oil jumped.",
+        "WTI crude rose 1.75% to about $80,",
+        "Brent to about $88."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Why: supply fears after attacks",
+        "on oil tankers in the Middle East,",
+        "plus a surprise drop in U.S. stockpiles."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Oil is the biggest ingredient",
+        "in the price of gas.",
+        "Whether this reaches the pump",
+        "depends on if the jump holds."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "enjoy the cheap fill-ups now -",
+        "pump prices turn on oil fast,",
+        "but fall back slowly."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "What are you paying",
+        "a gallon this week?"
+      ],
+      "seconds": 3.8
+    }
+  ],
+  "source_line": "Source: EnergyNow / Reuters (Dec. 17, 2026) and AAA (Dec. 15, 2026). WTI $79.71 +1.75% and Brent $87.57 +1.61% vs Wed. settlement; U.S. crude stockpiles -2.1M bbl (EIA). AAA national gas average $3.39/gal, down ~43c in a month.",
+  "caption": "Gas is the cheapest it has been in a month - and today gave the first hint of why that could change.\n\nThe national average slipped to about $3.39 a gallon, down roughly 43 cents from a month ago (AAA, Dec. 15) - a quiet win every time you fill the tank. But on Thursday oil climbed: WTI crude rose 1.75% to about $80 a barrel and Brent to about $88 (EnergyNow/Reuters, Dec. 17), on supply fears after attacks on oil tankers in the Middle East and a surprise 2.1-million-barrel drop in U.S. stockpiles (EIA).\n\nOil is the single biggest ingredient in the price of gas. A one-day move doesn't change the pump, but a jump that sticks is the first thing that slows a falling price - and it hits drivers on both sides of the US-Canada border.\n\nMy take: enjoy the cheap fill-ups while they last. Pump prices tend to rise with oil quickly and drift back down slowly, so the relief is worth banking now - a few dollars a tank adds up over a winter of driving.\n\nWhat are you paying a gallon this week? \ud83d\udc47\n\n#GasPrices #Oil #Inflation #CostOfLiving #Gas #CrudeOil #PersonalFinance #Canada #Energy #Commuting #FollowTheMoney"
+}
