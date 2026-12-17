@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-17-subscriptions-leak-1000",
+  "type": "education",
+  "scene": "leak",
+  "label": "$",
+  "title": "The subscriptions you forgot are quietly draining your budget",
+  "audio_seed": 1217,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$744", "countup": true, "lines": ["Maya added up the subscriptions she forgot about.", "This is what they cost her — every year."] },
+    { "kind": "body", "scene": "leak", "lines": ["Two streaming apps she never opens.", "A gym she quit back in March.", "A free trial that quietly kept billing."] },
+    { "kind": "body", "scene": "leak", "chart": { "type": "rank", "unit": "$", "highlight": "Gym (quit)", "data": [["Streaming x2", 28], ["Gym (quit)", 25], ["App trial", 7], ["Cloud", 2]] }, "lines": ["It was $62 a month, hiding in plain sight."] },
+    { "kind": "body", "chart": { "type": "bars", "unit": "$", "highlight": "5 years", "data": [["1 year", 744], ["3 years", 2232], ["5 years", 3720]] }, "lines": ["$62 a month is $744 a year.", "Left running five years, that's $3,720 — for things she doesn't use."] },
+    { "kind": "take", "lines": ["My take:", "The fix costs nothing. Cancel what you forgot — that's $744 a year back in your budget."] },
+    { "kind": "end", "lines": ["When did you last check every subscription you pay for?", "Not financial advice."] }
+  ],
+  "source_line": "Illustrative example: $62/month in unused subscriptions. $62 x 12 = $744/yr; x 5 = $3,720. General education, not financial advice.",
+  "caption": "The subscriptions you forgot are quietly draining your budget.\n\nMaya added them up: two streaming apps she never opens, a gym she quit in March, a free trial that kept billing. $62 a month she wasn't using.\n\nThat's $744 a year. Left running five years, $3,720 — gone to things she doesn't touch.\n\nMy take: this is the easiest money you'll ever find. The fix is free, it takes ten minutes, and nobody is coming to cancel it for you. Check your bank statement line by line.\n\nWhen did you last go through every subscription you pay for?\n\nIllustrative example: $62/month in unused subscriptions. General education, not financial advice.\n\n#PersonalFinance #MoneyTips #Budgeting #Subscriptions #SaveMoney #MoneyTok #FinancialFreedom #Frugal #MoneyManagement #Canada #FollowTheMoney"
+}

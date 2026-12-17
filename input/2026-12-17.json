@@ -1,35 +1,10 @@
 {
   "date": "2026-12-17",
-  "posts": [
-    {
-      "id": "0800",
-      "template": "plain",
-      "palette": "night",
-      "tag": "NEWS",
-      "accent": "gold",
-      "headline": "The stock market just gave back its entire 2026 gain - your 401(k) felt it",
-      "source": "Source: Reuters; CME FedWatch (Dec. 15, 2026)",
-      "source_url": "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/",
-      "chart": {
-        "type": "rank",
-        "unit": "%",
-        "highlight": "Dow",
-        "data": [["Dow", -1.62], ["S&P 500", -1.30], ["Nasdaq", -0.87]]
-      },
-      "data": {
-        "paragraphs": [
-          "On Tuesday the Dow fell 786 points (down 1.62%) to 47,713 - its fifth straight decline - and turned negative for 2026 for the first time (Reuters, Dec. 15). The S&P 500 is down 6.1% just this month.",
-          "The trigger: a hotter-than-expected inflation report pushed the odds of another Fed rate hike in January to 82.7%, up from about 67% a week earlier (CME FedWatch). Nvidia, now about 50% below its October peak, led the slide."
-        ]
-      },
-      "caption": "The stock market just erased its entire gain for 2026 - and if you have a 401(k), you felt it.\n\nOn Tuesday the Dow dropped 786 points (down 1.62%) to 47,713 - its fifth straight decline and its first time underwater for the year in 2026 (Reuters, Dec. 15). The S&P 500 has fallen 6.1% this month alone.\n\nWhy now: a hotter-than-expected inflation report pushed the odds of ANOTHER Fed rate hike in January to 82.7%, up from about 67% a week earlier (CME FedWatch). Higher rates make stocks less attractive, so investors sold. Nvidia, down about 50% from its October record, led the drop.\n\nMy take: a year of market gains can vanish in a few sessions, but a retirement account isn't scored on one bad December. The people who panic-sell at the bottom are usually the ones who end up paying for it.\n\nDid this week's drop change anything about how you're investing? 👇\n\nSource: Reuters, CME FedWatch (Dec. 15, 2026)\nEducational only - not financial advice.\n\n#StockMarket #401k #FollowTheMoney",
-      "scheduled_at": "2026-12-17T14:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
     {
-      "slug": "2026-12-17-dow-erases-2026-gain-0800",
-      "scheduled_at": "2026-12-17T14:00:00.000Z"
+      "slug": "2026-12-17-subscriptions-leak-1000",
+      "scheduled_at": "2026-12-17T16:00:00.000Z"
     }
   ]
 }
