@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-17-dollar-cost-averaging-1700",
+  "type": "education",
+  "scene": "growth",
+  "title": "Dollar-cost averaging: how a falling market quietly buys you more shares",
+  "audio_seed": 7193,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "15", "countup": true, "lines": ["At $30 a share, $300 buys 10.", "When it dropped to $20? It bought 15."] },
+    { "kind": "body", "scene": "city", "lines": ["The market just had an ugly week.", "Sam kept investing $300 — same as always."] },
+    { "kind": "body", "scene": "growth", "chart": { "type": "rank", "highlight": "Month 2 ($20)", "data": [["Month 1 ($30)", 10], ["Month 2 ($20)", 15], ["Month 3 ($25)", 12]] }, "lines": ["A fixed amount buys MORE shares when prices fall.", "The cheap month did the heavy lifting."] },
+    { "kind": "body", "scene": "growth", "lines": ["$900 in. 37 shares out.", "Average cost: $24.32 — below the $25 average price."] },
+    { "kind": "take", "lines": ["My take:", "A falling market feels awful.", "For a steady investor, it's a sale."] },
+    { "kind": "end", "lines": ["Do you keep investing when the market drops?"] }
+  ],
+  "source_line": "Illustrative: $300 invested each month at prices $30, $20, $25 — buys 10, 15, 12 shares (37 total), average cost $24.32 vs the $25 average price. Not financial advice.",
+  "caption": "The market just had its worst week in months. So why do some people keep buying?\n\nIt's a mechanism called dollar-cost averaging: you invest the same fixed amount on a set schedule, no matter the price. The twist is what a dip does to it.\n\nSay Sam puts in $300 a month. At $30 a share that buys 10 shares. When the price falls to $20, the same $300 buys 15. Back at $25, it buys 12. Over three months that's $900 invested and 37 shares — an average cost of $24.32, below the $25 average of the three prices. The down month bought the most.\n\nMy take: a falling market is scary, and nobody enjoys watching their balance drop. But for someone investing a steady amount on a schedule, a lower price isn't a loss — it's more shares for the same money.\n\nDo you keep investing when the market drops, or wait it out?\n\nIllustrative example, prices shown. General education, not financial advice.\n\n#PersonalFinance #Investing #DollarCostAveraging #StockMarket #MoneyTok #FinancialLiteracy #Investing101 #LongTermInvesting #MarketDip #MoneyHabits #FollowTheMoney"
+}
