@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-17-dow-erases-2026-gain-0800",
+  "title": "The stock market just erased its entire 2026 gain - here's what set off the sell-off",
+  "type": "news",
+  "motif": "candles",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "786",
+      "countup": true,
+      "lines": [
+        "A 786-point drop in a day.",
+        "The Dow just went red for 2026."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "On Tuesday the Dow fell 1.62%",
+        "- its fifth straight decline."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Every major index dropped."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Dow",
+        "data": [
+          ["Dow", -1.62],
+          ["S&P 500", -1.30],
+          ["Nasdaq", -0.87]
+        ]
+      },
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The trigger: a hot inflation report",
+        "pushed Jan. rate-hike odds to 83%."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The S&P 500 is down 6% this month.",
+        "Nvidia has lost half its value",
+        "since October."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "a year of gains can vanish in days -",
+        "panic-selling just locks in the loss."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Did this drop change how",
+        "you're investing for 2027?"
+      ],
+      "seconds": 4.0
+    }
+  ],
+  "source_line": "Source: Reuters and CME FedWatch (Dec. 15, 2026). Dow -786.04 pts (-1.62%) to 47,713.51 - 5th straight decline, first 2026 YTD loss; S&P 500 -6.1% in December; Jan. Fed-hike odds 82.7%, up from ~67% a week earlier.",
+  "caption": "The Dow just gave back everything it gained in 2026.\n\nOn Tuesday it fell 786 points - down 1.62% to 47,713 - its fifth straight decline and the first time it has been negative for the year in 2026 (Reuters, Dec. 15). The S&P 500 is down 6.1% this month alone.\n\nWhat set it off: a hotter-than-expected inflation report pushed the odds of ANOTHER Fed rate hike in January to 82.7%, up from about 67% a week earlier (CME FedWatch). When rates look likely to rise, investors pay less for stocks - so they sold. Nvidia, now down about 50% from its October record, led the fall.\n\nMy take: a whole year of market gains can disappear in a few sessions. But a 401(k) isn't judged on one rough December, and the people who panic-sell at the bottom are usually the ones who lock in the loss.\n\nDid this week's drop change how you're investing heading into 2027? 👇\n\n#StockMarket #401k #Investing #StockMarketCrash #Nvidia #FederalReserve #InterestRates #PersonalFinance #WallStreet #SP500 #Retirement #FollowTheMoney"
+}
