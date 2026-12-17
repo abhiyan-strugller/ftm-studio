@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-17-gift-card-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The gift card demand that is always a scam",
+  "audio_seed": 17201,
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "bubbles": [
+    "Account frozen",
+    "Pay in gift cards",
+    "Read me the codes"
+  ],
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$212M",
+      "lines": [
+        "Lost to gift card scams in 2024.",
+        "The pitch is always the same."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "A call: your account is frozen,",
+        "or the tax office is suing you."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "Then the twist: pay with gift cards.",
+        "Just read me the codes on the back."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "Once you read the codes, it is gone.",
+        "41,120 people reported this last year."
+      ]
+    },
+    {
+      "kind": "take",
+      "scene": "shield",
+      "lines": [
+        "My take: no real business or agency",
+        "ever asks to be paid in gift cards."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "shield",
+      "lines": [
+        "Hang up. Call back on your own number.",
+        "Already paid? Call the card issuer now."
+      ]
+    },
+    {
+      "kind": "end",
+      "scene": "shield",
+      "lines": [
+        "Has anyone asked YOU to pay in gift cards?"
+      ]
+    }
+  ],
+  "source_line": "Source: FTC Consumer Sentinel Network Data Book 2024 (released Mar 2025): $212M reported lost with gift or reload cards as the payment method, across 41,120 reports. Report at ReportFraud.ftc.gov or Canada's Anti-Fraud Centre. General awareness.",
+  "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024",
+  "caption": "No real business or government agency will ever tell you to pay with a gift card. If someone does, it's a scam - every single time.\n\nThe story changes: a frozen bank account, an IRS or CRA lawsuit, a utility about to cut the power, a boss who needs a quiet favor, a prize with a 'fee' to claim it. But the ask is always identical - go buy gift cards and read the codes off the back. The second you share those codes, the money is gone and almost never comes back.\n\nIn 2024, people reported losing $212 million when a gift card or reload card was the payment method, across 41,120 reports (FTC Consumer Sentinel Network Data Book 2024, released March 2025). Scammers love gift cards because they spend like cash and are nearly impossible to trace or reverse.\n\nProtect yourself:\n1. Any demand to pay a bill, fine or fee in gift cards is a scam. Hang up or close the message.\n2. Verify first - call the company or agency back on a number from your own bill or saved contacts, never one they gave you.\n3. If you already shared the codes, call the card issuer right away, ask them to freeze it, and keep the card and receipt.\n\nReport it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre.\n\nMy take: this is the rare scam with a one-sentence defense. Teach that sentence to one person who might get the call this holiday season.\n\nHas anyone ever asked YOU to pay with a gift card? 👇\n\n#GiftCardScam #ScamAlert #FTC #ConsumerProtection #HolidayScams #FraudPrevention #PersonalFinance #MoneyTips #CanadianAntiFraudCentre #ScamAwareness #FollowTheMoney"
+}

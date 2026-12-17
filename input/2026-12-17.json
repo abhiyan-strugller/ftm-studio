@@ -1,10 +1,31 @@
 {
   "date": "2026-12-17",
-  "posts": [],
+  "posts": [
+    {
+      "id": "1400",
+      "template": "plain",
+      "palette": "night",
+      "tag": "WATCH OUT",
+      "accent": "green",
+      "headline": "No real business will ask you to pay with a gift card - that one rule stops the scam",
+      "source": "Source: FTC Consumer Sentinel Network Data Book 2024 (released Mar 2025)",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024",
+      "big": "$212M",
+      "big_note": "Lost to gift-card payment scams in 2024 (41,120 reports, FTC Data Book)",
+      "data": {
+        "paragraphs": [
+          "The story changes - a frozen account, a tax lawsuit, a boss needing a favor - but the ask is always the same: buy gift cards and read the codes off the back. Once you share the codes, the money is gone and almost never comes back.",
+          "In 2024, people reported losing $212 million when a gift card or reload card was the payment method, across 41,120 reports (FTC Consumer Sentinel Data Book 2024). Gift cards spend like cash and are nearly impossible to trace or reverse."
+        ]
+      },
+      "caption": "No real business or government agency will ever tell you to pay with a gift card. If someone does, it is a scam - every time.\n\nThe story they tell changes: a frozen bank account, an IRS or CRA lawsuit, a utility about to cut the power, a boss who needs a quiet favor, a prize that needs a 'fee' first. But the ask is always identical - go buy gift cards and read the codes off the back. The moment you share those codes, the money is gone and almost never comes back.\n\nIn 2024, people reported losing $212 million when a gift card or reload card was the payment method, across 41,120 reports (FTC Consumer Sentinel Network Data Book 2024, released March 2025). Scammers love gift cards because they spend like cash and are nearly impossible to trace or reverse.\n\nProtect yourself:\n1. Any demand to pay a bill, fine or fee in gift cards is a scam. Hang up or close the message.\n2. Verify first - call the company or agency back on a number from your own bill or saved contacts, never a number they gave you.\n3. If you already shared the codes, call the card's issuer right away, ask them to freeze it, and keep the card and receipt.\n\nReport it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre.\n\nMy take: this is the rare scam with a one-sentence defense. Teach that sentence to one person who might get the call.\n\nHas anyone ever asked YOU to pay with a gift card? 👇\n\n#GiftCardScam #ScamAlert #FTC #ConsumerProtection #FollowTheMoney",
+      "scheduled_at": "2026-12-17T20:00:00.000Z"
+    }
+  ],
   "reels": [
     {
-      "slug": "2026-12-17-oil-jump-gas-pump-1200",
-      "scheduled_at": "2026-12-17T18:00:00.000Z"
+      "slug": "2026-12-17-gift-card-scam-1400",
+      "scheduled_at": "2026-12-17T20:00:00.000Z"
     }
   ]
 }
