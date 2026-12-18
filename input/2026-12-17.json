@@ -1,7 +1,33 @@
 {
   "date": "2026-12-17",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "AI got blamed for 28% of November's U.S. job cuts",
+      "source": "Source: Challenger, Gray & Christmas, November 2026 report",
+      "source_url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf",
+      "big": "20,992",
+      "big_note": "U.S. job cuts blamed on AI in November - 28% of the month's total, up from 1,265 in October (Challenger)",
+      "chart": {
+        "type": "bars",
+        "highlight": "2026",
+        "data": [["2025", 54694], ["2026", 142393]]
+      },
+      "data": {
+        "paragraphs": [
+          "Employers cited AI for 20,992 of November's job cuts, 28% of the month's total, up from just 1,265 in October (Challenger, Gray & Christmas, released Dec. 3). The chart shows AI-cited cuts year-to-date: up 160% from 2025.",
+          "The twist: total 2026 layoffs are down 41% from last year. AI isn't erasing every paycheck - it's quietly changing which roles get cut, and it's now reaching consumer brands and insurers, not just tech."
+        ]
+      },
+      "caption": "AI just got blamed for more than a quarter of America's layoffs in a single month.\n\nEmployers cited artificial intelligence for 20,992 U.S. job cuts in November - 28% of the month's total - up from just 1,265 in October, according to Challenger, Gray & Christmas (report released Dec. 3).\n\nFor all of 2026, AI has now been named in 142,393 cuts, about 21% of all layoffs and up 160% from a year earlier. It's spreading beyond tech, too: consumer-products makers and insurers are now cutting.\n\nHere's what surprised me: total layoffs are actually DOWN 41% this year. So this isn't a jobs bloodbath - it's AI quietly changing which roles get cut and which survive.\n\nMy take: the real story isn't 'robots took the jobs.' It's that companies are reorganizing around automation, and the people who learn to work alongside these tools are the ones more likely to still be standing.\n\nIs your job changing because of AI yet? 👇\n\nSource: Challenger, Gray & Christmas November 2026 job-cut report, released Dec. 3, 2026.\n\n#Layoffs #AI #Jobs #ArtificialIntelligence #Economy #JobMarket #PersonalFinance #Careers #FollowTheMoney",
+      "scheduled_at": "2026-12-18T02:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-17-dollar-cost-averaging-1700", "scheduled_at": "2026-12-17T23:00:00.000Z" }
+    { "slug": "2026-12-17-ai-job-cuts-2000", "scheduled_at": "2026-12-18T02:00:00.000Z" }
   ]
 }

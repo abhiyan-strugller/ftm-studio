@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-17-ai-job-cuts-2000",
+  "title": "AI just took the blame for 28% of November's U.S. layoffs",
+  "type": "news",
+  "motif": "chip",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "20,992",
+      "countup": true,
+      "lines": [
+        "Employers blamed AI for",
+        "20,992 U.S. job cuts",
+        "in November alone."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That's 28% of the month's",
+        "layoffs - up from just",
+        "1,265 cuts the month before."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "For all of 2026, AI has been",
+        "cited in 142,393 cuts -",
+        "up 160% from a year ago."
+      ],
+      "chart": {
+        "type": "bars",
+        "highlight": "2026",
+        "data": [["2025", 54694], ["2026", 142393]]
+      },
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "And it's not just tech.",
+        "Consumer brands and insurers",
+        "are cutting too."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The twist: total layoffs are",
+        "down 41% this year.",
+        "AI is changing WHO gets cut."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "AI isn't replacing everyone -",
+        "it's quietly picking who stays."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Is your job changing",
+        "because of AI?"
+      ],
+      "seconds": 3.6
+    }
+  ],
+  "source_line": "Source: Challenger, Gray & Christmas November 2026 job-cut report (released Dec. 3, 2026). Employers cited AI for 20,992 of 75,321 U.S. cuts in November (28%), up from 1,265 in October. 142,393 AI-cited cuts YTD 2026 (~21% of all cuts), up 160% from 54,694 a year earlier. Total 2026 cuts 692,510, down 41% from 2025. Technology leads YTD at 178,450.",
+  "caption": "AI just got blamed for more than a quarter of America's layoffs in a single month.\n\nEmployers cited artificial intelligence for 20,992 U.S. job cuts in November - 28% of the month's total - up from just 1,265 in October, according to Challenger, Gray & Christmas (report released Dec. 3).\n\nFor all of 2026, AI has now been named in 142,393 cuts, about 21% of all layoffs and up 160% from a year earlier. And it's spreading beyond tech: consumer-products makers and insurers are now cutting too.\n\nHere's the part that surprised me: total layoffs are actually DOWN 41% this year. So AI isn't driving a jobs bloodbath - it's quietly changing which roles get cut and which survive.\n\nMy take: the headline isn't 'the robots took the jobs.' It's that companies are reorganizing around automation, and the people who learn to work alongside these tools are the ones more likely to still be standing.\n\nIs your job changing because of AI yet? 👇\n\n#Layoffs #AI #Jobs #ArtificialIntelligence #Economy #Tech #JobMarket #PersonalFinance #Work #Hiring #Careers #FollowTheMoney"
+}
