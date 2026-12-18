@@ -1,29 +1,7 @@
 {
   "date": "2026-12-18",
-  "posts": [
-    {
-      "id": "1400",
-      "template": "plain",
-      "palette": "night",
-      "tag": "WATCH OUT",
-      "accent": "green",
-      "headline": "Your bank calls about 'fraud.' Then says move your money. Hang up.",
-      "big": "$3.5B",
-      "big_note": "lost to U.S. imposter scams in 2025 - and bank impersonators led the losses (FTC).",
-      "source": "Source: FTC, June 2026 (2025 losses). Report at ReportFraud.ftc.gov",
-      "source_url": "https://ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
-      "scheduled_at": "2026-12-18T20:00:00.000Z",
-      "data": {
-        "paragraphs": [
-          "The call looks real - caller ID even shows your bank's number. 'We've spotted fraud on your account,' they say. Then the trap: move your money to a 'safe account,' or read back the one-time code they just texted.",
-          "Your real bank will never do either. There is no 'safe account,' and a one-time code handed to a stranger hands them your money.",
-          "Protect yourself: Hang up and call the number on the back of your card. Never share a one-time passcode, even with 'the bank.' No real bank asks you to move money to stay safe. Report at ReportFraud.ftc.gov or 1-888-495-8501."
-        ]
-      },
-      "caption": "Your bank's fraud department calls. Caller ID shows the real number. They've 'detected fraud' - and to protect you, they need you to move your money to a safe account. It's a scam, and it's the costliest one going.\n\nAmericans reported losing $3.5 billion to imposter scams in 2025, the FTC said in June 2026 - the most-reported fraud of the year. Of nearly $1 billion lost to business impersonators, the FTC says the highest losses went to people posing as your bank.\n\nThe script is always the same: urgent fraud alert, then 'move your money to a safe account' or 'read me the one-time code we just sent.' Both hand the account straight to the thief.\n\nProtect yourself:\n1. Hang up. Call back the number on the back of your card - never a number they gave you.\n2. Never share a one-time passcode, with anyone. Your bank already knows it.\n3. There is no 'safe account.' A real bank never asks you to move money to keep it safe.\n\nReport it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre, 1-888-495-8501.\n\nMy take: spoofed caller ID is why 'it showed the real number' fools so many people. The only safe move is to hang up and dial the bank yourself - every time.\n\nHas a 'fraud alert' call ever caught you off guard? 👇\n\n#BankScam #ScamAlert #FTC #ImposterScams #FraudPrevention #ConsumerProtection #PersonalFinance #MoneyTips #CanadianAntiFraudCentre #ScamAwareness #FollowTheMoney"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-18-bank-safe-account-scam-1400", "scheduled_at": "2026-12-18T20:00:00.000Z" }
+    { "slug": "2026-12-18-emergency-fund-starter-1700", "scheduled_at": "2026-12-18T23:00:00.000Z" }
   ]
 }

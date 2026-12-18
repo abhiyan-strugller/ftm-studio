@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-18-emergency-fund-starter-1700",
+  "type": "education",
+  "scene": "growth",
+  "title": "The emergency fund: how a small cash cushion beats a credit card when the car breaks",
+  "audio_seed": 1218,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "30%", "countup": true, "lines": ["Only 30% of people could cover a $1,000 surprise from savings.", "So what happens to everyone else?"] },
+    { "kind": "body", "scene": "boulder", "label": "$1,000", "lines": ["Marc's car dies. The repair is $1,000.", "No savings - so it goes on the credit card."] },
+    { "kind": "body", "scene": "boulder", "chart": { "type": "bars", "unit": "$", "highlight": "Paid back", "data": [["Borrowed", 1000], ["Paid back", 1257]] }, "lines": ["At 22% APR, paying $50 a month,", "that $1,000 becomes $1,257 - over 2 years."] },
+    { "kind": "body", "scene": "growth", "lines": ["A small cash cushion changes everything.", "$50 a month builds a $1,000 starter fund in under 2 years."] },
+    { "kind": "take", "lines": ["My take:", "A starter fund isn't about getting rich.", "It's so one bad week doesn't cost you two years."] },
+    { "kind": "end", "lines": ["Could you cover a $1,000 surprise today?"] }
+  ],
+  "source_line": "Bankrate Emergency Savings Report, polled Dec 2025: just 30% would pay a $1,000 surprise from savings. Credit-card example illustrative: $1,000 at 22% APR (near the Fed's 22.36% Aug 2026 average), $50/month = 26 months, $257 interest. General education, not financial advice.",
+  "caption": "Could you cover a $1,000 car repair tomorrow without reaching for a credit card?\n\nFor most people, the honest answer is no. Just 30% of Americans say they'd pay a $1,000 surprise expense from savings, Bankrate found in its 2026 Emergency Savings Report (polled December 2025). Everyone else borrows.\n\nHere's what borrowing costs. Say Marc's car dies and the $1,000 repair goes on a card at 22% APR - near the Federal Reserve's 22.36% average for August 2026. Paying $50 a month, that $1,000 takes 26 months to clear and costs about $257 in interest. The $1,000 problem quietly became a $1,257 problem that followed him for two years.\n\nNow flip it. Saving that same $50 a month builds a $1,000 starter cushion in under two years - and the next surprise is just a bad afternoon, not a two-year debt.\n\nMy take: a starter emergency fund isn't about getting rich. It's the difference between a problem you pay once and a problem you pay interest on. Even $500 changes the math.\n\nCould you cover a $1,000 surprise today, or would it go on a card?\n\nIllustrative example, figures shown. General education, not financial advice.\n\n#PersonalFinance #EmergencyFund #MoneyTips #FinancialLiteracy #Budgeting #MoneyTok #SavingsGoals #DebtFree #Money101 #FinancialFreedom #FollowTheMoney"
+}
