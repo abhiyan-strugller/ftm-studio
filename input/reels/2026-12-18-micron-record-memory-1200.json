@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-18-micron-record-memory-1200",
+  "title": "Micron just made $63.6 billion in a quarter - here's why your next laptop costs more",
+  "type": "news",
+  "motif": "chip",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "63.6",
+      "countup": true,
+      "lines": [
+        "Micron just booked",
+        "$63.6 billion in ONE quarter -",
+        "its biggest ever."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That's nearly 5x a year ago.",
+        "Quarterly revenue, in $ billions:"
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Now",
+        "data": [
+          ["Yr ago", 13.64],
+          ["Last qtr", 54.23],
+          ["Now", 63.61]
+        ]
+      },
+      "seconds": 6.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The record is built on one thing:",
+        "the price of memory is soaring."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "PC memory contract prices are set",
+        "to rise up to 18% this quarter,",
+        "per TrendForce."
+      ],
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "So Micron's blowout and your",
+        "pricier new laptop or phone",
+        "are the same story."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the AI boom is real money -",
+        "and part of the bill lands on you."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Shopping for a PC or phone -",
+        "have you seen prices jump?"
+      ],
+      "seconds": 4.0
+    }
+  ],
+  "source_line": "Source: Micron fiscal Q1 2027 earnings (qtr ended Dec 3, 2026): revenue $63.61B vs $13.64B a yr ago, $54.23B prior qtr; FQ2 guide $68B. PC DRAM contract prices forecast up to ~18% in Q4 2026 per TrendForce.",
+  "caption": "Micron just reported the biggest quarter in its history - $63.6 billion in revenue in three months.\n\nThat's nearly five times what it made a year ago ($13.64 billion), and up from $54.23 billion last quarter, as AI data centers soak up memory chips (Micron fiscal Q1 2027, quarter ended Dec. 3). It guided to about $68 billion next quarter.\n\nHere's the part that lands on your wallet: the same memory boom is pushing prices up. TrendForce projects PC memory (DRAM) contract prices rising up to about 18% this quarter alone. Memory is a chunk of what a laptop or phone costs to build - so those sticker prices are drifting higher too.\n\nMy take: the AI boom is real money, and some of the bill shows up when you go to buy your next computer or phone. One company's record quarter and your pricier checkout are the same story.\n\nShopping for a PC or phone soon - have you noticed prices creeping up? 👇\n\nEducational only - not financial advice.\n\n#Micron #AIStocks #StockMarket #Investing #PersonalFinance #TechPrices #RAM #Semiconductors #WallStreet #MoneyTok #Nasdaq #FollowTheMoney"
+}
