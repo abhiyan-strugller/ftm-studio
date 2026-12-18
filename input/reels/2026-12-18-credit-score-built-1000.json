@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-18-credit-score-built-1000",
+  "type": "education",
+  "scene": "growth",
+  "title": "How your credit score is actually built",
+  "audio_seed": 121810,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "65%", "countup": true, "lines": ["Priya's credit score was stuck.", "She didn't know 65% of it comes down to two things."] },
+    { "kind": "body", "scene": "growth", "lines": ["A credit score isn't a mystery.", "It's built from five parts, and the weights are public."] },
+    { "kind": "body", "scene": "growth", "chart": { "type": "rank", "unit": "%", "highlight": "Pay on time", "data": [["Pay on time", 35], ["Amount owed", 30], ["History length", 15], ["Credit mix", 10], ["New credit", 10]] }, "lines": ["Two parts are most of it:", "paying on time, and how much you owe."] },
+    { "kind": "body", "lines": ["'Amount owed' is mostly your utilization.", "If your limit is $2,000, stay under $600 — that's 30%."] },
+    { "kind": "take", "lines": ["My take:", "You can't change the formula. But 65% of it is on-time payments and low balances — both free, both in your hands."] },
+    { "kind": "end", "lines": ["Do you know your credit score right now?", "General education, not financial advice."] }
+  ],
+  "source_line": "FICO score composition: payment history 35%, amounts owed 30%, length 15%, credit mix 10%, new credit 10%; keep utilization under 30%. Source: Experian, Sep 2026. General education, not financial advice.",
+  "caption": "Your credit score isn't a mystery. 65% of it comes down to two things you control.\n\nPriya's score was stuck and she couldn't figure out why. Here's what actually builds a FICO score:\n- Payment history: 35%\n- Amounts owed (utilization): 30%\n- Length of credit history: 15%\n- Credit mix: 10%\n- New credit: 10%\n\nThe two biggest — paying on time and how much of your limit you use — make up 65%. Both are things you decide every single month.\n\n'Amounts owed' is mostly utilization: on a $2,000 limit, keeping your balance under $600 (30%) protects the biggest slice you control.\n\nMy take: you can't change the formula, but you own most of the inputs. On-time payments and low balances cost nothing and move 65% of your score.\n\nDo you know your credit score right now? 👇\n\nFICO factor weights per Experian, Sep 2026. General education, not financial advice.\n\n#CreditScore #PersonalFinance #MoneyTips #CreditCards #FinancialLiteracy #FICO #MoneyTok #CreditRepair #DebtFree #MoneyManagement #Canada #FollowTheMoney"
+}

@@ -1,39 +1,7 @@
 {
   "date": "2026-12-18",
-  "posts": [
-    {
-      "id": "0800",
-      "template": "plain",
-      "palette": "night",
-      "tag": "NEWS",
-      "accent": "gold",
-      "headline": "A stronger weight-loss shot just got approved - and it costs $299 a month",
-      "source": "Source: Novo Nordisk, NBC News & Securities.io, Dec. 17, 2026",
-      "source_url": "https://www.morningstar.com/news/pr-newswire/20261217ny20996/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity",
-      "big": "$299",
-      "big_note": "a month, cash, for Glemway - Novo's new weight-loss shot, FDA-approved Dec. 17. A $149 intro month, then $299 a dose: nearly $3,600 a year, and most plans don't cover it yet.",
-      "chart": {
-        "type": "rank",
-        "unit": "%",
-        "highlight": "Glemway",
-        "data": [
-          ["Glemway", 20.4],
-          ["Semaglutide", 14.9],
-          ["Cagrilintide", 11.3],
-          ["Placebo", 2.8]
-        ]
-      },
-      "data": {
-        "paragraphs": [
-          "The FDA approved Novo's Glemway (CagriSema in trials) on Dec. 17. Self-pay: a $149 intro month, then $299 a dose - nearly $3,600 a year, and most plans don't cover it yet (prices via NBC News, Securities.io).",
-          "The chart shows average weight loss across the full REDEFINE 1 trial (3,417 adults, 68 wks). The twist: $299 matches what Lilly charges cash for its rival, Zepbound. Top-dose patients lost about 22.7% - near 54 lbs."
-        ]
-      },
-      "caption": "A new, stronger weight-loss shot just got FDA approval - and it costs $299 a month out of pocket.\n\nThe FDA approved Novo Nordisk's Glemway (known as CagriSema in trials) on Dec. 17. Self-pay price is a $149 intro month, then $299 for every dose after - nearly $3,600 a year, and most insurance plans don't cover it yet (Novo Nordisk; pricing via NBC News and Securities.io).\n\nIt's the strongest option yet. In the 3,417-person REDEFINE 1 trial over 68 weeks, the full trial group lost about 20.4% of body weight on Glemway vs 14.9% on the drug inside Wegovy alone; top-dose patients who stayed on it lost about 22.7% - roughly 54 pounds.\n\nHere's the twist: that $299 cash price matches exactly what Eli Lilly charges self-pay buyers for its rival, Zepbound.\n\nMy take: when two drug giants go to war on price, the people paying cash are the ones who finally come out ahead. The sticker is still steep - but it's moving the right way.\n\nWould you pay $299 a month to lose the weight? 👇\n\nSource: Novo Nordisk announcement and reporting by NBC News and Securities.io, Dec. 17, 2026.\n\n#WeightLoss #Ozempic #Wegovy #HealthcareCosts #NovoNordisk #PersonalFinance #FollowTheMoney",
-      "scheduled_at": "2026-12-18T14:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-18-weight-loss-drug-cost-0800", "scheduled_at": "2026-12-18T14:00:00.000Z" }
+    { "slug": "2026-12-18-credit-score-built-1000", "scheduled_at": "2026-12-18T16:00:00.000Z" }
   ]
 }
