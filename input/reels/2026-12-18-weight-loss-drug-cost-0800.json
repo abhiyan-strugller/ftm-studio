@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-18-weight-loss-drug-cost-0800",
+  "title": "A stronger weight-loss shot just got approved - here's the cash price",
+  "type": "news",
+  "motif": "cash",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "299",
+      "countup": true,
+      "lines": [
+        "A powerful new weight-loss shot",
+        "just won FDA approval.",
+        "Cash price: $299 a month."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "That's nearly $3,600 a year -",
+        "and most insurance plans",
+        "don't cover it yet."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "In the big trial it beat the drug",
+        "inside Wegovy, head to head."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Glemway",
+        "data": [
+          ["Glemway", 20.4],
+          ["Semaglutide", 14.9],
+          ["Cagrilintide", 11.3],
+          ["Placebo", 2.8]
+        ]
+      },
+      "seconds": 6.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Top-dose patients lost about",
+        "22.7% of their weight - near 54 lbs -",
+        "over 68 weeks."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The twist: $299 exactly matches",
+        "what Eli Lilly charges cash",
+        "for its rival, Zepbound."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "two giants in a price war -",
+        "cash payers finally get the upside."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Would you pay $299 a month",
+        "to lose the weight?"
+      ],
+      "seconds": 4.0
+    }
+  ],
+  "source_line": "Source: Novo Nordisk, NBC News & Securities.io (Dec. 17, 2026). FDA approved Glemway (CagriSema). Self-pay $149 intro month, then $299/dose. REDEFINE 1: 3,417 adults, 68 wks; full-group avg loss Glemway 20.4% vs semaglutide 14.9% vs placebo 2.8%; top-dose on-treatment 22.7% (~54 lb).",
+  "caption": "A new, stronger weight-loss shot just got FDA approval - and it costs $299 a month out of pocket.\n\nThe FDA approved Novo Nordisk's Glemway (known as CagriSema in trials) on Dec. 17. Self-pay price is a $149 intro month, then $299 for every dose after - nearly $3,600 a year, and most insurance plans don't cover it yet (Novo Nordisk; pricing via NBC News and Securities.io).\n\nIt's the strongest option yet. In the 3,417-person REDEFINE 1 trial over 68 weeks, the full trial group lost about 20.4% of body weight on Glemway vs 14.9% on the drug inside Wegovy alone; top-dose patients who stayed on it lost about 22.7% - roughly 54 pounds.\n\nHere's the twist: that $299 cash price matches exactly what Eli Lilly charges self-pay buyers for its rival, Zepbound.\n\nMy take: when two drug giants go to war on price, the people paying cash are the ones who finally come out ahead. The sticker is still steep - but it's moving the right way.\n\nWould you pay $299 a month to lose the weight? 👇\n\n#WeightLoss #Ozempic #Wegovy #Zepbound #GLP1 #HealthcareCosts #PrescriptionDrugs #NovoNordisk #PersonalFinance #MoneyTok #FollowTheMoney"
+}
