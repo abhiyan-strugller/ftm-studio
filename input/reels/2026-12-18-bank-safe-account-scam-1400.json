@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-18-bank-safe-account-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The bank 'safe account' scam that led 2025's losses",
+  "audio_seed": 18142,
+  "style": {
+    "accent": "green",
+    "first": "dark"
+  },
+  "bubbles": [
+    "Fraud detected",
+    "Move to a safe account",
+    "Read me the code"
+  ],
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$3.5B",
+      "lines": [
+        "Americans lost this to imposter scams in 2025.",
+        "Bank impersonators led the losses."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "The call looks real - your bank's own number.",
+        "'We've spotted fraud on your account.'"
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "Then the ask:",
+        "'Move your money to a safe account.'"
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "Or: 'Read me the code we just texted.'",
+        "That one code hands over your account."
+      ]
+    },
+    {
+      "kind": "take",
+      "scene": "shield",
+      "lines": [
+        "My take: a real bank NEVER asks you",
+        "to move money to a 'safe account.'"
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "shield",
+      "lines": [
+        "Hang up. Call the number on your card.",
+        "Never share a one-time code - with anyone."
+      ]
+    },
+    {
+      "kind": "end",
+      "scene": "shield",
+      "lines": [
+        "Would you spot the call if it came today?"
+      ]
+    }
+  ],
+  "source_line": "Source: FTC, June 2026 (losses reported in 2025): $3.5B lost to imposter scams, the highest impersonation losses to bank impersonators. Report at ReportFraud.ftc.gov or Canada's Anti-Fraud Centre, 1-888-495-8501. General awareness.",
+  "source_url": "https://ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+  "caption": "Your bank's fraud department calls. Caller ID shows the real number. They've 'detected fraud' - and to protect you, they need you to move your money to a safe account. It's a scam, and it's the costliest one going.\n\nAmericans reported losing $3.5 billion to imposter scams in 2025, the FTC said in June 2026 - the most-reported fraud of the year. Of nearly $1 billion lost to business impersonators, the FTC says the highest losses went to people posing as your bank.\n\nThe script never changes: urgent fraud alert, then 'move your money to a safe account' or 'read me the one-time code we just sent.' Both hand the account straight to the thief. Spoofed caller ID is why 'but it showed the real number' fools so many people.\n\nProtect yourself:\n1. Hang up. Call back the number on the back of your card - never a number they gave you.\n2. Never share a one-time passcode, with anyone. Your bank already knows it.\n3. There is no 'safe account.' A real bank never asks you to move money to keep it safe.\n\nReport it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre, 1-888-495-8501.\n\nMy take: the only safe move is to hang up and dial the bank yourself - every single time.\n\nWould you spot this call if it came in today? 👇\n\n#BankScam #ScamAlert #FTC #ImposterScams #FraudPrevention #ConsumerProtection #PersonalFinance #MoneyTok #CanadianAntiFraudCentre #ScamAwareness #FollowTheMoney"
+}
