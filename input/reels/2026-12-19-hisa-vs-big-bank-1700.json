@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-19-hisa-vs-big-bank-1700",
+  "type": "education",
+  "scene": "leak",
+  "title": "The savings account trick: why $10,000 in a big-bank account quietly loses to a high-interest savings account",
+  "audio_seed": 1219,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$833", "countup": true, "lines": ["Left on the table in 3 years -", "on $10,000 just sitting in savings."] },
+    { "kind": "body", "scene": "leak", "label": "0.05%", "lines": ["Priya keeps $10,000 in a big-bank savings account.", "It pays 0.05%. In a year, that earns her $5."] },
+    { "kind": "body", "scene": "leak", "chart": { "type": "bars", "unit": "$", "highlight": "Big bank", "data": [["Big bank", 5], ["HISA 2.75%", 275]] }, "lines": ["A high-interest savings account at 2.75%", "would earn $275 on the same $10,000 that year."] },
+    { "kind": "body", "scene": "growth", "lines": ["Over 3 years: the big bank pays about $15.", "The HISA pays about $848 - roughly $833 more."] },
+    { "kind": "take", "lines": ["My take:", "That's not loyalty - it's inertia.", "Same CDIC insurance, 55x the interest."] },
+    { "kind": "end", "lines": ["When did you last check what your savings earns?"] }
+  ],
+  "source_line": "Illustrative (CAD): $10,000, big-bank savings 0.05% vs HISA 2.75%, compounded yearly over 3 years; most HISAs are CDIC-insured to $100,000. Rates vary - check current offers. General education, not financial advice.",
+  "caption": "When did you last check what your savings account actually pays you?\n\nMost big-bank savings accounts in Canada pay next to nothing - often around 0.05%. On a $10,000 balance, that's about $5 a year. Meanwhile a high-interest savings account (HISA) paying 2.75% would earn roughly $275 on that same $10,000 in a year.\n\nStretch it over three years and the gap gets real. At 0.05%, Priya's $10,000 earns about $15. In a 2.75% HISA, the same money earns about $848 - roughly $833 more, for doing nothing different except where it sits.\n\nAnd the big-bank account isn't even standing still. With inflation around 2%, money earning 0.05% quietly loses buying power every year it sits there.\n\nMy take: the big bank isn't rewarding your loyalty - it's counting on your inertia. A HISA at a CDIC-insured institution carries the same deposit protection (up to $100,000), and moving the money usually takes about ten minutes online. That's one of the few places in personal finance where more return doesn't mean more risk.\n\nFigures are illustrative; rates change, so check current offers before you move anything.\n\nWhen did you last check your savings rate - and would switching be worth ten minutes?\n\nGeneral education, not financial advice.\n\n#PersonalFinance #HighInterestSavings #HISA #MoneyTips #CanadaFinance #FinancialLiteracy #SavingsGoals #Budgeting #Money101 #FinancialFreedom #MoneyTok #FollowTheMoney"
+}
