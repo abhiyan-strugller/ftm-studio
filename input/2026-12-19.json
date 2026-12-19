@@ -1,7 +1,35 @@
 {
   "date": "2026-12-19",
-  "posts": [],
+  "posts": [
+    {
+      "id": "1400",
+      "template": "plain",
+      "palette": "night",
+      "tag": "WATCH OUT",
+      "accent": "green",
+      "first": "dark",
+      "headline": "That 'package can't be delivered' text is the #1 scam of the season - and the $2 fee is just bait for your card",
+      "source": "Source: FTC, April 2025 (2024 data)",
+      "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/04/new-ftc-data-show-top-text-message-scams-2024-overall-losses-text-scams-hit-470-million",
+      "big": "$470M",
+      "big_note": "Lost to text scams in the U.S. in 2024 (FTC) - up from $85M in 2020; fake delivery texts were the most-reported type",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "2024",
+        "data": [["2020", 85], ["2023", 373], ["2024", 470]]
+      },
+      "data": {
+        "paragraphs": [
+          "A text says a holiday parcel can't be delivered. It links to a lookalike USPS, UPS, FedEx or Canada Post page asking for a small 'redelivery fee' - often about $2 - plus your address and card number.",
+          "The $2 is bait; the real target is your card and bank details. Americans lost $470M to text scams in 2024 (FTC), and fake package-delivery texts were the most-reported type."
+        ]
+      },
+      "caption": "You're waiting on holiday packages, and a text says one can't be delivered. Before you tap that link - it's the single most-reported text scam going.\n\nAmericans reported losing $470 million to text scams in 2024, the FTC said in April 2025 - up from $85 million in 2020 and $373 million in 2023. The most common one was a fake package-delivery text: a message claiming your parcel is stuck over a 'small fee' or an address problem.\n\nHow it works: the text points to a lookalike carrier page (USPS, UPS, FedEx, Canada Post). It asks for a tiny 'redelivery fee' - often about $2 - plus your address and card details. The $2 is bait; the real haul is your card number, bank login, or enough info to steal your identity.\n\nProtect yourself:\n1. Don't tap links in delivery texts. Check tracking in the carrier's own app or by typing its real website yourself.\n2. Never pay a 'redelivery fee' by text. Real carriers don't text you a link for one.\n3. Forward the scam text to 7726 (SPAM), then delete it.\n\nReport it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre, 1-888-495-8501.\n\nMy take: the holidays are exactly when this works - everyone's expecting a package, so 'your delivery failed' doesn't feel like a trap. Slow down for two seconds and it falls apart.\n\nGot one of these texts this week? 👇\n\n#ScamAlert #PackageScam #Smishing #FTC #HolidayScams #FollowTheMoney",
+      "scheduled_at": "2026-12-19T20:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-19-mortgage-rates-dip-1200", "scheduled_at": "2026-12-19T18:00:00.000Z" }
+    { "slug": "2026-12-19-package-text-scam-1400", "scheduled_at": "2026-12-19T20:00:00.000Z" }
   ]
 }

@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-19-package-text-scam-1400",
+  "type": "awareness",
+  "scene": "scam",
+  "title": "The fake package delivery text scam spiking this holiday season",
+  "audio_seed": 19142,
+  "style": {
+    "accent": "green",
+    "first": "dark"
+  },
+  "bubbles": [
+    "Package on hold",
+    "$2 fee due",
+    "Confirm your address"
+  ],
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$470M",
+      "lines": [
+        "Americans lost this to text scams in 2024.",
+        "The #1 one? A fake package text."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "A text lands mid-holiday rush:",
+        "'Your package can't be delivered.'"
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "It wants a tiny fee - often just $2 -",
+        "and your address, on a lookalike page."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "scam",
+      "lines": [
+        "The $2 isn't the prize.",
+        "Your card and bank details are."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "2024",
+        "data": [["2020", 85], ["2023", 373], ["2024", 470]]
+      }
+    },
+    {
+      "kind": "take",
+      "scene": "shield",
+      "lines": [
+        "My take: no real carrier texts you",
+        "a link asking for a redelivery fee."
+      ]
+    },
+    {
+      "kind": "body",
+      "scene": "shield",
+      "lines": [
+        "Don't tap it. Check tracking on the app.",
+        "Forward the text to 7726 (SPAM)."
+      ]
+    },
+    {
+      "kind": "end",
+      "scene": "shield",
+      "lines": [
+        "Got one of these texts this week?"
+      ]
+    }
+  ],
+  "source_line": "Source: FTC, April 2025 (2024 data): $470M lost to text scams, up from $85M in 2020; fake package-delivery texts were the most-reported text scam. Report: forward to 7726, ReportFraud.ftc.gov (U.S.) or Canada's Anti-Fraud Centre, 1-888-495-8501. General awareness.",
+  "source_url": "https://www.ftc.gov/news-events/news/press-releases/2025/04/new-ftc-data-show-top-text-message-scams-2024-overall-losses-text-scams-hit-470-million",
+  "caption": "You're waiting on holiday packages, and a text says one can't be delivered. Before you tap that link - it's the single most-reported text scam going.\n\nAmericans reported losing $470 million to text scams in 2024, the FTC said in April 2025 - up from $85 million in 2020 and $373 million in 2023. The most common one was a fake package-delivery text: a message claiming your parcel is stuck over a 'small fee' or an address problem.\n\nHow it works: the text points to a lookalike carrier page (USPS, UPS, FedEx, Canada Post). It asks for a tiny 'redelivery fee' - often about $2 - plus your address and card details. The $2 is bait; the real haul is your card number, bank login, or enough info to steal your identity.\n\nProtect yourself:\n1. Don't tap links in delivery texts. Check tracking in the carrier's own app or by typing its real website yourself.\n2. Never pay a 'redelivery fee' by text. Real carriers don't text you a link for one.\n3. Forward the scam text to 7726 (SPAM), then delete it.\n\nReport it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre, 1-888-495-8501.\n\nMy take: the holidays are exactly when this works - everyone's expecting a package, so 'your delivery failed' doesn't feel like a trap. Slow down for two seconds and it falls apart.\n\nGot one of these texts this week? 👇\n\n#ScamAlert #PackageScam #Smishing #FTC #HolidayScams #FraudPrevention #ConsumerProtection #PersonalFinance #MoneyTok #CanadianAntiFraudCentre #ScamAwareness #FollowTheMoney"
+}
