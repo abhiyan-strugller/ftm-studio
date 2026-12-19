@@ -1,34 +1,7 @@
 {
   "date": "2026-12-19",
-  "posts": [
-    {
-      "id": "0800",
-      "template": "plain",
-      "palette": "night",
-      "tag": "NEWS",
-      "accent": "gold",
-      "headline": "Your S&P 500 index fund is really a bet on 7 stocks - and for the first time since 2022, the other 493 are set to out-earn them",
-      "source": "Source: 24/7 Wall St. citing FactSet, Dec. 19, 2026",
-      "source_url": "https://247wallst.com/investing/2026/12/19/the-magnificent-7-are-set-to-trail-the-other-493-stocks-for-the-first-time-since-2022/",
-      "big": "7",
-      "big_note": "stocks - Apple, Microsoft, Nvidia, Alphabet, Amazon, Meta, Tesla - are 8 of the 10 biggest holdings in the main S&P 500 index fund (SPY, as of Dec. 17, 2026)",
-      "chart": {
-        "type": "rank",
-        "unit": "%",
-        "highlight": "Magnificent 7",
-        "data": [["Other 493", 17.3], ["Magnificent 7", 14.0]]
-      },
-      "data": {
-        "paragraphs": [
-          "Own the S&P 500 and you think you hold 500 companies. In practice the 'Magnificent 7' - Apple, Microsoft, Nvidia, Alphabet, Amazon, Meta, Tesla - are 8 of the 10 biggest holdings in the main index fund (SPY, as of Dec. 17).",
-          "The shift: FactSet projects the other 493 companies to grow earnings 17.3% in 2027 vs. 14.0% for the Magnificent 7 - the first year the group would trail the index since 2022 (24/7 Wall St., Dec. 19)."
-        ]
-      },
-      "caption": "Most people own the S&P 500 and think they're diversified. They're mostly holding 7 stocks.\n\nThe 'Magnificent 7' - Apple, Microsoft, Nvidia, Alphabet, Amazon, Meta and Tesla - now make up 8 of the 10 largest positions in the main S&P 500 index fund (SPY, as of Dec. 17). Apple, Nvidia and Microsoft are each more than 5% of it on their own.\n\nHere's the shift: FactSet now projects the OTHER 493 companies to grow earnings 17.3% in 2027, versus 14.0% for the Magnificent 7 - the first time the group would trail the rest of the index since 2022 (24/7 Wall St., Dec. 19). The S&P 500 itself closed Friday at 7,301, up 1.46%.\n\nMy take: an index fund is supposed to spread your risk. When a handful of names drive most of it, a rough year for a few stocks becomes a rough year for your 401(k). That's not a reason to panic - it's a reason to know what you actually own.\n\nDo you know how concentrated your index fund really is? 👇\n\n#SP500 #IndexFunds #401k #Investing #FollowTheMoney\n\nEducational only - not financial advice.",
-      "scheduled_at": "2026-12-19T14:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-19-sp500-mag7-concentration-0800", "scheduled_at": "2026-12-19T14:00:00.000Z" }
+    { "slug": "2026-12-19-tax-refund-myth-1000", "scheduled_at": "2026-12-19T16:00:00.000Z" }
   ]
 }

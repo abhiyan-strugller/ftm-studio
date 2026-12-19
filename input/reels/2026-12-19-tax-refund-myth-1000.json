@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-19-tax-refund-myth-1000",
+  "type": "education",
+  "scene": "leak",
+  "title": "The big tax refund myth",
+  "audio_seed": 121910,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$3,462", "countup": true, "lines": ["The average tax refund this year.", "It feels like a bonus. It isn't."] },
+    { "kind": "body", "scene": "leak", "lines": ["Marc loves his spring refund cheque.", "But a refund just means he overpaid tax all year."] },
+    { "kind": "body", "scene": "leak", "lines": ["That $3,462 was his money the whole time -", "lent to the government, interest-free."] },
+    { "kind": "body", "scene": "city", "chart": { "type": "bars", "unit": "$", "highlight": "2026", "data": [["2025", 3116], ["2026", 3462]] }, "lines": ["And the average refund keeps climbing -", "up 11% from last year."] },
+    { "kind": "body", "lines": ["Spread over the year, $3,462 is about", "$288 a month that never hit his paycheck."] },
+    { "kind": "take", "scene": "growth", "lines": ["My take: a smaller refund can be the win.", "Adjust your W-4 (TD1 in Canada) to keep more each payday - then put it to work."] },
+    { "kind": "end", "lines": ["$288 a month now, or one big cheque in spring - which would you pick?", "General education, not financial advice."] }
+  ],
+  "source_line": "Average refund $3,462 (2025: $3,116, +11.1%), IRS filing-season data through Apr 3, 2026. Monthly figure = $3,462 / 12 = $288.50, illustrative. General education, not financial advice.",
+  "caption": "The average tax refund this year was $3,462. It feels like a bonus - but it's really your own money, handed back late and interest-free.\n\nMarc looks forward to his spring refund every year. Here's the part most people miss: a refund means you overpaid your taxes all year long. The government held that cash for months and gave it back without a cent of interest.\n\nThe average refund hit $3,462 for the 2026 filing season - up 11.1% from $3,116 a year earlier (IRS data through April 3, 2026).\n\nSpread over 12 months, $3,462 is about $288 a month that never showed up in your paycheck. Money that could have paid down a credit card, built an emergency fund, or earned interest in a high-yield savings account all year.\n\nMy take: a big refund isn't a reward - it's a sign you can fine-tune your withholding. Adjusting your W-4 (or your TD1 if you're in Canada) so less is withheld means more in every paycheck, all year, to actually use.\n\n$288 a month now, or one big cheque in spring - which would you pick? 👇\n\nAverage refund per IRS filing-season statistics through April 3, 2026. Monthly figure is $3,462 / 12, illustrative. General education, not financial advice.\n\n#TaxRefund #TaxSeason #PersonalFinance #MoneyTips #Paycheck #Budgeting #FinancialLiteracy #MoneyTok #Taxes #Withholding #Canada #FollowTheMoney"
+}
