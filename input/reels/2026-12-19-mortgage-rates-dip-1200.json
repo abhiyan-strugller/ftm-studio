@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-19-mortgage-rates-dip-1200",
+  "title": "Mortgage rates just dipped to a one-month low - but your house buys less than it did a year ago",
+  "type": "news",
+  "motif": "house",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "7.15",
+      "countup": true,
+      "lines": [
+        "Mortgage rates just dipped to",
+        "7.15% - a one-month low."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The 30-year fell from 7.23%.",
+        "But look where it was a year ago:"
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "Now",
+        "data": [
+          ["Yr ago", 6.21],
+          ["Last wk", 7.23],
+          ["Now", 7.15]
+        ]
+      },
+      "seconds": 6.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "On a $400,000 loan, the dip",
+        "saves about $22 a month.",
+        "Real - but small."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The catch: rates are still",
+        "about 94 basis points above",
+        "where they were last year."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A year ago, $2,452 a month",
+        "bought a $400,000 loan.",
+        "Today it buys about $363,000."
+      ],
+      "seconds": 6.0
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "a dip helps buyers at the table -",
+        "not the ones already priced out."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Has a rate change moved",
+        "your home plans this year?"
+      ],
+      "seconds": 4.0
+    }
+  ],
+  "source_line": "Source: Freddie Mac Primary Mortgage Market Survey, week of Dec 17, 2026 - 30-year fixed 7.15% (from 7.23%; 6.21% a year ago). Payment figures: principal & interest on a $400,000 30-year loan.",
+  "caption": "Mortgage rates just ticked down - the 30-year fixed fell to 7.15%, its lowest in over a month.\n\nThat's down from 7.23% the week before (Freddie Mac survey, week of Dec. 17). On a $400,000 30-year loan, the drop trims the payment by about $22 a month - roughly $2,702 instead of $2,723 in principal and interest.\n\nHere's the part that stings: a year ago that rate was 6.21%. Back then about $2,452 a month covered a $400,000 loan. At today's 7.15%, that same $2,452 payment only covers about $363,000 of house.\n\nMy take: a dip like this helps buyers already at the table, not the ones a higher rate pushed out of the market. The direction is good; affordability is still tight.\n\nHas a rate move changed your home plans this year? 👇\n\nEducational only - not financial advice.\n\n#MortgageRates #Housing #Homebuyers #FirstTimeBuyer #PersonalFinance #Mortgage #InterestRates #FreddieMac #HousingMarket #RealEstate #MoneyTok #FollowTheMoney"
+}
