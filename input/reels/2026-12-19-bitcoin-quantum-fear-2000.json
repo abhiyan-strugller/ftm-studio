@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-19-bitcoin-quantum-fear-2000",
+  "title": "Bitcoin is down about 22% this month on a quantum-computing fear - and nobody has actually hacked it",
+  "type": "news",
+  "motif": "coin",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "22%",
+      "countup": true,
+      "lines": [
+        "Bitcoin fell about 22% this month.",
+        "And nobody actually hacked it."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The trigger is a fear, not an event:",
+        "that quantum computers could crack its code."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Bitcoin locks your coins with a math proof.",
+        "A future quantum machine might one day break it."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "From a record high to a deep slump -",
+        "that's real money lost on a 'maybe someday.'"
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Dec 19",
+        "data": [
+          ["Oct '25", 126000],
+          ["Dec 4", 43000],
+          ["Dec 19", 47251]
+        ]
+      },
+      "seconds": 5.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Still, no quantum computer has broken Bitcoin.",
+        "Developers aim to draft a fix by end of January."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "this is a fear story, not a hack story.",
+        "So far, panic is the only thing that broke."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Would a 'maybe someday' risk",
+        "shake you out of an investment?"
+      ],
+      "seconds": 4.2
+    }
+  ],
+  "source_line": "Sources: Yahoo Finance (David Hollerith, Dec. 4, 2026) - Bitcoin fell below $43,000 for the first time in ~3 years, down from a record above $126,000 in Oct. 2025; Bloomberg (Dec. 17) - BTC down ~22% this month since quantum/AI fears emerged, Ether off ~10%. No quantum computer has been shown to compromise Bitcoin (CoinShares' James Butterfill, via CoinDesk, Dec. 3). BTC traded near $47,251 on Dec. 19 (CryptoTimes, TokenPost). Not financial advice.",
+  "caption": "Bitcoin has lost about a fifth of its value this month - and not one coin has been stolen.\n\nThe whole slide is being driven by a fear, not an event: that a powerful enough quantum computer could one day break the cryptography Bitcoin holders use to authorize transactions. After the NSA urged a faster move to quantum-resistant encryption, Bitcoin fell below $43,000 on Dec. 4 for the first time in nearly three years (Yahoo Finance) - down roughly 22% on the month and far below its October 2025 record above $126,000 (Bloomberg, Dec. 17). It clawed back toward $47,251 over the weekend.\n\nHere's the part the headlines skip: no quantum computer has actually broken Bitcoin. 'There has been no demonstrated attack that compromises Bitcoin,' CoinShares' James Butterfill told CoinDesk on Dec. 3. Core developers say they intend to draft a post-quantum upgrade by the end of January 2027.\n\nMy take: this is a fear story, not a hack story. The threat may be real for the long run, but what moved the price this month was panic, not a broken lock. Money you might need soon shouldn't ride on a single week's headline.\n\nWould a 'maybe someday' risk be enough to shake you out of an investment? \ud83d\udc47\n\n#Bitcoin #Crypto #BTC #QuantumComputing #Cryptocurrency #Ethereum #Investing #PersonalFinance #CryptoNews #StockMarket #WallStreet #FollowTheMoney\n\nEducational only - not financial advice."
+}

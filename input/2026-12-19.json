@@ -1,7 +1,38 @@
 {
   "date": "2026-12-19",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Bitcoin is down about 22% this month - and nobody actually hacked it.",
+      "source": "Source: Yahoo Finance, Bloomberg & CoinDesk; BTC price via CryptoTimes (Dec. 19, 2026)",
+      "source_url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
+      "big": "22%",
+      "big_note": "how far Bitcoin has fallen this month - on fear of a quantum-computer attack that hasn't happened",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Dec 19",
+        "data": [
+          ["Oct '25", 126000],
+          ["Dec 4", 43000],
+          ["Dec 19", 47251]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "The fear: that a future quantum computer could crack the cryptography Bitcoin uses to authorize transactions. Bitcoin fell below $43,000 on Dec. 4 for the first time in ~3 years, far below October 2025's record above $126,000.",
+          "But no quantum computer has actually broken Bitcoin - 'no demonstrated attack that compromises Bitcoin,' CoinShares' James Butterfill said. Developers aim to draft a fix by end of January; BTC clawed back to ~$47,251 this weekend."
+        ]
+      },
+      "caption": "Bitcoin has lost about a fifth of its value this month - and not one coin has been stolen.\n\nThe slide is being driven by a fear, not an event: that a powerful enough quantum computer could one day break the cryptography Bitcoin holders use to authorize transactions. After the NSA urged a faster move to quantum-resistant encryption, Bitcoin fell below $43,000 on Dec. 4 for the first time in nearly three years (Yahoo Finance) - down roughly 22% on the month and far below its October 2025 record above $126,000 (Bloomberg, Dec. 17). It clawed back toward $47,251 over the weekend.\n\nHere's the part the headlines skip: no quantum computer has actually broken Bitcoin. 'There has been no demonstrated attack that compromises Bitcoin,' CoinShares' James Butterfill told CoinDesk on Dec. 3. Core developers say they intend to draft a post-quantum upgrade by the end of January 2027.\n\nMy take: this is a fear story, not a hack story. The threat may be real for the long run, but what moved the price this month was panic, not a broken lock. Money you might need soon shouldn't ride on a single week's headline.\n\nWould a 'maybe someday' risk be enough to shake you out of an investment? \ud83d\udc47\n\nSource: Yahoo Finance (Dec. 4, 2026); Bloomberg (Dec. 17); CoinDesk (Dec. 3); price via CryptoTimes/TokenPost (Dec. 19).\nEducational only - not financial advice.\n\n#Bitcoin #Crypto #BTC #QuantumComputing #Investing #FollowTheMoney",
+      "scheduled_at": "2026-12-20T02:00:00.000Z"
+    }
+  ],
   "reels": [
-    { "slug": "2026-12-19-hisa-vs-big-bank-1700", "scheduled_at": "2026-12-19T23:00:00.000Z" }
+    { "slug": "2026-12-19-bitcoin-quantum-fear-2000", "scheduled_at": "2026-12-20T02:00:00.000Z" }
   ]
 }
