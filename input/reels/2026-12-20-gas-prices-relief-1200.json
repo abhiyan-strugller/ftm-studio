@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-20-gas-prices-relief-1200",
+  "title": "Gas just dropped to $3.36 a gallon - the lowest since March, right as holiday road trips begin",
+  "type": "news",
+  "motif": "fuel",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "3.36",
+      "countup": true,
+      "lines": [
+        "Gas just hit $3.36 a gallon.",
+        "Lowest since March."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Down nearly 10 cents in a week,",
+        "right as holiday road trips begin."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But here's the catch:",
+        "that's still 52 cents above",
+        "last Christmas."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Now",
+        "data": [
+          ["Last Xmas", 2.84],
+          ["Now", 3.36]
+        ]
+      },
+      "seconds": 6.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "A 15-gallon fill-up now costs",
+        "about $1.50 less than a week ago."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "But it's still about $7.80 more",
+        "per tank than last Christmas.",
+        "Relief - not a rollback."
+      ],
+      "seconds": 5.6
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "a real break at the pump -",
+        "but a dip, not cheap gas again."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Has cheaper gas changed your",
+        "holiday travel plans?"
+      ],
+      "seconds": 4.0
+    }
+  ],
+  "source_line": "Source: AAA national average for regular gas, week of Dec 17, 2026 - $3.36/gal (down ~10c on the week, lowest since March; $2.84 on Christmas 2025). Per-tank figures assume a 15-gallon fill.",
+  "caption": "Gas just got cheaper - the national average fell to $3.36 a gallon, the lowest since March.\n\nThat's down nearly 10 cents in a week (AAA, week of Dec. 17), landing right as holiday road trips begin. Fill a 15-gallon tank and you're saving roughly $1.50 versus last week.\n\nHere's the part the \"relief at the pump\" headlines skip: $3.36 is still about 52 cents a gallon above last Christmas, when the average was $2.84. That's about $7.80 more every time you fill the same tank.\n\nMy take: real relief, and welcome timing before the holiday drive - but it's a dip off this year's highs, not a return to cheap gas. Enjoy it, don't bank on it.\n\nHas cheaper gas changed how far you're driving this holiday? \ud83d\udc47\n\nPrices change daily and vary by station.\n\n#GasPrices #Gas #AAA #HolidayTravel #RoadTrip #CostOfLiving #Inflation #PersonalFinance #MoneyTok #Fuel #Budgeting #FollowTheMoney"
+}
