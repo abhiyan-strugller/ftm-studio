@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-20-start-early-compounding-1000",
+  "type": "education",
+  "scene": "growth",
+  "title": "Why starting early beats saving more: compound interest and investing",
+  "audio_seed": 12201,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$281,000", "countup": true, "lines": ["Two people save the exact same $200 a month.", "At 65, one has $281,000 more. Here is why."] },
+    { "kind": "body", "lines": ["Meet Priya and Marc.", "Both save $200 a month and earn about 7% a year."] },
+    { "kind": "body", "scene": "growth", "lines": ["Priya starts at 25.", "Marc waits until 35. That ten-year gap is the only difference."] },
+    { "kind": "body", "chart": { "type": "bars", "unit": "$", "highlight": "Start at 25", "data": [["Start at 25", 524963], ["Start at 35", 243994]] }, "lines": ["By 65, the head start wins big."] },
+    { "kind": "body", "lines": ["Priya put in only $24,000 more over the years.", "Compounding added the other $257,000."] },
+    { "kind": "take", "lines": ["My take:", "You can not buy back lost years. Small amounts started now beat big amounts started late."] },
+    { "kind": "end", "scene": "growth", "lines": ["Could you start even $50 a month?", "Not financial advice."] }
+  ],
+  "source_line": "Illustrative: $200/month, 7% annual return compounded monthly, no fees or taxes. Not financial advice.",
+  "caption": "Two people save the exact same $200 a month. At 65, one has $281,000 more. The only difference is when they started.\n\nPriya starts investing at 25. Marc waits until 35 - same $200 a month, same 7% average return. By 65, Priya's account is about $524,000 and Marc's is about $244,000.\n\nPriya only put in $24,000 more over those extra ten years. Compounding did the other ~$257,000. Time, not the size of the deposit, does the heavy lifting.\n\nMy take: you can't buy back the years you didn't invest. The best day to start was a decade ago - the second best is today, even at $50 a month.\n\nWhat would make it easier for you to start investing this year? \ud83d\udc47\n\nIllustrative: $200/month, 7% annual return compounded monthly, no fees or taxes.\nEducational only - not financial advice.\n\n#Compounding #Investing #PersonalFinance #RetirementSavings #MoneyTips #FinancialFreedom #StartEarly #SavingMoney #WealthBuilding #FollowTheMoney"
+}

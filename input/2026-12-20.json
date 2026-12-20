@@ -1,36 +1,7 @@
 {
   "date": "2026-12-20",
-  "posts": [
-    {
-      "id": "0800",
-      "template": "plain",
-      "palette": "night",
-      "tag": "NEWS",
-      "accent": "gold",
-      "headline": "Record $1.013 trillion in holiday spending - and nearly half of shoppers are filling the cart on credit.",
-      "source": "Source: NRF, Accredited Debt Relief, LendingTree & Bankrate (Dec. 2026)",
-      "source_url": "https://time.news/holiday-spending-hits-record-1-013-trillion-as-household-debt-climbs/",
-      "chart": {
-        "type": "rank",
-        "unit": "%",
-        "highlight": "Gen Z",
-        "data": [
-          ["Gen Z", 67],
-          ["Millennials", 55],
-          ["Boomers", 28]
-        ]
-      },
-      "data": {
-        "paragraphs": [
-          "The National Retail Federation projects $1.013 trillion in U.S. holiday sales for November and December, up 4.2% over 2025 - a record. More than 173 million people were expected to shop Super Saturday alone.",
-          "A December survey found 45% of shoppers already have holiday debt - 67% of Gen Z plan to. Last year's average was $1,223 (LendingTree) on cards at 19.77% (Bankrate). Pay $50/month and it takes ~32 months and ~$355 in interest."
-        ]
-      },
-      "caption": "Americans are on track to spend a record $1.013 trillion this holiday season - and nearly half of shoppers are putting part of it on debt.\n\nThe National Retail Federation projects U.S. holiday sales of $1.013 trillion for November and December, up 4.2% over 2025 (NRF) - the biggest holiday haul on record. More than 173 million people were expected to shop Super Saturday alone.\n\nHere's the part the sales-record headlines skip: a December survey from Accredited Debt Relief found 45% of Americans who celebrate have already taken on holiday debt - 67% of Gen Z and 55% of millennials plan to. Last year the average holiday debt was $1,223 (LendingTree), and the average credit card now charges 19.77% (Bankrate, Dec. 2). Pay $50 a month on $1,223 at that rate and it takes about 32 months and roughly $355 in interest - a gift you finish paying for in 2028.\n\nMy take: the real record this year isn't the spending, it's the borrowing. A deal you carry at 20% for two years wasn't a deal. If it's going on a card, the plan to pay it off matters more than the price tag.\n\nHow much of your holiday spending is cash vs. credit? \ud83d\udc47\n\nSource: NRF holiday forecast (Nov-Dec 2026); Accredited Debt Relief (Dec. 2026); LendingTree; Bankrate (Dec. 2, 2026).\nEducational only - not financial advice.\n\n#HolidaySpending #CreditCardDebt #PersonalFinance #Debt #Budgeting #FollowTheMoney",
-      "scheduled_at": "2026-12-20T14:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
-    { "slug": "2026-12-20-holiday-debt-record-0800", "scheduled_at": "2026-12-20T14:00:00.000Z" }
+    { "slug": "2026-12-20-start-early-compounding-1000", "scheduled_at": "2026-12-20T16:00:00.000Z" }
   ]
 }
