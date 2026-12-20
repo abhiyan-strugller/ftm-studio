@@ -1,32 +1,10 @@
 {
   "date": "2026-12-20",
-  "posts": [
-    {
-      "id": "1400",
-      "template": "plain",
-      "palette": "night",
-      "accent": "green",
-      "tag": "WATCH OUT",
-      "big": "$2.4B",
-      "big_note": "what people 60+ reported losing to fraud in 2024 — gift cards were imposters' top payout (FTC)",
-      "headline": "Told to pay a bill, fine or 'fee' with GIFT CARDS? It's a scam. The FTC says no real agency or company is ever paid that way — it's how phone imposters cash out.",
-      "source": "Source: FTC Protecting Older Consumers report, Dec. 2025 (2024 data)",
-      "source_url": "https://www.ftc.gov/system/files/ftc_gov/pdf/P144400-OlderAdultsReportDec2025.pdf",
-      "caption": "There's one money rule that stops almost every phone scam cold: if someone tells you to pay with gift cards, it's a scam. The FTC's entire message on this fits in a sentence - only a scammer asks to be paid that way.\n\nIn its December 2025 report, the FTC said people 60 and older reported losing nearly $2.4 billion to fraud in 2024 - up from about $1.9 billion in 2023 - and that gift cards were the payment method victims were most often pushed into on imposter scams.\n\nHow it works: a call or text claims to be the IRS or CRA, your bank's fraud team, tech support, or a grandchild in trouble. Pay now - or face arrest, a frozen account, a crashed computer. Then: go buy Apple, Google Play or Amazon gift cards and read back the codes. The instant you do, the balance is gone. Gift card payments can't be reversed, so there's no chargeback.\n\nProtect yourself:\n1. Treat any 'pay in gift cards' demand as a scam, full stop - no agency, bank, utility or real company collects that way.\n2. Hang up and call back on the official number you look up yourself, never one they give you.\n3. Never read gift card codes to anyone who contacted you. If you already paid, call the card company's fraud line right away.\n\nReport it at ReportFraud.ftc.gov (U.S.) or the Canadian Anti-Fraud Centre, 1-888-495-8501.\n\nMy take: the gift card rack is the last checkpoint before the money vanishes. If a stranger on the phone is steering you there, that's the moment to hang up - not to hurry.\n\nHas anyone ever told you to pay in gift cards? 👇\n\nSource: FTC, Protecting Older Consumers 2024-2025 (released Dec. 2025).\n\n#ScamAlert #GiftCardScam #ImposterScam #FTC #FraudPrevention #ConsumerProtection #PersonalFinance #MoneyTips #HolidayScams #Canada #FollowTheMoney",
-      "data": {
-        "paragraphs": [
-          "The FTC's December 2025 report said people 60 and older reported losing nearly $2.4 billion to fraud in 2024, up from about $1.9 billion in 2023.",
-          "Gift cards were the payment method victims were most often pushed into on imposter scams - fake IRS/CRA, bank-fraud-team, tech-support and 'grandchild in trouble' calls.",
-          "Gift card payments can't be reversed, so the rule is simple: anyone demanding payment in gift cards is a scammer. Report at ReportFraud.ftc.gov or the Canadian Anti-Fraud Centre, 1-888-495-8501."
-        ]
-      },
-      "scheduled_at": "2026-12-20T20:00:00.000Z"
-    }
-  ],
+  "posts": [],
   "reels": [
     {
-      "slug": "2026-12-20-gift-card-scam-1400",
-      "scheduled_at": "2026-12-20T20:00:00.000Z"
+      "slug": "2026-12-20-inflation-eats-cash-1700",
+      "scheduled_at": "2026-12-20T23:00:00.000Z"
     }
   ]
 }

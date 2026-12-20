@@ -1,0 +1,18 @@
+{
+  "slug": "2026-12-20-inflation-eats-cash-1700",
+  "type": "education",
+  "scene": "leak",
+  "title": "How inflation quietly drains cash sitting in a 0% account",
+  "audio_seed": 12202,
+  "style": { "accent": "green", "first": "light" },
+  "slides": [
+    { "kind": "hook", "big": "$2,111", "countup": true, "lines": ["Maya kept $10,000 in a chequing account.", "Her balance never dropped. $2,111 still vanished."] },
+    { "kind": "body", "scene": "leak", "lines": ["How? Inflation.", "Canada's prices rose 2.4% in the year to Nov 2026 (Statistics Canada)."] },
+    { "kind": "body", "chart": { "type": "bars", "unit": "$", "highlight": "In 10 yrs", "data": [["Today", 10000], ["In 5 yrs", 8882], ["In 10 yrs", 7889]] }, "lines": ["At 2.4% a year, her $10,000 buys a little less every year."] },
+    { "kind": "body", "lines": ["The twist: nothing was stolen.", "Cash parked at 0% simply can't keep up with rising prices."] },
+    { "kind": "take", "lines": ["My take:", "Money you won't touch for years shouldn't sit at 0%. Earning the inflation rate just holds your ground."] },
+    { "kind": "end", "scene": "growth", "lines": ["How much of your money is parked at 0%?", "Illustrative: $10,000 at 0%, 2.4% inflation. Not financial advice."] }
+  ],
+  "source_line": "Inflation 2.4% (Statistics Canada, CPI year to Nov 2026, released Dec 14). Illustrative: $10,000 held at 0%. Not financial advice.",
+  "caption": "Your money can shrink without ever leaving your account.\n\nMaya kept $10,000 CAD in a chequing account earning 0%. She never spent it and never lost it - but prices kept climbing. Canada's inflation was 2.4% in the year to November 2026 (Statistics Canada). At that pace, in 5 years her $10,000 buys about $8,882 of today's goods, and in 10 years about $7,889 - roughly $2,111 of buying power quietly gone.\n\nNothing was stolen. Cash sitting at 0% just can't keep up with rising prices, so it falls behind a little every year.\n\nMy take: money you won't touch for years shouldn't sit at 0%. An account that at least earns the inflation rate isn't getting rich - it's just not going backwards.\n\nHow much of your money is parked at 0% right now? \ud83d\udc47\n\nIllustrative: $10,000 held at 0%, inflation 2.4% held flat. Educational only - not financial advice.\n\n#PersonalFinance #Inflation #MoneyTips #Savings #Canada #BankOfCanada #FinancialLiteracy #CostOfLiving #BudgetTips #MoneyTok #FollowTheMoney"
+}
