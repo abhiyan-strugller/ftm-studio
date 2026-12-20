@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-20-holiday-debt-record-0800",
+  "title": "Americans will spend a record $1.013 trillion this holiday - nearly half on debt",
+  "type": "news",
+  "motif": "cart",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "$1.013T",
+      "countup": true,
+      "lines": [
+        "A record holiday spend.",
+        "Look who's borrowing to do it."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The NRF projects $1.013 trillion",
+        "in U.S. holiday sales - up 4.2%."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "45% already have holiday debt.",
+        "Who plans to borrow, by age:"
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Gen Z",
+        "data": [
+          ["Gen Z", 67],
+          ["Millennials", 55],
+          ["Boomers", 28]
+        ]
+      },
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Last year's average holiday debt:",
+        "$1,223 - on cards at 19.77%."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Pay $50 a month on that and it",
+        "takes 32 months, ~$355 in interest."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the record isn't the spending -",
+        "it's who's still paying in 2028."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "How much of your holiday spend",
+        "is cash vs. credit?"
+      ],
+      "seconds": 4.2
+    }
+  ],
+  "source_line": "Sources: National Retail Federation holiday forecast (Nov-Dec 2026, +4.2% vs 2025); Accredited Debt Relief survey (Dec. 2026); LendingTree (avg. holiday debt $1,223 after the 2025 holidays); Bankrate (avg. card APR 19.77%, Dec. 2, 2026). Pay-off figure is an illustrative calculation, not financial advice.",
+  "caption": "Americans are on track to spend a record $1.013 trillion this holiday season - and nearly half of shoppers are putting part of it on debt.\n\nThe National Retail Federation projects U.S. holiday sales of $1.013 trillion for November and December, up 4.2% over 2025 (NRF) - the biggest holiday haul on record. More than 173 million people were expected to shop Super Saturday alone.\n\nHere's the part the sales-record headlines skip: a December survey from Accredited Debt Relief found 45% of Americans who celebrate have already taken on holiday debt - 67% of Gen Z and 55% of millennials plan to. Last year the average holiday debt was $1,223 (LendingTree), and the average credit card now charges 19.77% (Bankrate, Dec. 2). Pay $50 a month on $1,223 at that rate and it takes about 32 months and roughly $355 in interest - a gift you finish paying for in 2028.\n\nMy take: the real record this year isn't the spending, it's the borrowing. A deal you carry at 20% for two years wasn't a deal. If it's going on a card, the plan to pay it off matters more than the price tag.\n\nHow much of your holiday spending is cash vs. credit? 👇\n\n#HolidaySpending #CreditCardDebt #PersonalFinance #Debt #Budgeting #Christmas #Money #GenZ #Inflation #Shopping #FollowTheMoney\n\nEducational only - not financial advice."
+}
