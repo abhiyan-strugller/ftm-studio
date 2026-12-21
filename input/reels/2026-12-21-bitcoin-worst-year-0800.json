@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-21-bitcoin-worst-year-0800",
+  "title": "Bitcoin is down about 50% in 2026 - its worst year since 2022",
+  "type": "news",
+  "motif": "coin",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "-50%",
+      "countup": true,
+      "lines": [
+        "Bitcoin's 2026 in one number.",
+        "Its worst year since 2022."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It just closed the week at $46,443 -",
+        "only $14 above its lowest close all year."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "From a $126,080 record in Oct. 2025",
+        "to here - about 64% off the top."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Now",
+        "data": [
+          ["Oct '25 peak", 126080],
+          ["Jan '26", 91013],
+          ["Now", 46443]
+        ]
+      },
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Who's cashing out: $902 million left",
+        "U.S. bitcoin ETFs last week alone."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The Fear & Greed index sits at 14.",
+        "That reads 'extreme fear.'"
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "the boring move won 2026 -",
+        "plain cash paid ~5% while crypto halved."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Did you ride crypto through 2026,",
+        "or sit in cash?"
+      ],
+      "seconds": 4.0
+    }
+  ],
+  "source_line": "Sources: Binance weekly close $46,443 (wk of Dec. 20, 2026, via news.bitcoin.com); Farside Investors - $902M U.S. spot bitcoin ETF outflows (wk ending Dec. 18); all-time high $126,080 on Oct. 6, 2025; Alternative.me Fear & Greed Index 14 (Dec. 21, 2026). Educational only - not financial advice.",
+  "caption": "Bitcoin is heading for its worst year since 2022 - down about 50% in 2026.\n\nIt closed last week at $46,443 on Binance, just $14 above its lowest weekly close of the whole year (via news.bitcoin.com), then slipped under $46,000 over the weekend. That is roughly 64% below the record $126,080 it hit in October 2025.\n\nHere's who it touches. Investors pulled about $902 million out of U.S. spot bitcoin ETFs last week alone (Farside Investors) - real money leaving, not just a price on a screen. The Fear & Greed index is at 14, or 'extreme fear' (Alternative.me, Dec. 21).\n\nMy take: 2026 was the year the boring move won. A plain high-yield savings account paid around 5% while bitcoin lost about half its value. Being early to the exciting thing and being right about it are not the same - and the people who chased the top are the ones paying for it now.\n\nDid you ride crypto through 2026, or sit in cash? 👇\n\n#Bitcoin #Crypto #BTC #Ethereum #PersonalFinance #Investing #StockMarket #Savings #MoneyTok #CryptoNews #WallStreet #FollowTheMoney\n\nEducational only - not financial advice."
+}

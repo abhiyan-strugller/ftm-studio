@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-21",
+  "posts": [
+    {
+      "id": "0800",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Bitcoin is set for its worst year since 2022 - down about 50% in 2026, with $902M pulled from U.S. bitcoin ETFs last week.",
+      "source": "Source: Binance, Farside Investors, Alternative.me (Dec. 2026)",
+      "source_url": "https://news.bitcoin.com/crypto-news/bitcoin-price-weekly-close-2026-low-14/",
+      "big": "-50%",
+      "big_note": "roughly how far bitcoin has fallen in 2026 so far - near $46,000, about 64% below its Oct. 2025 record of $126,080",
+      "chart": {
+        "type": "bars",
+        "unit": "$",
+        "highlight": "Now",
+        "data": [
+          ["Oct '25 peak", 126080],
+          ["Jan '26", 91013],
+          ["Now", 46443]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "Bitcoin closed last week at $46,443 on Binance - just $14 above its lowest weekly close of the whole year - then slipped under $46,000 over the weekend. That's about 64% below the $126,080 record it set in Oct. 2025.",
+          "Who pays: investors who chased the top. About $902M left U.S. spot bitcoin ETFs last week (Farside Investors), and the Fear & Greed index reads 14 - 'extreme fear.' Meanwhile plain cash paid around 5% this year."
+        ]
+      },
+      "caption": "Bitcoin is heading for its worst year since 2022 - down about 50% in 2026.\n\nIt closed last week at about $46,443 on Binance, just $14 above its lowest weekly close of the whole year (via news.bitcoin.com), then slipped under $46,000 over the weekend. That's roughly 64% below the record $126,080 it hit in October 2025.\n\nHere's who it touches. Investors pulled about $902 million out of U.S. spot bitcoin ETFs last week alone (Farside Investors) - real money leaving the trade, not just a falling price on a screen. The crypto Fear & Greed index now reads 14, or 'extreme fear' (Alternative.me, Dec. 21).\n\nMy take: 2026 was the year the boring move won. A plain high-yield savings account paid around 5% while bitcoin lost about half its value. Being early to the exciting thing and being right about it are not the same - and the people who chased the top are the ones paying for it now. This isn't a call on where it goes next; it's a reminder that 'safe and dull' quietly beat 'thrilling' this year.\n\nAre you earning close to 5% on your cash, or did you ride crypto down in 2026? 👇\n\nSource: news.bitcoin.com (Binance weekly close, wk of Dec. 20, 2026); Farside Investors (U.S. spot bitcoin ETF flows, wk ending Dec. 18); Alternative.me Fear & Greed Index (Dec. 21).\nEducational only - not financial advice.\n\n#Bitcoin #Crypto #Investing #Savings #FollowTheMoney",
+      "scheduled_at": "2026-12-21T14:00:00.000Z"
+    }
+  ],
+  "reels": [
+    {
+      "slug": "2026-12-21-bitcoin-worst-year-0800",
+      "scheduled_at": "2026-12-21T14:00:00.000Z"
+    }
+  ]
+}
