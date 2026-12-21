@@ -1,0 +1,82 @@
+{
+  "slug": "2026-12-20-treasury-yield-savers-2000",
+  "title": "Cash finally pays again: the 10-year Treasury is near 5%, the highest since 2007",
+  "type": "news",
+  "motif": "bank",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "4.98%",
+      "countup": true,
+      "lines": [
+        "What the 10-year Treasury pays now -",
+        "and your savings are invited."
+      ],
+      "seconds": 4.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Everyone expected rates to fall in 2026.",
+        "They did the opposite."
+      ],
+      "seconds": 4.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The Fed hiked again on Dec. 9 -",
+        "its 2nd hike this year. Now 4.00-4.25%."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Across the curve, cash earns about 5%."
+      ],
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "10-year",
+        "data": [
+          ["2-year", 4.82],
+          ["10-year", 4.98],
+          ["30-year", 5.37]
+        ]
+      },
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Winner: savers - top accounts pay ~5% APY.",
+        "Payer: borrowers - 30-yr mortgages near 7.2%."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "for the first time since 2007, boring",
+        "cash competes with everything else."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Are you earning ~5% on your cash,",
+        "or still parked at 0.01%?"
+      ],
+      "seconds": 4.2
+    }
+  ],
+  "source_line": "Sources: Trading Economics - US 10-year Treasury yield 4.98% for the week ending Dec. 18, 2026 (2-yr 4.82%, 30-yr 5.37%); first topped 5% in Sept. 2026, first time since 2007 (Fortune). Fed raised rates to 4.00-4.25% on Dec. 9, 2026 - its 2nd hike of the year. Savings APYs up to ~5% (Bankrate, as of Dec. 15, 2026). 30-yr fixed mortgage ~7.21% (Freddie Mac, wk of Nov. 25).",
+  "caption": "For years your savings earned basically nothing. That just flipped.\n\nEveryone went into 2026 expecting rate cuts. Instead the Federal Reserve has raised rates twice this year - most recently on Dec. 9, lifting its benchmark to 4.00-4.25% - as inflation and a hot jobs report refused to cool. The 10-year Treasury yield ended last week at about 4.98%, near the 5% line it first crossed in September for the first time since 2007 (Trading Economics; Fortune).\n\nHere's who it touches. Savers win: top high-yield savings accounts now pay up to about 5% APY (Bankrate, as of Dec. 15) - real money on cash that sat idle for a decade. Borrowers pay: the 30-year fixed mortgage is still around 7.21% (Freddie Mac, week of Nov. 25), and card and loan rates ride higher with the Fed.\n\nMy take: this is the rare moment when doing nothing risky actually pays. If your emergency fund is still in an account earning 0.01%, you're leaving the easiest 5% of the year on the table. Rates this high also make every loan more expensive - so it cuts both ways.\n\nAre you earning close to 5% on your cash, or still parked at near zero? 👇\n\n#Savings #InterestRates #FederalReserve #Treasury #PersonalFinance #Mortgages #MoneyTok #Investing #HighYieldSavings #Inflation #WallStreet #FollowTheMoney\n\nEducational only - not financial advice."
+}

@@ -1,10 +1,41 @@
 {
   "date": "2026-12-20",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "Cash finally pays again: the 10-year Treasury is near 5%, the most since 2007.",
+      "source": "Source: Trading Economics, Federal Reserve, Bankrate, Freddie Mac (Dec. 2026)",
+      "source_url": "https://tradingeconomics.com/united-states/government-bond-yield",
+      "big": "4.98%",
+      "big_note": "what the 10-year Treasury pays right now - near the 5% line it first crossed in Sept. 2026, the first time since 2007",
+      "chart": {
+        "type": "bars",
+        "unit": "%",
+        "highlight": "10-year",
+        "data": [
+          ["2-year", 4.82],
+          ["10-year", 4.98],
+          ["30-year", 5.37]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "Everyone expected rate cuts in 2026. Instead the Fed hiked twice - latest Dec. 9, to 4.00-4.25%. The 10-year Treasury ended last week near 4.98%, close to the 5% it first topped in Sept. - the first time since 2007.",
+          "Who wins: savers - top high-yield savings now pays up to ~5% APY (Bankrate, Dec. 15). Who pays: borrowers - the 30-yr fixed mortgage is still ~7.21% (Freddie Mac, Nov. 25), and card and loan rates climb with the Fed."
+        ]
+      },
+      "caption": "For years your savings earned basically nothing. That just flipped.\n\nEveryone went into 2026 expecting rate cuts. Instead the Federal Reserve has raised rates twice this year - most recently on Dec. 9, lifting its benchmark to 4.00-4.25% - as inflation and a hot jobs report refused to cool. The 10-year Treasury yield ended last week at about 4.98%, near the 5% line it first crossed in September for the first time since 2007 (Trading Economics; Fortune).\n\nHere's who it touches. Savers win: top high-yield savings accounts now pay up to about 5% APY (Bankrate, as of Dec. 15) - real money on cash that sat idle for a decade. Borrowers pay: the 30-year fixed mortgage is still around 7.21% (Freddie Mac, week of Nov. 25), and card and loan rates ride higher with the Fed.\n\nMy take: this is the rare moment when doing nothing risky actually pays. If your emergency fund is still in an account earning 0.01%, you're leaving the easiest 5% of the year on the table. Rates this high also make every loan more expensive - so it cuts both ways.\n\nAre you earning close to 5% on your cash, or still parked at near zero? 👇\n\nSource: Trading Economics (10-yr Treasury, wk of Dec. 18, 2026); Fortune; U.S. Federal Reserve (Dec. 9); Bankrate (Dec. 15); Freddie Mac (wk of Nov. 25).\nEducational only - not financial advice.\n\n#Savings #InterestRates #FederalReserve #Treasury #FollowTheMoney",
+      "scheduled_at": "2026-12-21T02:00:00.000Z"
+    }
+  ],
   "reels": [
     {
-      "slug": "2026-12-20-inflation-eats-cash-1700",
-      "scheduled_at": "2026-12-20T23:00:00.000Z"
+      "slug": "2026-12-20-treasury-yield-savers-2000",
+      "scheduled_at": "2026-12-21T02:00:00.000Z"
     }
   ]
 }
