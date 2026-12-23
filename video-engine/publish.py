@@ -8,7 +8,7 @@ REPO = f"https://github.com/{OWNER}/ftm-media.git"
 PAGES = f"https://{OWNER}.github.io/ftm-media"
 RAW = f"https://raw.githubusercontent.com/{OWNER}/ftm-media/main"
 TZ = ZoneInfo("America/Edmonton")
-MAX_MB = {"news": 20, "education": 35}
+MAX_MB = {"news": 20, "education": 24}
 SECONDS = {"news": (20, 75), "education": (30, 210)}
 KEEP_DAYS = 1       # yesterday and newer stay; the public site has a 1 GB limit
 
