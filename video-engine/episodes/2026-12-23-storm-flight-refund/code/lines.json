@@ -1,0 +1,56 @@
+[
+{
+"id": "L1",
+"text": "Storm messing with your flight today? Don't hit cancel! Not yet.",
+"voice": "am_michael",
+"speed": 1.06
+},
+{
+"id": "L2",
+"text": "Today is the busiest flying day of the Christmas rush. More than forty-nine thousand flights, just in the U.S.",
+"voice": "am_michael",
+"speed": 1.13
+},
+{
+"id": "L3",
+"text": "And a big winter storm is heading right into it. Hundreds of flights are already cancelled.",
+"voice": "am_michael",
+"speed": 1.1
+},
+{
+"id": "L4",
+"text": "Here's the catch. If you cancel a non-refundable ticket, and the plane still flies, the airline doesn't owe you a refund.",
+"voice": "am_michael",
+"speed": 1.1
+},
+{
+"id": "L5",
+"text": "But if the airline cancels, and you don't go, they owe you your money back. Even for weather.",
+"voice": "am_michael",
+"speed": 1.06
+},
+{
+"id": "L6",
+"text": "They may offer a travel credit. You can say no. Take it, and the cash is usually gone.",
+"voice": "am_michael",
+"speed": 1.07
+},
+{
+"id": "L7",
+"text": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat. If it can't, you can pick the refund.",
+"voice": "am_michael",
+"speed": 1.12
+},
+{
+"id": "L8",
+"text": "So check your flight first. Still flying, but you can't go? Cancel before takeoff, or you could lose the credit too.",
+"voice": "am_michael",
+"speed": 1.08
+},
+{
+"id": "L9",
+"text": "So, credit or cash? Which one would you take?",
+"voice": "am_michael",
+"speed": 1.02
+}
+]

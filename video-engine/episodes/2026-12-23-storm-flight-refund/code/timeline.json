@@ -1,0 +1,1137 @@
+{
+"frames": 1539,
+"fps": 30,
+"dur": 51.3,
+"spans": {
+"L1": [
+0.12,
+3.54
+],
+"L2": [
+3.96,
+10.804
+],
+"L3": [
+11.004,
+15.784
+],
+"L4": [
+16.204,
+22.884
+],
+"L5": [
+23.284,
+28.044
+],
+"L6": [
+28.404,
+33.304
+],
+"L7": [
+33.644,
+40.394
+],
+"L8": [
+40.754,
+47.494
+],
+"L9": [
+47.794,
+50.444
+]
+},
+"words": [
+{
+"w": "Storm",
+"s": 0.14,
+"e": 0.348,
+"line": "L1",
+"phrase": "Storm messing with your flight today?"
+},
+{
+"w": "messing",
+"s": 0.348,
+"e": 0.736,
+"line": "L1",
+"phrase": "Storm messing with your flight today?"
+},
+{
+"w": "with",
+"s": 0.736,
+"e": 0.935,
+"line": "L1",
+"phrase": "Storm messing with your flight today?"
+},
+{
+"w": "your",
+"s": 0.935,
+"e": 1.134,
+"line": "L1",
+"phrase": "Storm messing with your flight today?"
+},
+{
+"w": "flight",
+"s": 1.134,
+"e": 1.351,
+"line": "L1",
+"phrase": "Storm messing with your flight today?"
+},
+{
+"w": "today?",
+"s": 1.351,
+"e": 1.72,
+"line": "L1",
+"phrase": "Storm messing with your flight today?"
+},
+{
+"w": "Don't",
+"s": 1.99,
+"e": 2.231,
+"line": "L1",
+"phrase": "Don't hit cancel!"
+},
+{
+"w": "hit",
+"s": 2.231,
+"e": 2.461,
+"line": "L1",
+"phrase": "Don't hit cancel!"
+},
+{
+"w": "cancel!",
+"s": 2.461,
+"e": 2.92,
+"line": "L1",
+"phrase": "Don't hit cancel!"
+},
+{
+"w": "Not",
+"s": 3.03,
+"e": 3.279,
+"line": "L1",
+"phrase": "Not yet."
+},
+{
+"w": "yet.",
+"s": 3.279,
+"e": 3.54,
+"line": "L1",
+"phrase": "Not yet."
+},
+{
+"w": "Today",
+"s": 3.98,
+"e": 4.415,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "is",
+"s": 4.415,
+"e": 4.627,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "the",
+"s": 4.627,
+"e": 4.85,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "busiest",
+"s": 4.85,
+"e": 5.308,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "flying",
+"s": 5.308,
+"e": 5.565,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "day",
+"s": 5.565,
+"e": 5.788,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "of",
+"s": 5.788,
+"e": 6.0,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "the",
+"s": 6.0,
+"e": 6.224,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "Christmas",
+"s": 6.224,
+"e": 6.704,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "rush.",
+"s": 6.704,
+"e": 6.95,
+"line": "L2",
+"phrase": "Today is the busiest flying day of the Christmas rush."
+},
+{
+"w": "More",
+"s": 7.22,
+"e": 7.466,
+"line": "L2",
+"phrase": "More than forty-nine thousand flights,"
+},
+{
+"w": "than",
+"s": 7.466,
+"e": 7.712,
+"line": "L2",
+"phrase": "More than forty-nine thousand flights,"
+},
+{
+"w": "forty-nine",
+"s": 7.712,
+"e": 8.386,
+"line": "L2",
+"phrase": "More than forty-nine thousand flights,"
+},
+{
+"w": "thousand",
+"s": 8.386,
+"e": 8.878,
+"line": "L2",
+"phrase": "More than forty-nine thousand flights,"
+},
+{
+"w": "flights,",
+"s": 8.878,
+"e": 9.16,
+"line": "L2",
+"phrase": "More than forty-nine thousand flights,"
+},
+{
+"w": "just",
+"s": 9.43,
+"e": 9.717,
+"line": "L2",
+"phrase": "just in the U.S."
+},
+{
+"w": "in",
+"s": 9.717,
+"e": 9.976,
+"line": "L2",
+"phrase": "just in the U.S."
+},
+{
+"w": "the",
+"s": 9.976,
+"e": 10.249,
+"line": "L2",
+"phrase": "just in the U.S."
+},
+{
+"w": "U.S.",
+"s": 10.249,
+"e": 10.804,
+"line": "L2",
+"phrase": "just in the U.S."
+},
+{
+"w": "And",
+"s": 11.024,
+"e": 11.214,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "a",
+"s": 11.214,
+"e": 11.385,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "big",
+"s": 11.385,
+"e": 11.575,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "winter",
+"s": 11.575,
+"e": 11.955,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "storm",
+"s": 11.955,
+"e": 12.164,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "is",
+"s": 12.164,
+"e": 12.344,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "heading",
+"s": 12.344,
+"e": 12.734,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "right",
+"s": 12.734,
+"e": 12.943,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "into",
+"s": 12.943,
+"e": 13.304,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "it.",
+"s": 13.304,
+"e": 13.494,
+"line": "L3",
+"phrase": "And a big winter storm is heading right into it."
+},
+{
+"w": "Hundreds",
+"s": 13.764,
+"e": 14.143,
+"line": "L3",
+"phrase": "Hundreds of flights are already cancelled."
+},
+{
+"w": "of",
+"s": 14.143,
+"e": 14.314,
+"line": "L3",
+"phrase": "Hundreds of flights are already cancelled."
+},
+{
+"w": "flights",
+"s": 14.314,
+"e": 14.531,
+"line": "L3",
+"phrase": "Hundreds of flights are already cancelled."
+},
+{
+"w": "are",
+"s": 14.531,
+"e": 14.711,
+"line": "L3",
+"phrase": "Hundreds of flights are already cancelled."
+},
+{
+"w": "already",
+"s": 14.711,
+"e": 15.234,
+"line": "L3",
+"phrase": "Hundreds of flights are already cancelled."
+},
+{
+"w": "cancelled.",
+"s": 15.234,
+"e": 15.784,
+"line": "L3",
+"phrase": "Hundreds of flights are already cancelled."
+},
+{
+"w": "Here's",
+"s": 16.224,
+"e": 16.609,
+"line": "L4",
+"phrase": "Here's the catch."
+},
+{
+"w": "the",
+"s": 16.609,
+"e": 16.806,
+"line": "L4",
+"phrase": "Here's the catch."
+},
+{
+"w": "catch.",
+"s": 16.806,
+"e": 17.034,
+"line": "L4",
+"phrase": "Here's the catch."
+},
+{
+"w": "If",
+"s": 17.304,
+"e": 17.502,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "you",
+"s": 17.502,
+"e": 17.712,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "cancel",
+"s": 17.712,
+"e": 18.13,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "a",
+"s": 18.13,
+"e": 18.318,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "non-refundable",
+"s": 18.318,
+"e": 19.276,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "ticket,",
+"s": 19.276,
+"e": 19.694,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "and",
+"s": 19.694,
+"e": 19.903,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "the",
+"s": 19.903,
+"e": 20.112,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "plane",
+"s": 20.112,
+"e": 20.343,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "still",
+"s": 20.343,
+"e": 20.573,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "flies,",
+"s": 20.573,
+"e": 20.804,
+"line": "L4",
+"phrase": "If you cancel a non-refundable ticket, and the plane still flies,"
+},
+{
+"w": "the",
+"s": 21.074,
+"e": 21.272,
+"line": "L4",
+"phrase": "the airline doesn't owe you a refund."
+},
+{
+"w": "airline",
+"s": 21.272,
+"e": 21.677,
+"line": "L4",
+"phrase": "the airline doesn't owe you a refund."
+},
+{
+"w": "doesn't",
+"s": 21.677,
+"e": 21.905,
+"line": "L4",
+"phrase": "the airline doesn't owe you a refund."
+},
+{
+"w": "owe",
+"s": 21.905,
+"e": 22.103,
+"line": "L4",
+"phrase": "the airline doesn't owe you a refund."
+},
+{
+"w": "you",
+"s": 22.103,
+"e": 22.301,
+"line": "L4",
+"phrase": "the airline doesn't owe you a refund."
+},
+{
+"w": "a",
+"s": 22.301,
+"e": 22.478,
+"line": "L4",
+"phrase": "the airline doesn't owe you a refund."
+},
+{
+"w": "refund.",
+"s": 22.478,
+"e": 22.884,
+"line": "L4",
+"phrase": "the airline doesn't owe you a refund."
+},
+{
+"w": "But",
+"s": 23.304,
+"e": 23.508,
+"line": "L5",
+"phrase": "But if the airline cancels, and you don't go,"
+},
+{
+"w": "if",
+"s": 23.508,
+"e": 23.702,
+"line": "L5",
+"phrase": "But if the airline cancels, and you don't go,"
+},
+{
+"w": "the",
+"s": 23.702,
+"e": 23.907,
+"line": "L5",
+"phrase": "But if the airline cancels, and you don't go,"
+},
+{
+"w": "airline",
+"s": 23.907,
+"e": 24.326,
+"line": "L5",
+"phrase": "But if the airline cancels, and you don't go,"
+},
+{
+"w": "cancels,",
+"s": 24.326,
+"e": 24.746,
+"line": "L5",
+"phrase": "But if the airline cancels, and you don't go,"
+},
+{
+"w": "and",
+"s": 24.746,
+"e": 24.95,
+"line": "L5",
+"phrase": "But if the airline cancels, and you don't go,"
+},
+{
+"w": "you",
+"s": 24.95,
+"e": 25.155,
+"line": "L5",
+"phrase": "But if the airline cancels, and you don't go,"
+},
+{
+"w": "don't",
+"s": 25.155,
+"e": 25.37,
+"line": "L5",
+"phrase": "But if the airline cancels, and you don't go,"
+},
+{
+"w": "go,",
+"s": 25.37,
+"e": 25.564,
+"line": "L5",
+"phrase": "But if the airline cancels, and you don't go,"
+},
+{
+"w": "they",
+"s": 25.834,
+"e": 26.0,
+"line": "L5",
+"phrase": "they owe you your money back."
+},
+{
+"w": "owe",
+"s": 26.0,
+"e": 26.158,
+"line": "L5",
+"phrase": "they owe you your money back."
+},
+{
+"w": "you",
+"s": 26.158,
+"e": 26.316,
+"line": "L5",
+"phrase": "they owe you your money back."
+},
+{
+"w": "your",
+"s": 26.316,
+"e": 26.482,
+"line": "L5",
+"phrase": "they owe you your money back."
+},
+{
+"w": "money",
+"s": 26.482,
+"e": 26.79,
+"line": "L5",
+"phrase": "they owe you your money back."
+},
+{
+"w": "back.",
+"s": 26.79,
+"e": 26.964,
+"line": "L5",
+"phrase": "they owe you your money back."
+},
+{
+"w": "Even",
+"s": 27.234,
+"e": 27.541,
+"line": "L5",
+"phrase": "Even for weather."
+},
+{
+"w": "for",
+"s": 27.541,
+"e": 27.703,
+"line": "L5",
+"phrase": "Even for weather."
+},
+{
+"w": "weather.",
+"s": 27.703,
+"e": 28.044,
+"line": "L5",
+"phrase": "Even for weather."
+},
+{
+"w": "They",
+"s": 28.424,
+"e": 28.586,
+"line": "L6",
+"phrase": "They may offer a travel credit."
+},
+{
+"w": "may",
+"s": 28.586,
+"e": 28.74,
+"line": "L6",
+"phrase": "They may offer a travel credit."
+},
+{
+"w": "offer",
+"s": 28.74,
+"e": 29.041,
+"line": "L6",
+"phrase": "They may offer a travel credit."
+},
+{
+"w": "a",
+"s": 29.041,
+"e": 29.179,
+"line": "L6",
+"phrase": "They may offer a travel credit."
+},
+{
+"w": "travel",
+"s": 29.179,
+"e": 29.488,
+"line": "L6",
+"phrase": "They may offer a travel credit."
+},
+{
+"w": "credit.",
+"s": 29.488,
+"e": 29.804,
+"line": "L6",
+"phrase": "They may offer a travel credit."
+},
+{
+"w": "You",
+"s": 30.074,
+"e": 30.289,
+"line": "L6",
+"phrase": "You can say no."
+},
+{
+"w": "can",
+"s": 30.289,
+"e": 30.504,
+"line": "L6",
+"phrase": "You can say no."
+},
+{
+"w": "say",
+"s": 30.504,
+"e": 30.719,
+"line": "L6",
+"phrase": "You can say no."
+},
+{
+"w": "no.",
+"s": 30.719,
+"e": 30.934,
+"line": "L6",
+"phrase": "You can say no."
+},
+{
+"w": "Take",
+"s": 31.204,
+"e": 31.409,
+"line": "L6",
+"phrase": "Take it,"
+},
+{
+"w": "it,",
+"s": 31.409,
+"e": 31.594,
+"line": "L6",
+"phrase": "Take it,"
+},
+{
+"w": "and",
+"s": 31.774,
+"e": 31.947,
+"line": "L6",
+"phrase": "and the cash is usually gone."
+},
+{
+"w": "the",
+"s": 31.947,
+"e": 32.12,
+"line": "L6",
+"phrase": "and the cash is usually gone."
+},
+{
+"w": "cash",
+"s": 32.12,
+"e": 32.301,
+"line": "L6",
+"phrase": "and the cash is usually gone."
+},
+{
+"w": "is",
+"s": 32.301,
+"e": 32.466,
+"line": "L6",
+"phrase": "and the cash is usually gone."
+},
+{
+"w": "usually",
+"s": 32.466,
+"e": 32.967,
+"line": "L6",
+"phrase": "and the cash is usually gone."
+},
+{
+"w": "gone.",
+"s": 32.967,
+"e": 33.304,
+"line": "L6",
+"phrase": "and the cash is usually gone."
+},
+{
+"w": "In",
+"s": 33.664,
+"e": 33.856,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "Canada,",
+"s": 33.856,
+"e": 34.438,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "if",
+"s": 34.438,
+"e": 34.63,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "it's",
+"s": 34.63,
+"e": 34.832,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "weather,",
+"s": 34.832,
+"e": 35.246,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "the",
+"s": 35.246,
+"e": 35.448,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "airline",
+"s": 35.448,
+"e": 35.862,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "gets",
+"s": 35.862,
+"e": 36.075,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "forty-eight",
+"s": 36.075,
+"e": 36.657,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "hours",
+"s": 36.657,
+"e": 36.88,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "to",
+"s": 36.88,
+"e": 37.071,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "find",
+"s": 37.071,
+"e": 37.284,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "you",
+"s": 37.284,
+"e": 37.486,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "another",
+"s": 37.486,
+"e": 38.071,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "seat.",
+"s": 38.071,
+"e": 38.294,
+"line": "L7",
+"phrase": "In Canada, if it's weather, the airline gets forty-eight hours to find you another seat."
+},
+{
+"w": "If",
+"s": 38.564,
+"e": 38.741,
+"line": "L7",
+"phrase": "If it can't,"
+},
+{
+"w": "it",
+"s": 38.741,
+"e": 38.918,
+"line": "L7",
+"phrase": "If it can't,"
+},
+{
+"w": "can't,",
+"s": 38.918,
+"e": 39.114,
+"line": "L7",
+"phrase": "If it can't,"
+},
+{
+"w": "you",
+"s": 39.384,
+"e": 39.549,
+"line": "L7",
+"phrase": "you can pick the refund."
+},
+{
+"w": "can",
+"s": 39.549,
+"e": 39.715,
+"line": "L7",
+"phrase": "you can pick the refund."
+},
+{
+"w": "pick",
+"s": 39.715,
+"e": 39.889,
+"line": "L7",
+"phrase": "you can pick the refund."
+},
+{
+"w": "the",
+"s": 39.889,
+"e": 40.054,
+"line": "L7",
+"phrase": "you can pick the refund."
+},
+{
+"w": "refund.",
+"s": 40.054,
+"e": 40.394,
+"line": "L7",
+"phrase": "you can pick the refund."
+},
+{
+"w": "So",
+"s": 40.774,
+"e": 41.011,
+"line": "L8",
+"phrase": "So check your flight first."
+},
+{
+"w": "check",
+"s": 41.011,
+"e": 41.286,
+"line": "L8",
+"phrase": "So check your flight first."
+},
+{
+"w": "your",
+"s": 41.286,
+"e": 41.548,
+"line": "L8",
+"phrase": "So check your flight first."
+},
+{
+"w": "flight",
+"s": 41.548,
+"e": 41.836,
+"line": "L8",
+"phrase": "So check your flight first."
+},
+{
+"w": "first.",
+"s": 41.836,
+"e": 42.124,
+"line": "L8",
+"phrase": "So check your flight first."
+},
+{
+"w": "Still",
+"s": 42.394,
+"e": 42.7,
+"line": "L8",
+"phrase": "Still flying, but you can't go?"
+},
+{
+"w": "flying,",
+"s": 42.7,
+"e": 43.021,
+"line": "L8",
+"phrase": "Still flying, but you can't go?"
+},
+{
+"w": "but",
+"s": 43.021,
+"e": 43.299,
+"line": "L8",
+"phrase": "Still flying, but you can't go?"
+},
+{
+"w": "you",
+"s": 43.299,
+"e": 43.577,
+"line": "L8",
+"phrase": "Still flying, but you can't go?"
+},
+{
+"w": "can't",
+"s": 43.577,
+"e": 43.87,
+"line": "L8",
+"phrase": "Still flying, but you can't go?"
+},
+{
+"w": "go?",
+"s": 43.87,
+"e": 44.134,
+"line": "L8",
+"phrase": "Still flying, but you can't go?"
+},
+{
+"w": "Cancel",
+"s": 44.404,
+"e": 44.827,
+"line": "L8",
+"phrase": "Cancel before takeoff,"
+},
+{
+"w": "before",
+"s": 44.827,
+"e": 45.25,
+"line": "L8",
+"phrase": "Cancel before takeoff,"
+},
+{
+"w": "takeoff,",
+"s": 45.25,
+"e": 45.684,
+"line": "L8",
+"phrase": "Cancel before takeoff,"
+},
+{
+"w": "or",
+"s": 45.884,
+"e": 46.071,
+"line": "L8",
+"phrase": "or you could lose the credit too."
+},
+{
+"w": "you",
+"s": 46.071,
+"e": 46.269,
+"line": "L8",
+"phrase": "or you could lose the credit too."
+},
+{
+"w": "could",
+"s": 46.269,
+"e": 46.486,
+"line": "L8",
+"phrase": "or you could lose the credit too."
+},
+{
+"w": "lose",
+"s": 46.486,
+"e": 46.694,
+"line": "L8",
+"phrase": "or you could lose the credit too."
+},
+{
+"w": "the",
+"s": 46.694,
+"e": 46.891,
+"line": "L8",
+"phrase": "or you could lose the credit too."
+},
+{
+"w": "credit",
+"s": 46.891,
+"e": 47.286,
+"line": "L8",
+"phrase": "or you could lose the credit too."
+},
+{
+"w": "too.",
+"s": 47.286,
+"e": 47.494,
+"line": "L8",
+"phrase": "or you could lose the credit too."
+},
+{
+"w": "So,",
+"s": 47.814,
+"e": 48.059,
+"line": "L9",
+"phrase": "So, credit or cash? Which one would you take?"
+},
+{
+"w": "credit",
+"s": 48.059,
+"e": 48.574,
+"line": "L9",
+"phrase": "So, credit or cash? Which one would you take?"
+},
+{
+"w": "or",
+"s": 48.574,
+"e": 48.819,
+"line": "L9",
+"phrase": "So, credit or cash? Which one would you take?"
+},
+{
+"w": "cash?",
+"s": 48.819,
+"e": 49.09,
+"line": "L9",
+"phrase": "So, credit or cash? Which one would you take?"
+},
+{
+"w": "Which",
+"s": 49.09,
+"e": 49.374,
+"line": "L9",
+"phrase": "So, credit or cash? Which one would you take?"
+},
+{
+"w": "one",
+"s": 49.374,
+"e": 49.631,
+"line": "L9",
+"phrase": "So, credit or cash? Which one would you take?"
+},
+{
+"w": "would",
+"s": 49.631,
+"e": 49.915,
+"line": "L9",
+"phrase": "So, credit or cash? Which one would you take?"
+},
+{
+"w": "you",
+"s": 49.915,
+"e": 50.173,
+"line": "L9",
+"phrase": "So, credit or cash? Which one would you take?"
+},
+{
+"w": "take?",
+"s": 50.173,
+"e": 50.444,
+"line": "L9",
+"phrase": "So, credit or cash? Which one would you take?"
+}
+]
+}
