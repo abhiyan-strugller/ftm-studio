@@ -9,6 +9,9 @@
 - A warm, natural narrator talking to a friend.
 - An ending that makes people want more.
 
+## News only: realistic (Abhiyan, 2026-12-23)
+News looks and sounds real: photographic background and main subject, a natural human-sounding voice. This wins over "shiny" or miniature 3D styles. Education keeps the look above.
+
 ## Free to change (please do)
 New motion, angles, lenses, cinematic colour grades, scenes, transitions, sound design, techniques. Each video should look like its own film, not a template.
 
@@ -28,4 +31,5 @@ New motion, angles, lenses, cinematic colour grades, scenes, transitions, sound 
 5. Is voice clearly above music (about 10 dB), loudness near -14 LUFS, no clipping?
 6. Are motion and camera smooth (no flicker, smear or jumps)?
 7. Is it simplified where needed and honest about that (short "simplified model" note)?
-8. Would Abhiyan's first test videos look no better than this one?
+8. NEWS only: does every scene look like a real photo (no toy or cartoon look), does the voice sound like a person, and is the "AI illustration" tag always visible?
+9. Would Abhiyan's first test videos look no better than this one?

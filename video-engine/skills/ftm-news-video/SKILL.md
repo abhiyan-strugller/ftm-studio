@@ -15,8 +15,18 @@ Every number at the original source (agency or company release) or two solid out
 ## Script (about 35 s, longer is fine if it needs it)
 Talk like telling a friend: short sentences, no report language. 1) hook 2) what happened 3) what it means for you 4) a question. A small source badge on screen for every claim.
 
-## Visuals: animated news reel
-A new little world for this story (objects you can fly into: receipt, pump, house, server room), several angles, name tags, numbers that build on screen. Loop back to the first frame when it works.
+## Visuals: REALISTIC (Abhiyan, 2026-12-23; news only)
+News must look real, like a real camera shot, in BOTH the background and the main subject. No miniature worlds, snow globes, toy or fantasy machines, mascots or cartoon look.
+- `sh video-engine/realism/setup.sh`, then make each scene with `realism/photo.py` (about 4 minutes a shot; 6 to 8 shots). Start it early and write code while it runs. It must not run at the same time as the voice model (memory).
+- One clear main subject per shot, everyday real things and places tied to the story (pump nozzle, grocery shelf, mailbox, bank card reader, suitcase at a gate).
+- Look at every picture full size. Reroll with a new seed or prompt anything warped, too dark, or with garbled signs.
+- Make it move: `realism/move.py` (depth camera move), plus real-looking effects that fit (rain, snow, haze, light flicker, focus pull). A 3D object may be added only if it looks photographed.
+- All words, numbers, source badges and captions are drawn in code on top. Never ask the picture model for text.
+- Honesty: no people's faces, no real brands, logos, airlines or company names on objects, no fake documents or app screens made to look real, and never a scene that could pass as real footage of today's event or of a named place (no invented disaster shots). Keep a small "AI illustration" tag on screen for the whole video.
+- Loop back to the first frame when it works.
+
+## Voice: REALISTIC (news only)
+Qwen3-TTS "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", speaker Ryan, bfloat16, instruct "A real news reporter speaking to one viewer. Natural, grounded, confident and clear. Conversational pace with small breaths and pauses. No announcer voice, no excitement overacting." Make line by line, re-roll flat or robotic lines. Kokoro only if Qwen fails, and say so in the report.
 
 ## Caption
 Hook line, 2-3 short facts with sources, what it means, one question, 3-5 hashtags, "Educational only - not financial advice."

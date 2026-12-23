@@ -33,3 +33,4 @@ video-engine/.venv/
 video-engine/episodes/**/frames/
 *.mp4
 __pycache__/
+video-engine/.venv-img/
