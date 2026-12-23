@@ -10,7 +10,7 @@ RAW = f"https://raw.githubusercontent.com/{OWNER}/ftm-media/main"
 TZ = ZoneInfo("America/Edmonton")
 MAX_MB = {"news": 20, "education": 35}
 SECONDS = {"news": (20, 75), "education": (30, 210)}
-KEEP_DAYS = 3
+KEEP_DAYS = 1       # yesterday and newer stay; the public site has a 1 GB limit
 
 def git(*a, cwd):
     return subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
