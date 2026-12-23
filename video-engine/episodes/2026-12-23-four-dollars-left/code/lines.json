@@ -1,0 +1,86 @@
+[
+ {
+  "id": "l1a",
+  "text": "Four dollars.",
+  "voice": "af_heart",
+  "speed": 0.88
+ },
+ {
+  "id": "l1b",
+  "text": "That's about what America had left, from every hundred it took home last month.",
+  "voice": "af_heart",
+  "speed": 0.97
+ },
+ {
+  "id": "l2",
+  "text": "That's from the government report that came out this morning.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l3a",
+  "text": "In November, income grew three tenths of a percent.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l3b",
+  "text": "Spending grew four tenths.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l4a",
+  "text": "And prices? Up three point eight percent from a year ago.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l4b",
+  "text": "So what cost a hundred dollars back then, costs about a hundred and four now, on average.",
+  "voice": "af_heart",
+  "speed": 0.98
+ },
+ {
+  "id": "l5",
+  "text": "Month to month, though, prices barely moved.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l6",
+  "text": "And in Canada, it's calmer. Prices there are up two point four percent in a year.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l7a",
+  "text": "So what does it mean for you?",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l7b",
+  "text": "That four percent is the whole country, added together. Some people save more. Some save nothing.",
+  "voice": "af_heart",
+  "speed": 0.98
+ },
+ {
+  "id": "l8",
+  "text": "But it's easy to compare. If you take home four thousand a month, the same share is about a hundred and seventy dollars.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l9a",
+  "text": "So, be honest.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l9b",
+  "text": "Out of your last hundred dollars, how many did you keep?",
+  "voice": "af_heart",
+  "speed": 0.93
+ }
+]
