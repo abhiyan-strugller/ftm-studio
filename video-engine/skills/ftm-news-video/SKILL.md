@@ -25,6 +25,9 @@ News must look real, like a real camera shot, in BOTH the background and the mai
 - Honesty: no people's faces, no real brands, logos, airlines or company names on objects, no fake documents or app screens made to look real, and never a scene that could pass as real footage of today's event or of a named place (no invented disaster shots). Keep a small "AI illustration" tag on screen for the whole video.
 - Loop back to the first frame when it works.
 
+## Time: publish within 55 minutes of starting
+Research and script 12 min. At most 5 generated shots (about 22 min); reuse a shot with a new crop or move for extra scenes. Voice 7 min. Compose with OpenCV at 30 fps and encode 8 min. No long Blender renders. If running late, drop to 4 shots; never skip the fact check.
+
 ## Voice: REALISTIC (news only)
 Qwen3-TTS "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", speaker Ryan, bfloat16, instruct "A real news reporter speaking to one viewer. Natural, grounded, confident and clear. Conversational pace with small breaths and pauses. No announcer voice, no excitement overacting." Make line by line, re-roll flat or robotic lines. Kokoro only if Qwen fails, and say so in the report.
 

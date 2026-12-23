@@ -1,7 +1,7 @@
 # How the test videos were made (starting point, improve on it)
 Format: 1080x1920, 30 fps, H.264 yuv420p + AAC 48k, faststart. 2 CPU cores, no GPU.
 - 3D: Blender as a Python module (bpy), Cycles, 2-3 samples + denoising (about 4 s for a trivial frame; time real frames first and budget). Render shots in parallel with 2 processes; render at lower fps and interpolate only if frames stay clean. Restartable: skip frames already on disk.
-- Plan render time first. News: finish within 90 minutes total. Education: within 2.5 hours.
+- Plan render time first. News: publish within 55 minutes of the run starting (the upload run is 70 minutes after the morning start and 70 after the afternoon start). Education: within 2.5 hours.
 - Compose in OpenCV: crossfades, colour grade, glow. Tags, captions and graphics drawn with cairocffi.
 - Voice, education: Qwen3-TTS "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", speaker Aiden, instruct "A warm, curious documentary narrator talking to a friend. Relaxed, natural pace with small pauses, gentle excitement, clear words." About 6x realtime on CPU. Make line by line, re-roll bad lines.
 - Voice, news: Qwen3-TTS speaker Ryan, as written in skills/ftm-news-video (since 2026-12-23; Kokoro only as a fallback).
