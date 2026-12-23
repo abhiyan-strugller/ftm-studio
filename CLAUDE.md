@@ -1,3 +1,7 @@
+> **CHANGED 2026-12-23: the intraday card+reel model below is retired.** FTM now runs the
+> Video Engine (2 news + 2 education videos a day). Read `video-engine/RUNBOOK.md` first.
+> The sections below remain true for Post Planner behaviour, the past-row guard and the hard rules.
+
 # Follow the Money — how this actually runs
 
 Read this before changing anything about the daily automation. `README.md`
