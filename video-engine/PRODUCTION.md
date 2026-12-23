@@ -7,5 +7,5 @@ Format: 1080x1920, 30 fps, H.264 yuv420p + AAC 48k, faststart. 2 CPU cores, no G
 - Voice, news: Kokoro am_michael (engines/common/tts.py, model from the kokoro-onnx GitHub release).
 - Word timing and speech check: faster-whisper small.en. Pass it a 16 kHz numpy array, NOT a file path (the installed `av` library breaks file reading).
 - Music and effects: synthesized in code, new for each video, ducked under voice, hits on cuts.
-- Encode for size: news 15 MB or less, education 30 MB or less (two-pass, about 3 Mbps news, 2.2 Mbps education). The public media site has a 1 GB limit.
+- Encode for size: news 15 MB or less, education 22 MB or less (two-pass, about 3 Mbps news, 1.5 to 2.2 Mbps education). The public media site has a 1 GB limit.
 - The skill `deep-science-math-explainer` idea (colour-linked numbers, force arrows, synced voice) is welcome.
