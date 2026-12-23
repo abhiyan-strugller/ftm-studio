@@ -1,10 +1,42 @@
 {
   "date": "2026-12-22",
-  "posts": [],
+  "posts": [
+    {
+      "id": "2000",
+      "template": "plain",
+      "palette": "night",
+      "tag": "NEWS",
+      "accent": "gold",
+      "headline": "The AI trade stumbled: Nvidia fell 4.6% and chip stocks dropped ~5% after Congress voted to curb China chip sales.",
+      "source": "Source: AP, Capitalist Labs, S&P Global Ratings, Unusual Whales (Dec. 22, 2026)",
+      "source_url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "big": "4.6%",
+      "big_note": "how far Nvidia fell on Dec. 22 after Congress passed a bill to keep advanced AI chips out of China - the stock is now down about 27% in 2026",
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Chip ETF",
+        "data": [
+          ["Chip ETF", -4.7],
+          ["Nvidia", -4.6],
+          ["Nasdaq", -1.1],
+          ["S&P 500", -0.4]
+        ]
+      },
+      "data": {
+        "paragraphs": [
+          "Congress passed a bill to keep advanced AI chips out of China; it awaits the president's signature. Nvidia fell 4.6% to $134.93 and a big chip ETF ~4.7%, while the S&P 500 slipped just 0.4% (AP; Capitalist Labs, Dec. 22).",
+          "Who feels it: everyday investors. Nvidia is one of the largest S&P 500 holdings, so a 401(k) or TFSA index fund moved even as nine of eleven sectors rose. S&P Global cut Nvidia to AA-; it's now down ~27% in 2026 (Unusual Whales)."
+        ]
+      },
+      "caption": "A day when most stocks rose - and a lot of retirement accounts still slipped.\n\nOn Tuesday, Congress passed the Export Controls Modernization Act, a bill meant to keep the most advanced AI chips out of China. It cleared both the House and Senate and now awaits the president's signature.\n\nChipmakers took the blow. Nvidia fell 4.6% to $134.93 and a big semiconductor ETF dropped about 4.7%, while the S&P 500 slipped just 0.4% to 7,318.07 and the Dow barely moved. The same day, S&P Global Ratings cut Nvidia's credit rating a notch to AA-.\n\nHere's why it reaches you. Nvidia is one of the largest holdings in the S&P 500, so if your 401(k) or TFSA holds an index fund, this one stock moved your balance - even on a day when nine of eleven sectors rose. Nvidia is now down about 27% in 2026.\n\nMy take: this is what concentration risk looks like. When one company is this big, a single headline about China can quietly ding millions of accounts.\n\nDoes your retirement account lean more on chips than you realized? 👇\n\nSource: AP (market close); Capitalist Labs (Dec. 22 close); S&P Global Ratings; Unusual Whales (Nvidia YTD); CNBC.\nEducational only - not financial advice.\n\n#Nvidia #StockMarket #AIStocks #Investing #FollowTheMoney",
+      "scheduled_at": "2026-12-23T02:00:00.000Z"
+    }
+  ],
   "reels": [
     {
-      "slug": "2026-12-22-minimum-payment-trap-1700",
-      "scheduled_at": "2026-12-22T23:00:00.000Z"
+      "slug": "2026-12-22-chip-selloff-china-bill-2000",
+      "scheduled_at": "2026-12-23T02:00:00.000Z"
     }
   ]
 }

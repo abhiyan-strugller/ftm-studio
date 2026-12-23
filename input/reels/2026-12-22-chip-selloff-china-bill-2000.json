@@ -1,0 +1,92 @@
+{
+  "slug": "2026-12-22-chip-selloff-china-bill-2000",
+  "title": "The AI trade stumbled: Nvidia and chip stocks slid after Congress voted to curb China chip sales",
+  "type": "news",
+  "motif": "chip",
+  "style": {
+    "accent": "gold",
+    "first": "dark"
+  },
+  "slides": [
+    {
+      "kind": "hook",
+      "big": "4.6%",
+      "countup": true,
+      "lines": [
+        "How far Nvidia fell today -",
+        "after Washington moved on its China sales."
+      ],
+      "seconds": 4.4
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Congress passed a bill to keep the most",
+        "advanced AI chips out of China."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "It cleared the House and Senate -",
+        "now it awaits the president's signature."
+      ],
+      "seconds": 4.8
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "Chip stocks took the hit. The S&P 500",
+        "slipped just 0.4%."
+      ],
+      "chart": {
+        "type": "rank",
+        "unit": "%",
+        "highlight": "Chip ETF",
+        "data": [
+          ["Chip ETF", -4.7],
+          ["Nvidia", -4.6],
+          ["Nasdaq", -1.1],
+          ["S&P 500", -0.4]
+        ]
+      },
+      "seconds": 5.6
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "The twist: Nvidia is down about 27%",
+        "this year - and S&P cut its credit rating."
+      ],
+      "seconds": 5.2
+    },
+    {
+      "kind": "body",
+      "lines": [
+        "If you own an S&P 500 index fund,",
+        "Nvidia is one of its biggest holdings."
+      ],
+      "seconds": 5.0
+    },
+    {
+      "kind": "take",
+      "lines": [
+        "My take:",
+        "a day most stocks rose, yet the one",
+        "everyone owns dragged accounts down."
+      ],
+      "seconds": 5.4
+    },
+    {
+      "kind": "end",
+      "lines": [
+        "Does your retirement account lean",
+        "more on chips than you think?"
+      ],
+      "seconds": 4.4
+    }
+  ],
+  "source_line": "Sources: AP (market close) - S&P 500 -0.4% to 7,318.07, Dow 49,781.23, Nasdaq -1.1% to 24,745.98, Tue Dec. 22, 2026. Nvidia -4.6% to $134.93 and VanEck Semiconductor ETF -4.74% (Capitalist Labs, Dec. 22 close). S&P Global Ratings cut Nvidia to AA- from AA, negative outlook (Dec. 22). Nvidia down ~27% in 2026 (Unusual Whales). Export Controls Modernization Act passed the House and Senate and awaits the president's signature (Unusual Whales; CNBC; AP).",
+  "caption": "The AI trade just took a hit - and it landed in a lot of ordinary retirement accounts.\n\nOn Tuesday, Congress passed the Export Controls Modernization Act, a bill meant to keep the most advanced AI chips out of China. It cleared both the House and Senate and now awaits the president's signature (Unusual Whales; CNBC; AP).\n\nChipmakers took the blow. Nvidia fell 4.6% to $134.93 and a big semiconductor ETF dropped about 4.7%, while the S&P 500 slipped just 0.4% to 7,318.07 and the Dow barely moved (AP; Capitalist Labs, Dec. 22 close). The same day, S&P Global Ratings cut Nvidia's credit rating a notch to AA-.\n\nHere's the part that matters for you. Nvidia is one of the largest holdings in the S&P 500, so if your 401(k) or TFSA holds an index fund, this one stock moved your balance - even on a day when nine of eleven sectors rose. And Nvidia is now down about 27% in 2026 (Unusual Whales).\n\nMy take: this is what concentration risk looks like. When one company is this big, a political headline about China can quietly ding millions of retirement accounts.\n\nDoes your retirement account lean more on chips than you realized? 👇\n\n#Nvidia #StockMarket #AIStocks #Semiconductors #Investing #PersonalFinance #401k #WallStreet #ChipStocks #MoneyTok #Markets #FollowTheMoney\n\nEducational only - not financial advice."
+}
