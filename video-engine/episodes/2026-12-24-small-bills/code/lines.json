@@ -1,0 +1,80 @@
+[
+ {
+  "id": "l1a",
+  "text": "Some bank branches in Canada have been running short of cash.",
+  "voice": "af_heart",
+  "speed": 0.98
+ },
+ {
+  "id": "l1b",
+  "text": "And it started with a checklist.",
+  "voice": "af_heart",
+  "speed": 0.96
+ },
+ {
+  "id": "l2",
+  "text": "Last week, Canada's cyber agency told households: keep a small amount of emergency cash, in small bills.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l3a",
+  "text": "So people did, right before Christmas.",
+  "voice": "af_heart",
+  "speed": 0.98
+ },
+ {
+  "id": "l3b",
+  "text": "And at some branches, fives and tens ran short.",
+  "voice": "af_heart",
+  "speed": 0.98
+ },
+ {
+  "id": "l4",
+  "text": "Yesterday, the Bank of Canada said demand is above the normal holiday rush, and it has enough cash to meet it.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l5a",
+  "text": "So, is your money gone? No.",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "l5b",
+  "text": "An empty machine is a delivery problem. Your balance doesn't change.",
+  "voice": "af_heart",
+  "speed": 0.98
+ },
+ {
+  "id": "l6",
+  "text": "And the government says it's not a warning that an attack is about to happen.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l7a",
+  "text": "The US gives the same advice, and it isn't new.",
+  "voice": "af_heart",
+  "speed": 0.99
+ },
+ {
+  "id": "l7b",
+  "text": "Keep a little cash at home, in case cards and machines go down.",
+  "voice": "af_heart",
+  "speed": 0.99
+ },
+ {
+  "id": "l8a",
+  "text": "So, honestly.",
+  "voice": "af_heart",
+  "speed": 0.9
+ },
+ {
+  "id": "l8b",
+  "text": "How much cash is in your wallet, right now?",
+  "voice": "af_heart",
+  "speed": 0.95
+ }
+]
