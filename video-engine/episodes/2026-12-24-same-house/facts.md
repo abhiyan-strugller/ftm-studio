@@ -1,0 +1,28 @@
+# Facts: same house (news, slot 2026-12-24 17:00 Edmonton)
+Checked 2026-12-24, 14:13 to 14:37 Edmonton. News and government sites could not be opened directly in this session (the network policy blocks them), so every page was read through search results. The parent run cross-checked the main numbers separately.
+
+**Why this story:** Freddie Mac's weekly mortgage survey came out today at noon New York time, on its normal Thursday. It is an official release of the day, it hits everybody who buys, refinances or renews, and it is not one of the topics of the last three days.
+
+| # | What we say | Source | Checked | Period | What it means |
+|---|---|---|---|---|---|
+| 1 | The new US average came out today: 7.21% | Freddie Mac release "Mortgage Rates Average 7.21%", Dec 24, 2026: https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html ; https://finance.yahoo.com/real-estate/articles/mortgage-rates-average-7-21-170000445.html ; AP: https://www.washingtontimes.com/news/2026/dec/24/average-us-30-year-mortgage-rate-inching-721-week-remaining-hurdle/ | yes, original release + AP (search results) | Week ending Dec 24, 2026 | Average for a 30-year fixed-rate home loan. Up from 7.15% on Dec 17. A person's own rate depends on credit, down payment and lender. |
+| 2 | Last Christmas, it was 6.18% | Same release; and the release of Dec 24, 2025: https://www.globenewswire.com/news-release/2025/12/24/3210373/0/en/index.html ; https://www.foxbusiness.com/economy/mortgage-rates-december-24-2025 | yes, original releases | Week ending Dec 24, 2025 | Same survey, same week a year earlier. It was lower in between: 5.98% on Feb 26, 2026; the 52-week high was 7.40% on Oct 8, 2026. |
+| 3 | On a $400,000 loan: about $2,718 a month (spoken in full: "two thousand seven hundred eighteen"), a year ago $2,445 ("two thousand four hundred forty-five"), so $273 more every month | Our math: 30 years, fixed, 360 payments. 7.21% = $2,717.86; 6.18% = $2,444.69; difference $273.17. Same figures at https://thecompanychronicle.com/story/mortgage-rates-7-21-percent-freddie-mac-december-24-2026 and https://mlq.ai/news/30-year-mortgage-rate-climbs-to-721-adding-273mo-vs-last-year/ | yes, calculated + two reports | Dec 2026 vs Dec 2025 | Principal and interest only. No tax, insurance or fees. Two NEW loans compared, not a bill that rises for people who already have a loan. The badge says so from the first frame. |
+| 4 | Above 7% for fourteen weeks in a row | AP, Dec 24 (link in 1); Quartz counted 13 weeks on Dec 17: https://qz.com/how-mortgage-rates-went-from-below-6-to-13-straight-weeks-above-7 | yes, two outlets; parent run: 6.95% on Sept 17, 7.03% on Sept 24 | Sept 24 to Dec 24, 2026 | The weekly average, not daily quotes. |
+| 5 | Already have a fixed loan? Your rate doesn't move | What a fixed-rate loan is | yes | - | Taxes and insurance inside a monthly payment can still change; the badge says it. |
+| 6 | Canada: in May the Bank of Canada estimated payments on the last five-year loans from the pandemic would go up about 15% on average | Financial Stability Report 2026 (May 28): https://www.bankofcanada.ca/wp-content/uploads/2026/05/fsr2026.pdf ; https://www.bankofcanada.ca/2026/05/opening-statement-20260528/ | yes, original (search results), repeated by CP24, BNN Bloomberg, TD Economics | Renewals in the 12 months from May 2026; rates expected on May 19, 2026 | One group only: the last pandemic five-year fixed-payment loans, about 12% of mortgages. An older estimate, so voice and screen both say May. |
+| 7 | It has raised its rate twice since | Oct 28, to 2.50%: https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/ ; Dec 9, to 2.75%: https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/ | yes, original releases | Oct 28 and Dec 9, 2026 | The policy rate. Five-year fixed loans follow bond yields, not this rate directly, so we do not say how much the 15% changed. |
+| 8 | In late 2022, four quotes could have saved over $1,200 a year | Freddie Mac research, Feb 16, 2023: https://www.freddiemac.com/research/insight/20230216-when-rates-are-higher-borrowers-who-shop-around-save | yes, original (search results) + Inman | October and November 2022 | "At least four quotes". Rates were near 7% then too. It could have saved, it is not a promise for today; the badge says so. |
+
+## Left out on purpose
+- Almost 20% higher payments in Canada by mid-2027 (Better Dwelling about a Bank of Canada/OSFI staff paper of Nov 25, 2026): one secondary source, not confirmed. Not in the video or the caption.
+- Ratehub's 19.2% example: one invented borrower, not an average.
+- Why rates are up (Treasury yields, inflation, the war with Iran, the Fed's two increases since September): true according to AP, but it needs politics and more time than one line.
+- Where rates go next year. No forecasts.
+- 15-year loans (6.59%, up from 6.55%, 5.50% a year ago): correct, not needed.
+- Other leads: 16 US states raising the minimum wage on Jan 1 and Canada's lower CPP rate are strong follow-ups, but they did not break today. The X leads (Nvidia, Cybercab, solar factory, jets, coats, Swiss homes) are not a direct hit on many people's money. Odometer fees: nothing new confirmed.
+
+## Invented or simplified on screen
+- All pictures are made in code: door, keys, window, calculator, boxes, calendar. No real place, person or brand. "AI illustration" is on every frame.
+- The calculator shows our own result (2718). The red circle on January 15 is an example, not a date that matters. January 2027 does start on a Friday.
+- One key for each week above 7%; four keys for four quotes. A picture for counting, nothing more.
