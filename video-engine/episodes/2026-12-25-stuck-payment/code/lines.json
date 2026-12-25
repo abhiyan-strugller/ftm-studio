@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l1",
+  "text": "If your bill payment failed this week, it might not be your fault.",
+  "voice": "af_heart",
+  "speed": 0.98
+ },
+ {
+  "id": "l2a",
+  "text": "A cyberattack hit a company called C S G. You've probably never heard of it.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l2b",
+  "text": "But it handles bill payments for water utilities, landlords, towns and cable companies across the US.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l3a",
+  "text": "Its payment system went down on December seventeenth.",
+  "voice": "af_heart",
+  "speed": 0.99
+ },
+ {
+  "id": "l3b",
+  "text": "Yesterday, it said customers are coming back in stages, through this holiday weekend. But there's still no date for everyone.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l4a",
+  "text": "So, two things. First: don't just pay again.",
+  "voice": "af_heart",
+  "speed": 0.97
+ },
+ {
+  "id": "l4b",
+  "text": "Check your bank account. If the first payment is still pending, a second one can charge you twice.",
+  "voice": "af_heart",
+  "speed": 0.99
+ },
+ {
+  "id": "l5",
+  "text": "Second: ask about late fees. DC Water paused them. Don't assume yours did.",
+  "voice": "af_heart",
+  "speed": 0.98
+ },
+ {
+  "id": "l6a",
+  "text": "And C S G hasn't said publicly if customer data was taken.",
+  "voice": "af_heart",
+  "speed": 0.99
+ },
+ {
+  "id": "l6b",
+  "text": "So if a text says your payment failed, don't tap the link. Go straight to the company you pay.",
+  "voice": "af_heart",
+  "speed": 0.99
+ },
+ {
+  "id": "l7",
+  "text": "So, did one of your bills get stuck?",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ {
+  "id": "l8",
+  "text": "And Merry Christmas.",
+  "voice": "af_heart",
+  "speed": 0.92
+ }
+]
