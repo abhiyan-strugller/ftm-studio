@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l1",
+  "text": "Gas is the cheapest it's been since March. And it's still fifty cents a gallon more than last Christmas.",
+  "voice": "af_heart",
+  "speed": 1.05
+ },
+ {
+  "id": "l2a",
+  "text": "Triple eh says the US average was three thirty-five on Christmas Eve.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l2b",
+  "text": "On a fifteen gallon tank, that's about seven fifty more. Every fill-up.",
+  "voice": "af_heart",
+  "speed": 1.02
+ },
+ {
+  "id": "l3a",
+  "text": "What happened? The war with Iran choked off a key shipping lane for oil, and in May, gas hit four fifty-six.",
+  "voice": "af_heart",
+  "speed": 1.03
+ },
+ {
+  "id": "l3b",
+  "text": "Now more oil is getting out, so prices are coming down.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l4a",
+  "text": "But here's the price most drivers never look at: diesel.",
+  "voice": "af_heart",
+  "speed": 1.0
+ },
+ {
+  "id": "l4b",
+  "text": "It just fell below five dollars, for the first time since July. And it's still a dollar forty more than a year ago.",
+  "voice": "af_heart",
+  "speed": 1.06
+ },
+ {
+  "id": "l5",
+  "text": "You might never buy diesel. But the trucks that move your groceries, and your presents, do. So you can end up paying for it anyway.",
+  "voice": "af_heart",
+  "speed": 1.05
+ },
+ {
+  "id": "l6a",
+  "text": "In Canada, gas has been around a dollar forty a litre this month. Roughly fifteen cents more than last December.",
+  "voice": "af_heart",
+  "speed": 1.04
+ },
+ {
+  "id": "l6b",
+  "text": "And that's with the federal excise tax paused. Half of it comes back on February first.",
+  "voice": "af_heart",
+  "speed": 1.03
+ },
+ {
+  "id": "l7",
+  "text": "So, what does a gallon, or a litre, cost where you live?",
+  "voice": "af_heart",
+  "speed": 0.97
+ }
+]
