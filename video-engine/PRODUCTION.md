@@ -9,7 +9,9 @@ Format: 1080x1920, 30 fps, H.264 yuv420p + AAC 48k, faststart. 2 CPU cores, no G
 - Word timing and speech check: faster-whisper small.en. Pass it a 16 kHz numpy array, NOT a file path (the installed `av` library breaks file reading).
 - Music and effects: synthesized in code, new for each video, ducked under voice, hits on cuts.
 - Encode for QUALITY first, then size. These are detailed 3D renders: a low bitrate makes them look soft and blocky, which Abhiyan rejected on 2026-12-23.
-  Use `-c:v libx264 -preset fast -crf 21 -maxrate 5000k -bufsize 10000k -pix_fmt yuv420p -g 60 -c:a aac -b:a 192k -ar 48000 -movflags +faststart`.
-  That lands near 5 Mbps: about 30 MB for a 50 s video, about 60 MB for 100 s. Hard ceilings: news 35 MB, education 90 MB (publish.py refuses more; GitHub refuses any file over 100 MB).
+  NEWS: use `-c:v libx264 -preset fast -crf 21 -maxrate 5000k -bufsize 10000k -pix_fmt yuv420p -g 60 -c:a aac -b:a 192k -ar 48000 -movflags +faststart`.
+  EDUCATION: same line but `-crf 18 -maxrate 7000k -bufsize 14000k` (since 2026-12-25; Abhiyan wants better picture and is fine with bigger files). This replaces the lower maxrate in older episodes' finish.sh, so do not copy theirs.
+  Over 95 s, lower the education maxrate so it fits the ceiling: maxrate in kbps = 700000 / seconds - 200 (120 s = 5600k, 150 s = 4400k), bufsize = double.
+  News lands near 5 Mbps, about 30 MB for 50 s. Education lands at up to 7 Mbps, about 55 MB for 60 s and 85 MB for 95 s. Hard ceilings: news 35 MB, education 90 MB (publish.py refuses more; GitHub refuses any file over 100 MB).
   Never go below about 4 Mbps to hit a size target. Shorten the video instead.
 - The skill `deep-science-math-explainer` idea (colour-linked numbers, force arrows, synced voice) is welcome.
