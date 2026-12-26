@@ -3,9 +3,9 @@ from parts import *
 END=FR/30;mid=lambda a,b:(e_(a)+s_(b))/2
 CUTS=[('S1',0),('S1b',mid('l1a','l1b')),('S2',mid('l1b','l2')),('S3',mid('l2','l3')),('S4',mid('l3','l4')),('S5',mid('l4','l5')),('S6a',mid('l5','l6a')),('S6b',mid('l6a','l6b')),('S7',mid('l6b','l7')),('S8',mid('l7','l8')),('S9',mid('l8','l9a')),('S10',mid('l9b','l10')),('S11',mid('l10','l11')),('S12',mid('l11','l12')),('S13a',mid('l12','l13')),('S13b',w_('l13','so')-.14),('S14',mid('l14a','l14b')),('S15',mid('l14b','l15')),('S16',mid('l15','l16')),('S9b',w_('l16','but')-.10),('S17',mid('l16','l17')),('S18',mid('l17','l18')-.15)]
 IDS=[k for k,_ in CUTS];B={k:t for k,t in CUTS};_n=dict(zip(IDS,[t for _,t in CUTS[1:]]+[END]));E={k:_n[k] for k in IDS};SHOT={k:(int(round(B[k]*30)),int(round(E[k]*30))) for k in IDS}
-STEP=dict(S1=9,S1b=7,S2=6,S3=8,S4=5,S6a=6,S7=10,S8=6,S10=5,S11=9,S12=7,S13a=8,S13b=4,S15=10,S17=9,S18=9)
+STEP=dict(S1=9,S1b=7,S2=6,S3=8,S4=5,S6a=6,S7=10,S8=7,S10=6,S11=11,S12=9,S13a=9,S13b=5,S15=12,S17=12,S18=11)
 LOOP=dict(S5=(48,24),S6b=(40,20),S9=(18,12),S16=(64,16))      # frames in one turn, pictures rendered for it
-DENSE=dict(S1=(0,45,3),S8=(int((w_('l8','drop')-.15)*30),int((w_('l8','box')+.45)*30),3))   # stretches with closer keys
+DENSE=dict(S1=(0,45,3),S8=(int((w_('l8','drop')-.15)*30),int((w_('l8','box')+.45)*30),4))   # stretches with closer keys
 PAD=5
 def lt(k):return LOOP[k][0]/30
 def keys(k):
@@ -277,7 +277,7 @@ def S13b():
     light((2.0,-3.0,2.4),(0,-.3,.1),(1.2,1.2),130,(1,.95,.88));light((-2.6,-1.6,.6),(0,-.2,.2),(.5,1.6),80,(1,.32,.03));light((0,-1.4,2.0),(0,-.5,0),(1.8,.4),46,(1,.70,.35));light((2.4,-1.4,-1.6),(0,0,-.6),(1.2,.5),46,(.6,.10,1))
     camera(lambda t:(lerp((-1.65,-4.5,2.35),(-.85,-4.3,2.05),sm(t,a-.3,b+.3)),(0,-.38,.0)),42);P('slot',(-.75,-.12,.44))
 # ---------------- S15 six is six: three of them turn over
-FL=[w_('l15','only')-.30+.16*k for k in range(3)];DENSE['S15']=(int((FL[0]-.05)*30),int((FL[2]+.85)*30),3)
+FL=[w_('l15','only')-.30+.16*k for k in range(3)];DENSE['S15']=(int((FL[0]-.05)*30),int((FL[2]+.85)*30),4)
 S15P=[(-.84,.78),(.84,.78),(-.84,0),(.84,0),(-.84,-.78),(.84,-.78)]
 def S15():
     a,b=B['S15'],E['S15'];world('studio',.36,(.003,.004,.008),(.006,.012,.020),rot=60);gl=Mat('blk');gl.set(Base_Color=(.004,.006,.010),Roughness=.10,Coat_Weight=1.,Coat_Roughness=.04)

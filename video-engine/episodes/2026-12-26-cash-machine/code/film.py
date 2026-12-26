@@ -1,7 +1,7 @@
 """How the pictures are played: which loop phase belongs to which moment, extra camera moves, focus, brightness, light effects."""
 import math
 from shots import *
-EXPO=dict(S1=1.25,S1b=1.10,S2=1.35,S3=1.25,S4=1.3,S5=1.25,S6a=1.25,S6b=1.2,S7=1.12,S8=1.3,S9=1.3,S10=1.25,S11=1.3,S12=1.15,S13a=1.15,S13b=1.2,S15=1.15,S16=1.15,S17=1.1,S18=1.0)
+EXPO=dict(S1=1.25,S1b=1.10,S2=1.35,S3=1.25,S4=1.3,S5=1.25,S6a=1.25,S6b=1.2,S7=1.12,S8=1.12,S9=1.3,S10=1.25,S11=1.3,S12=1.15,S13a=1.15,S13b=1.2,S15=1.15,S16=1.15,S17=1.1,S18=1.0)
 C0=s_('l9b')+.05                                   # the moment the first counted note breaks the beam; then one every .6 s
 def phi(t):
     """S9: slow before the count, then one note per beat"""
