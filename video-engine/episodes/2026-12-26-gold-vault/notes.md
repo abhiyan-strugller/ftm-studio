@@ -1,0 +1,5 @@
+# Build notes (2026-12-25 evening run)
+- `setup.sh` fails in this environment: the network policy blocks download.pytorch.org and huggingface.co, so there is no Qwen voice, torch or faster-whisper. What worked: `pip install bpy cairocffi opencv-python-headless numpy scipy soundfile soxr kokoro-onnx sherpa-onnx OpenEXR` in `video-engine/.venv`, plus the Kokoro model (kokoro-onnx GitHub release `model-files-v1.0`) and the parakeet and whisper small.en models (sherpa-onnx GitHub release `asr-models`), unpacked under `$ASR_DIR` as `kokoro/`, `parakeet/`, `whisper/`.
+- Render: about 320 keys at 4-6 samples, 20-25 s each per process (two processes, two threads each), in-betweens built from Cycles motion vectors (`code/interp.py`). Good for slow cameras. Not for a turning part seen against a dark gap: the edges broke up at 6-frame spacing, so frames 867-922 (the cylinder turn) are rendered one by one (`SUB` in `code/shots.py`, chain in `code/turn.sh`).
+- Look at fast-moving parts at full size, not only on small contact sheets. The fault did not show in the numbers or on the sheets.
+- Time: start 21:10, first full film 23:19, fixed and published 23:42.
