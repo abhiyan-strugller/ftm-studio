@@ -1,98 +1,114 @@
-"""Turns finished keys into 30 fps film: neighbours are averaged along the motion (calms the denoiser), then every in-between frame is built from the two keys around it with their exact motion vectors.
-Keys are prepared once and cached as .npz"""
-import sys,os,math,json,numpy as np,cv2;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-import keyio as K
+"""Turns finished keys into 30 fps film. A key gets its light bloom, film colour and sharpness once; neighbours are averaged along the motion (calms the denoiser); every in-between frame is built from the two keys around it with their exact motion vectors. Loops close on themselves, and get their camera move from the depth picture.
+python interp.py prep S1 S2 ...   (waits for keys and prepares each one as soon as its neighbours exist)"""
+import sys,os,math,json,bisect,numpy as np,cv2;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import keyio as K,film as Z
 H,W=1920,1080;KD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','frames','keys');PD=KD+'/../prep';os.makedirs(PD,exist_ok=True)
-yy,xx=np.mgrid[0:H,0:W].astype(np.float32);EXPO=dict(S1=1.05,S2a=1.12,S2b=1.0,S3=1.10,S4a=.95,S4b=1.2,S4c=1.05,S4cx=1.05,S4cy=1.05,S4d=1.15,S4e=1.1,S5a=1.25,S5b=1.05,S6a=1.15,S6b=1.05,S7=1.12,S7x=1.12,S7y=1.12,S8=1.15)
+yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
 rm=lambda a,fx,fy,m=1:cv2.remap(a,xx+fx,yy+fy,m,borderMode=cv2.BORDER_REPLICATE)
+LU=np.array([.114,.587,.299],np.float32)
+def look(r,expo):
+    """bloom in real light, then film colour, then saturation and sharpness"""
+    s=cv2.resize(r,None,fx=.25,fy=.25,interpolation=cv2.INTER_AREA);hi=np.clip(s-1.05,0,6);g=cv2.GaussianBlur(hi,(0,0),3)*.16+cv2.GaussianBlur(hi,(0,0),10)*.13+cv2.GaussianBlur(hi,(0,0),34)*.13;r=r+cv2.resize(g,(r.shape[1],r.shape[0]),interpolation=cv2.INTER_LINEAR)
+    a=K.tone(r,expo);a=cv2.resize(a,(W,H),interpolation=cv2.INTER_LANCZOS4);a=a+.55*(a-cv2.GaussianBlur(a,(0,0),1.25));l=(a@LU)[...,None];a=l+(a-l)*1.34;return np.clip(a,0,1)
+def front(v,z):
+    """edge pixels take the motion of the nearest surface around them, so no thin ghost lines stay behind"""
+    P=cv2.copyMakeBorder(z,1,1,1,1,cv2.BORDER_REPLICATE);Q=cv2.copyMakeBorder(v,1,1,1,1,cv2.BORDER_REPLICATE);h,w=z.shape;bz=z.copy();bv=v.copy()
+    for dy in(-1,0,1):
+        for dx in(-1,0,1):q=P[1+dy:1+dy+h,1+dx:1+dx+w];m=q<bz*.995;bz[m]=q[m];bv[m]=Q[1+dy:1+dy+h,1+dx:1+dx+w][m]
+    return bv,bz
 _raw={}
 def raw(s,i):
-    """tone-mapped colour, depth, motion to previous key, motion to next key (pixels, y down)"""
+    """film colour, depth, motion to previous key, motion to next key (pixels, y down)"""
     if (s,i) not in _raw:
         if len(_raw)>4:_raw.pop(next(iter(_raw)))
-        r,z,v=K.load(f'{KD}/{s}_{i:03d}.exr');P=np.dstack([v[...,0],-v[...,1]]);N=np.dstack([-v[...,2],v[...,3]]);z=np.minimum(z,1e4)
-        if s=='S1':P,N,z=panels(i,P,N,z)
-        _raw[s,i]=(K.tone(r,EXPO[s]),z.astype(np.float32),P.astype(np.float32),N.astype(np.float32))
+        r,z,v=K.load(f'{KD}/{s}_{i:03d}.exr');k=H/r.shape[0];v,z=front(v,np.minimum(z,1e4));up=lambda a:cv2.resize(a,(W,H),interpolation=cv2.INTER_NEAREST);v=up(v)*k;z=up(z)
+        _raw[s,i]=(look(r,Z.EXPO.get(s,1.12)).astype(np.float32),z.astype(np.float32),np.dstack([v[...,0],-v[...,1]]).astype(np.float32),np.dstack([-v[...,2],v[...,3]]).astype(np.float32))
     return _raw[s,i]
-def panels(i,P,N,z):
-    """the ceiling lamps carry no motion in the render: work theirs out from the camera (they hang at 2.95 m)"""
-    import bpy;from mathutils import Vector
-    T=json.load(open(KD+'/S1.json'))['times'];f=31/36*1920;m=z>9e3;d0=T[1]-T[0]
-    def cam(t):l=Vector((.16-.10*sm(t,0,5.6),-3.75+2.35*max(0,t/5.6)**1.15,1.42+.06*t/5.6));tg=Vector((-.02,3.,1.62-.02*t));return np.array(l),np.array((tg-l).to_track_quat('-Z','Y').to_matrix())
-    def sm(t,a,b):x=min(1,max(0,(t-a)/(b-a)));return x*x*(3-2*x)
-    l,R=cam(T[i]);px,py=xx[m]+.5,yy[m]+.5;d=np.stack([(px-540)/f,-(py-960)/f,-np.ones_like(px)],-1)@R.T;k=(2.95-l[2])/np.where(np.abs(d[:,2])<1e-4,1e-4,d[:,2]);ok=(k>0)&(k<40);X=l+d*k[:,None]
-    for t,A in((T[i]-d0,P),(T[i]+d0,N)):
-        l2,R2=cam(t);q=(X-l2)@R2;u=540+f*q[:,0]/-q[:,2];v=960-f*q[:,1]/-q[:,2];g=np.zeros((len(px),2),np.float32);g[ok]=np.stack([u-px,v-py],-1)[ok];A[m]=np.clip(g,-400,400)
-    zz=z[m];zz[ok]=k[ok];z[m]=zz;return P,N,z
-def count(s):return len(json.load(open(f'{KD}/{s}.json'))['times'])
+_j={}
+def info(s):
+    if s not in _j:_j[s]=json.load(open(f'{KD}/{s}.json'))
+    return _j[s]
+def count(s):return len(info(s)['times'])
+def nb(s,i,d):
+    n=count(s);j=i+d;return j%n if s in Z.LOOP else (j if 0<=j<n else None)
 def prep(s,i):
     p=f'{PD}/{s}_{i:03d}.npz'
     if os.path.exists(p):return
     a,z,P,N=raw(s,i);acc=a*.5;w=np.full((H,W,1),.5,np.float32)
-    for j,F in((i-1,P),(i+1,N)):
-        if 0<=j<count(s):
-            b,zb,_,_=raw(s,j);q=rm(b,F[...,0],F[...,1],cv2.INTER_CUBIC);e=np.abs(cv2.blur(q,(5,5))-cv2.blur(a,(5,5))).max(2);k=.25*np.clip(1.5-e/.030,0,1)[...,None];acc+=q*k;w+=k
+    for j,F in((nb(s,i,-1),P),(nb(s,i,1),N)):
+        if j is not None:b=raw(s,j)[0];q=rm(b,F[...,0],F[...,1],cv2.INTER_CUBIC);e=np.abs(cv2.blur(q,(5,5))-cv2.blur(a,(5,5))).max(2);k=.25*np.clip(1.5-e/.030,0,1)[...,None];acc+=q*k;w+=k
     c=np.clip(acc/w,0,1);np.savez(p+'.tmp.npz',c=(c*65535+.5).astype(np.uint16),z=z.astype(np.float32),P=P.astype(np.float16),N=N.astype(np.float16));os.replace(p+'.tmp.npz',p)
 _c={}
 def key(s,i):
     if (s,i) not in _c:
-        while len(_c)>3:_c.pop(next(iter(_c)))
-        d=np.load(f'{PD}/{s}_{i:03d}.npz');_c[s,i]=(d['c'].astype(np.float32)/65535,d['z'],d['P'].astype(np.float32),d['N'].astype(np.float32))
-    return _c[s,i]
+        while len(_c)>(16 if s in Z.LOOP and count(s)<=16 else 3):_c.pop(next(iter(_c)))
+        d=np.load(f'{PD}/{s}_{i:03d}.npz');_c[s,i]=(d['c'],d['z'],d['P'],d['N'])
+    c,z,P,N=_c[s,i];return c.astype(np.float32)/65535,z,P.astype(np.float32),N.astype(np.float32)
 def movers(F):
     """typical motions of things that move on their own (up to 4), so fast parts are found even where the picture behind them stands still"""
     g=F[::12,::12].reshape(-1,2);m=np.median(g,0);g=g[np.hypot(*(g-m).T)>14]
     if len(g)<18:return []
     k=min(4,max(1,len(g)//40));_,_,c=cv2.kmeans(g.astype(np.float32),k,None,(3,12,.5),2,cv2.KMEANS_PP_CENTERS);return list(c)
+h2,w2=H//2,W//2;y2_,x2_=yy[:h2,:w2],xx[:h2,:w2];rh=lambda a,fx,fy:cv2.remap(a,x2_+fx,y2_+fy,1,borderMode=cv2.BORDER_REPLICATE)
 def fixed(F,t,fx,fy,n=4):
-    for _ in range(n):g=rm(F,fx,fy);fx,fy=-t*g[...,0],-t*g[...,1]
-    g=rm(F,fx,fy);return fx,fy,np.hypot(fx+t*g[...,0],fy+t*g[...,1])
-def solve(F,t,z):
-    """where did the pixel that is at x now sit in the key? y = x - t*F(y). Several starting guesses; of those that settle, the nearest surface wins"""
-    o=np.zeros((H,W),np.float32);fx,fy,r=fixed(F,t,o,o);C_=movers(F)
+    for _ in range(n):g=rh(F,fx,fy);fx,fy=-t*g[...,0],-t*g[...,1]
+    g=rh(F,fx,fy);return fx,fy,np.hypot(fx+t*g[...,0],fy+t*g[...,1])
+def solve(F0,t,z0):
+    """where did the pixel that is at x now sit in the key? y = x - t*F(y). Several starting guesses; of those that settle, the nearest surface wins. Searched at half size, finished at full size"""
+    F=F0[::2,::2]*.5;z=z0[::2,::2];o=np.zeros((h2,w2),np.float32);fx,fy,r=fixed(F,t,o,o);C_=movers(F0)
     if C_:
-        zz=rm(z,fx,fy)
+        zz=rh(z,fx,fy)
         for c in C_:
-            x2,y2,r2=fixed(F,t,o-t*float(c[0]),o-t*float(c[1]),3);in_=(xx+x2>=0)&(xx+x2<=W-1)&(yy+y2>=0)&(yy+y2<=H-1);z2=rm(z,x2,y2);b=in_&(r2<1.)&((r>=1.)|(z2<zz*.985));fx=np.where(b,x2,fx);fy=np.where(b,y2,fy);r=np.where(b,r2,r);zz=np.where(b,z2,zz)
-    return fx,fy,r
-def between(s,i,t):
-    if t<.004:c=key(s,i)[0];return c*.87+cv2.GaussianBlur(c,(3,3),.8)*.13,key(s,i)[1]       # in-betweens are a hair softer: match them
-    a,za,_,Na=key(s,i);b,zb,Pb,_=key(s,i+1)
+            x2,y2,r2=fixed(F,t,o-t*float(c[0])*.5,o-t*float(c[1])*.5,3);in_=(x2_+x2>=0)&(x2_+x2<=w2-1)&(y2_+y2>=0)&(y2_+y2<=h2-1);z2=rh(z,x2,y2);b=in_&(r2<.6)&((r>=.6)|(z2<zz*.985));fx=np.where(b,x2,fx);fy=np.where(b,y2,fy);r=np.where(b,r2,r);zz=np.where(b,z2,zz)
+    fx,fy=(cv2.resize(q,(W,H),interpolation=cv2.INTER_NEAREST)*2 for q in(fx,fy))
+    for _ in range(2):g=rm(F0,fx,fy);px,py=fx,fy;fx,fy=-t*g[...,0],-t*g[...,1]
+    return fx,fy,np.hypot(fx-px,fy-py)
+def between(s,i,j,t):
+    if t<.004:c,z,_,_=key(s,i);return c*.87+cv2.GaussianBlur(c,(3,3),.8)*.13,z       # in-betweens are a hair softer: match them
+    a,za,_,Na=key(s,i);b,zb,Pb,_=key(s,j)
     ax,ay,ra=solve(Na,t,za);bx,by,rb=solve(Pb,1-t,zb);A,B=rm(a,ax,ay,cv2.INTER_CUBIC),rm(b,bx,by,cv2.INTER_CUBIC);zA,zB=rm(za,ax,ay),rm(zb,bx,by)
     out=lambda fx,fy:((xx+fx<0)|(xx+fx>W-1)|(yy+fy<0)|(yy+fy>H-1)).astype(np.float32)
-    # a pixel is unreliable if the search did not settle, came from outside the picture, or sits behind what the other key shows
-    ea=np.clip(ra/1.5-.4,0,1)+out(ax,ay);eb=np.clip(rb/1.5-.4,0,1)+out(bx,by)
+    # a pixel is unreliable if the search did not settle or came from outside the picture
+    ea=np.minimum(1,np.clip(ra/1.5-.4,0,1)+out(ax,ay));eb=np.minimum(1,np.clip(rb/1.5-.4,0,1)+out(bx,by))
     df=np.abs(cv2.blur(A,(3,3))-cv2.blur(B,(3,3))).max(2);dis=np.clip((df-.05)/.10,0,1)
-    # consistency: follow A to key b and look whether key b agrees that it came from there
-    ga=rm(Na,ax,ay);pb=rm(Pb,ax+ga[...,0],ay+ga[...,1]);ca=np.clip((np.hypot(ga[...,0]+pb[...,0],ga[...,1]+pb[...,1])-1.5)/4,0,1)
-    gb=rm(Pb,bx,by);na=rm(Na,bx+gb[...,0],by+gb[...,1]);cb=np.clip((np.hypot(gb[...,0]+na[...,0],gb[...,1]+na[...,1])-1.5)/4,0,1)
-    # ca high: A's surface is hidden in b -> visible only in a (disappearing) ; near surface wins where both disagree
-    near=np.clip((zB-zA)/(.02*np.minimum(zA,zB)+1e-3),-1,1)        # >0: A nearer
-    ea,eb=np.minimum(1,ea),np.minimum(1,eb);near=np.where(near>0,near*(1-ea),near*(1-eb));wa=(1-t)*np.exp(-8*ea+dis*2.4*near);wb=t*np.exp(-8*eb-dis*2.4*near)      # only a trusted surface may win by being nearer
+    near=np.clip((zB-zA)/(.02*np.minimum(zA,zB)+1e-3),-1,1);near=np.where(near>0,near*(1-ea),near*(1-eb));wa=(1-t)*np.exp(-8*ea+dis*2.4*near);wb=t*np.exp(-8*eb-dis*2.4*near)      # where both disagree the nearer, trusted surface wins
     k=wa/(wa+wb+1e-9);k=cv2.blur(k,(5,5))[...,None];return A*k+B*(1-k),zA*k[...,0]+zB*(1-k[...,0])
-DENSE=dict(S7=('S7x','S7y'),S4c=('S4cx','S4cy'))      # stretches with closer keys
-def frame(s,t):
-    if s in DENSE:
-        for q in DENSE[s]:
-            if os.path.exists(f'{KD}/{q}.json') and info(q)['times'][0]<=t+1e-4 and t<=info(q)['times'][-1]+1e-4 and os.path.exists(f'{PD}/{q}_{count(q)-1:03d}.npz'):s=q
-    J=info(s);d=J['times'][1]-J['times'][0];u=min(len(J['times'])-1-1e-6,max(0,(t-J['times'][0])/d));i=int(u);f=u-i
-    if f>.996:i,f=i+1,0.
-    return between(s,i,f)
-_j={}
-def info(s):
-    if s not in _j:_j[s]=json.load(open(f'{KD}/{s}.json'))
-    return _j[s]
+def flow(s,t):
+    """motion (pixels to the next picture) at this moment, good enough for a shutter blur"""
+    s2,i,j,f=place(s,t);N=key(s2,i)[3];return rm(N,-f*N[...,0],-f*N[...,1])
+def place(s,t):
+    """-> source shot, key index, next key index, fraction"""
+    s,t=Z.source(s,t);T=info(s)['times'];n=len(T)
+    if s in Z.LOOP:u=(t/Z.lt(s))%1*n;i=int(u)%n;return s,i,(i+1)%n,u-int(u)
+    t=min(T[-1]-1e-6,max(T[0],t));i=min(n-2,bisect.bisect_right(T,t+1e-6)-1);f=(t-T[i])/(T[i+1]-T[i]);return (s,i+1,min(n-1,i+2),0.) if f>.996 else (s,i,i+1,max(0,f))
+def frame(s,t):s2,i,j,f=place(s,t);return between(s2,i,j,f)
+def point0(s,name,t):
+    s2,i,j,f=place(s,t);p=info(s2)['pts'][name];return tuple((p[i][k]*(1-f)+p[j][k]*f)*(W,H,1)[k] for k in(0,1,2))
+def view(s,t):
+    """extra camera move on top of the picture: scale, centre, shift, parallax (pixels at the reference depth), reference depth"""
+    return Z.view(s,t)
+def moved(s,t,im,z):
+    q=view(s,t)
+    if q is None:return im,z
+    k,cx,cy,dx,dy,px,py,zr=q;fx=(xx-cx-dx)/k+cx-xx;fy=(yy-cy-dy)/k+cy-yy
+    if px or py:
+        zs=cv2.erode(z,np.ones((9,9),np.uint8));zs=cv2.GaussianBlur(zs,(0,0),4)          # near things keep their outline
+        ax,ay=fx,fy
+        for _ in range(3):d=zr/np.maximum(rm(zs,ax,ay),.3)-1;d=np.clip(d,-1,1.5);ax,ay=fx-px*d/k,fy-py*d/k
+        fx,fy=ax,ay
+    return rm(im,fx.astype(np.float32),fy.astype(np.float32),cv2.INTER_CUBIC),rm(z,fx.astype(np.float32),fy.astype(np.float32))
 def point(s,name,t):
-    J=info(s);T=J['times'];d=T[1]-T[0];u=min(len(T)-1-1e-6,max(0,(t-T[0])/d));i=int(u);f=u-i;p=J['pts'][name];return tuple((p[i][k]*(1-f)+p[i+1][k]*f)*(W,H,1)[k] for k in(0,1,2))
+    x,y,z=point0(s,name,t);q=view(s,t)
+    if q is None:return x,y,z
+    k,cx,cy,dx,dy,px,py,zr=q;d=min(1.5,max(-1,zr/max(z,.3)-1));return (x-cx+px*d/k)*k+cx+dx,(y-cy+py*d/k)*k+cy+dy,z
 if __name__=='__main__':
-    cv2.setNumThreads(2);import time
+    cv2.setNumThreads(1);import time
     if sys.argv[1]=='prep':
-        # wait for keys to appear and prepare each one as soon as its neighbours exist
         for s in sys.argv[2:]:
             while not os.path.exists(f'{KD}/{s}.json'):time.sleep(5)
-            n=count(s)
-            for i in range(n):
-                while not all(os.path.exists(f'{KD}/{s}_{j:03d}.exr') for j in range(max(0,i-1),min(n,i+2))):time.sleep(5)
+            n=count(s);L=[i for i in range(n)]
+            for i in L:
+                while not all(j is None or os.path.exists(f'{KD}/{s}_{j:03d}.exr') for j in(nb(s,i,-1),i,nb(s,i,1))):time.sleep(4)
                 prep(s,i)
             print(time.strftime('%H:%M:%S'),'prepared',s,n,flush=True)
         print('PREPDONE',flush=True)
