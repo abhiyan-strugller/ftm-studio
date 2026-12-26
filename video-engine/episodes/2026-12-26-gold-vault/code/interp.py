@@ -70,9 +70,10 @@ def between(s,i,t):
     near=np.clip((zB-zA)/(.02*np.minimum(zA,zB)+1e-3),-1,1)        # >0: A nearer
     ea,eb=np.minimum(1,ea),np.minimum(1,eb);near=np.where(near>0,near*(1-ea),near*(1-eb));wa=(1-t)*np.exp(-8*ea+dis*2.4*near);wb=t*np.exp(-8*eb-dis*2.4*near)      # only a trusted surface may win by being nearer
     k=wa/(wa+wb+1e-9);k=cv2.blur(k,(5,5))[...,None];return A*k+B*(1-k),zA*k[...,0]+zB*(1-k[...,0])
+DENSE=dict(S7=('S7x','S7y'),S4c=('S4cx','S4cy'))      # stretches with closer keys
 def frame(s,t):
-    if s=='S7':
-        for q in('S7x','S7y'):
+    if s in DENSE:
+        for q in DENSE[s]:
             if os.path.exists(f'{KD}/{q}.json') and info(q)['times'][0]<=t+1e-4 and t<=info(q)['times'][-1]+1e-4 and os.path.exists(f'{PD}/{q}_{count(q)-1:03d}.npz'):s=q
     J=info(s);d=J['times'][1]-J['times'][0];u=min(len(J['times'])-1-1e-6,max(0,(t-J['times'][0])/d));i=int(u);f=u-i
     if f>.996:i,f=i+1,0.

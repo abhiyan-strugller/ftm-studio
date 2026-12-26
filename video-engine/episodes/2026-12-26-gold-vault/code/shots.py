@@ -217,6 +217,7 @@ def S7():
     camera(lambda t:(lambda u:((-.26+.38*u,-1.04+.06*u,.44-.05*u),(0,.06,.090)))((t-B[13])/(B[14]-B[13])),53)
 SUB=dict(S7x=('S7',int((OUT[0]+.35)*30),int((OUT[1]+.02)*30),4),S7y=('S7',int((SH-.42)*30),int((SH+1.05)*30),4))      # denser keys where things move fast
 S7x=S7y=S7
+_qa,_qb=int(QT[0]*30)-1,math.ceil(QT[1]*30)+1;_qm=(_qa+_qb)//2;SUB['S4cx']=('S4c',_qa,_qm,1);SUB['S4cy']=('S4c',_qm,_qb,1);S4cx=S4cy=S4c      # the turn of the cylinder: every frame rendered, no in-betweens (edges broke up at 6-frame spacing)
 # ---------------- S8 next time: inside a cash machine
 def S8():
     world('studio',.5,(.003,.006,.012),(.008,.016,.030),rot=80);st=steel('st',(.50,.54,.58),(.16,.3),(1,30,30),12);dk=paint('dk',(.03,.045,.06),.32,9);rb=paint('rb',(.035,.035,.04),.6,40);cy=emit('cy',(.05,.75,1),10);rd=emit('rd',(1,.08,.04),18);nt=picture('note',TEX+'note.png',.5,.12);wt=paint('wt',(.75,.80,.82),.5);W=.26
