@@ -29,6 +29,14 @@ Pick the row from the current Edmonton hour (21 -> education for tomorrow 12:00;
 ## Effort
 Abhiyan asked for Claude Opus 5.6 at xhigh effort. Do steps 4-7 in an Agent with model "opus", effort "xhigh", in the foreground, and give it these files. If the Agent tool is missing, do the work yourself and say so in the report.
 
+## If a run dies (usage limit, crash) - added 2026-12-26 after the gold-vault failure
+On 2026-12-25 two education slots were never made: the run hit the usage limit after about 2 hours with nothing pushed, and everything it did was lost. Then an old video was re-queued into the empty slot and posted twice. Rules from now on:
+1. SAVE EARLY. After the facts, after the script + prompt, and after each milestone (voice, keyframes, final encode) commit the episode folder (text and code) and push the work branch. Do not wait for the end. Push the topics.csv row (`building`) to main at the very start.
+2. RESUME, DO NOT RESTART. At step 1, read topics.csv. If a row is `failed` or `building` and its slot has no READY line, run `git ls-remote origin` for its work branch, check it out and continue from the saved facts, script, prompt and code. Keep the same topic and teaser promise.
+3. CATCH UP. Build the oldest missing slot first. For EDUCATION whose slot has passed, use the next free 12:00 or 20:00 (never a time in the past). For NEWS whose slot has passed, skip it. A missing slot is never filled by re-posting an old video.
+4. WHEN THE LIMIT WARNING APPEARS, stop starting new work: push everything saved, set the topics.csv row to `failed - resume from <branch>`, push main, and report. The next scheduled run (every build run already fires on its own schedule, including right after a limit resets) resumes from step 2.
+5. Never queue an education video whose slot date is before today. It has already posted.
+
 ## Limits that do not move
 - Never post to Facebook. Only the upload task touches Post Planner.
 - ftm-studio/ftm-media only. Never touch TempleFront repos, tasks or profile.
