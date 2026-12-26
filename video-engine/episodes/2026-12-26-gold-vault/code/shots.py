@@ -5,6 +5,7 @@ B=[0,mid('l1','l2'),mid('l3a','l3b'),mid('l3b','l4'),mid('l4','l5'),w_('l5','thr
 IDS=['S1','S2a','S2b','S3','S4a','S4b','S4c','S4d','S4e','S5a','S5b','S6a','S6b','S7','S8'];STEP=dict(S1=8,S2a=9,S2b=12,S3=8,S4a=8,S4b=9,S4c=6,S4d=8,S4e=6,S5a=8,S5b=12,S6a=10,S6b=8,S7=10,S8=6)
 SHOT={k:(int(round(B[i]*30)),int(round(B[i+1]*30))) for i,k in enumerate(IDS)};PAD=5
 def keys(k):
+    if k in SUB:_,a,b,st=SUB[k];return [(a+i*st)/30 for i in range(math.ceil((b-a)/st)+1)]
     a,b=SHOT[k];a=max(0,a-PAD);b=min(FR-1,b+PAD);n=max(2,math.ceil((b-a)/STEP[k])+1);return [(a+i*STEP[k])/30 for i in range(n)]
 def P(n,p,o=None):PTS[n]=(o,p)
 # ---------------- S1 restricted gate, a street of gold behind it
@@ -214,6 +215,8 @@ def S7():
         move(q,lambda t,x=x,y=y,r=r,i=i,z=z:(lambda u:dict(loc=((x-1.6*(1-u)),y,z*K_[i]),scale=(K_[i],)*3,rot=(0,0,r)))(sm(t,SH-.45+i*.10,SH+.75+i*.10)))
     light((-1.0,-.8,1.3),(0,.05,.08),(.9,.9),44,(1,.90,.74));light((1.1,.3,.8),(0,.1,.1),(.4,1.0),12,(.62,.80,1));light((0,1.5,1.9),(0,.4,0),(2.4,.4),40,(1,.78,.5));P('note',(.09,-.01,.115),o);P('bar',(.10,-.17,.14),E0)
     camera(lambda t:(lambda u:((-.26+.38*u,-1.04+.06*u,.44-.05*u),(0,.06,.090)))((t-B[13])/(B[14]-B[13])),53)
+SUB=dict(S7x=('S7',int((OUT[0]+.35)*30),int((OUT[1]+.02)*30),4),S7y=('S7',int((SH-.42)*30),int((SH+1.05)*30),4))      # denser keys where things move fast
+S7x=S7y=S7
 # ---------------- S8 next time: inside a cash machine
 def S8():
     world('studio',.5,(.003,.006,.012),(.008,.016,.030),rot=80);st=steel('st',(.50,.54,.58),(.16,.3),(1,30,30),12);dk=paint('dk',(.03,.045,.06),.32,9);rb=paint('rb',(.035,.035,.04),.6,40);cy=emit('cy',(.05,.75,1),10);rd=emit('rd',(1,.08,.04),18);nt=picture('note',TEX+'note.png',.5,.12);wt=paint('wt',(.75,.80,.82),.5);W=.26

@@ -42,13 +42,13 @@ bd=w_('l9b','light')-.10
 TAGS=[('S2a','bar',w_('l3a','weighs')+.6,B[2]-.25,"Our bar",-250,210,GD),
  ('S3','street',B[3]+.3,w_('l4','below',1)-.4,"Street",-60,-150,WH),('S3','sea',w_('l4','50')-.3,w_('l4','all')-.25,"Sea level",150,-120,CY),('S3','rock',w_('l4','all')+.1,B[4]-.2,"Bedrock",-200,150,WH),('S3','car',B[3]+.8,B[4]-.2,lambda t:f"{80*sm(t,s_('l4')+.5,e_('l4')-.1):.0f} ft down",-330,-60,GD),
  ('S4b','steel',w_('l5','steel')-.1,B[6]-.25,"Steel cylinder",70,-250,WH),('S4b','pass',w_('l5','narrow')-.1,B[6]-.25,"Passage",-120,-330,GD),
- ('S4c','gap',B[6]+.35,w_('l6','now')-.2,"Passage lines up",-40,-250,GRN),('S4c','mid',w_('l6','now')-.1,B[7]-.25,"Way in: blocked",0,300,RED),
+ ('S4c','gap',B[6]+.15,Z.QT[0]+.35,"Way in: open",-40,-250,GRN),('S4c','mid',w_('l6','now')-.1,B[7]-.25,"Way in: blocked",0,300,RED),
  ('S4d','up',B[7]+.4,B[8]-.25,"Cylinder",150,-190,WH),('S4d','dn',B[7]+.7,B[8]-.25,"Frame",160,170,WH),('S4d','gap',w_('l7','less')-.1,B[8]-.25,lambda t:"Gap closing" if t<Z.DT[1]-.1 else "Sealed",-270,190,GD),
- ('S4e','clock',B[8]+.3,B[9]-.25,"Time locks",-10,-190,GD),('S4e','bolt',w_('l8','keep')-.1,B[9]-.25,"Steel bolts",-140,190,WH),
+ ('S4e','clock',B[8]+.3,B[9]-.25,"Time locks",-150,300,GD),('S4e','bolt',w_('l8','keep')-.1,B[9]-.25,"Steel bolts",-60,-215,WH),
  ('S5a','bar',B[9]+.35,B[10]-.25,"Our bar",-230,-170,GD),
- ('S5b','pad',B[10]+.35,bd-.1,"Padlock",-170,190,GD),('S5b','dial1',B[10]+.75,bd-.1,"2 combination locks",-60,-230,WH),('S5b','seal',B[10]+1.15,bd-.1,"Auditor’s seal",60,210,RED),('S5b','bulb',bd,B[11]-.25,"Even for this light bulb",-150,190,GD),
+ ('S5b','pad',B[10]+.35,bd-.1,"Padlock",-170,190,GD),('S5b','dial1',B[10]+.75,bd-.1,"2 combination locks",-60,-230,WH),('S5b','seal',B[10]+1.15,bd-.1,"Auditor’s seal",30,-190,RED),('S5b','bulb',bd,B[11]-.25,"Even for this light bulb",-150,190,GD),
  ('S6b','bar',w_('l11','gold')-.1,B[13]-.25,lambda t:"Payment" if t<Z.MT[1]+.25 else "Paid",-20,-210,GD),
- ('S7','bar',B[13]+.35,Z.OUT[0]+.15,"Gold",150,-190,GD),('S8','sensor',w_('l14','watch')-.1,END+9,"Counting sensor",-110,-190,CY)]
+ ('S7','bar',B[13]+.35,Z.OUT[0]+.15,"Gold",150,-190,GD),('S8','sensor',w_('l14','watch')-.1,END+9,lambda t:f"Counted: {min(9,1+int(max(0,t-w_('l14','watch'))/.5))}",-110,-190,CY)]
 LH=lambda r:r[2]*(1.17 if r[0]=='t' else 1.10 if r[0]=='g' else 1.12);r_t=lambda r:r[5] if r[0]=='t' else r[3]
 def rowtext(l,t):return l[1](t) if callable(l[1]) else l[1]
 PAD=26;TOP=226
@@ -121,7 +121,7 @@ def caption(c,t):
 def tags(c,t,sc,pt):
     for (s,p,a,b_,txt,dx,dy,col) in TAGS:
         if s!=sc or not a<=t<b_:continue
-        k=min(ease((t-a)/.28),ease((b_-t)/.16));ax,ay=pt(s,p,t)[:2];s_x=txt(t) if callable(txt) else txt;z=36;q=tw(c,s_x if not callable(txt) else max((txt(a),txt(b_-.01)),key=len),'xb',z);w,h=q+48,64;cx=min(1036-w/2,max(44+w/2,ax+dx));cy=min(1262,max(600,ay+dy));up=cy>ay;ex=min(cx+w/2-26,max(cx-w/2+26,ax));ey=cy-h/2 if up else cy+h/2
+        k=min(ease((t-a)/.28),ease((b_-t)/.16));ax,ay=pt(s,p,t)[:2];s_x=txt(t) if callable(txt) else txt;z=36;q=tw(c,s_x if not callable(txt) else max((txt(a),txt(b_-.01)),key=len),'xb',z);w,h=q+48,64;cx=min(1036-w/2,max(44+w/2,ax+dx));cy=min(1262,max(640,ay+dy));up=cy>ay;ex=min(cx+w/2-26,max(cx-w/2+26,ax));ey=cy-h/2 if up else cy+h/2
         c.new_path();c.set_line_cap(1)
         for lw,cl in((7,(0,0,0,.45*k)),(3.4,(1,1,1,.95*k))):c.move_to(ax,ay);c.line_to(ax+(ex-ax)*k,ay+(ey-ay)*k);c.set_line_width(lw);c.set_source_rgba(*cl);c.stroke()
         c.arc(ax,ay,9*k,0,7);c.set_source_rgba(*col,k);c.fill();c.arc(ax,ay,17*k,0,7);c.set_line_width(3);c.set_source_rgba(1,1,1,.85*k);c.stroke()

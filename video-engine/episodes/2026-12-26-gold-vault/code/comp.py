@@ -6,6 +6,8 @@ VG=(1-.34*np.clip(np.hypot((xx-540)/820,(yy-960)/1350)-.40,0,1)**1.4)[...,None].
 rg=np.random.default_rng(7);GR=[cv2.GaussianBlur(rg.standard_normal((1984,1144)).astype(np.float32),(0,0),.6) for _ in range(5)]
 def clear(s,t):return I.point(s,'x',t)
 def fx(s,im,z,t):
+    if s in('S1','S5a'):                             # keep the far gold yellow, not brown
+        R_,G_=im[...,2],im[...,1];m=np.clip((G_/(R_+1e-3)-.30)/.12,0,1)*np.clip((R_-im[...,0])*4,0,1);im=im.copy();im[...,1]=G_+.13*m*(R_-G_);im=im*(1+.16*m)[...,None]
     if s=='S1':                                    # a red lamp turns: its beam runs over the steel, weaker over the gold
         u=(t*.62+.02)%1.;cx=(u*1.9-.45)*W;band=np.exp(-((xx+.22*(yy-900)-cx)/190)**2);near=np.clip((3.9-z)/.6,0,1)*(1-sm_(t,2.6,3.6));l=im.max(2);a=(band*(.95*near+.10)*(.10+l))[...,None];im=im+a*np.array([.03,.05,1.],np.float32)
         k=(np.clip((im.min(2)-.30)/.25,0,1)*(yy<330)*(z<4.2)*(1-sm_(t,1.6,2.2)))[...,None] if t<2.2 else 0;im=im*(1+1.25*k)+k*np.array([.04,.07,.30],np.float32)

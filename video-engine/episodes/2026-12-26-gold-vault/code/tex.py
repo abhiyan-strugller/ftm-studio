@@ -7,7 +7,7 @@ def txt(c,s,x,y,z,col,f='xb',al=.5):
     c.set_font_face(font(f));c.set_font_size(z);w=c.text_extents(s)[4];c.move_to(x-w*al,y);c.set_source_rgb(*col);c.show_text(s);return w
 def stamp():
     s,c=new(1500,440,(0,0,0));w=(1,1,1);txt(c,'FTM',300,205,150,w);txt(c,'VIDEO MODEL',300,290,58,w);txt(c,'No. 0001',300,372,62,w)
-    c.set_line_width(10);c.set_source_rgb(1,1,1);c.arc(720,215,105,0,7);c.stroke();c.arc(720,215,84,0,7);c.set_line_width(4);c.stroke()
+    c.set_line_width(10);c.set_source_rgb(1,1,1);c.new_path();c.arc(720,215,105,0,7);c.stroke();c.arc(720,215,84,0,7);c.set_line_width(4);c.stroke()
     for k,(x,h) in enumerate(((676,40),(706,66),(736,92))):c.rectangle(x,255-h,22,h);c.fill()
     txt(c,'999.5',1140,205,150,w);txt(c,'ABOUT 400 OZ',1140,290,58,w);txt(c,'FINE GOLD',1140,372,62,w);s.write_to_png(D+'/stamp.png')
 def dial():
@@ -16,7 +16,7 @@ def dial():
         a=k*math.pi/30;r=340 if k%5 else 315;c.set_line_width(5 if k%5 else 12);c.move_to(r*math.cos(a),r*math.sin(a));c.line_to(365*math.cos(a),365*math.sin(a));c.set_source_rgb(.08,.08,.10);c.stroke()
     for k in range(12):
         a=k*math.pi/6-math.pi/2;txt(c,str(k*6 or 72),262*math.cos(a),262*math.sin(a)+20,56,(.08,.08,.10))
-    c.arc(0,0,365,-math.pi/2,-math.pi/2+1.9);c.set_line_width(16);c.set_source_rgb(.78,.12,.08);c.stroke();txt(c,'HOURS',0,130,36,(.35,.3,.25),'sb');s.write_to_png(D+'/dial.png')
+    c.new_path();c.arc(0,0,365,-math.pi/2,-math.pi/2+1.9);c.set_line_width(16);c.set_source_rgb(.78,.12,.08);c.stroke();txt(c,'HOURS',0,130,36,(.35,.3,.25),'sb');s.write_to_png(D+'/dial.png')
 def note():
     """our own invented note: leaf, waves, big 1, SPECIMEN"""
     W,H=1560,680;s,c=new(W,H,(.90,.93,.86));g=C.LinearGradient(0,0,W,0);g.add_color_stop_rgb(0,.80,.90,.80);g.add_color_stop_rgb(.5,.93,.94,.84);g.add_color_stop_rgb(1,.76,.88,.86);c.set_source(g);c.paint();ink=(.05,.27,.20)
