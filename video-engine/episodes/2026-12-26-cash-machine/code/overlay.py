@@ -33,7 +33,6 @@ fl=Z.FL;FT=Z.FT
 def count(t):return 0 if t<C0 else min(5,1+int((t-C0)/.6+1e-6))
 REC=[(B['S1b'],E['S1b'],[T("The basic kind",50,s_('l1b')-.02,GY,'sb'),N("can’t tell",128,w_('l1b',"can't")-.10,AM)]),
  (B['S2'],w_('l2',"let's")-.10,[T("So how does it count?",74,s_('l2')-.02)]),(w_('l2',"let's")-.10,E['S2'],[N("Let’s open one up",92,w_('l2',"let's")-.08,CY)]),
- (B['S3'],E['S3'],[T("You ask for",50,s_('l3'),GY,'sb'),N("$100",150,w_('l3','$100')-.10,GR),T("= 5 x $20",82,w_('l3','five')-.10)]),
  (B['S4'],E['S4'],[T("One box",60,w_('l4','each')-.08),N("one kind of bill",106,w_('l4','one')-.12,GR)]),
  (B['S5'],E['S5'],[T("Rubber rollers",56,s_('l5')-.02,GY,'sb'),N("peel off 1 bill",112,w_('l5','peel')-.12,CY)]),
  (B['S6a'],E['S6a'],[N("Stuck together?",112,w_('l6a','bills')-.05,AM)]),
@@ -51,11 +50,11 @@ REC=[(B['S1b'],E['S1b'],[T("The basic kind",50,s_('l1b')-.02,GY,'sb'),N("can’t
  (B['S16'],E['S16'],[T("Deposit machines",56,s_('l16'),GY,'sb'),N("do read your bills",96,w_('l16','do')-.10,VI)]),(B['S9b'],E['S9b'],[T("The basic kind",56,w_('l16','basic')-.15,GY,'sb'),N("just counts",128,w_('l16','just')-.12,CY)]),
  (B['S17'],w_('l17','if')-.12,[T("Count your cash",60,w_('l17','count')-.05,GY,'sb'),N("right there",132,w_('l17','right')-.12,AM)]),(w_('l17','if')-.12,s_('l17')+4.02,[T("Wrong amount?",60,w_('l17','if')-.10,GY,'sb'),N("Call your bank right away",80,w_('l17','call')-.12,GR)]),(s_('l17')+4.02,E['S17'],[N("There’s a time limit",92,s_('l17')+4.02,AM),T("US: within 60 days of the statement",46,s_('l17')+4.10),T("Canada: see your account agreement",46,s_('l17')+4.22)]),
  (B['S18'],END+1,[T("Next time",56,s_('l18')-.05,GY,'sb'),N("The tiny computer",96,w_('l18','tiny')-.12,CY),T("inside your bank card",66,w_('l18','inside')-.12)])]
-SRC=dict(S1="One maker’s store-size model (Hyosung). Bigger ones hold more,\nand most are not filled to the top",S1b="Basic cash dispensers. Some machines have extra cameras. Notes are invented",S2="Simplified machine, not a real layout",S3="Example withdrawal. Screen and keys are invented",S4="Each box is set up for one kind of bill",S5="Slow motion. Some machines use suction cups instead",S6a="Paper shown much thicker than real",S6b="Slow motion, movement enlarged. The method varies by model",S7="US notes: 0.0043 inch (Bureau of Engraving and Printing). Hugely enlarged",S8="Two bills: 2 x 0.11 mm. Simplified",S9="Slow motion. Source: HowStuffWorks, dispenser patents",S10="Example: five $20 bills",S11="Basic cash dispensers. Notes are invented",S12="By bank staff or an outside company",S13a="One machine, November 2018. Source: the bank’s statement, CBS News",S13b="One machine, November 2018. Source: the bank’s statement, CBS News",S14="Lawrence Journal-World, 2018. The customers later agreed to pay it back",S15="Washington State, August 2025: the customer’s account, FOX 13 Seattle.\nThe mix of bills is our example",S16="They check the value, and if the note is real",S9b="Basic cash dispensers",S17="US: 12 CFR 1005.11. Canada: Financial Consumer Agency of Canada",S18="Simplified 3D model, not a real card")
+SRC=dict(S1="One maker’s store-size model (Hyosung). Bigger ones hold more,\nand most are not filled to the top",S1b="Basic cash dispensers. Some machines have extra cameras. Notes are invented",S2="Simplified machine, not a real layout",S3="Example withdrawal. Screen and keys are invented",S4="Each box is set up for one kind of bill",S5="Slow motion. Some machines use suction cups instead",S6a="Paper shown much thicker than real",S6b="Slow motion, movement enlarged. The method varies by model",S7="US notes: 0.0043 inch (Bureau of Engraving and Printing). Hugely enlarged",S8="Two bills: 2 × 0.11 mm. Simplified",S9="Slow motion. Source: HowStuffWorks, dispenser patents",S10="Example: five $20 bills",S11="Basic cash dispensers. Notes are invented",S12="By bank staff or an outside company",S13a="One machine, November 2018. Source: the bank’s statement, CBS News",S13b="One machine, November 2018. Source: the bank’s statement, CBS News",S14="Lawrence Journal-World, 2018. The customers later agreed to pay it back",S15="Washington State, August 2025: the customer’s account, FOX 13 Seattle.\nThe mix of bills is our example",S16="They check the value, and if the note is real",S9b="Basic cash dispensers",S17="US: 12 CFR 1005.11. Canada: Financial Consumer Agency of Canada",S18="Simplified 3D model, not a real card")
 SC=Z.SC
 TAGS=[('S1b','n20',SC[0]+.45,E['S1b']-.2,"1 bill",-40,-200,GR),('S1b','n100',SC[0]+.95,E['S1b']-.2,"1 bill",-40,190,GR),
- ('S3','ok',Z.KEY-.25,E['S3']-.2,"OK",-150,150,GR),('S4','b20',w_('l4','one')+.15,E['S4']-.2,"Only 20s here",-120,250,GR),
- ('S5','roll',B['S5']+.35,E['S5']-.2,"Rubber roller",-250,190,CY),('S5','front',w_('l5','front')-.05,E['S5']-.2,"Next bill",-240,250,GR),
+('S4','b20',w_('l4','one')+.15,E['S4']-.2,"Only 20s here",-120,250,GR),
+ ('S5','roll',B['S5']+.35,E['S5']-.2,"Rubber roller",-190,-235,CY),('S5','front',w_('l5','front')-.05,E['S5']-.2,"Next bill",-240,250,GR),
  ('S6a','stuck',w_('l6a','stick')-.05,E['S6a']-.12,"Two bills",-60,230,AM),
  ('S6b','B',B['S6b']+.5,E['S6b']-.2,"This one moves",70,290,CY),('S6b','sens',w_('l6b','feel')-.15,E['S6b']-.2,"Sensor",190,-60,CY),
  ('S8','flap',w_('l8','probably')+.05,w_('l8','box')-.05,"Flap",170,-120,AM),('S8','dbl',s_('l8')+.35,w_('l8','drop')-.15,"2 bills",150,170,RD),
@@ -90,11 +89,11 @@ def hook(c,t):
     """first seconds: the number fills the screen"""
     if t>=B['S1b']:return
     a=1-smooth((t-B['S1b']+.18)/.18);s="$160,000";pop=1+.06*math.exp(-t*5)*math.cos(t*16);z=250;q=tw(c,s,'xb',z);z*=985/q*pop*(1-.10*smooth((t-1.5)/1.));q=tw(c,s,'xb',z);y=800+10*math.exp(-t*4)
-    g=C.RadialGradient(540,740,60,540,740,640);g.add_color_stop_rgba(0,0,0,0,.66*a);g.add_color_stop_rgba(1,0,0,0,0);c.set_source(g);c.rectangle(0,200,1080,1200);c.fill();neon(c,s,540-q/2,y,z,GR,a)
-    s2="in one cash machine";z2=76;q2=tw(c,s2,'xb',z2);put(c,s2,540-q2/2,y+112,'xb',z2,WH,a,1)
+    c.save();c.translate(540,770);c.scale(1,.62);g=C.RadialGradient(0,0,80,0,0,640);g.add_color_stop_rgba(0,0,0,0,.60*a);g.add_color_stop_rgba(.55,0,0,0,.42*a);g.add_color_stop_rgba(1,0,0,0,0);c.set_source(g);c.rectangle(-640,-640,1280,1280);c.fill();c.restore();neon(c,s,540-q/2,y,z,GR,a)
+    s2="can fit in one cash machine";z2=68;q2=tw(c,s2,'xb',z2);put(c,s2,540-q2/2,y+112,'xb',z2,WH,a,1)
     u=smooth((t-1.55)/.25)*a
     if u>0:
-        s3="4 boxes x 2,000 bills x $20";z3=52;q3=tw(c,s3,'xb',z3);glassbar(c,540-q3/2-36,y+166,q3+72,92,20,GR,u);put(c,s3,540-q3/2,y+230,'xb',z3,WH,u)
+        s3="4 boxes × 2,000 bills × $20";z3=52;q3=tw(c,s3,'xb',z3);glassbar(c,540-q3/2-36,y+166,q3+72,92,20,GR,u);put(c,s3,540-q3/2,y+230,'xb',z3,WH,u)
 def top(c,t):
     a=smooth((t-.4)/.4)
     if a<=0:return

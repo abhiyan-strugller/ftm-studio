@@ -3,7 +3,7 @@ from parts import *
 END=FR/30;mid=lambda a,b:(e_(a)+s_(b))/2
 CUTS=[('S1',0),('S1b',mid('l1a','l1b')),('S2',mid('l1b','l2')),('S3',mid('l2','l3')),('S4',mid('l3','l4')),('S5',mid('l4','l5')),('S6a',mid('l5','l6a')),('S6b',mid('l6a','l6b')),('S7',mid('l6b','l7')),('S8',mid('l7','l8')),('S9',mid('l8','l9a')),('S10',mid('l9b','l10')),('S11',mid('l10','l11')),('S12',mid('l11','l12')),('S13a',mid('l12','l13')),('S13b',w_('l13','so')-.14),('S14',mid('l14a','l14b')),('S15',mid('l14b','l15')),('S16',mid('l15','l16')),('S9b',w_('l16','but')-.10),('S17',mid('l16','l17')),('S18',mid('l17','l18')-.15)]
 IDS=[k for k,_ in CUTS];B={k:t for k,t in CUTS};_n=dict(zip(IDS,[t for _,t in CUTS[1:]]+[END]));E={k:_n[k] for k in IDS};SHOT={k:(int(round(B[k]*30)),int(round(E[k]*30))) for k in IDS}
-STEP=dict(S1=7,S1b=6,S2=6,S3=8,S4=7,S6a=6,S7=10,S8=6,S10=5,S11=8,S12=7,S13a=7,S13b=4,S15=9,S17=8,S18=8)
+STEP=dict(S1=9,S1b=7,S2=6,S3=8,S4=5,S6a=6,S7=10,S8=6,S10=5,S11=9,S12=7,S13a=8,S13b=4,S15=10,S17=9,S18=9)
 LOOP=dict(S5=(48,24),S6b=(40,20),S9=(18,12),S16=(64,16))      # frames in one turn, pictures rendered for it
 DENSE=dict(S1=(0,45,3),S8=(int((w_('l8','drop')-.15)*30),int((w_('l8','box')+.45)*30),3))   # stretches with closer keys
 PAD=5
@@ -187,8 +187,9 @@ def S4():
     g=glow((1.92,.02,.05),(0,-.10,.985),(.05,1,.30),7);h=glow((1.92,.02,.05),(0,-.10,-.02),(.05,1,.30),7);t0=w_('l4','just')
     for q,z in((g,.985),(h,-.02)):move(q,lambda t,z=z:dict(loc=(0,-.13+(.6 if t<t0 else 0),z)))
     l=light((0,-1.7,.5),(0,0,.46),(1.8,.8),0.1,(.35,1,.55));move(l,lambda t:dict(loc=(0,-1.7-(60 if t<t0 else 0),.5),rot=(math.pi/2,0,0)));l.data.energy=60
+    box('bw',(4,.1,9),(0,1.95,1.5),dsteel('bw',(.08,.12,.17)),0)
     box('ub',(2.18,2,1.5),(0,.86,-.86),st,.05);[glow((1.5,.02,.05),(0,-.15,-.42-.16*k),CY,2.2-.35*k) for k in range(5)];[screw((s*.92,-.14,z),hs,.05) for s in(-1,1) for z in(-.3,-1.2)];light((-2.4,-3.2,4.6),(0,0,2.2),(1.2,1.2),190,(.90,.96,1));light((2.6,-2.0,1.2),(0,0,1.4),(.5,2.4),90,(.12,.70,1));light((-1.6,-2.6,-.4),(0,0,.4),(1,1),70,(1,.92,.85))
-    camera(lambda t:(lerp((1.9,-5.2,4.5),(1.05,-4.5,1.45),sm5(t,a-.35,b-.55)),lerp((0,.1,2.85),(0,.1,.66),sm5(t,a-.35,b-.55))),46);P('b20',(.35,-.08,.50));P('b10',(.35,-.08,1.55));P('b50',(.35,-.08,2.62))
+    camera(lambda t:(lerp((1.8,-5.1,4.1),(1.05,-4.5,1.45),sm(t,a-.45,b-.35)),lerp((0,.1,2.45),(0,.1,.66),sm(t,a-.45,b-.35))),46);P('b20',(.35,-.08,.50));P('b10',(.35,-.08,1.55));P('b50',(.35,-.08,2.62))
 
 # ---------------- S6a two notes as one, seen from the edge
 def sheet_(name,den,curl,nu=60,nv=26,th=.012):

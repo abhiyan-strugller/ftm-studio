@@ -3,7 +3,7 @@ import sys,os,time;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import shots as Z;from parts import *
 mode=sys.argv[1];OUT=HERE+'/../frames/keys';os.makedirs(OUT,exist_ok=True);os.makedirs(HERE+'/../frames/still',exist_ok=True)
 if mode=='keys':
-    sp,th=int(sys.argv[2]),int(sys.argv[3])
+    sp,th=min(3,int(sys.argv[2])),int(sys.argv[3])      # three samples are enough at this size: checked side by side with six
     for k in sys.argv[4:]:
         T=Z.keys(k);todo=[i for i in range(len(T)) if not os.path.exists(f'{OUT}/{k}_{i:03d}.exr')]
         if not todo:continue

@@ -10,6 +10,15 @@ def look(r,expo):
     """bloom in real light, then film colour, then saturation and sharpness"""
     s=cv2.resize(r,None,fx=.25,fy=.25,interpolation=cv2.INTER_AREA);hi=np.clip(s-1.05,0,6);g=cv2.GaussianBlur(hi,(0,0),3)*.16+cv2.GaussianBlur(hi,(0,0),10)*.13+cv2.GaussianBlur(hi,(0,0),34)*.13;r=r+cv2.resize(g,(r.shape[1],r.shape[0]),interpolation=cv2.INTER_LINEAR)
     a=K.tone(r,expo);a=cv2.resize(a,(W,H),interpolation=cv2.INTER_LANCZOS4);a=a+.55*(a-cv2.GaussianBlur(a,(0,0),1.25));l=(a@LU)[...,None];a=l+(a-l)*1.34;return np.clip(a,0,1)
+def clean(v,z):
+    """clear covers leave speckles in the depth: take what is behind them. Empty background carries no motion: give it that of its surroundings"""
+    m=z>9e3
+    if m.any():
+        w=(~m).astype(np.float32);f=v*w[...,None];o=v.copy();done=~m
+        for s in(6,24,96,300):
+            k=4 if s>10 else 1;q=lambda a:cv2.resize(cv2.GaussianBlur(cv2.resize(a,None,fx=1/k,fy=1/k,interpolation=cv2.INTER_AREA),(0,0),s/k),(z.shape[1],z.shape[0]));W_=q(w);F=q(f)/np.maximum(W_,1e-6)[...,None];n=~done&(W_>.02);o[n]=F[n];done|=n
+        v=o;z=np.where(m,60.,z).astype(np.float32)
+    return v,cv2.morphologyEx(z,cv2.MORPH_CLOSE,np.ones((7,7),np.uint8))
 def front(v,z):
     """edge pixels take the motion of the nearest surface around them, so no thin ghost lines stay behind"""
     P=cv2.copyMakeBorder(z,1,1,1,1,cv2.BORDER_REPLICATE);Q=cv2.copyMakeBorder(v,1,1,1,1,cv2.BORDER_REPLICATE);h,w=z.shape;bz=z.copy();bv=v.copy()
@@ -21,7 +30,7 @@ def raw(s,i):
     """film colour, depth, motion to previous key, motion to next key (pixels, y down)"""
     if (s,i) not in _raw:
         if len(_raw)>4:_raw.pop(next(iter(_raw)))
-        r,z,v=K.load(f'{KD}/{s}_{i:03d}.exr');k=H/r.shape[0];v,z=front(v,np.minimum(z,1e4));up=lambda a:cv2.resize(a,(W,H),interpolation=cv2.INTER_NEAREST);v=up(v)*k;z=up(z)
+        r,z,v=K.load(f'{KD}/{s}_{i:03d}.exr');k=H/r.shape[0];v,z=front(*clean(v,np.minimum(z,1e4)));up=lambda a:cv2.resize(a,(W,H),interpolation=cv2.INTER_NEAREST);v=up(v)*k;z=up(z)
         _raw[s,i]=(look(r,Z.EXPO.get(s,1.12)).astype(np.float32),z.astype(np.float32),np.dstack([v[...,0],-v[...,1]]).astype(np.float32),np.dstack([-v[...,2],v[...,3]]).astype(np.float32))
     return _raw[s,i]
 _j={}
@@ -60,6 +69,7 @@ def solve(F0,t,z0):
         zz=rh(z,fx,fy)
         for c in C_:
             x2,y2,r2=fixed(F,t,o-t*float(c[0])*.5,o-t*float(c[1])*.5,3);in_=(x2_+x2>=0)&(x2_+x2<=w2-1)&(y2_+y2>=0)&(y2_+y2<=h2-1);z2=rh(z,x2,y2);b=in_&(r2<.6)&((r>=.6)|(z2<zz*.985));fx=np.where(b,x2,fx);fy=np.where(b,y2,fy);r=np.where(b,r2,r);zz=np.where(b,z2,zz)
+    fx,fy=(cv2.medianBlur(q.astype(np.float32),5) for q in(fx,fy))
     fx,fy=(cv2.resize(q,(W,H),interpolation=cv2.INTER_NEAREST)*2 for q in(fx,fy))
     for _ in range(2):g=rm(F0,fx,fy);px,py=fx,fy;fx,fy=-t*g[...,0],-t*g[...,1]
     return fx,fy,np.hypot(fx-px,fy-py)
@@ -72,7 +82,11 @@ def between(s,i,j,t):
     ea=np.minimum(1,np.clip(ra/1.5-.4,0,1)+out(ax,ay));eb=np.minimum(1,np.clip(rb/1.5-.4,0,1)+out(bx,by))
     df=np.abs(cv2.blur(A,(3,3))-cv2.blur(B,(3,3))).max(2);dis=np.clip((df-.05)/.10,0,1)
     near=np.clip((zB-zA)/(.02*np.minimum(zA,zB)+1e-3),-1,1);near=np.where(near>0,near*(1-ea),near*(1-eb));wa=(1-t)*np.exp(-8*ea+dis*2.4*near);wb=t*np.exp(-8*eb-dis*2.4*near)      # where both disagree the nearer, trusted surface wins
-    k=wa/(wa+wb+1e-9);k=cv2.blur(k,(5,5))[...,None];return A*k+B*(1-k),zA*k[...,0]+zB*(1-k[...,0])
+    k=wa/(wa+wb+1e-9);k=cv2.blur(k,(5,5))[...,None];C=A*k+B*(1-k)
+    # outlines of moving things were cut with pixel scissors: smooth just those outlines
+    st=lambda f:np.abs(f-cv2.blur(f,(3,3)));m=(np.maximum(st(ax)+st(ay),st(bx)+st(by))>1.2).astype(np.float32)
+    if m.any():m=np.minimum(1,cv2.GaussianBlur(m,(0,0),1.3)*1.6)[...,None];C=C*(1-m)+cv2.GaussianBlur(C,(0,0),1.15)*m
+    return C,zA*k[...,0]+zB*(1-k[...,0])
 def flow(s,t):
     """motion (pixels to the next picture) at this moment, good enough for a shutter blur"""
     s2,i,j,f=place(s,t);N=key(s2,i)[3];return rm(N,-f*N[...,0],-f*N[...,1])
