@@ -4,7 +4,7 @@ import numpy as np,subprocess,re,cv2
 if sys.argv[1]=='safe':
     import overlay as O,interp as I;lo,hi,le,ri=9999,0,9999,0;bad=[]
     for fr in range(0,O.FR,6):
-        sc=[k for k in O.Z.IDS if O.Z.SHOT[k][0]<=fr][-1];a=O.draw(fr/30,sc,I.point)[...,3]>40;a[:150]&=False if False else a[:150];ys=np.where(a.any(1))[0];xs=np.where(a.any(0))[0]
+        sc=[k for k in O.Z.IDS if O.Z.SHOT[k][0]<=fr][-1];a=O.draw(fr/30,sc,I.point)[...,:3].max(2)>115;ys=np.where(a.any(1))[0];xs=np.where(a.any(0))[0]
         if len(ys):
             lo,hi,le,ri=min(lo,ys[0]),max(hi,ys[-1]),min(le,xs[0]),max(ri,xs[-1])
             if ys[0]<154 or ys[-1]>1574 or xs[0]<40 or xs[-1]>1040:bad.append((fr,int(ys[0]),int(ys[-1]),int(xs[0]),int(xs[-1])))

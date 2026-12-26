@@ -25,7 +25,7 @@ REC=[(*b['S2a'],[t_("Let’s follow just one",66,'xb',WH,B[1]+.1),('g',lambda t:
  (w_('l4','all')-.12,B[4],[t_("Sitting on",50,'sb',GRY,w_('l4','all')-.05),t_("solid rock",112,'xb',WH,w_('l4','solid')-.12)]),
  (*b['S4a'],[t_("Only one way in",88,'xb',WH,s_('l5')-.02)]),
  (*b['S4b'],[('g',"90 tons",150,w_('l5','90-ton')-.10),t_("of steel, with a passage cut in it",50,'sb',WH,w_('l5','cylinder')-.1)]),
- (*b['S4c'],[t_("To close it:",50,'sb',GRY,s_('l6')),t_("one quarter turn",94,'xb',WH,w_('l6','quarter')-.3),('g',lambda t:f"{90*Z.sm5(t,*Z.QT):.0f}°",112,Z.QT[0])]),
+ (*b['S4c'],[t_("To close it:",50,'sb',GRY,s_('l6')),t_("one quarter turn",94,'xb',WH,Z.QT[0]-.02),('g',lambda t:f"{90*Z.sm5(t,*Z.QT):.0f}°",112,Z.QT[0])]),
  (*b['S4d'],[t_("Then it drops",50,'sb',GRY,s_('l7')),('g',"3/8 inch",140,w_('l7','less')-.10),t_("airtight and watertight",50,'sb',WH,w_('l7','like')-.05)]),
  (*b['S4e'],[t_("Locked until the",46,'xb',WH,w_('l8','keep')-.05),t_("next business day",76,'xb',GD,w_('l8','next')-.15)]),
  (*b['S5a'],[('g',"122",190,w_('l9a','122')-.15),t_("locked compartments",58,'xb',WH,w_('l9a','locked')-.1)]),
@@ -113,7 +113,7 @@ def caption(c,t):
         if not a<=t<q_:continue
         z=62;S=lambda ws:[tw(c,x['w'],'xb',z) for x in ws];sp=z*.29;s=S(ch);L=[ch]
         if sum(s)+sp*(len(ch)-1)>860:k=min(range(1,len(ch)),key=lambda k:abs(sum(s[:k])-sum(s[k:])));L=[ch[:k],ch[k:]]
-        lh=76;y0=1440-lh*(len(L)-1);kk=ease((t-a)/.12);WD=[sum(S(l))+sp*(len(l)-1) for l in L];w=max(WD)+60;pill(c,540-w/2,y0-66,w,lh*len(L)+20,16,(.02,.03,.045,.78*kk))
+        lh=76;y0=1440-lh*(len(L)-1);kk=1. if i and CH[i-1][-1]['e']+.6>=a-.001 else ease((t-a)/.12);WD=[sum(S(l))+sp*(len(l)-1) for l in L];w=max(WD)+60;pill(c,540-w/2,y0-66,w,lh*len(L)+20,16,(.02,.03,.045,.78*kk))
         for j,l in enumerate(L):
             q=S(l);x=540-WD[j]/2;y=y0+lh*j
             for v,qq in zip(l,q):on=v['s']-.03<=t<max(v['e'],v['s']+.12)-.03;put(c,v['w'],x,y,'xb',z,GD if on else WH,kk*(1 if t>=v['s']-.03 else .68));x+=qq+sp
