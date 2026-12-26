@@ -5,7 +5,7 @@ D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','frames','tex');o
 def new(w,h,bg):s=C.ImageSurface(C.FORMAT_ARGB32,w,h);c=C.Context(s);c.set_source_rgb(*bg);c.paint();return s,c
 def txt(c,s,x,y,z,col,f='xb',al=.5,a=1):
     c.set_font_face(font(f));c.set_font_size(z);w=c.text_extents(s)[4];c.move_to(x-w*al,y);c.set_source_rgba(*col,a);c.show_text(s);return w
-NOTE={20:dict(ink=(.00,.26,.16),mid=(.05,.62,.38),lo=(.55,.90,.66),hi=(.86,.98,.84)),100:dict(ink=(.42,.10,.00),mid=(.95,.40,.03),lo=(1.,.74,.36),hi=(1.,.94,.74)),10:dict(ink=(.20,.05,.42),mid=(.50,.22,.88),lo=(.77,.64,1.),hi=(.93,.88,1.))}
+NOTE={20:dict(ink=(.00,.26,.16),mid=(.05,.62,.38),lo=(.55,.90,.66),hi=(.86,.98,.84)),100:dict(ink=(.42,.10,.00),mid=(.95,.40,.03),lo=(1.,.74,.36),hi=(1.,.94,.74)),5:dict(ink=(.02,.10,.42),mid=(.10,.36,.92),lo=(.58,.78,1.),hi=(.87,.94,1.)),50:dict(ink=(.40,.0,.10),mid=(.90,.10,.26),lo=(1.,.62,.68),hi=(1.,.89,.88)),10:dict(ink=(.20,.05,.42),mid=(.50,.22,.88),lo=(.77,.64,1.),hi=(.93,.88,1.))}
 def note(den):
     W,H=2340,1000;P=NOTE[den];s,c=new(W,H,P['hi']);ink,mid,lo,hi=(P[k] for k in('ink','mid','lo','hi'))
     g=C.LinearGradient(0,0,W,H*.4)
@@ -46,7 +46,7 @@ def note(den):
         else:
             g=C.LinearGradient(0,H*.5-z*.4,0,H*.5+z*.4);g.add_color_stop_rgb(0,*mid);g.add_color_stop_rgb(1,*ink);c.set_source(g);c.fill()
     txt(c,t,300,300,190,ink);txt(c,t,300,880,190,ink);txt(c,'NOT MONEY',330,190-60,52,ink)
-    c.save();c.translate(330,560);c.rotate(-.18);txt(c,'SPECIMEN',0,30,112,(.82,.05,.07));c.restore();txt(c,'SPECIMEN',1840,900,92,(.82,.05,.07));s.write_to_png(f'{D}/note{den}.png')
+    c.save();c.translate(385,560);c.rotate(-.18);txt(c,'SPECIMEN',0,30,104,(.82,.05,.07));c.restore();txt(c,'SPECIMEN',1840,900,92,(.82,.05,.07));s.write_to_png(f'{D}/note{den}.png')
 def label(name,t,w,h,bg,fg,z,edge=None):
     s,c=new(w,h,bg);c.set_font_face(font('xb'));c.set_font_size(z);q=c.text_extents(t)[4];z=min(z,z*(w-70)/q);txt(c,t,w/2,h/2+z*.36,z,fg)
     if edge:c.set_line_width(14);c.set_source_rgb(*edge);c.rectangle(18,18,w-36,h-36);c.stroke()
@@ -65,10 +65,15 @@ def card():
     txt(c,'FOLLOW THE MONEY',1240,220,96,(1,1,1),'xb',0,.9) if 0 else None;txt(c,'SPECIMEN CARD',190,230,92,(1,1,1),'xb',0,.92);txt(c,'0000 0000 0000 0000',190,1010,140,(.92,.95,1),'mono',0,.95);txt(c,'NOT A REAL CARD',190,1200,74,(.85,.9,1),'sb',0,.9);s.write_to_png(D+'/card.png')
 def keycap(t,col,name):
     s,c=new(400,300,col);txt(c,t,200,205 if len(t)<3 else 185,170 if len(t)<3 else 96,(.96,.97,1));s.write_to_png(f'{D}/k_{name}.png')
+def screen(n,rows):
+    s,c=new(1440,980,(.01,.10,.22));g=C.LinearGradient(0,0,0,980);g.add_color_stop_rgb(0,.02,.30,.55);g.add_color_stop_rgb(1,.0,.08,.22);c.set_source(g);c.paint();c.set_line_width(10);c.set_source_rgba(.4,.9,1,.8);c.rectangle(30,30,1380,920);c.stroke()
+    for t,y,z,k in rows:txt(c,t,720,y,z,k)
+    s.write_to_png(f'{D}/screen{n}.png')
 def all():
-    [note(k) for k in(10,20,100)];hazard();card()
+    w=(1,1,1);gr=(.45,1,.62);screen(0,[('Hello',560,330,w)]);screen(1,[('Cash, please',290,120,(.7,.95,1)),('$100',680,400,w)]);screen(2,[('$100',290,190,w),('5 x $20',640,310,gr),('One moment',850,90,(.7,.95,1))])
+    [note(k) for k in(5,10,20,50,100)];hazard();card()
     for d,bg in((5,(.02,.22,.60)),(10,(.24,.06,.52)),(20,(.0,.34,.18)),(50,(.62,.03,.20)),(100,(.74,.24,.0))):label(f'b{d}',f'${d}',700,360,bg,(1,1,1),250,(1,1,1))
-    label('restricted','RESTRICTED ACCESS',1500,220,(.30,.0,.0),(1,.95,.92),150);label('reject','REJECT BOX',1000,240,(.45,.0,.01),(1,.95,.92),150)
+    label('cash','CASH',1000,360,(.0,.10,.07),(.65,1,.80),240,(.2,.9,.5));label('restricted','RESTRICTED ACCESS',1500,220,(.30,.0,.0),(1,.95,.92),150);label('reject','REJECT BOX',1000,240,(.45,.0,.01),(1,.95,.92),150)
     for t in '1234567890':keycap(t,(.05,.06,.075),t)
     keycap('OK',(.0,.42,.16),'OK');keycap('X',(.55,.02,.03),'X')
 if __name__=='__main__':all()

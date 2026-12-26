@@ -1,4 +1,4 @@
-"""This film's workshop: gold, steel, rock, cut faces, and key-frame rendering with exact motion vectors."""
+"""Workshop: materials, geometry, lights, and key-frame rendering with exact motion vectors."""
 import bpy,bmesh,math,os,sys,json,random,time,numpy as np
 from mathutils import Vector,Matrix
 HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,HERE)
@@ -6,13 +6,13 @@ from lib import Mat,obj,revolve,area,hdr_path
 TEX=HERE+'/../frames/tex/';FONT=None
 TL=json.load(open(HERE+'/timeline.json'));LN=TL['lines'];FR=TL['frames']
 s_=lambda k:LN[k][0];e_=lambda k:LN[k][1]
-def w_(line,w,k=0):return [x['s'] for x in TL['words'] if x['line']==line and x['w'].lower().strip('.,?!:')==w][k]
+def w_(line,w,k=0):return [x['s'] for x in TL['words'] if x['line']==line and x['w'].lower().strip('.,?!:')==w.lower()][k]
 def sm(t,a,b):x=min(1,max(0,(t-a)/(b-a)));return x*x*(3-2*x)
 def sm5(t,a,b):x=min(1,max(0,(t-a)/(b-a)));return x*x*x*(x*(6*x-15)+10)
 def lerp(a,b,u):return tuple(x+(y-x)*u for x,y in zip(a,b))
 def reset(samples=6,scale=1.0):
     bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;r=s.render;r.engine='CYCLES';c=s.cycles;c.device='CPU';c.samples=samples;c.use_adaptive_sampling=False;c.use_denoising=True;c.denoiser='OPENIMAGEDENOISE';c.denoising_input_passes='RGB_ALBEDO_NORMAL';c.denoising_prefilter='FAST'
-    c.max_bounces=5;c.diffuse_bounces=2;c.glossy_bounces=3;c.transmission_bounces=3;c.transparent_max_bounces=6;c.caustics_reflective=False;c.caustics_refractive=False;c.sample_clamp_indirect=3;c.sample_clamp_direct=20;c.blur_glossy=1.0;c.pixel_filter_type='BLACKMAN_HARRIS';c.filter_width=1.5
+    c.max_bounces=4;c.diffuse_bounces=2;c.glossy_bounces=2;c.transmission_bounces=2;c.transparent_max_bounces=6;c.caustics_reflective=False;c.caustics_refractive=False;c.sample_clamp_indirect=3;c.sample_clamp_direct=20;c.blur_glossy=1.0;c.pixel_filter_type='BLACKMAN_HARRIS';c.filter_width=1.5
     r.resolution_x,r.resolution_y=1080,1920;r.resolution_percentage=int(scale*100);r.use_motion_blur=False;r.use_persistent_data=True;v=s.view_layers[0];v.use_pass_vector=True;v.use_pass_z=True;s.view_settings.view_transform='Raw';bpy.context.preferences.edit.keyframe_new_interpolation_type='LINEAR';ANIM.clear();PTS.clear();return s
 ANIM=[];PTS={}
 def world(hdr='studio',strength=.5,cam=(.004,.006,.010),cam2=None,tint=(1,1,1),rot=0):
@@ -21,23 +21,10 @@ def world(hdr='studio',strength=.5,cam=(.004,.006,.010),cam2=None,tint=(1,1,1),r
     b=n.new('ShaderNodeBackground');l.new(m.outputs[0],b.inputs[0]);b2=n.new('ShaderNodeBackground');sx=n.new('ShaderNodeSeparateXYZ');l.new(tc.outputs['Generated'],sx.inputs[0]);rp=n.new('ShaderNodeValToRGB');rp.color_ramp.elements[0].position=.35;rp.color_ramp.elements[1].position=.75;rp.color_ramp.elements[0].color=(*cam,1);rp.color_ramp.elements[1].color=(*(cam2 or cam),1);ma=n.new('ShaderNodeMath');ma.operation='MULTIPLY_ADD';ma.inputs[1].default_value=.5;ma.inputs[2].default_value=.5;l.new(sx.outputs[2],ma.inputs[0]);l.new(ma.outputs[0],rp.inputs[0]);l.new(rp.outputs[0],b2.inputs[0])
     lp=n.new('ShaderNodeLightPath');mx=n.new('ShaderNodeMixShader');o=n.new('ShaderNodeOutputWorld');l.new(lp.outputs['Is Camera Ray'],mx.inputs[0]);l.new(b.outputs[0],mx.inputs[1]);l.new(b2.outputs[0],mx.inputs[2]);l.new(mx.outputs[0],o.inputs[0])
 # ------------ materials
-def gold(name='gold',stamp=None,rough=(.16,.34),attr=False):
-    m=Mat(name);n1=m.noise(9,5,.6,.3);n2=m.noise(60,3,.6)
-    col=m.ramp(n1,[(.3,(.93,.44,.065)),(.7,(1.,.60,.13))])
-    if attr:
-        a=m.n.new('ShaderNodeAttribute');a.attribute_name='rnd';r=a.outputs['Fac'];col=m.mix(1,col,m.ramp(r,[(0,(.70,.62,.52)),(.5,(1,.97,.9)),(1,(1,1,1))]),'MULTIPLY');ro=m.math('ADD',m.ramp(n1,[(.3,rough[0]),(.75,rough[1])]),m.math('MULTIPLY',r,.10));m.set(Base_Color=col,Metallic=1.,Roughness=ro);return m
-    ro=m.ramp(m.math('ADD',m.math('MULTIPLY',n1,.7),m.math('MULTIPLY',n2,.3)),[(.35,rough[0]),(.7,rough[1])]);nb=m.bump(m.noise(26,3,.5),.10,.004);nb=m.bump(m.noise(220,2,.5),.05,.0006,nb)
-    if stamp:
-        im=m.img(stamp,m.co((1/.205,1/.0601,1),(0,0,0),'Object',(.5,.5,0)));z=m.n.new('ShaderNodeSeparateXYZ');m.l.new(m.geo('Normal'),z.inputs[0]);k=m.math('MULTIPLY',im,m.math('GREATER_THAN',z.outputs[2],.8));nb=m.bump(m.math('MULTIPLY',k,-1.),1.0,.0016,nb);col=m.mix(m.math('MULTIPLY',k,.62),col,(.30,.13,.02));ro=m.math('ADD',ro,m.math('MULTIPLY',k,.12))
-    return m.set(Base_Color=col,Metallic=1.,Roughness=ro,Normal=nb)
 def steel(name='steel',col=(.52,.55,.58),rough=(.20,.36),brush=None,scale=8,bump=.05):
     m=Mat(name);n1=m.noise(scale,5,.6,.2);v=m.co(brush) if brush else None;n2=m.noise(scale*4,4,.7,0,v);d=tuple(x*.72 for x in col);m.set(Base_Color=m.ramp(n1,[(.3,d),(.65,col)]),Metallic=1.,Roughness=m.ramp(n2,[(.3,rough[0]),(.7,rough[1])]),Normal=m.bump(n2,bump,.004));return m
 def paint(name,col,rough=.42,scale=5,var=.75):
     m=Mat(name);n=m.noise(scale,6,.65,.2);return m.set(Base_Color=m.ramp(n,[(.3,tuple(x*var for x in col)),(.65,col)]),Roughness=m.ramp(n,[(.3,rough),(.7,rough+.15)]),Normal=m.bump(m.noise(scale*14,2),.04,.003))
-def concrete(name='conc',col=(.42,.40,.37),scale=3.,stones=True):
-    m=Mat(name);n=m.noise(scale*2,7,.7);c=m.ramp(n,[(.3,tuple(x*.62 for x in col)),(.7,col)])
-    if stones:v=m.vor(scale*5,'Distance');c=m.mix(m.ramp(v,[(.16,1.),(.24,0.)]),c,m.ramp(m.noise(scale*3,2),[(.35,(.20,.19,.19)),(.65,(.55,.47,.38))]))
-    return m.set(Base_Color=c,Roughness=.82,Normal=m.bump(m.noise(scale*10,4),.25,.01))
 def emit(name,col,k):m=Mat(name);m.set(Base_Color=(0,0,0),Emission_Color=col,Emission_Strength=k);return m
 def picture(name,path,rough=.5,emitk=0,metal=0):
     m=Mat(name);i=m.n.new('ShaderNodeTexImage');i.image=bpy.data.images.load(path);i.extension='EXTEND';m.l.new(m.tc.outputs['UV'],i.inputs[0]);m.set(Base_Color=i.outputs[0],Roughness=rough,Metallic=metal)
@@ -91,23 +78,6 @@ def merge(name,src,Ts,mat,rnd=True,seed=1):
     out=bpy.data.meshes.new(name);out.vertices.add(n*k);out.vertices.foreach_set('co',A.ravel());L=(fl[None]+np.arange(k)[:,None]*n).ravel();out.loops.add(len(L));out.loops.foreach_set('vertex_index',L);S=np.tile(sz,k);out.polygons.add(len(S));out.polygons.foreach_set('loop_start',np.concatenate([[0],np.cumsum(S)[:-1]]));sh=np.empty(len(F),bool);me.polygons.foreach_get('use_smooth',sh);out.update(calc_edges=True);out.polygons.foreach_set('use_smooth',np.tile(sh,k))
     if rnd:a=out.attributes.new('rnd','FLOAT','POINT');a.data.foreach_set('value',np.repeat(np.random.default_rng(seed).random(k),n).astype(np.float32))
     out.materials.append(mm(mat));o=bpy.data.objects.new(name,out);bpy.context.collection.objects.link(o);return o
-BL,BW,BH=.250,.080,.040
-def bar(name,mat,hero=True,scale=1):
-    bm=bmesh.new();bmesh.ops.create_cube(bm,size=1)
-    for v in bm.verts:k=v.co.z>0;v.co=Vector((v.co.x*(BL-(.022 if k else 0)),v.co.y*(BW-(.016 if k else 0)),(v.co.z+.5)*BH))*scale
-    if hero:
-        bmesh.ops.bevel(bm,geom=list(bm.edges)+list(bm.verts),offset=.0058*scale,segments=5,profile=.55,affect='EDGES');o=finish(bm,name,mat,True,60)
-        m=o.modifiers.new('w','WEIGHTED_NORMAL');bpy.context.view_layer.objects.active=o;o.select_set(True);bpy.ops.object.modifier_apply(modifier='w');o.select_set(False);return o
-    bmesh.ops.bevel(bm,geom=list(bm.edges)+list(bm.verts),offset=.0052*scale,segments=2,profile=.5,affect='EDGES');return finish(bm,name,mat,False)
-def stack(name,mat,origin,nx,ny,heights,along='x',seed=1,jit=.003,scale=1,src=None):
-    """layers of bars; along = direction of the long side; heights(ix,iy)->layers"""
-    R=random.Random(seed);b=src or bar('src',mat,False,scale);T=[];L,W,H=(BL+.004)*scale,(BW+.003)*scale,(BH+.0006)*scale;dx,dy=(L,W) if along=='x' else (W,L)
-    for i in range(nx):
-        for j in range(ny):
-            for k in range(int(heights(i,j))):T.append(Matrix.Translation((origin[0]+(i+.5)*dx+R.uniform(-jit,jit)*scale,origin[1]+(j+.5)*dy+R.uniform(-jit,jit)*scale,origin[2]+k*H))@Matrix.Rotation((0 if along=='x' else math.pi/2)+R.uniform(-.012,.012),4,'Z'))
-    o=merge(name,b,T,mat,True,seed)
-    if src is None:bpy.data.objects.remove(b)
-    return o
 def quad(name,w,h,loc,rot,mat):return_=obj(name,[(-w/2,-h/2,0),(w/2,-h/2,0),(w/2,h/2,0),(-w/2,h/2,0)],[(0,1,2,3)],mat,False,uv=[(0,0),(1,0),(1,1),(0,1)]);return_.location=loc;return_.rotation_euler=rot;return return_
 def gear(name,r,n,th,mat,loc,rot=(0,0,0),hole=.3):
     P=[]
