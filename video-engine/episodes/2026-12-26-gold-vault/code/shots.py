@@ -2,7 +2,7 @@
 from kit import *
 END=FR/30;mid=lambda a,b:(e_(a)+s_(b))/2;H=.0
 B=[0,mid('l1','l2'),mid('l3a','l3b'),mid('l3b','l4'),mid('l4','l5'),w_('l5','through')-.12,mid('l5','l6'),mid('l6','l7'),mid('l7','l8'),mid('l8','l9a'),mid('l9a','l9b'),mid('l9b','l10'),mid('l10','l11'),mid('l11','l12a'),mid('l13','l14'),END]
-IDS=['S1','S2a','S2b','S3','S4a','S4b','S4c','S4d','S4e','S5a','S5b','S6a','S6b','S7','S8'];STEP=dict(S1=8,S2a=9,S2b=10,S3=7,S4a=8,S4b=9,S4c=6,S4d=8,S4e=6,S5a=8,S5b=10,S6a=9,S6b=8,S7=8,S8=5)
+IDS=['S1','S2a','S2b','S3','S4a','S4b','S4c','S4d','S4e','S5a','S5b','S6a','S6b','S7','S8'];STEP=dict(S1=8,S2a=9,S2b=12,S3=8,S4a=8,S4b=9,S4c=6,S4d=8,S4e=6,S5a=8,S5b=12,S6a=10,S6b=8,S7=10,S8=6)
 SHOT={k:(int(round(B[i]*30)),int(round(B[i+1]*30))) for i,k in enumerate(IDS)};PAD=5
 def keys(k):
     a,b=SHOT[k];a=max(0,a-PAD);b=min(FR-1,b+PAD);n=max(2,math.ceil((b-a)/STEP[k])+1);return [(a+i*STEP[k])/30 for i in range(n)]
@@ -43,8 +43,8 @@ def scale_set():
     P('bar',(.07,-.02,.040),ho);P('q0',(-.089,-.017,0),q);P('q1',(.089,-.017,0),q);P('q2',(.089,.017,0),q);P('q3',(-.089,.017,0),q);return ho,Z
 def S2a():
     ho,Z=scale_set();t1=s_('l3a')+.12
-    def f(t):u=1-sm5(t,B[1]-.5,t1);return dict(loc=(0,.035,Z+.30*u),rot=(math.radians(9)*u,math.radians(-7)*u,math.radians(-28)*u+math.radians(3)))
-    move(ho,f);camera(lambda t:(lambda u:((-.44+.30*u,-.86+.03*u,.50-.05*u),(0.0,.03,.125-.012*u)))((t-B[1])/(B[2]-B[1])),50)
+    def f(t):u=1-sm5(t,B[1]-.5,t1);return dict(loc=(0,.035,Z+.17*u),rot=(math.radians(9)*u,math.radians(-7)*u,math.radians(-28)*u+math.radians(3)))
+    move(ho,f);camera(lambda t:(lambda u:((-.44+.30*u,-.86+.03*u,.50-.05*u),(0.0,.03,.070-.008*u)))((t-B[1])/(B[2]-B[1])),50)
 def S2b():
     ho,Z=scale_set();move(ho,lambda t:dict(loc=(0,.035,Z),rot=(0,0,math.radians(3))));L=light((0,0,.5),(0,0,.1),(.04,.5),7,(1,.95,.85));move(L,lambda t:dict(loc=(-.32+.64*sm(t,B[2],B[3]),.0,.42),rot=(0,0,0)))
     camera(lambda t:(lambda u:((.30-.40*u,-.36-.05*u,.40+.02*u),(.012-.02*u,.034,.112),4-7*u))((t-B[2])/(B[3]-B[2])),46)
@@ -78,9 +78,10 @@ def S3():
     for o in(t2,bb,cl):o.parent=car
     bb.location=(0,-.3,.14);bb.rotation_euler=(0,0,.5);l=light((0,0,0),(0,0,-1),(1.6,1.4),420,(1,.86,.62));l.parent=car;l.location=(0,-.7,2.6);l.rotation_euler=(0,0,0);ta,tb=s_('l4')+.5,e_('l4')-.1
     zc=lambda t:1.2+(-23.6-1.2)*sm(t,ta,tb);move(car,lambda t:dict(loc=(3.85,-4.6,zc(t))));light((14,-24,14),(0,0,-4),(12,8),5200,(.62,.76,1));light((-20,-18,6),(0,0,-10),(8,8),2600,(1,.72,.46));light((4,-26,-20),(0,0,-22),(9,6),1500,(.75,.85,1))
-    P('street',(-6.3,-7,0));P('sea',(-8.6,-7,SEA));P('rock',(6.5,-7.0,VB));P('vault',(-1.4,-7,-19.0));P('car',(0,-1,1.4),car)
+    P('street',(-6.3,-7,0));P('sea',(-8.6,-7,SEA));P('rock',(1.2,-7.0,VB-1.3));P('vault',(-1.4,-7,-19.0));P('car',(0,-1,1.4),car)
     for k in range(9):P('d%d'%k,(5.2,-7.02,-3.048*k))
-    camera(lambda t:(lambda z:((6.5-5.0*sm(t,ta,tb),-37+9.0*sm(t,ta,tb),z+7.6-4.4*sm(t,ta,tb)),(-1.9+1.2*sm(t,ta,tb),-2,z+.6+1.0*sm(t,ta,tb))))(zc(t)),36)
+    ts=w_('l4','sea')+.15;u1=lambda t:sm(t,ts,tb+.2);u0=lambda t:sm(t,ta,tb)
+    camera(lambda t:(lambda z:((6.0-2.4*u0(t)-2.0*u1(t),-39+11*u1(t),z+7.6-4.4*u0(t)),(-2.5+1.7*u1(t),-2,z+.6+1.0*u0(t))))(zc(t)),36)
 # ---------------- S4 the door that is a cylinder
 CR,CH=1.50,2.74
 def door_set(slice_z=None,quarter=True,warm=1.):
@@ -134,7 +135,7 @@ def S4e():
     box('sock',(.30,.16,.44),(.50,-.0,-.44),st,.02,3);box('guide',(.22,.15,.44),(-.36,.0,-.44),st,.02,3)
     for i,z in enumerate((-.32,-.44,-.56)):
         b=cyl('bolt',.043,.62,(0,0,0),br if i==1 else st,.010,64,bseg=3);move(b,lambda t,z=z,i=i:dict(loc=(-.52+.30*sm(t,BT[0]+i*.07,BT[1]+i*.07)-.10,-.02,z),rot=(0,math.pi/2,0)));cyl('hole',.050,.012,(.355,-.02,z),paint('hk',(.01,.01,.012),.6),.002,48,(0,-math.pi/2,0));torus('hr',.052,.007,(.350,-.02,z),br,(0,math.pi/2,0),48)
-    light((-.9,-1.2,1.0),(0,0,.1),(.5,.8),30,(1,.90,.76));light((1.0,-.9,.3),(0,0,-.1),(.3,1.0),18,(.55,.76,1));light((0,-1.0,-1.0),(0,0,-.3),(1.2,.2),9,(1,.75,.5));P('clock',(.285,-.01,.33));P('bolt',(.10,-.06,-.44));camera(lambda t:(lambda u:((-.55+.45*u,-1.95+.18*u,.30-.12*u),(-.005,0,-.095),1.5-1.5*u))((t-B[8])/(B[9]-B[8])),40)
+    light((-.9,-1.2,1.0),(0,0,.1),(.5,.8),30,(1,.90,.76));light((1.0,-.9,.3),(0,0,-.1),(.3,1.0),18,(.55,.76,1));light((0,-1.0,-1.0),(0,0,-.3),(1.2,.2),9,(1,.75,.5));P('clock',(.285,-.01,.33));P('bolt',(.10,-.06,-.44));camera(lambda t:(lambda u:((-.55+.45*u,-1.95+.18*u,.30-.12*u),(-.005,0,-.118),1.5-1.5*u))((t-B[8])/(B[9]-B[8])),37)
 # ---------------- S5 the compartments
 def cage(x,y,no,h,mat,g,b,seed,plate=True,open_=0):
     """a steel room along the wall on the right; the door is a lattice of round bars; y = near edge, 1.25 wide"""
@@ -208,11 +209,11 @@ def S7():
     m=box('milk',(.085,.085,.17),(0,0,0),pp,.004);ro=obj('roof',[(-.0425,-.0425,.17),(.0425,-.0425,.17),(.0425,.0425,.17),(-.0425,.0425,.17),(-.0425,0,.212),(.0425,0,.212)],[(0,1,5,4),(2,3,4,5),(0,4,3),(1,2,5)],bl,False);fn=box('fin',(.085,.006,.024),(0,0,.218),bl,.001);bd=box('band',(.0862,.0862,.05),(0,0,.075),bl,.004);bk='milk'
     for q in(ro,fn,bd):q.parent=m;q.location.z-=.085
     br=box('bread',(.24,.105,.115),(0,0,.058),crust,.045,8);ap=revolve('apple',[(0,.014),(.012,.006),(.026,.004),(.038,.018),(.043,.040),(.038,.062),(.024,.074),(.010,.070),(0,.062)],rd,64);sk=cyl('stk',.002,.022,(0,0,.064),paint('sk',(.10,.05,.02),.6),0,10,(.25,0,0));sk.parent=ap;eg=paint('eg',(.80,.60,.43),.45,30,.93);E_=[revolve('egg',[(0,0),(.012,.003),(.020,.014),(.022,.026),(.018,.042),(.010,.052),(0,.056)],eg,48) for _ in range(2)]
-    K_=(1.42,1.30,1.25,1.15,1.15)
+    K_=(1.03,1.20,1.25,1.15,1.15)
     for i,(q,x,y,r,z) in enumerate(((m,-.10,.20,.3,.085),(br,.085,.21,-.12,.058),(ap,.165,.045,0,0),(E_[0],-.19,.06,0,0),(E_[1],-.225,.11,0,0))):
         move(q,lambda t,x=x,y=y,r=r,i=i,z=z:(lambda u:dict(loc=((x-1.6*(1-u)),y,z*K_[i]),scale=(K_[i],)*3,rot=(0,0,r)))(sm(t,SH-.45+i*.10,SH+.75+i*.10)))
     light((-1.0,-.8,1.3),(0,.05,.08),(.9,.9),44,(1,.90,.74));light((1.1,.3,.8),(0,.1,.1),(.4,1.0),12,(.62,.80,1));light((0,1.5,1.9),(0,.4,0),(2.4,.4),40,(1,.78,.5));P('note',(.09,-.01,.115),o);P('bar',(.10,-.17,.14),E0)
-    camera(lambda t:(lambda u:((-.26+.38*u,-1.04+.06*u,.44-.05*u),(0,.06,.105)))((t-B[13])/(B[14]-B[13])),53)
+    camera(lambda t:(lambda u:((-.26+.38*u,-1.04+.06*u,.44-.05*u),(0,.06,.090)))((t-B[13])/(B[14]-B[13])),53)
 # ---------------- S8 next time: inside a cash machine
 def S8():
     world('studio',.5,(.003,.006,.012),(.008,.016,.030),rot=80);st=steel('st',(.50,.54,.58),(.16,.3),(1,30,30),12);dk=paint('dk',(.03,.045,.06),.32,9);rb=paint('rb',(.035,.035,.04),.6,40);cy=emit('cy',(.05,.75,1),10);rd=emit('rd',(1,.08,.04),18);nt=picture('note',TEX+'note.png',.5,.12);wt=paint('wt',(.75,.80,.82),.5);W=.26
