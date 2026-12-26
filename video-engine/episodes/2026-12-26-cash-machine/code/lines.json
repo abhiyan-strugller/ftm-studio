@@ -1,0 +1,134 @@
+[
+ {
+  "id": "l1a",
+  "text": "A cash machine can hold a hundred and sixty thousand dollars, in twenties.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l1b",
+  "text": "But the basic kind can't tell a twenty from a hundred.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l2",
+  "text": "So how does it count your cash? Let's open one up.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l3",
+  "text": "You ask for a hundred dollars. That's five twenties.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l4",
+  "text": "Down below, each box holds just one kind of bill.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l5",
+  "text": "Rubber rollers grab the front one, and peel it off the stack.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l6a",
+  "text": "But bills can stick together.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l6b",
+  "text": "So each one gets squeezed between two rollers, to feel how thick it is.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l7",
+  "text": "One bill is about a tenth of a millimeter. Like a sheet of paper.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l8",
+  "text": "Too thick? That's probably two. So they drop into a reject box, and you never see them.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l9a",
+  "text": "The good ones slide past an electric eye.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l9b",
+  "text": "One. Two. Three. Four. Five.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l10",
+  "text": "Up they go, the shutter opens, and there's your hundred dollars.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l11",
+  "text": "But did you notice? It never looked at the number on the bill.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l12",
+  "text": "It only knows they're twenties, because a person filled that box with twenties.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l13",
+  "text": "In Houston, in twenty eighteen, someone loaded hundreds where the tens belong. So out came hundreds.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l14a",
+  "text": "The bank let people keep it.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l14b",
+  "text": "But a bank in Kansas sued to get its money back.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l15",
+  "text": "And it can go the other way. One customer asked for three hundred and sixty dollars, and said only a hundred and twenty came out.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l16",
+  "text": "Machines that take deposits do read the bills you put in. But the basic kind just counts.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l17",
+  "text": "So count your cash right there. And if it's wrong, call your bank right away. There's a time limit.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l18",
+  "text": "Next time, the tiny computer hiding inside your bank card.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ }
+]

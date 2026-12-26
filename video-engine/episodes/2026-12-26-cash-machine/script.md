@@ -2,7 +2,7 @@
 Title: **How a cash machine really counts your money**
 Voice: Kokoro, the same narrator as the gold film (am_fenrir + am_michael), line by line, liveliest correct take kept. Numbers are spelled out for the voice and shown as digits in the captions.
 
-**l1a** A cash machine can hold up to a hundred and sixty thousand dollars, in twenties.
+**l1a** A cash machine can hold a hundred and sixty thousand dollars, in twenties.
 
 **l1b** But the basic kind can't tell a twenty from a hundred.
 
@@ -22,7 +22,9 @@ Voice: Kokoro, the same narrator as the gold film (am_fenrir + am_michael), line
 
 **l8** Too thick? That's probably two. So they drop into a reject box, and you never see them.
 
-**l9** The good ones slide past an electric eye. One. Two. Three. Four. Five.
+**l9a** The good ones slide past an electric eye.
+
+**l9b** One. Two. Three. Four. Five.
 
 **l10** Up they go, the shutter opens, and there's your hundred dollars.
 
@@ -32,7 +34,7 @@ Voice: Kokoro, the same narrator as the gold film (am_fenrir + am_michael), line
 
 **l13** In Houston, in twenty eighteen, someone loaded hundreds where the tens belong. So out came hundreds.
 
-**l14a** That bank let people keep it.
+**l14a** The bank let people keep it.
 
 **l14b** But a bank in Kansas sued to get its money back.
 
