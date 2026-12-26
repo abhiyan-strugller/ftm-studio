@@ -3,7 +3,7 @@ Keys are prepared once and cached as .npz"""
 import sys,os,math,json,numpy as np,cv2;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import keyio as K
 H,W=1920,1080;KD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','frames','keys');PD=KD+'/../prep';os.makedirs(PD,exist_ok=True)
-yy,xx=np.mgrid[0:H,0:W].astype(np.float32);EXPO=dict(S1=1.05,S2a=1.12,S2b=1.0,S3=1.10,S4a=.95,S4b=1.2,S4c=1.05,S4d=1.15,S4e=1.1,S5a=1.25,S5b=1.05,S6a=1.15,S6b=1.05,S7=1.12,S7x=1.12,S7y=1.12,S8=1.15)
+yy,xx=np.mgrid[0:H,0:W].astype(np.float32);EXPO=dict(S1=1.05,S2a=1.12,S2b=1.0,S3=1.10,S4a=.95,S4b=1.2,S4c=1.05,S4cx=1.05,S4cy=1.05,S4d=1.15,S4e=1.1,S5a=1.25,S5b=1.05,S6a=1.15,S6b=1.05,S7=1.12,S7x=1.12,S7y=1.12,S8=1.15)
 rm=lambda a,fx,fy,m=1:cv2.remap(a,xx+fx,yy+fy,m,borderMode=cv2.BORDER_REPLICATE)
 _raw={}
 def raw(s,i):
