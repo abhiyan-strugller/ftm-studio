@@ -63,10 +63,10 @@ def wired(c,s,cx,y,z,t,t0,col,a):
         q=tw(c,ch,'xb',z)*(1. if ch!=' ' else .8);u=(t-t0-i*.075)/.42;U=smooth(u);f=smooth((u-.72)/.5);L=glen(ch,z) if ch!=' ' else 1
         if ch!=' ':
             c.set_line_join(1);c.set_line_cap(1)
-            if u<=0:outline(c,ch,x,y,z);c.set_source_rgba(*[.55*v for v in col],(.85 if t0==.30 else .34)*a);c.fill()
-            else:
+            if u<=0 or t0==.30 and f<1:outline(c,ch,x,y,z);c.set_source_rgba(*[(.80 if t0==.30 else .55)*v for v in col],(.92 if t0==.30 else .34)*a);c.fill()
+            if u>0:
                 outline(c,ch,x+5,y+8,z);c.set_source_rgba(0,0,0,.40*a*f);c.fill();outline(c,ch,x,y,z);g=C.LinearGradient(x,y-z*.76,x+z*.30,y+z*.04);R_,G_,B_=col
-                for p,v in((0,1.12),(.30,.97),(.44,1.16),(.52,.90),(.74,.98),(1,.74)):g.add_color_stop_rgba(p,min(1,R_*v),min(1,G_*v),min(1,B_*v),a*max(f,.10))
+                for p,v in((0,1.12),(.30,.97),(.44,1.16),(.52,.90),(.74,.98),(1,.74)):g.add_color_stop_rgba(p,min(1,R_*v),min(1,G_*v),min(1,B_*v),a*max(f,0. if t0==.30 else .10))
                 c.set_source(g);c.fill()
                 for dx,dy,k,cc in((2.5,4.,1.35,(0,0,0,.42*a)),(0,0,1.,(.50,.215,.105,a)),(-.6,-.9,.62,(.93,.52,.32,a)),(-1.3,-2.0,.20,(1.,.90,.78,.95*a))):
                     outline(c,ch,x+dx,y+dy,z);c.set_line_width(w*k)

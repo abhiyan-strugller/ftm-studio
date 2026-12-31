@@ -33,7 +33,7 @@ def cable(P,mat,w=.0055,h=.0028,name='cab'):
     return o
 def osb():
     m=Mat('osb');q=lambda o,sc,rt:(lambda n:(m.l.new(m.vor(1.,'Color','F1',m.co(sc,rt)),n.inputs[0]),n.outputs[0])[1])(m.n.new('ShaderNodeSeparateColor'));k=m.math('MULTIPLY',m.math('ADD',q(0,(18,30,95),(0,.35,0)),q(1,(70,30,22),(0,-.5,0))),.5);gr=m.noise(1,5,.7,0,m.co((700,700,30),(0,.35,0)));dt=m.ramp(m.noise(5,6,.65),[(.3,.72),(.7,1.06)])
-    c=m.ramp(k,[(.10,(.27,.165,.085)),(.5,(.37,.245,.135)),(.90,(.47,.33,.195))]);c=m.mix(1,c,m.ramp(gr,[(.3,.78),(.7,1.08)]),'MULTIPLY');m.set(Base_Color=m.mix(1,c,dt,'MULTIPLY'),Roughness=.66,Normal=m.bump(m.math('ADD',k,m.math('MULTIPLY',gr,.4)),.45,.0012));return m
+    c=m.ramp(k,[(.10,(.32,.205,.112)),(.5,(.38,.25,.14)),(.90,(.44,.305,.178))]);c=m.mix(1,c,m.ramp(gr,[(.3,.78),(.7,1.08)]),'MULTIPLY');m.set(Base_Color=m.mix(1,c,dt,'MULTIPLY'),Roughness=.66,Normal=m.bump(m.math('ADD',k,m.math('MULTIPLY',gr,.4)),.45,.0012));return m
 def pine():
     m=wood(1);return m
 def jag(x0,x1,z0,z1,amp,seed,step=.012,rnd=.03):
@@ -74,7 +74,7 @@ def shot_W():
     area((-.55,-.95,.75),(0,.05,.05),(.35,.35),15,WRM);area((.75,-.7,.1),(.05,.05,-.05),(.25,.7),6.5,WIN);camera((.115,-.665,.075),(.008,.045,.005),34,4.0,(-.01,.0,.03),-1.5)
 def shot_I():
     """the same wall, close to the box with the wires"""
-    wall();camera((-.120,-.330,-.075),(.075,.030,-.090),40,3.6,(.158,-.005,-.195),2.5)
+    wall();camera((.010,-.345,-.060),(.128,.030,-.142),40,2.2,(.172,-.004,-.200),2.0)
 # ---------------- stripped strands
 def strands(o,d,R0,n,Lb,mt,ins,seed,flare=.35,tw=5.):
     """one cable: black insulation, then a bundle of twisted strands that opens towards the cut end"""
@@ -138,17 +138,20 @@ def shot_G():
     world('interior',.52,.35,0,(.92,.96,1.));hall(1);dw=wood(1);mt=[cath(.25),cath(.50),cath(.38)];R=random.Random(9);A=bpy.context.collection;V=[]
     for v in range(4):
         n0=set(A.objects);z=plates(23,0,0,0,mt[v%3:v%3+1],50+v);bands(0,0,0,z);V.append([o for o in A.objects if o not in n0])
+    n0=set(A.objects);pallet(0,0);V.append([o for o in A.objects if o not in n0]);n0=set(A.objects);[rbox('ds',(.09,.95,.07),.003,dw,3,(o,0,-.037)) for o in(-.35,0,.35)];V.append([o for o in A.objects if o not in n0]);bpy.context.view_layer.update()
+    BM=[[(o,o.matrix_world.copy()) for o in g] for g in V]
     def put_(v,x,y,h,rz):
-        for o in V[v]:c=o.copy();A.objects.link(c);c.matrix_world=Matrix.Translation((x,y,h))@Matrix.Rotation(rz,4,'Z')@o.matrix_basis
+        M=Matrix.Translation((x,y,h))@Matrix.Rotation(rz,4,'Z')
+        for o,m in BM[v]:c=o.copy();A.objects.link(c);c.matrix_world=M@m
     for i in range(7):
         for j,x in enumerate((-2.55,-1.35,1.35,2.55)):
-            y=.2+i*1.35;h=.106;pallet(x,y)
+            y=.2+i*1.35;h=.106;put_(4,x,y,0,0)
             for l in range(2 if (i*3+j)%4 else 3):
-                if l:[rbox('ds',(.09,.95,.07),.003,dw,3,(x+o,y,h-.037)) for o in(-.35,0,.35)]
+                if l:put_(5,x,y,h,0)
                 put_((i+j+l)%4,x+R.uniform(-.03,.03),y+R.uniform(-.02,.02),h,R.choice((0,math.pi))+R.uniform(-.02,.02));h+=z+.080
     for g in V:
         for o in g:o.location.z-=50
-    area((-.3,-1.8,2.6),(0,2,.4),(1.2,1.2),190,WIN);area((.4,5,4.5),(0,5,0),(1.5,4),260,(1,.90,.74));camera((.25,-2.15,1.42),(-.02,2.6,.62),27,5.6,(-.85,.2,.7),1.5);PTS.update(row=(-.88,.2,.62))
+    area((-.3,-1.8,2.6),(0,2,.4),(1.2,1.2),190,WIN);area((.4,5,4.5),(0,5,0),(1.5,4),260,(1,.90,.74));camera((-.12,-1.30,1.20),(-.62,1.6,.60),28,4.5,(-.88,.35,.70),1.5);PTS.update(row=(-.88,.3,.72))
 def shot_H():
     """the plates outside, in the snow"""
     world('forest',.50,.60,2,(.80,.92,1.),.40);sn=Mat('snow');sn.set(Base_Color=(.82,.87,.93),Roughness=.55,Normal=sn.bump(sn.noise(700,5,.7),.7,.0016,sn.bump(sn.noise(45,8,.72),.75,.012)));sn.p.inputs['Subsurface Weight'].default_value=.25;sn.p.inputs['Subsurface Radius'].default_value=(.02,.03,.04);sn.p.inputs['Subsurface Scale'].default_value=1.
