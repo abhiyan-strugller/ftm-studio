@@ -38,5 +38,6 @@
 - `code/run.py` puts the same crop of neighbouring frames side by side; that is the quickest way to see shimmer.
 - 23:37: S14 (Kansas) plays S13b backwards at exactly 1x, so every frame is a rendered one. S9 has 54 pictures per note instead of 18, S7 is dense while the jaws close (reflections do not follow the motion vectors, so in-betweens show a seam). Word panels no longer flash a bow-tie shape in their first frame (`rr()` in `overlay.py`); `code/patch.py` splices single recomposed frames into finished parts.
 - `driver.py` reads the shot list once at its start: restart it after any change to `STEP`, `DENSE` or `LOOP`.
+- 23:00 to 00:03: every other shot looked at at full size and released for compositing.
 - 00:00: S11 (glide along the 20) also one picture per film frame: the thin light beam was wavy in the in-betweens. `REV=1 render.py keys ...` lets a second process help on the same shot from the other end.
 - Never kill `driver.py` while it composes: its child goes on alone and writes into the same temporary file as the next one.
