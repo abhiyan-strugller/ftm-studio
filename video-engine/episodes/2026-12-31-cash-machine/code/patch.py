@@ -1,10 +1,11 @@
-"""Recompose only some frames and splice them into the finished parts. patch.py make <file with frame numbers> | patch.py list   (list: frames in which a word panel is still opening)"""
+"""DO NOT USE "make": the untouched frames of a part get a little darker by the second encoding, so the new ones flash. Compose the whole part again instead (parts.sh). "list" is fine.
+Recompose only some frames and splice them into the finished parts. patch.py make <file with frame numbers> | patch.py list   (list: frames in which a word panel is still opening)"""
 import sys,os,subprocess,glob;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np,overlay as O
 def opening():
     F=set()
     for t0,t1,L in O.REC:
-        for k in range(int(t0*30)-1,int(t0*30)+40):
+        for k in range(int(t0*30)-1,min(int(t1*30)+1,O.FR)):
             t=k/30
             if t0<=t<t1:
                 hh=sum(O.LH(l)*O.smooth((t-l[5])/.22) for l in L)

@@ -41,3 +41,5 @@
 - 23:00 to 00:03: every other shot looked at at full size and released for compositing.
 - 00:00: S11 (glide along the 20) also one picture per film frame: the thin light beam was wavy in the in-betweens. `REV=1 render.py keys ...` lets a second process help on the same shot from the other end.
 - Never kill `driver.py` while it composes: its child goes on alone and writes into the same temporary file as the next one.
+- 00:20 to 00:35: first full encode checked. `patch.py` turned out to be a trap: decoding a part and encoding it again makes every untouched frame about 1.5 brightness levels darker, so the spliced frames flash faintly. The ten parts were composed again from scratch instead. Do not use `patch.py make`; use `patch.py list` to find frames, then delete the part and run `parts.sh`.
+- Encoder: preset slow against fast at the same bitrate limit gave the same measured picture (0.9856 and 0.9861 similarity), so fast stays.
