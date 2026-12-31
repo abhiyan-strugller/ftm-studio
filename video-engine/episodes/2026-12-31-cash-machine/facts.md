@@ -25,3 +25,14 @@ Most sites are blocked for direct fetching in this cloud session (howstuffworks.
 - Canada's 56-day complaint rule: true (Canada.ca), but it is about complaints, not a deadline for you.
 - Names of banks, makers and customers in the pictures: not needed.
 - "Every bill is the same size": true for US notes, left out for length.
+
+## Second, independent check (parent run, 2026-12-30 evening, Edmonton)
+Searched again without using the table above, before any picture was rendered:
+- Rows 1 (four boxes x 2,000 bills = 8,000; also in the maker's 5300 series brochure and on the 5300CE sheet), 5, 7 and 8 (electric eye counts, thickness sensor, stuck bills go to a reject bin) confirmed.
+- Row 2: a related patent says existing machines lack a way to detect errors on the dispensing side, and that a box loaded with the wrong bills causes wrong payouts. Fits "the basic kind".
+- Row 6: 0.0043 inch is confirmed on archived pages of the Bureau of Engraving and Printing; the live page could not be read.
+- Row 9: the bank's own statement again says "$100 bills in place of $10 bills", one machine in Houston, November 2018, customers keep the money. Some outlets and witnesses said $20.
+- Row 10: confirmed (February 2018 reports; a March 2018 report says the customers will pay it back).
+- Row 11: confirmed as the customer's account ($360 asked, $120 received). The customers believed the machine held twenties where hundreds belong, which matches our "our example" bills.
+- Rows 13 and 14: confirmed (call the bank immediately; 60 days after the statement that first shows the error is sent).
+- Teaser: bank card chips contain a microprocessor that makes a new code for each payment, so "tiny computer" is fair.
