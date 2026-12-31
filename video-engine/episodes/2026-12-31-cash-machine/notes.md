@@ -44,4 +44,9 @@
 - 00:20 to 00:35: first full encode checked. `patch.py` turned out to be a trap: decoding a part and encoding it again makes every untouched frame about 1.5 brightness levels darker, so the spliced frames flash faintly. The ten parts were composed again from scratch instead. Do not use `patch.py make`; use `patch.py list` to find frames, then delete the part and run `parts.sh`.
 - Encoder: preset slow against fast at the same bitrate limit gave the same measured picture (0.9856 and 0.9861 similarity), so fast stays.
 
-**Result (00:33 Edmonton, 2026-12-31).** out/cash-machine.mp4: 89.93 s, 81.0 MB, 6.99 Mbps video, 1080x1920, 30 fps, -14.1 LUFS, true peak -2.7 dBTP, voice 11 dB above music. Rendered in about 2 h 40 min. Script, facts and caption unchanged. Not published by this run.
+**Result (00:33 Edmonton, 2026-12-31).** out/cash-machine.mp4: 89.93 s, 81.0 MB, 6.99 Mbps video, 1080x1920, 30 fps, -14.1 LUFS, true peak -2.7 dBTP, voice 11 dB above music. Rendered in about 2 h 40 min. Script, facts and caption unchanged. Published at 00:36 Edmonton for the 2026-12-31 12:00 slot.
+
+**For the next run**
+- Skip `setup.sh` here. What worked, in about 6 minutes: `python3 -m venv video-engine/.venv`, then `pip install bpy cairocffi opencv-python-headless numpy scipy soundfile soxr kokoro-onnx sherpa-onnx OpenEXR opencolorio`. If one download crawls, fetch that wheel again with `pip download` and install with `--find-links`.
+- The Agent tool may start in the background even when asked for the foreground. Stay attached (wait on new commits or on the finished file) until it reports, and review stills and finished parts while it works: the cut-off $20 plate was found that way before its shot was rendered.
+- Before publishing, check the exact file again after the last encode. This film was encoded three times.
