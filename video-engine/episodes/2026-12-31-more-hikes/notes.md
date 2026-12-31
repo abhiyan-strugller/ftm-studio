@@ -6,3 +6,8 @@
 - Depth moves bend straight objects that stand against a far background (mug handle, jar). Keep the sideways parallax at 8 to 12 px there and slide the whole frame instead.
 - A waiting loop like `while pgrep -f "render.sh A"` inside `sh -c` finds its own command line and never ends. Cost two minutes here. Wait for a file instead.
 - `rr()` in overlay.py now limits the corner radius: panels no longer flash a bow-tie shape in their first frame.
+- One rendered still (binder clip, close) was thrown away: too dark, out of focus. Shot 3 is a tighter crop of the pages with the pen tip instead.
+- The steam over the mug is there but hardly visible, the number plate covers most of it.
+
+**Result (05:51 Edmonton).** out/more-hikes.mp4: 60.23 s, 20.6 MB, 2.5 Mbps video at CRF 21 (soft backgrounds need few bits, the 5 Mbps limit was never reached), 1080x1920, 30 fps, -14.0 LUFS, true peak -2.0 dBTP, voice 11 dB above music. A second encode of the same parts, out/alt/more-hikes-crf17.mp4 (CRF 17, 34.3 MB), has slightly smoother gradients in the blurred backgrounds. 05:10 to 05:54 in total.
+- The two biggest jumps in the frame check (933 and 1027) are the stripe crossing between a light and a dark picture. Looked at frame by frame: smooth. The "flicker" frames are captions changing.
