@@ -1,7 +1,7 @@
 """python render.py keys <samples> <threads> S1 S2a ...  |  python render.py still <scale> <samples> <u 0..1> S1 ...   (keys: EXR with colour, depth, motion; skips finished files)"""
 import sys,os,time;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import shots as Z;from parts import *
-mode=sys.argv[1];FULL=('S1b','S2','S4','S11','S12','S13a','S17','S18')      # slow shots with fine print: full size
+mode=sys.argv[1];FULL=('S1b','S2','S4','S11','S17','S18')      # slow shots with fine print: full size
 OUT=HERE+'/../frames/keys';os.makedirs(OUT,exist_ok=True);os.makedirs(HERE+'/../frames/still',exist_ok=True)
 if mode=='keys':
     sp,th=min(3,int(sys.argv[2])),int(sys.argv[3])

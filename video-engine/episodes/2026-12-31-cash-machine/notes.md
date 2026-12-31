@@ -34,3 +34,5 @@
 - 22:10: door, light line, whole machine and box shots finished and checked at full size.
 - 22:35: tray rail in S13b cut through the notes lying on it (seen only at full size); rail lowered and the shot rendered again.
 - 22:52: sound mixed again (effects 5 dB lower under the voice), S6b, S8 and S13b checked at full size. Speech recognition reads "five twenties" as "520s" in both programs: same words, only their way of writing it.
+- 23:15: in-between frames of sliding or falling paper have slightly fuzzy edges even with a picture every second frame, and next to the rendered frames that shimmers. So S10, S12, S13a and S17 also get one picture per film frame while the paper moves (`DENSE` takes a list of stretches now). In-betweens are only used for slow camera moves and slow loops.
+- `code/run.py` puts the same crop of neighbouring frames side by side; that is the quickest way to see shimmer.
