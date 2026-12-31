@@ -1,6 +1,6 @@
 # Production prompt: "Behind your wall" (news, 2026-12-31 17:00 Edmonton)
 
-Make a vertical news film of just under one minute about a metal nobody looks at. It starts with the most boring picture there is, a painted wall with a light switch, and the wall opens. Behind it: copper. From there the film follows the metal backwards, from the wall to the tube, the plate, the wire, the warehouse and a snowy loading yard in the north, and ends at the wall again. The feeling: a friend who does renovations taps on your wall and says "you know what's in there?". Curious, exact, calm. The number that sounds big (15 percent) and the number that is small ($250 on a whole house) get the same space.
+Make a vertical news film of just under one minute about a metal nobody looks at. It starts with the most boring picture there is, a painted wall with a light switch, and the wall opens. Behind it: copper. From there the film follows the metal backwards, from the wall to the tube, the plate, the wire, the warehouse and a snowy loading yard in the north, and ends at the wall again. The feeling: a friend who does renovations taps on your wall and says "you know what's in there?". Curious, exact, calm. The number that sounds big (15 percent) and the number that is small ($250 on 439 pounds) get the same space.
 
 ## Look
 - One colour pair for the whole film: warm copper against dark teal. The metal is the only warm thing in the picture. Work lamp from the upper left, cold daylight from the other side, dust in the beam.
@@ -18,7 +18,7 @@ Make a vertical news film of just under one minute about a metal nobody looks at
 7. The same bench, closer. "Small, next to the price of a house", green: the calm side.
 8. SPOOLS of bare wire. "+19% in a year, by November".
 9. WAREHOUSE, long rows. "You may not feel it right away".
-10. PLATES IN THE SNOW. Canada: "99% went to the US".
+10. PLATES IN THE SNOW. Canada: "not exempt", "99%+ of its refined copper exports go to the US".
 11. THE BOX IN THE WALL with three stripped wires. "Is there a home project on your list?" Then the closed wall from the first frame.
 
 ## Movement

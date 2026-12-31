@@ -11,16 +11,16 @@ CT=[mid(PRE[b],b) for b in ORDER[1:]];c1,c2,c3,c4,c5,c6,c7,c8,c9,c10=CT;cz=END-.
 # A inside the wall, D tube ends, C copper plates, M the same plates closer, B stripped strands, E fittings on a bench, N the same bench closer, F spools of wire, G warehouse, H plates in the snow, I the box in the wall, Z = the closed wall (first frame)
 NM='ADCMBENFGHI';CUT=[(NM[i],([0]+CT)[i],(CT+[cz])[i]) for i in range(11)]+[('Z',cz,END)]
 S0="Source: Copper Development Association. Average US\nsingle-family house, an older estimate (439 lb)"
-SRC=[(0,S0),(c1,"Source: Mining.com, Dec 31, 2026. New York (COMEX)\nMarch contract: $5.48 to $6.04 a pound at midday"),(c2,"Sources: White House, Dec 30, 2026, and AP.\nImport tax (tariff) on refined copper and its alloys"),(c3,"Source: White House, Dec 30, 2026.\nThe 30% rate starts January 1, 2028"),(c4,"Refined copper plates are melted down\nand drawn into wire and pipe"),(c5,"Our math: 439 lb x 56¢ a pound = $246.\nRaw metal only, price at midday on Dec 31"),(c6,"Raw metal only. Finished wire and pipe cost more"),(c7,"Source: National Association of Home Builders, via AP.\nWire prices, November 2026 against November 2025"),(c8,"Source: AP, Dec 31, 2026. Copper imports\nhave been stepped up since early 2025"),(c9,"Source: Natural Resources Canada, via Canadian\nPress. Refined copper exports in 2024"),(c10,"General information. Prices can rise or fall"),(cz,S0)]
+SRC=[(0,S0),(c1,"Source: Mining.com, Dec 31, 2026. New York (COMEX)\nMarch contract: $5.48 to $6.04 a pound at midday"),(c2,"Sources: White House, Dec 30, 2026, and AP.\nImport tax (tariff) on refined copper and its alloys"),(c3,"Source: White House, Dec 30, 2026.\nThe 30% rate starts January 1, 2028"),(c4,"Refined copper plates are melted down\nand drawn into wire and pipe"),(c5,"Our math: 439 lb x 56¢ a pound = $246.\nRaw metal only, price at midday on Dec 31"),(c6,"Raw metal only. Finished wire and pipe cost more"),(c7,"Source: National Association of Home Builders, via AP.\nWire prices, November 2026 against November 2025"),(c8,"Source: AP, Dec 31, 2026. Copper imports\nhave been stepped up since early 2025"),(c9,"Source: Natural Resources Canada, via Canadian\nPress. Refined copper exports in 2024: over 99%"),(c10,"General information. Prices can rise or fall"),(cz,S0)]
 PT={}
 for k in NM:
     for d in('s','t'):
         p=f'{H}/../frames/{d}/points_{k}.json'
         if os.path.exists(p):PT[k]=json.load(open(p));break
-BASE=dict(Z='W',M='C',N='E');b_=lambda s:BASE.get(s,s);PT['Z']={};PT['M']=PT.get('C',{});PT['N']=PT.get('E',{})
+BASE=dict(Z='W');BASE.update({k:v for k,v in(('M','C'),('N','E')) if not os.path.exists(f'{H}/../frames/s/{k}.png')});b_=lambda s:BASE.get(s,s);PT['Z']={};PT.setdefault('M',{});PT.setdefault('N',{})
 def P_(sc,k,d=(.5,.5)):return PT.get(sc,{}).get(k,d)
 # scene, spot x, y, from, to, words, offset, lamp colour
-TAGS=[('A',*P_('A','pipe'),1.55,c1-.30,"Water pipe",150,235,COR),('A',*P_('A','cable'),2.35,c1-.30,"Power cable",40,-140,MNT),('C',*P_('C','plate'),w_('l3a','refined')-.1,c3-.28,"Refined copper",-120,215,COR),('B',*P_('B','cut'),s_('l4')+.3,c5-.28,"Copper strands",120,220,COR),('E',*P_('E','elbow'),s_('l5a')+.7,c6-.28,"Pipe fitting",150,210,COR),('H',*P_('H','plate'),s_('l8')+.6,c10-.28,"Copper plates",150,190,COR)]
+TAGS=[('A',*P_('A','pipe'),1.55,c1-.30,"Water pipe",150,235,COR),('A',*P_('A','cable'),2.35,c1-.30,"Power cable",-150,150,MNT),('C',*P_('C','plate'),w_('l3a','refined')-.1,c3-.28,"Refined copper",-120,215,COR),('B',*P_('B','cut'),s_('l4')+.3,c5-.28,"Copper strands",120,220,COR),('E',*P_('E','elbow'),s_('l5a')+.7,c6-.28,"Pipe fitting",150,210,COR),('H',*P_('H','plate'),s_('l8')+.6,c10-.28,"Copper plates",150,190,COR)]
 def ease(x):x=min(1,max(0,x));return 1-(1-x)**3
 def smooth(x):x=min(1,max(0,x));return x*x*(3-2*x)
 def rr(c,x,y,w,h,r):h=max(h,1);r=max(.1,min(r,w/2,h/2));c.new_sub_path();c.arc(x+w-r,y+r,r,-math.pi/2,0);c.arc(x+w-r,y+h-r,r,0,math.pi/2);c.arc(x+r,y+h-r,r,math.pi/2,math.pi);c.arc(x+r,y+r,r,math.pi,1.5*math.pi);c.close_path()
@@ -35,11 +35,11 @@ REC=[(0,c1,A0),
  (c2,c3,[('t',"New US import tax on copper",58,'sb',WH,s_('l3a')+.05),('e',"15%",232,CU,w_('l3a','15%')-.35),('t',"from January 1, 2027",62,'xb',COR,w_('l3a','january')-.12)]),
  (c3,c4,[('t',"New US import tax on copper",58,'sb',WH,-9),('e',"30%",232,CU,w_('l3b','doubles')-.20),('t',"from January 1, 2028",62,'xb',COR,w_('l3b','later')-.12)]),
  (c4,c5,[('t',"Wire and pipes",96,'xb',WH,w_('l4','wire')-.50),('t',"are made from it",80,'xb',COR,w_('l4','made')-.12)]),
- (c5,c6,[('t',"Raw copper in one new house",58,'sb',WH,w_('l5a','raw')-.15),('e',"+$250",226,CU,w_('l5a','$250')-.40),('t',"about, at today’s jump (Dec 31)",52,'xb',COR,w_('l5a','costs')-.10)]),
+ (c5,c6,[('t',"That much raw copper costs",58,'sb',WH,w_('l5a','that',1)-.15),('e',"+$250",226,CU,w_('l5a','$250')-.40),('t',"about, after today’s jump (Dec 31)",52,'xb',COR,w_('l5a','costs')-.10)]),
  (c6,c7,[('t',"Small, next to the",84,'xb',WH,s_('l5b')-.05),('t',"price of a house",84,'xb',MNT,s_('l5b')+.45)]),
  (c7,c8,[('t',"Wire that builders buy",64,'sb',WH,w_('l6','wire')-.15),('e',"+19%",226,CU,w_('l6','almost')-.10),('t',"in a year, by November",60,'xb',COR,w_('l6','19%')+.45)]),
  (c8,c9,[('t',"You may not feel it right away",64,'xb',MNT,s_('l7')-.05),('t',"US companies stocked up",74,'xb',WH,w_('l7','companies')-.12),('t',"before the tax",74,'xb',WH,w_('l7','ahead')-.12)]),
- (c9,c10,[('t',"Canada’s refined copper exports",56,'sb',WH,s_('l8')+.10),('e',"99%",226,CU,w_('l8','99%')-.25),('t',"went to the US",70,'xb',COR,w_('l8','went')-.12)]),
+ (c9,c10,[('t',"Canada is not exempt",66,'xb',WH,s_('l8')+.10),('e',"99%+",226,CU,w_('l8','99%')-.25),('t',"of its refined copper exports go to the US",50,'xb',COR,w_('l8','went')-.60)]),
  (c10,cz,[('t',"Is there a home project",78,'xb',WH,s_('l9')-.08),('t',"on your list?",108,'xb',COR,w_('l9','on')-.15)]),(cz,END+1,A0)]
 LH=lambda r:r[2]*1.17 if r[0]=='t' else r[2]*1.06
 PAD=30;TOP=226;KERN=.045
@@ -63,7 +63,7 @@ def wired(c,s,cx,y,z,t,t0,col,a):
         q=tw(c,ch,'xb',z)*(1. if ch!=' ' else .8);u=(t-t0-i*.075)/.42;U=smooth(u);f=smooth((u-.72)/.5);L=glen(ch,z) if ch!=' ' else 1
         if ch!=' ':
             c.set_line_join(1);c.set_line_cap(1)
-            if u<=0:outline(c,ch,x,y,z);c.set_source_rgba(*[.55*v for v in col],.34*a);c.fill()
+            if u<=0:outline(c,ch,x,y,z);c.set_source_rgba(*[.55*v for v in col],(.85 if t0==.30 else .34)*a);c.fill()
             else:
                 outline(c,ch,x+5,y+8,z);c.set_source_rgba(0,0,0,.40*a*f);c.fill();outline(c,ch,x,y,z);g=C.LinearGradient(x,y-z*.76,x+z*.30,y+z*.04);R_,G_,B_=col
                 for p,v in((0,1.12),(.30,.97),(.44,1.16),(.52,.90),(.74,.98),(1,.74)):g.add_color_stop_rgba(p,min(1,R_*v),min(1,G_*v),min(1,B_*v),a*max(f,.10))
@@ -128,7 +128,7 @@ def caption(c,t):
 def tags(c,t,sc,P):
     for i,(s,sx,sy,a,b,txt,dx,dy,col) in enumerate(TAGS):
         if s!=sc or not a<=t<b:continue
-        k=min(ease((t-a)/.28),ease((b-t)/.16));ax,ay=P[i];z=35;q=tw(c,txt,'xb',z);w,h=q+86,64;cx=min(1036-w/2,max(44+w/2,ax+dx));cy=min(1270,max(760,ay+dy));up=cy>ay;ex=min(cx+w/2-34,max(cx-w/2+34,ax));ey=cy-h/2 if up else cy+h/2
+        k=min(ease((t-a)/.28),ease((b-t)/.16));ax,ay=P[i];z=35;q=tw(c,txt,'xb',z);w,h=q+86,64;cx=min(1036-w/2,max(44+w/2,ax+dx));cy=min(1222,max(745,ay+dy));up=cy>ay;ex=min(cx+w/2-34,max(cx-w/2+34,ax));ey=cy-h/2 if up else cy+h/2
         c.new_path();c.set_line_cap(1);c.set_line_width(3.4);c.move_to(ax,ay);c.line_to(ax+(ex-ax)*k,ay+(ey-ay)*k);c.set_source_rgba(1,1,1,.92*k);c.stroke();c.arc(ax,ay,8*k,0,7);c.set_source_rgba(1,1,1,k);c.fill();c.arc(ax,ay,18*k,0,7);c.set_line_width(3);c.set_source_rgba(1,1,1,.8*k);c.stroke()
         pill(c,cx-w/2,cy-h/2,w,h,14,(.020,.060,.066,.90*k));lc=tuple(min(1,v*1.2+.04) for v in col);pill(c,cx-w/2+20,cy-15,22,30,5,(*lc,k));c.set_line_width(2);c.move_to(cx-w/2+20,cy);c.line_to(cx-w/2+42,cy);c.set_source_rgba(0,0,0,.45*k);c.stroke();put(c,txt,cx-w/2+58,cy+12.5,'xb',z,WH,k)
 def draw(fr,sc='',P=()):

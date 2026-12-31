@@ -4,7 +4,7 @@ import sys,os;HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,
 import subprocess,math,numpy as np,cv2,overlay as O
 cv2.setNumThreads(1);FR=O.FR;S=HERE+'/../frames/s/';X=7;W,H=1080,1920;src=O.b_
 # zoom from, zoom to, sideways parallax px, up-down parallax px, slide of the whole frame px, roll degrees, brightness, extra depth push, centre x, centre y (0..1)
-CAM=dict(W=(1.05,1.05,0,0,0,0,1.0,0,.5,.5),A=(1.05,1.17,30,-10,0,.5,1.02,.03,.42,.52),D=(1.14,1.05,-34,12,24,-.6,1.02,.02,.50,.50),C=(1.05,1.12,34,-12,-24,.4,1.02,.03,.55,.62),M=(1.46,1.56,-24,8,20,-.4,1.0,.01,.40,.70),B=(1.05,1.15,36,-8,-20,.6,1.02,.03,.46,.60),E=(1.13,1.05,-34,8,24,-.5,1.02,.02,.50,.60),N=(1.42,1.52,24,-6,-18,.5,1.0,.02,.46,.62),F=(1.05,1.14,36,-8,24,.5,1.02,.03,.48,.60),G=(1.05,1.15,24,-6,-10,.3,1.02,.04,.50,.52),H=(1.12,1.05,-20,8,-24,-.4,1.02,-.01,.50,.55),I=(1.05,1.15,34,-10,20,-.5,1.02,.03,.60,.62))
+CAM=dict(W=(1.05,1.05,0,0,0,0,1.0,0,.5,.5),A=(1.05,1.17,30,-10,0,.5,1.02,.03,.42,.52),D=(1.14,1.05,-34,12,24,-.6,1.02,.02,.50,.50),C=(1.05,1.12,34,-12,-24,.4,1.02,.03,.55,.62),M=(1.12,1.05,-30,8,22,-.4,1.0,.02,.50,.60) if 'M' not in O.BASE else (1.46,1.56,-24,8,20,-.4,1.0,.01,.40,.70),B=(1.05,1.15,36,-8,-20,.6,1.02,.03,.46,.60),E=(1.13,1.05,-34,8,24,-.5,1.02,.02,.50,.60),N=(1.05,1.11,28,-6,-20,.5,1.0,.02,.46,.62) if 'N' not in O.BASE else (1.42,1.52,24,-6,-18,.5,1.0,.02,.46,.62),F=(1.05,1.14,36,-8,24,.5,1.02,.03,.48,.60),G=(1.05,1.15,24,-6,-10,.3,1.02,.04,.50,.52),H=(1.12,1.05,-20,8,-24,-.4,1.02,-.01,.50,.55),I=(1.05,1.15,34,-10,20,-.5,1.02,.03,.60,.62))
 CUT=[(s,int(round(a*30)),int(round(b*30))) for s,a,b in O.CUT];CUT[-1]=(CUT[-1][0],CUT[-1][1],FR);_im={};NAMES=[c[0] for c in CUT]
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
 def still(s):
@@ -46,6 +46,7 @@ def fbm(w,h,seed,cells):
         n=cells*2**k;t=q.standard_normal((n*h//w+1,n)).astype(np.float32);t=np.vstack([t,t[:2]]);o+=a*cv2.resize(np.hstack([t,t[:,:1]]),(w,h),interpolation=cv2.INTER_CUBIC);a*=.5
     return (o-o.min())/(o.max()-o.min())
 N1,N2=fbm(270,960,3,5),fbm(270,960,4,9)
+sy_,sx_=(np.mgrid[0:240,0:135].astype(np.float32)*8+4)
 MOT=[(rg.uniform(0,W),rg.uniform(380,1500),rg.uniform(1.4,3.4),rg.uniform(0,6.3),rg.uniform(.5,1.2)) for _ in range(30)]
 def motes(im,t):
     m=np.zeros((H//2,W//2),np.float32)
@@ -69,13 +70,15 @@ def opening(inside,t):
 def picture(s,fr,push=0.):
     T=fr/30;b=src(s);im=view(s,0 if s=='Z' else fr,push).astype(np.float32)/65535;br=CAM['W' if s=='Z' else s][6]
     if b!='W':
-        im=im*(1+(.03 if b=='H' else .05)*np.sin(xx*.0021+yy*.0011-T*.85)[...,None])
-        if b!='H':u=(T*.34+dict(A=.0,D=.5,C=.1,B=.7,E=.3,F=.9,G=.4,I=.2)[b])%1.5-.25;bd=np.exp(-(((xx+yy*.45)/(W*1.8)-u)/.11)**2)[...,None];l=im.max(2,keepdims=True);im=im*(1+.34*bd*np.clip(l*1.6,0,1))      # a work light swings past and runs over the metal
+        k=1+(.03 if b=='H' else .05)*np.sin(sx_*.0021+sy_*.0011-T*.85)
+        im*=cv2.resize(k,(W,H))[...,None]
+        if b!='H':u=(T*.34+dict(A=.0,D=.5,C=.1,B=.7,E=.3,F=.9,G=.4,I=.2,M=.6,N=.8)[b])%1.5-.25;bd=cv2.resize(.34*np.exp(-(((sx_+sy_*.45)/(W*1.8)-u)/.11)**2),(W,H));l=cv2.min(cv2.max(cv2.max(im[...,0],im[...,1]),im[...,2])*1.6,1.);im*=(1+bd*l)[...,None]      # a work light swings past and runs over the metal
     im=im*br
+    if b=='D':g=(im@np.array([.114,.587,.299],np.float32))[...,None];im=(g+(im-g)*.66)*np.array([.96,1.05,1.0],np.float32)      # light bounced inside a tube turns too red
     if s=='A' and T<OP1:im=opening(im,T)
     im=im*LOW
     if b=='H':im=snow(im,T)
-    if b in 'AGCEI':im=motes(im,T)
+    if b in 'AGCEIMN':im=motes(im,T)
     return im
 # ---------------- the cut: through a pipe
 def iris(i,j,fr,p,n):
@@ -86,9 +89,10 @@ def iris(i,j,fr,p,n):
     th=np.arctan2(yy-cy,xx-cx);v=np.clip(d/w,0,1);L=.50+.30*np.cos(th*1+2.2)+.20*np.cos(th*3+1.1)+.35*np.exp(-((np.angle(np.exp(1j*(th+2.25))))/.22)**2)+.22*np.exp(-((np.angle(np.exp(1j*(th-.75))))/.16)**2);prof=.42+.75*np.exp(-((v-.30)/.13)**2)+.30*np.exp(-((v-.82)/.09)**2)-.25*np.exp(-((v-.58)/.10)**2);c=(L*prof)[...,None]*np.array([.30,.50,.90],np.float32)*(1+.05*SG[...,None]);c=c+np.clip(c.max(2,keepdims=True)-.85,0,1)*np.array([.6,.45,.2],np.float32)
     ring=(np.clip(d/1.5+.5,0,1)*np.clip((w-d)/1.5+.5,0,1))[...,None];return im*(1-ring)+np.clip(c,0,1.1)*ring
 SG=cv2.GaussianBlur(rg.standard_normal((H,W)).astype(np.float32),(0,0),sigmaX=2,sigmaY=.8);SG/=SG.std()
+GR_=np.array([[.114,.587,.299]],np.float32)
 def finish(im,fr):
     s=cv2.resize(im,(270,480),interpolation=cv2.INTER_AREA);l=s.max(2,keepdims=True);hi=s*np.clip((l-.74)/.26,0,1);hl=cv2.resize(cv2.GaussianBlur(hi,(0,0),5)*np.array([.10,.11,.13],np.float32)+cv2.GaussianBlur(hi,(0,0),22)*np.array([.07,.08,.10],np.float32),(W,H));im=1-(1-np.clip(im,0,1))*(1-np.clip(hl,0,1)*.45)
-    im=im+.34*(im*im*(3-2*im)-im);g=(im@np.array([.114,.587,.299],np.float32))[...,None];im=g+(im-g)*1.05;im=im+(1-g)**4*np.array([.020,.012,-.004],np.float32)+g*g*(1-g)*np.array([-.030,.004,.030],np.float32);im=im*VG      # plum in the shadows, champagne in the lights
+    im=im+.34*(im*im*(3-2*im)-im);g=cv2.transform(im,GR_)[...,None];im=(g+(im-g)*1.05)*VG;q4=1-g;q4=q4*q4;q4=q4*q4*VG;hg=g*g*(1-g)*VG;im+=cv2.merge([q4[...,0]*.020-hg[...,0]*.030,q4[...,0]*.012+hg[...,0]*.004,-q4[...,0]*.004+hg[...,0]*.030])      # teal in the shadows, warm in the lights
     q=GRN[fr%6];o=(fr*37)%60;p=(fr*53)%60;return im+(q[p:p+H,o:o+W,None])*(.009*(1-.5*g))
 def frame(fr):
     i=max(k for k,s in enumerate(CUT) if s[1]<=fr);sc,a0,b0=CUT[i];j=None

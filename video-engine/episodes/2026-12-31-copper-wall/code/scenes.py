@@ -56,14 +56,14 @@ def wall():
     ye=plain('ye',(.72,.45,.050),.40);wh=plain('wh',(.72,.71,.67),.42);cable([(-.40,.075,.150),(-.20,.076,.150),(-.10,.080,.137),(.02,.082,.128),(.14,.078,.142),(.22,.076,.152),(.40,.076,.152)],ye);cable([(-.40,.074,.262),(-.20,.074,.262),(-.08,.078,.246),(.06,.080,.243),(.16,.076,.256),(.22,.075,.264),(.4,.075,.264)],wh)
     for x,z in((-.2025,.150),(.2165,.152),(-.2025,.262),(.2165,.264),(.2165,.055)):o=revolve('hole',[(0,0),(.0165,0)],plain('hl',(.030,.018,.010),.9),40);o.rotation_euler=(0,rad(90 if x<0 else -90),0);o.location=(x+(.0006 if x<0 else -.0006),.075 if z>.1 else .050,z)
     # a blue box with stripped wires
-    bl=abs_plastic((.030,.105,.30),.36);bx,bz=.158,-.185
+    bl=abs_plastic((.030,.105,.30),.36);bx,bz=.184,-.185;rbox('tab',(.004,.022,.030),.0008,bl,3,(bx+.0325,.030,bz+.030))
     for s,l in(((.004,.060,.100),(bx-.030,.040,bz)),((.004,.060,.100),(bx+.030,.040,bz)),((.060,.060,.004),(bx,.040,bz+.050)),((.060,.060,.004),(bx,.040,bz-.050)),((.060,.004,.100),(bx,.070,bz))):rbox('box',s,.0012,bl,4,l)
-    cable([(bx-.012,.060,.030),(bx-.012,.060,-.06),(bx-.012,.058,bz+.050),(bx-.012,.055,bz+.030)],ye);cu=copper(.12,60,.15);bk=plain('bk',(.018,.018,.019),.35)
+    cable([(bx-.010,.068,1.2),(bx-.013,.068,.34),(bx-.009,.068,.16),(bx-.013,.068,.045),(bx-.012,.064,-.06),(bx-.012,.058,bz+.050),(bx-.012,.055,bz+.030)],ye);cu=copper(.12,60,.15);bk=plain('bk',(.018,.018,.019),.35)
     for k,(mt,dx,dz,ex) in enumerate(((bk,-.022,.000,.018),(wh,.006,-.018,.022),(cu,-.006,-.030,.0))):
         P=[(bx-.012+.003*(k-1),.055,bz+.032),(bx-.012+dx*.3,.040,bz+.012),(bx-.006+dx,.012,bz-.004+dz*.6),(bx-.004+dx*1.2,-.012,bz-.018+dz),(bx+.002+dx*1.4,-.020,bz-.036+dz)];path('w',P,.0016 if k<2 else .00102,mt,20)
         if ex:e=Vector(P[-1]);d=(e-Vector(P[-2])).normalized();path('we',[tuple(e-d*.002),tuple(e+d*ex*.5),tuple(e+d*ex+Vector((.002,0,0)))],.00102,cu,20)
     crumbs(260,((X0,X1),(.002,.10)),gy,Z0+.001,(.0003,.0022),4)
-    area((-.55,-.95,.75),(0,.05,.05),(.35,.35),15,WRM);area((.75,-.7,.1),(.05,.05,-.05),(.25,.7),6.5,WIN);area((.02,.02,-.39),(0,.06,.1),(.25,.05),1.2,WRM);PTS.update(pipe=(-.105,.041,.02),cable=(.05,.078,.128),elbow=(.005,.040,.050),wire=(bx-.01,-.02,bz-.045))
+    area((-.55,-.95,.75),(0,.05,.05),(.35,.35),15,WRM);area((.75,-.7,.1),(.05,.05,-.05),(.25,.7),6.5,WIN);area((.02,.02,-.39),(0,.06,.1),(.25,.05),.40,WRM);PTS.update(pipe=(-.105,.041,.02),cable=(bx-.012,.064,-.045),elbow=(.005,.040,.050),wire=(bx-.01,-.02,bz-.045))
 def shot_A():
     """inside the wall"""
     wall();camera((.115,-.665,.075),(.008,.045,.005),34,4.0,(-.01,.040,.03),-1.5)
@@ -74,7 +74,7 @@ def shot_W():
     area((-.55,-.95,.75),(0,.05,.05),(.35,.35),15,WRM);area((.75,-.7,.1),(.05,.05,-.05),(.25,.7),6.5,WIN);camera((.115,-.665,.075),(.008,.045,.005),34,4.0,(-.01,.0,.03),-1.5)
 def shot_I():
     """the same wall, close to the box with the wires"""
-    wall();camera((-.120,-.330,-.075),(.075,.030,-.090),40,3.6,(.135,-.005,-.195),2.5)
+    wall();camera((-.120,-.330,-.075),(.075,.030,-.090),40,3.6,(.158,-.005,-.195),2.5)
 # ---------------- stripped strands
 def strands(o,d,R0,n,Lb,mt,ins,seed,flare=.35,tw=5.):
     """one cable: black insulation, then a bundle of twisted strands that opens towards the cut end"""
@@ -127,15 +127,27 @@ def shot_C():
     world('interior',.52,.35,0,(.92,.96,1.));hall(1);mt=[cath(.25),cath(.50),cath(.38)];z=plates(30,0,0,.106,mt,3,hi=True);pallet(0,0);bands(0,0,.106,z);R=random.Random(6)
     for i,(x,y) in enumerate(((1.35,.1),(-1.35,.25),(0,1.6),(1.4,1.75),(-1.4,1.8),(.1,3.2),(1.5,3.3),(-1.3,3.4))):n=R.randint(24,34);pallet(x,y);bands(x,y,.106,plates(n,x,y,.106,mt[i%3:i%3+1],20+i))
     area((-1.7,-1.6,1.9),(0,0,.4),(.8,1.2),95,WIN);area((1.8,-1.2,1.2),(0,0,.4),(.5,.9),42,WRM);camera((.98,-1.28,.88),(.10,-.06,.385),40,4.,(.28,-.47,.44),-2);PTS.update(plate=(.18,-.47,.40),top=(.0,-.1,z))
+def shot_M():
+    """the corner of the stack, close"""
+    shot_C();o=bpy.context.scene.camera;bpy.data.objects.remove(o);camera((.90,-1.02,.60),(.36,-.42,.385),50,5.,(.46,-.48,.41),3);PTS.clear();PTS.update(plate=(.40,-.475,.40))
+def shot_N():
+    """the bench from the other side, close"""
+    shot_E();o=bpy.context.scene.camera;bpy.data.objects.remove(o);camera((-.105,-.170,.098),(-.006,.004,.012),56,3.8,(-.018,-.006,.018),3)
 def shot_G():
-    """a warehouse full of it"""
-    world('interior',.52,.35,0,(.92,.96,1.));hall(1);mt=[cath(.25),cath(.50),cath(.38)];R=random.Random(9)
-    for i in range(6):
+    """a warehouse full of it: four built stacks, the rest are copies that share the same meshes"""
+    world('interior',.52,.35,0,(.92,.96,1.));hall(1);dw=wood(1);mt=[cath(.25),cath(.50),cath(.38)];R=random.Random(9);A=bpy.context.collection;V=[]
+    for v in range(4):
+        n0=set(A.objects);z=plates(23,0,0,0,mt[v%3:v%3+1],50+v);bands(0,0,0,z);V.append([o for o in A.objects if o not in n0])
+    def put_(v,x,y,h,rz):
+        for o in V[v]:c=o.copy();A.objects.link(c);c.matrix_world=Matrix.Translation((x,y,h))@Matrix.Rotation(rz,4,'Z')@o.matrix_basis
+    for i in range(7):
         for j,x in enumerate((-2.55,-1.35,1.35,2.55)):
-            y=.2+i*1.35;h=.106
+            y=.2+i*1.35;h=.106;pallet(x,y)
             for l in range(2 if (i*3+j)%4 else 3):
-                n=22 if i>1 else 24;z2=plates(n,x+R.uniform(-.03,.03),y,h,mt[(i+j+l)%3:(i+j+l)%3+1],100*i+10*j+l)
-                pallet(x,y) if l==0 else [rbox('ds',(.09,.95,.07),.003,wood(1),3,(x+o,y,h-.037)) for o in(-.35,0,.35)];bands(x,y,h,z2);h=z2+.082
+                if l:[rbox('ds',(.09,.95,.07),.003,dw,3,(x+o,y,h-.037)) for o in(-.35,0,.35)]
+                put_((i+j+l)%4,x+R.uniform(-.03,.03),y+R.uniform(-.02,.02),h,R.choice((0,math.pi))+R.uniform(-.02,.02));h+=z+.080
+    for g in V:
+        for o in g:o.location.z-=50
     area((-.3,-1.8,2.6),(0,2,.4),(1.2,1.2),190,WIN);area((.4,5,4.5),(0,5,0),(1.5,4),260,(1,.90,.74));camera((.25,-2.15,1.42),(-.02,2.6,.62),27,5.6,(-.85,.2,.7),1.5);PTS.update(row=(-.88,.2,.62))
 def shot_H():
     """the plates outside, in the snow"""
@@ -150,7 +162,9 @@ def shot_H():
 def shot_E():
     """pipe, elbow, tee and a tape measure on a bench"""
     world('interior',.60,.34,0,(.94,.97,1.));slab(wood(1),y0=-1,y1=1.2);sol=solder();r=.0111
-    def free(p,d0,d1,mt):R=r*1.9;elbow(p,d0,d1,r,mt,mt,R)
+    def free(p,d0,d1,mt):
+        R=r*1.9;elbow(p,d0,d1,r,mt,mt,R)
+        for d in(Vector(d0),Vector(d1)):q=revolve('open',[(r*1.17,0),(r*1.17,r*.95),(r*1.14,r*1.0),(r*1.05,r*1.0),(r*1.03,r*.95),(r*1.03,0)],mt,72);q.rotation_euler=d.to_track_quat('Z','Y').to_euler();q.location=tuple(Vector(p)+d*(R+r*1.30))
     c=copper(.10,40);z=r*1.17+.0003;free((-.030,.010,z),(1,0,0),(0,1,0),c);free((.045,-.030,z),(-.6,.8,0),(-.8,-.6,0),copper(.35,40));o=copper(.45,30)
     def hollow(a,ln,rz,mt,zz=r):q=revolve('hp',[(r,.0006),(r-.0002,.0002),(r-.0005,0),(r-.0011,0),(r-.0013,.0004),(r-.0013,ln),(r,ln)],mt,80,None,True);q.rotation_euler=(rad(90),0,rz);q.location=(a[0],a[1],zz)
     hollow((.030,.085,0),.0,0,o) if 0 else None;hollow((-.075,-.035,0),.50,rad(180-14),o);hollow((-.108,-.010,0),.55,rad(180-12),copper(.22,30));hollow((-.090,.000,0),.50,rad(180-13),copper(.6,30),r+.0195)
@@ -179,7 +193,7 @@ def shot_F():
     for i,x in enumerate((-.32,-.19,-.06,.07,.20,.33)):spool(x,.235,0,.064,.082,.098,cu[(i+1)%3],f2 if i%2 else fm,10+i,.0)
     for i,x in enumerate((-.19,-.062,.066,.194)):spool(x,.11+.01*math.sin(i),.158,.060,.078,.098,cu[(i+2)%3],fm if i%2 else f2,30+i,.03*math.sin(i*4))
     rbox('bk',(2.4,.02,1.4),.003,plain('bk',(.10,.11,.11),.7,6),2,(0,.42,.5));area((-.60,-.55,.62),(0,0,.09),(.35,.45),14,WIN);area((.65,-.45,.25),(0,0,.09),(.2,.5),6,WRM);area((0,.1,1.0),(0,0,.1),(1.,.2),7,WRM);camera((.215,-.480,.225),(.015,.020,.112),46,3.6,(.0,-.068,.095),-2);PTS.update(wire=(.0,-.062,.105))
-EXP=dict(A=.35,W=.35,I=.45,B=.25,D=.15,C=.25,G=.35,H=-.12,E=.05,F=.25)
+EXP=dict(M=.30,N=.05,A=.30,W=.35,I=.45,B=.25,D=.15,C=.25,G=.35,H=-.12,E=.05,F=.25)
 if __name__=='__main__':
     s,sc,n,out=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]),os.path.abspath(sys.argv[4]);fl=sys.argv[5] if len(sys.argv)>5 else ''
     reset(sc,n,EXP[s]);bpy.context.scene.cycles.time_limit=float(os.environ.get('TL','0'));bpy.context.scene.render.threads_mode='FIXED';bpy.context.scene.render.threads=int(os.environ.get('TH','4'));globals()['shot_'+s]();bpy.context.view_layer.update();S=bpy.context.scene
