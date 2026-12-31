@@ -154,13 +154,13 @@ def shot_G():
     area((-.3,-1.8,2.6),(0,2,.4),(1.2,1.2),190,WIN);area((.4,5,4.5),(0,5,0),(1.5,4),260,(1,.90,.74));camera((-.12,-1.30,1.20),(-.62,1.6,.60),28,4.5,(-.88,.35,.70),1.5);PTS.update(row=(-.88,.3,.72))
 def shot_H():
     """the plates outside, in the snow"""
-    world('forest',.50,.60,2,(.80,.92,1.),.40);sn=Mat('snow');sn.set(Base_Color=(.82,.87,.93),Roughness=.55,Normal=sn.bump(sn.noise(700,5,.7),.7,.0016,sn.bump(sn.noise(45,8,.72),.75,.012)));sn.p.inputs['Subsurface Weight'].default_value=.25;sn.p.inputs['Subsurface Radius'].default_value=(.02,.03,.04);sn.p.inputs['Subsurface Scale'].default_value=1.
-    mt=[cath(.45,.35),cath(.62,.15),cath(.35,.25)];z=plates(26,0,0,.106,mt,4,hi=True);pallet(0,0);bands(0,0,.106,z);z2=plates(22,1.3,.7,.106,mt[1:2],8);pallet(1.3,.7);z3=plates(24,-1.35,.9,.106,mt[:1],9);pallet(-1.35,.9)
+    world('forest',.50,.60,2,(.78,.90,1.),.30);sn=Mat('snow');sn.set(Base_Color=(.82,.87,.93),Roughness=.55,Normal=sn.bump(sn.noise(700,5,.7),.7,.0016,sn.bump(sn.noise(28,8,.74),.95,.022)));sn.p.inputs['Subsurface Weight'].default_value=.25;sn.p.inputs['Subsurface Radius'].default_value=(.02,.03,.04);sn.p.inputs['Subsurface Scale'].default_value=1.
+    mt=[cath(.55,.35),cath(.80,.15),cath(.45,.25)];z=plates(26,0,0,.106,mt,4,hi=True);pallet(0,0);bands(0,0,.106,z);z2=plates(22,1.3,.7,.106,mt[1:2],8);pallet(1.3,.7);z3=plates(24,-1.35,.9,.106,mt[:1],9);pallet(-1.35,.9)
     def cap(x0,y0,zt,s):
         q=np.random.default_rng(s).uniform(0,6,4)
-        def f(u,v):X=(u-.5)*2;Y=(v-.5)*2;e=np.maximum(np.abs(X),np.abs(Y));k=np.sqrt(np.clip(1-e**7,0,1));return np.stack([x0+X*(.486+.010*np.sin(Y*9+q[0])+.006*np.sin(Y*31)),y0+Y*(.486+.010*np.sin(X*8+q[1])+.006*np.sin(X*27)),zt+.010+(.060+.012*np.sin(X*4+q[2])*np.sin(Y*3+q[3])+.004*np.sin(X*17+Y*11))*k-.012*e**9],1)
+        def f(u,v):X=(u-.5)*2;Y=(v-.5)*2;e=np.maximum(np.abs(X),np.abs(Y));k=np.sqrt(np.clip(1-e**7,0,1));return np.stack([x0+X*(.486+.010*np.sin(Y*9+q[0])+.006*np.sin(Y*31)),y0+Y*(.486+.010*np.sin(X*8+q[1])+.006*np.sin(X*27)),zt+.010+(.088+.016*np.sin(X*4+q[2])*np.sin(Y*3+q[3])+.007*np.sin(X*17+Y*11)+.004*np.sin(X*43-Y*37))*k-.030*e**14],1)
         grid('cap',f,220,220,sn)
-    cap(0,0,z,1);cap(1.3,.7,z2,2);cap(-1.35,.9,z3,3);grid('ground',lambda u,v:np.stack([(u-.5)*40,-3+v*32,.02+.05*np.sin(u*60)+.05*np.sin(v*40+u*20)+.02*np.sin(u*170+v*90)],1),260,200,sn);area((-1.8,-1.4,2.),(0,0,.4),(1.,1.4),90,(.84,.93,1.));area((1.8,-.9,.9),(0,0,.35),(.4,.6),40,(1,.70,.42));camera((-.92,-1.38,.88),(-.04,-.05,.36),40,3.6,(-.25,-.47,.38),2);bokeh(40,(8,13),(-.45,.45),(-.02,.25),6,[(1,.72,.42),(1,.62,.30)],(8,22),(.05,.085));PTS.update(plate=(-.15,-.47,.34),snow=(0,-.3,z+.05))
+    grid('ground',lambda u,v:np.stack([(u-.5)*40,-3+v*32,.02+.05*np.sin(u*60)+.05*np.sin(v*40+u*20)+.02*np.sin(u*170+v*90)],1),260,200,sn);area((-1.7,-1.7,1.9),(0,0,.4),(.5,.9),70,(.84,.93,1.));area((1.9,.9,1.3),(0,0,.45),(.4,.8),60,(1,.76,.50));camera((-.92,-1.38,.84),(-.04,-.05,.38),40,3.6,(-.25,-.47,.38),2);bokeh(40,(8,13),(-.45,.45),(-.02,.25),6,[(1,.72,.42),(1,.62,.30)],(8,22),(.05,.085));PTS.update(plate=(-.15,-.47,.34),snow=(0,-.3,z+.05))
 # ---------------- fittings on a bench
 def shot_E():
     """pipe, elbow, tee and a tape measure on a bench"""
@@ -196,7 +196,7 @@ def shot_F():
     for i,x in enumerate((-.32,-.19,-.06,.07,.20,.33)):spool(x,.235,0,.064,.082,.098,cu[(i+1)%3],f2 if i%2 else fm,10+i,.0)
     for i,x in enumerate((-.19,-.062,.066,.194)):spool(x,.11+.01*math.sin(i),.158,.060,.078,.098,cu[(i+2)%3],fm if i%2 else f2,30+i,.03*math.sin(i*4))
     rbox('bk',(2.4,.02,1.4),.003,plain('bk',(.10,.11,.11),.7,6),2,(0,.42,.5));area((-.60,-.55,.62),(0,0,.09),(.35,.45),14,WIN);area((.65,-.45,.25),(0,0,.09),(.2,.5),6,WRM);area((0,.1,1.0),(0,0,.1),(1.,.2),7,WRM);camera((.215,-.480,.225),(.015,.020,.112),46,3.6,(.0,-.068,.095),-2);PTS.update(wire=(.0,-.062,.105))
-EXP=dict(M=.30,N=.05,A=.30,W=.35,I=.45,B=.25,D=.15,C=.25,G=.35,H=-.12,E=.05,F=.25)
+EXP=dict(M=.30,N=.05,A=.30,W=.35,I=.45,B=.25,D=.15,C=.25,G=.35,H=-.05,E=.05,F=.25)
 if __name__=='__main__':
     s,sc,n,out=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]),os.path.abspath(sys.argv[4]);fl=sys.argv[5] if len(sys.argv)>5 else ''
     reset(sc,n,EXP[s]);bpy.context.scene.cycles.time_limit=float(os.environ.get('TL','0'));bpy.context.scene.render.threads_mode='FIXED';bpy.context.scene.render.threads=int(os.environ.get('TH','4'));globals()['shot_'+s]();bpy.context.view_layer.update();S=bpy.context.scene

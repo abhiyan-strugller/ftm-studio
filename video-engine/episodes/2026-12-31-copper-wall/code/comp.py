@@ -75,6 +75,7 @@ def picture(s,fr,push=0.):
         if b!='H':u=(T*.34+dict(A=.0,D=.5,C=.1,B=.7,E=.3,F=.9,G=.4,I=.2,M=.6,N=.8)[b])%1.5-.25;bd=cv2.resize(.34*np.exp(-(((sx_+sy_*.45)/(W*1.8)-u)/.11)**2),(W,H));l=cv2.min(cv2.max(cv2.max(im[...,0],im[...,1]),im[...,2])*1.6,1.);im*=(1+bd*l)[...,None]      # a work light swings past and runs over the metal
     im=im*br
     if b=='D':g=(im@np.array([.114,.587,.299],np.float32))[...,None];im=(g+(im-g)*.66)*np.array([.96,1.05,1.0],np.float32)      # light bounced inside a tube turns too red
+    if b=='H':im=np.clip(im*.84,0,2)**1.32;g=cv2.transform(im,GR_)[...,None];im=np.clip(g+(im-g)*1.34,0,2);l=im.max(2,keepdims=True);im=im*np.where(l>.55,(.55+.24*np.tanh((l-.55)/.24))/np.maximum(l,1e-3),1.)      # hold back the shine on the top plate
     if s=='A' and T<OP1:im=opening(im,T)
     im=im*LOW
     if b=='H':im=snow(im,T)

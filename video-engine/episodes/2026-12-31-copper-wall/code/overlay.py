@@ -20,7 +20,7 @@ for k in NM:
 BASE=dict(Z='W');BASE.update({k:v for k,v in(('M','C'),('N','E')) if not os.path.exists(f'{H}/../frames/s/{k}.png')});b_=lambda s:BASE.get(s,s);PT['Z']={};PT.setdefault('M',{});PT.setdefault('N',{})
 def P_(sc,k,d=(.5,.5)):return PT.get(sc,{}).get(k,d)
 # scene, spot x, y, from, to, words, offset, lamp colour
-TAGS=[('A',*P_('A','pipe'),1.55,c1-.30,"Water pipe",150,235,COR),('A',*P_('A','cable'),2.35,c1-.30,"Power cable",-150,150,MNT),('C',*P_('C','plate'),w_('l3a','refined')-.1,c3-.28,"Refined copper",-120,215,COR),('B',*P_('B','cut'),s_('l4')+.3,c5-.28,"Copper strands",120,220,COR),('E',*P_('E','elbow'),s_('l5a')+.7,c6-.28,"Pipe fitting",150,210,COR),('H',*P_('H','plate'),s_('l8')+.6,c10-.28,"Copper plates",150,190,COR)]
+TAGS=[('A',*P_('A','pipe'),1.55,c1-.30,"Water pipe",150,235,COR),('A',*P_('A','cable'),2.35,c1-.30,"Power cable",-150,150,MNT),('C',*P_('C','plate'),w_('l3a','refined')-.1,c3-.28,"Refined copper",-120,215,COR),('B',*P_('B','cut'),s_('l4')+.3,c5-.28,"Copper strands",120,220,COR),('E',*P_('E','elbow'),s_('l5a')+.7,c6-.28,"Pipe fitting",150,210,COR),('H',*P_('H','plate'),s_('l8')+.6,c10-.28,"Copper plates",130,-210,COR)]
 def ease(x):x=min(1,max(0,x));return 1-(1-x)**3
 def smooth(x):x=min(1,max(0,x));return x*x*(3-2*x)
 def rr(c,x,y,w,h,r):h=max(h,1);r=max(.1,min(r,w/2,h/2));c.new_sub_path();c.arc(x+w-r,y+r,r,-math.pi/2,0);c.arc(x+w-r,y+h-r,r,0,math.pi/2);c.arc(x+r,y+h-r,r,math.pi/2,math.pi);c.arc(x+r,y+r,r,math.pi,1.5*math.pi);c.close_path()
@@ -39,7 +39,7 @@ REC=[(0,c1,A0),
  (c6,c7,[('t',"Small, next to the",84,'xb',WH,s_('l5b')-.05),('t',"price of a house",84,'xb',MNT,s_('l5b')+.45)]),
  (c7,c8,[('t',"Wire that builders buy",64,'sb',WH,w_('l6','wire')-.15),('e',"+19%",226,CU,w_('l6','almost')-.10),('t',"in a year, by November",60,'xb',COR,w_('l6','19%')+.45)]),
  (c8,c9,[('t',"You may not feel it right away",64,'xb',MNT,s_('l7')-.05),('t',"US companies stocked up",74,'xb',WH,w_('l7','companies')-.12),('t',"before the tax",74,'xb',WH,w_('l7','ahead')-.12)]),
- (c9,c10,[('t',"Canada is not exempt",66,'xb',WH,s_('l8')+.10),('e',"99%+",226,CU,w_('l8','99%')-.25),('t',"of its refined copper exports go to the US",50,'xb',COR,w_('l8','went')-.60)]),
+ (c9,c10,[('t',"Canada is not exempt",66,'xb',WH,s_('l8')+.10),('e',"99%+",226,CU,w_('l8','99%')-.25),('t',"of its refined copper exports went to the US",50,'xb',COR,w_('l8','went')-.60)]),
  (c10,cz,[('t',"Is there a home project",78,'xb',WH,s_('l9')-.08),('t',"on your list?",108,'xb',COR,w_('l9','on')-.15)]),(cz,END+1,A0)]
 LH=lambda r:r[2]*1.17 if r[0]=='t' else r[2]*1.06
 PAD=30;TOP=226;KERN=.045

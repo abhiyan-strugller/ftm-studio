@@ -18,7 +18,7 @@ Make a vertical news film of just under one minute about a metal nobody looks at
 7. The same bench, closer. "Small, next to the price of a house", green: the calm side.
 8. SPOOLS of bare wire. "+19% in a year, by November".
 9. WAREHOUSE, long rows. "You may not feel it right away".
-10. PLATES IN THE SNOW. Canada: "not exempt", "99%+ of its refined copper exports go to the US".
+10. PLATES OUTSIDE, light snowfall. Canada: "not exempt", "99%+ of its refined copper exports went to the US".
 11. THE BOX IN THE WALL with three stripped wires. "Is there a home project on your list?" Then the closed wall from the first frame.
 
 ## Movement

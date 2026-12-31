@@ -2,7 +2,7 @@
 import cv2,sys,os,numpy as np;sys.path.insert(0,'code');import overlay as O
 c=cv2.VideoCapture(sys.argv[1]);os.makedirs('frames/review',exist_ok=True);C=[(s,int(round(a*30)),int(round(b*30))) for s,a,b in O.CUT];K={0:'0_first_frame'}
 for i,(s,a,b) in enumerate(C[:-1]):K[a+int((b-a)*.72)]=f'{i+1:02d}_{s}'
-K[C[4][1]]='swipe_cut';K[O.FR-1]='99_last_frame';F=[];i=0
+K[C[4][1]]='pipe_cut';K[O.FR-1]='99_last_frame';F=[];i=0
 while 1:
     ok,f=c.read()
     if not ok:break

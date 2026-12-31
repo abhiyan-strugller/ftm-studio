@@ -115,7 +115,7 @@ def glass(name='glass',tint=(.985,1,.992),rough=.0,smudge=True):
 def depth(path,near=None,far=None):
     """distance along the lens axis for a 270x480 grid, white = near, saved as 8-bit PNG"""
     import cv2
-    s=bpy.context.scene;dg=bpy.context.evaluated_depsgraph_get();c=s.camera;mw=c.matrix_world;fr=[mw@v for v in c.data.view_frame(scene=s)];o=mw.translation;ax=(mw.to_3x3()@Vector((0,0,-1))).normalized();tr,br,bl,tl=fr;W,H=270,480;D=np.full((H,W),1e3,np.float32)
+    s=bpy.context.scene;dg=bpy.context.evaluated_depsgraph_get();c=s.camera;mw=c.matrix_world;fr=[mw@v for v in c.data.view_frame(scene=s)];o=mw.translation;ax=(mw.to_3x3()@Vector((0,0,-1))).normalized();tr,br,bl,tl=fr;W,H=(54,96) if len(s.objects)>900 else (135,240);D=np.full((H,W),1e3,np.float32)
     for y in range(H):
         for x in range(W):
             u,v=(x+.5)/W,(y+.5)/H;p=tl+(tr-tl)*u+(bl-tl)*v;d=(p-o).normalized();h,q,*_=s.ray_cast(dg,o+d*.01,d)
