@@ -8,7 +8,7 @@ WH,CY,GR,RD,AM,VI,GY=(1,1,1),(.32,.90,1.),(.38,1.,.55),(1.,.36,.32),(1.,.72,.20)
 ACC=dict(S1=GR,S1b=CY,S2=CY,S3=GR,S4=GR,S5=CY,S6a=AM,S6b=CY,S7=CY,S8=RD,S9=CY,S10=GR,S11=AM,S12=GR,S13a=AM,S13b=AM,S14=RD,S15=CY,S16=VI,S9b=CY,S17=AM,S18=CY)
 def ease(x):x=min(1,max(0,x));return 1-(1-x)**3
 def smooth(x):x=min(1,max(0,x));return x*x*(3-2*x)
-def rr(c,x,y,w,h,r):c.new_sub_path();c.arc(x+w-r,y+r,r,-math.pi/2,0);c.arc(x+w-r,y+h-r,r,0,math.pi/2);c.arc(x+r,y+h-r,r,math.pi/2,math.pi);c.arc(x+r,y+r,r,math.pi,1.5*math.pi);c.close_path()
+def rr(c,x,y,w,h,r):r=max(.1,min(r,w/2,h/2));c.new_sub_path();c.arc(x+w-r,y+r,r,-math.pi/2,0);c.arc(x+w-r,y+h-r,r,0,math.pi/2);c.arc(x+r,y+h-r,r,math.pi/2,math.pi);c.arc(x+r,y+r,r,math.pi,1.5*math.pi);c.close_path()
 def pill(c,x,y,w,h,r,col):rr(c,x,y,w,h,r);c.set_source_rgba(*col);c.fill()
 def tw(c,s,f,z):c.set_font_face(font(f));c.set_font_size(z);return c.text_extents(s)[4]
 def put(c,s,x,y,f,z,col,a=1,sh=0):
@@ -74,7 +74,7 @@ def panel(c,t,r,sc):
         u=smooth((t-l[5])/.22);Y.append((hh,u));hh+=LH(l)*u;s=l[1](t1) if callable(l[1]) else l[1];w=min(900,tw(c,s,l[3],l[2]))
         if u>0:W=max(W,w*(.6+.4*u))
     if hh<2:return
-    h=hh+PAD*2*min(1,hh/60);w=W+96;x=540-w/2;y=TOP-20*out;glassbar(c,x,y,w,h,24,col,al)
+    h=hh+PAD*2*min(1,hh/60);w=W+96;x=540-w/2;y=TOP-20*out;al*=min(1,hh/40);glassbar(c,x,y,w,h,24,col,al)
     if h>60:
         q=.65+.35*math.sin(t*5.2);c.new_path();c.arc(x+26,y+26,14,0,7);c.set_source_rgba(*col,.22*al*q);c.fill();c.arc(x+26,y+26,6.5,0,7);c.set_source_rgba(*[.4+.6*k for k in col],al*(.5+.5*q));c.fill()
     c.save();rr(c,x+2,y+2,w-4,h-4,22);c.clip()

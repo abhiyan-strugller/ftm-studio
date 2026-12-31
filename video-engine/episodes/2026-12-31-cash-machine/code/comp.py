@@ -40,7 +40,7 @@ def shot(s,fr):
     im,z=I.frame(s,t)
     if s=='S9':                                          # shutter blur along the motion while the notes run at full speed
         q=.40*sm(t,Z.C0-.6,Z.C0-.1)/1.5
-        if q>.02:F=I.flow(s,t)*q;im=sum(I.rm(im,F[...,0]*u,F[...,1]*u) for u in(-.5,-.3,-.1,.1,.3,.5))/6
+        if q>.02:F=I.flow(s,t)*q*I.count(s)/18;im=sum(I.rm(im,F[...,0]*u,F[...,1]*u) for u in(-.5,-.3,-.1,.1,.3,.5))/6
     im,z=I.moved(s,t,np.clip(im,0,1),z);return fx(s,np.clip(lens(s,t,im,z),0,1),z,t)
 def finish(im,fr):
     g=(im@I.LU)[...,None];im=im+(1-g)**5*np.array([.014,.006,-.002],np.float32);im=im*VG;q=GR[fr%5];o=(fr*37)%60;p=(fr*53)%60;return im+q[p:p+H,o:o+W,None]*(.009*(1-.5*g))

@@ -96,8 +96,8 @@ add(S,swish(1.8,120,700),B['S11'],.05);add(S,hitm(66,2.0,.3),w_('l11','never')-.
 a=w_('l12','filled')+.45;add(S,swish(1.2,250,1800),a-1.4,.05);add(S,thud(.8,58),a-.12,.30);add(S,hitm(170,.7,.4),a-.12,.10)
 a=w_('l13','where')+.30;add(S,swish(1.1,250,1800),a-1.2,.05);add(S,thud(.8,52),a-.10,.32);add(S,hitm(150,.7,.4),a-.10,.10);add(S,buzz(.3,110),w_('l13','tens'),.045);add(S,buzz(.3,110),w_('l13','tens')+.4,.035)
 for k,x in enumerate(Z.SP):add(S,flutter(.40,52),x+.12,.13,-.3+.08*k);add(S,tock(600,.07),x+.55,.05)
-for k in range(7):
-    x=B['S14']+.10+k*.34;q=flutter(.40,52)[::-1]
+for k in range(9):
+    x=B['S14']+62.2-(Z.SP[8-k]+.85);q=flutter(.40,52)[::-1]
     if x<E['S14']-.3:add(S,q,x,.11,.3-.1*k)
 add(S,swish(1.6,200,2600)[::-1],B['S14']+.2,.05);add(S,hitm(98,1.0,.5),w_('l14b','sued')-.03,.15);add(S,thud(.8,50),w_('l14b','sued')-.03,.16)
 for k in range(6):add(S,tock(900+60*k,.06),B['S15']+.35+k*.17,.060,(-.3,.3)[k%2])

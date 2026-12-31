@@ -9,8 +9,8 @@ def phi(t):
     if t>=C0:return (t-C0)/.6
     u=C0-t;V,v,q=1/.6,.20,.27;return -(v*u+(V-v)*q*(1-math.exp(-u/q)))
 def source(s,t):
-    if s=='S14':return 'S13b',max(B['S13b'],62.15-(t-B['S14'])*1.12)
-    if s=='S9b':return 'S9',(t-B['S9b'])*.62+.30
+    if s=='S14':return 'S13b',max(AL(B['S13b']),AL(62.2)-(t-AL(B['S14'])))      # backwards, one rendered picture per film frame
+    if s=='S9b':return 'S9',(t-AL(B['S9b']))*2/3+.30
     if s=='S9':return 'S9',phi(t)*lt('S9')
     if s=='S5':return 'S5',t-AL(w_('l5','grab')-.30)
     if s=='S6b':return 'S6b',t-AL(w_('l6b','squeezed')+.15-lt('S6b')*.5)
