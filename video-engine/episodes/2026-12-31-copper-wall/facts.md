@@ -37,3 +37,11 @@ Checked 2026-12-31, 14:13 to 14:23 Edmonton, in two passes with differently word
 - All pictures are made in code: the wall, pipes, cables, plates, spools, warehouse, snow. No real place, company or product. "AI illustration" is on every frame.
 - A real house has its 440 pounds spread over the whole building and also in appliances. The opened wall shows a small piece.
 - The $250 is our own math with the raw metal price.
+
+## Third pass, independent (done by the session that started this build and published it, search results only)
+- 15 % from Jan 1, 2027, 30 % from Jan 1, 2028, signed Dec 30, 2026: Reuters (https://money.usnews.com/investing/news/articles/2026-12-30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1), White House fact sheet, AP, Canadian Press. Checked again at 14:55: nothing had changed.
+- Not exempt: Canadian Press says so for Canada, Reuters says that no country is exempted outright.
+- Price: $6.0320 a pound at 1:05 p.m. New York, up 10.08 % from Wednesday's settlement. Still no confirmed settlement for Dec 31 at 14:55 Edmonton, so the film says "at midday".
+- 439 lb in an average single-family home of about 2,100 sq ft: Copper Development Association. The number goes back to about 2001.
+- Wire up nearly 19 % in November from a year earlier: National Association of Home Builders via AP.
+- Corrected before the voice was final: "the raw copper in one new house" became "that much raw copper" (a new house often has less, because of plastic pipe), and "Canada feels it from the other side" became "Canada is not exempt. More than ninety-nine percent".

@@ -10,3 +10,10 @@
 **Result (14:52 Edmonton).** out/copper-wall.mp4: 58.23 s, 33.9 MB, 4.4 Mbps video (CRF 17, maxrate 4400k), 1080x1920, 30 fps. Started 14:13, story chosen 14:18, facts and script 14:23, voice corrected 14:28, last still 14:47, encode 14:51.
 - The film first had a snow cap on the outdoor plates: it looked like a sheet of paper and was thrown away. Shot H is now the bare plates with light snowfall.
 - Shots 4 and 7 (30 %, "small") are tighter crops of the stills before them, not new pictures: no time for two more renders.
+
+# Publishing (14:56 Edmonton)
+- Published file: out/copper-wall.mp4, sha256 e2ca590d. The raw GitHub copy has the same bytes. GitHub Pages could not be checked here (github.io is refused).
+- Reviewed by a second pair of eyes before publishing: every second of the film, every cut frame by frame, every flagged jump (all of them captions or plates appearing), both speech recognisers, side by side with the first news test video of Dec 23.
+- Weakest picture: the outdoor plates (45.9 to 54 s), a little matte. Next time give fresh plates more shine on top.
+- Tools ready in 3 minutes with the recipe in episodes/2026-12-31-more-hikes/notes.md. When unpacking the speech models, do not put an `rm` with a shell variable into the same command: a safety check refuses the whole command. Pipe curl straight into tar instead.
+- The newest X lead file in Google Drive is from Dec 25, so this story came from web search only.
