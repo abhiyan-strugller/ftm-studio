@@ -7,7 +7,7 @@ STEP=dict(S1=7,S1b=5,S2=6,S3=8,S4=4,S6a=5,S7=8,S8=6,S10=5,S11=8,S12=6,S13a=6,S13
 LOOP=dict(S5=(48,48),S6b=(40,40),S9=(18,54),S16=(64,32))      # frames in one turn, pictures rendered for it
 _d=lambda a,b,q:(int(a*30),int(b*30),q)              # the line of light in S1b is drawn in comp.py, so that shot needs few pictures
 def _mid(a,b):return [_d(a,a+.18*(b-a),3),_d(a+.18*(b-a),a+.84*(b-a),1),_d(a+.84*(b-a),b,3)]      # something travels from a to b: every frame while it is fast
-DENSE=dict(S1=(0,46,1),S2=_d(w_('l2',"let's")-.35,w_('l2','up')+.42,1),S3=_d(w_('l3','$100')-.05,w_('l3','$100')+.62,2),S8=_d(w_('l8','drop')-.15,w_('l8','box')+.22,1),S10=[_d(w_('l10','shutter')-.15,w_('l10','opens')+.02,2),_d(w_('l10','opens')+.02,w_('l10','$100')+.36,1)],S13b=_d(B['S13b']-.2,w_('l13','so')+3.2,1),S17=_d(B['S17']-.2,w_('l17','cash')+.285,1),S12=_mid(B['S12']+.15,w_('l12','filled')+.45),S13a=_mid(w_('l13','someone')-.25,w_('l13','where')+.30))   # stretches with closer keys
+DENSE=dict(S7=(846,878,1),S1=(0,46,1),S2=_d(w_('l2',"let's")-.35,w_('l2','up')+.42,1),S3=_d(w_('l3','$100')-.05,w_('l3','$100')+.62,2),S8=_d(w_('l8','drop')-.15,w_('l8','box')+.22,1),S10=[_d(w_('l10','shutter')-.15,w_('l10','opens')+.02,2),_d(w_('l10','opens')+.02,w_('l10','$100')+.36,1)],S13b=_d(B['S13b']-.2,w_('l13','so')+3.2,1),S17=_d(B['S17']-.2,w_('l17','cash')+.285,1),S12=_mid(B['S12']+.15,w_('l12','filled')+.45),S13a=_mid(w_('l13','someone')-.25,w_('l13','where')+.30))   # stretches with closer keys
 PAD=5
 def lt(k):return LOOP[k][0]/30
 def keys(k):
