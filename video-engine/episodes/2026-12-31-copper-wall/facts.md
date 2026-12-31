@@ -1,0 +1,39 @@
+# Facts: a 15 % US import tax on refined copper starts January 1 (news, slot 2026-12-31 17:00 Edmonton)
+Checked 2026-12-31, 14:13 to 14:23 Edmonton, in two passes with differently worded searches. Web pages could not be opened in this session (aljazeera.com, cpsc.gov and cnbc.com were tried and refused by the network settings). So **every source below was read in search results only, no page was opened.** "Original" means that the original page itself came up in the results.
+
+## Why this story (candidates compared)
+| Candidate | Verdict |
+|---|---|
+| 15 % US import tax (tariff) on refined copper from January 1, 30 % from 2028; announced late Dec 30, copper price jumped on Dec 31 | **Chosen.** Broke last night and today, original source (White House) plus AP, Reuters, CNBC, Canadian Press. Touches houses, wiring, appliances in the US and refiners in Canada |
+| Jobless claims 188,000 (Dec 31), clouded by cyberattacks on unemployment systems in at least 17 states | Strong, but the attacks began Dec 4, the list of states still down changes daily and sources differ; two of our films in the last week were already about cyberattacks |
+| Stocks fall on the last trading day, oil up about 6 % | Market move, second in the skill's order; final closing numbers not yet confirmed at the time; the cause (Iran) is war and politics |
+| Mortgage rate 7.25 % (Freddie Mac, Dec 31) | The 7.21 % film ran on Dec 24. Too close |
+| DeWalt saw blade recall, 1.1 million blades | Big, but announced Dec 17, not today |
+| January 1 changes (minimum wage, CPP, TFSA) | Known for weeks, not a breaking story |
+
+## What we say
+| # | What we say | Source | Checked | Period | Meaning check |
+|---|---|---|---|---|---|
+| 1 | There's about 440 pounds of copper inside an average American house | Copper Development Association: 439 lb in an average single-family home of about 2,100 sq ft (195 lb building wire, 151 lb plumbing) https://www.copper.org/education/c-facts/home ; same number in the 2001 release https://copper.org/about/pressreleases/2001/FactCopper.php ("more than 440 pounds" in a 2004 release) | yes, original, search results only | Older estimate (early 2000s), still on the CDA page | Industry group's average for a single-family house. Newer houses often have plastic water pipe. Marked "an older estimate" on screen |
+| 2 | Today the price of copper jumped. At midday in New York it was up about ten percent | Mining.com: $6.0410 a pound shortly after midday, up 10.3 % from Wednesday's close; high $6.4965 (+18.6 %) https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/ ; The Northern Miner https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/ ; CNBC ("more than 10% to $6.04 a pound in midday trading") https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html ; close of Dec 30 $5.4795 https://thecompanychronicle.com/story/trump-15-percent-refined-copper-tariff-january-1-2027 | yes, two passes, search results only | Dec 31, 2026, midday New York, COMEX March contract | A US futures price, at a point in time. In London copper rose far less (about 2 %). We give no closing price, none was confirmed |
+| 3 | Starting January first, the US puts a fifteen percent tax on refined copper from other countries | Original: https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/ and fact sheet https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/ ; AP https://www.click2houston.com/news/politics/2026/12/31/trump-hits-copper-with-a-15-tariff-potentially-adding-to-inflationary-pressure-in-housing-and-tech/ | yes, original + AP, two passes, search results only | From Jan 1, 2027 | A tariff is a tax paid by the importer. Covers refined copper and its alloys. No country is fully exempt (The Hill), some may get refunds or deals later |
+| 4 | A year later, it doubles to thirty | Same originals: 30 % from January 1, 2028 | yes | From Jan 1, 2028 | Scheduled in the order. It can still be changed by a new decision |
+| 5 | Refined copper is the clean metal that wire and pipes are made from | Copper Development Association on tube (cathode with at least 99.95 % copper, scrap and ingots): https://archive.copper.org/publications/newsletters/innovations/1998/09/howdo_tube.php ; Aurubis on wire rod (cathodes above 99.99 % are melted and cast): https://aurubis.com/en/olen/products/wire-rod/Productionprocess | yes, search results only | Standing fact | Pipe is also made from clean scrap. "Clean" stands for "very pure" |
+| 6 | With today's jump, the raw copper in one new house costs about $250 more | Our math: 439 lb x ($6.041 - $5.4795) = 439 x $0.56 = $246 | yes | Midday Dec 31 against the close of Dec 30 | Raw metal at the exchange price only. Marked "our math". Finished wire and pipe cost more, and prices already move daily |
+| 7 | Next to the price of a house, that's small | $250 against a house price of several hundred thousand dollars | yes | - | Honest scale, so that nobody is scared |
+| 8 | The wire that builders buy was already up almost nineteen percent in a year | National Association of Home Builders via AP: "Copper wire prices rose nearly 19% in November from a year ago" (AP link in 3; https://www.actionnewsjax.com/news/business/trump-hits-copper/QABNUOPEQA4AJH4FDCJLT4AE4Y/ ). NAHB's own analysis: nonferrous wire and cable, copper wire included, +18.7 % (seen in a search of building-materials reports for November) | yes, two passes, search results only | November 2026 against November 2025, producer prices | Producer prices, not shop prices. The narrower BLS index for copper wire and cable is up about 25 %. That is why we say "the wire that builders buy" and name NAHB, not "copper wire" |
+| 9 | You may not feel it right away. American companies have been stocking up on copper, to get ahead of this tax | AP: US companies "have ramped up imports of copper since early 2025 in preparation for tariffs, so the impact of the duties may not be immediately felt by consumers" (link in 3) ; ING https://think.ing.com/articles/us-copper-tariffs-deepen-global-supply-divide ; Northern Miner (stocks of about 1.7 million tonnes) | yes, three outlets, search results only | Early 2025 to Dec 2026 | "May": nobody knows how fast it is passed on |
+| 10 | About ninety-nine percent of Canada's refined copper exports went to the US, in 2024 | Natural Resources Canada via The Canadian Press: https://ca.finance.yahoo.com/news/trump-imposes-15-per-cent-154749445.html ; https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981 | yes, two passes, search results only | 2024 | Refined copper only, not ore or all copper. No forecast about jobs |
+
+## Left out on purpose
+- The high of the day (+18.6 %): thin holiday trading, it fell back within hours.
+- "Stockpile lasts a year": one analyst. Another analysis says that only part of it can be used.
+- "The US imports about half of its refined copper" (The Hill): true, but not needed.
+- What the tax means for prices next year, for jobs, for mining shares: forecasts or advice.
+- Who decided it and why (the national security argument), and the politics around it. The screen names the White House as the source.
+- Copper pipe and wire themselves have been taxed since 2025 under older rules that have changed since: too much for one film.
+
+## Invented or simplified on screen
+- All pictures are made in code: the wall, pipes, cables, plates, spools, warehouse, snow. No real place, company or product. "AI illustration" is on every frame.
+- A real house has its 440 pounds spread over the whole building and also in appliances. The opened wall shows a small piece.
+- The $250 is our own math with the raw metal price.
