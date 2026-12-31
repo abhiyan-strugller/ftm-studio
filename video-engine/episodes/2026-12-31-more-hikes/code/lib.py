@@ -96,7 +96,7 @@ def rbox(name,size,rad,mat,seg=5,loc=(0,0,0),rot=(0,0,0)):
     bpy.ops.mesh.primitive_cube_add(size=1);o=bpy.context.object;o.name=name;o.scale=size;bpy.ops.object.transform_apply(location=False,rotation=False,scale=True);m=o.modifiers.new('b','BEVEL');m.width=rad;m.segments=seg;m.limit_method='NONE';o.data.polygons.foreach_set('use_smooth',[True]*6);o.location=loc;o.rotation_euler=rot
     w=o.modifiers.new('wn','WEIGHTED_NORMAL');w.keep_sharp=False;o.data.materials.append(mat.m);return o
 def tube(name,pts,r,mat,seg=20,cyc=False):
-    c=bpy.data.curves.new(name,'CURVE');c.dimensions='3D';c.bevel_depth=1;c.bevel_resolution=seg//4;c.resolution_u=12;s=c.splines.new('BEZIER' if 0 else 'NURBS');s.points.add(len(pts)-1)
+    c=bpy.data.curves.new(name,'CURVE');c.dimensions='3D';c.bevel_depth=1;c.bevel_resolution=seg//4;c.use_fill_caps=True;c.resolution_u=12;s=c.splines.new('BEZIER' if 0 else 'NURBS');s.points.add(len(pts)-1)
     for i,p in enumerate(pts):s.points[i].co=(*p,1);s.points[i].radius=r[i] if isinstance(r,(list,tuple)) else r
     s.use_endpoint_u=True;s.order_u=4;s.use_cyclic_u=cyc;o=bpy.data.objects.new(name,c);bpy.context.collection.objects.link(o);c.materials.append(mat.m);return o
 def crumbs(n,area_,mat,z=0,r=(.0002,.0007),seed=1,avoid=None):

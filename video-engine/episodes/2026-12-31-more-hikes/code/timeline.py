@@ -1,8 +1,8 @@
 """Join the voice lines with natural pauses, take real word times from speech recognition, write audio/voice.wav and code/timeline.json"""
 import json,re,subprocess,sys,difflib,os,numpy as np,soundfile as sf,soxr
 SR=48000;L=json.load(open('code/lines.json'));HERE=os.path.dirname(os.path.abspath(__file__))
-GAP=dict(l1=.42,l2a=.30,l2b=.46,l3a=.34,l3b=.46,l4a=.34,l4b=.44,l5=.46,l6a=.32,l6b=.46,l7=1.05)
-SHOW=dict(l1="Gas is the cheapest it's been since March. And it's still 50|1 cents a gallon more than last Christmas.",l2a='AAA|2 says the US average was $3.35|3 on Christmas Eve.',l2b="On a 15-gallon|2 tank, that's about $7.50|2 more. Every fill-up.|2",l3a='What happened? The war with Iran choked off a key shipping lane for oil, and in May, gas hit $4.56.|3',l4b="It just fell below $5|2, for the first time since July. And it's still $1.40|3 more than a year ago.",l6a="In Canada, gas has been around $1.40|3 a litre this month. Roughly 15|1 cents more than last December.",l6b="And that's with the federal excise tax paused. Half of it comes back on February 1.|1")
+GAP=dict(l1a=.22,l1b=.34,l2=.36,l3a=.20,l3b=.40,l4a=.24,l4b=.38,l5a=.24,l5b=.40,l6a=.26,l6b=.42,l7=.42,l8=.44,l9=.95)
+SHOW=dict(l1a='$93|3 a month.',l1b="That's about what $5,000|3 of card debt costs you, in interest alone.",l4b='People who carry a balance were already paying about 22%,|3 on average. And that was before the last hike.',l5a='Now, one hike is small. About a dollar a month, on that same $5,000.|2',l6a='Savers can win here. Some savings accounts now pay more than 4%.|2',l7='The Bank of Canada also raised its rate on December 9,|1 so variable mortgages and credit lines cost more there, too.',l8='Nothing is decided yet. Both central banks announce their next decision on January 27.|2')
 n=lambda w:re.sub(r"[^a-z0-9']",'',w.lower());V=[np.zeros(int(.20*SR))];t=.20;W=[];LN={}
 for x in L:
     a,sr=sf.read(f"audio/lines/{x['id']}.wav");b=soxr.resample(a,sr,SR);d=len(b)/SR;f=int(.006*SR);b[:f]*=np.linspace(0,1,f);b[-f:]*=np.linspace(1,0,f);LN[x['id']]=(round(t,3),round(t+d,3))

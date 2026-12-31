@@ -9,78 +9,78 @@
   "id": "l1b",
   "text": "That's about what five thousand dollars of card debt costs you, in interest alone.",
   "voice": "af_heart",
-  "speed": 1.04
+  "speed": 1.05
  },
  {
   "id": "l2",
-  "text": "And yesterday, we learned: almost all Fed officials see more rate hikes ahead.",
+  "text": "And yesterday's Fed minutes show: almost all officials see more rate hikes ahead.",
   "voice": "af_heart",
-  "speed": 1.02
+  "speed": 1.07
  },
  {
   "id": "l3a",
-  "text": "It's in the minutes of their December meeting. They had just raised rates for the second time this year.",
+  "text": "They've already raised rates twice this year.",
   "voice": "af_heart",
-  "speed": 1.05
+  "speed": 1.02
  },
  {
   "id": "l3b",
   "text": "And most of them said progress on inflation had stalled.",
   "voice": "af_heart",
-  "speed": 1.02
+  "speed": 1.07
  },
  {
   "id": "l4a",
-  "text": "So why should you care? Most credit cards follow the Fed.",
+  "text": "Why should you care? Most credit cards follow the Fed.",
   "voice": "af_heart",
-  "speed": 1.0
+  "speed": 1.03
  },
  {
   "id": "l4b",
-  "text": "People who carry a balance were already paying about twenty-two percent. And that was before the last hike.",
+  "text": "People who carry a balance were already paying about twenty-two percent, on average. And that was before the last hike.",
   "voice": "af_heart",
-  "speed": 1.04
+  "speed": 1.11
  },
  {
   "id": "l5a",
-  "text": "Now, one hike is small. On five thousand dollars, a quarter point is about a dollar a month.",
+  "text": "Now, one hike is small. About a dollar a month, on that same five thousand.",
   "voice": "af_heart",
-  "speed": 1.03
+  "speed": 1.08
  },
  {
   "id": "l5b",
   "text": "But hikes add up, and they can hit money you already owe.",
   "voice": "af_heart",
-  "speed": 1.0
+  "speed": 1.02
  },
  {
   "id": "l6a",
-  "text": "Savers can win here, if their bank shares it. Some savings accounts now pay more than four percent.",
+  "text": "Savers can win here. Some savings accounts now pay more than four percent.",
   "voice": "af_heart",
-  "speed": 1.04
+  "speed": 1.07
  },
  {
   "id": "l6b",
-  "text": "The national average? Less than half a percent.",
+  "text": "The FDIC's national average? Less than half a percent.",
   "voice": "af_heart",
-  "speed": 0.98
+  "speed": 1.06
  },
  {
   "id": "l7",
-  "text": "In Canada, it's the same story. The Bank of Canada also raised its rate on December ninth, so variable mortgages and credit lines cost more.",
+  "text": "The Bank of Canada also raised its rate on December ninth, so variable mortgages and credit lines cost more there, too.",
   "voice": "af_heart",
-  "speed": 1.05
+  "speed": 1.1
  },
  {
   "id": "l8",
   "text": "Nothing is decided yet. Both central banks announce their next decision on January twenty-seventh.",
   "voice": "af_heart",
-  "speed": 1.03
+  "speed": 1.05
  },
  {
   "id": "l9",
-  "text": "So, do you know what rate your card is charging you, right now?",
+  "text": "So, what rate is your card charging you, right now?",
   "voice": "af_heart",
-  "speed": 0.97
+  "speed": 0.98
  }
 ]
