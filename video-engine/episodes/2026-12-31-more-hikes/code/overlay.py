@@ -23,7 +23,7 @@ def P_(sc,k,d=(.5,.5)):return PT.get(sc,{}).get(k,d)
 TAGS=[('B',*P_('B','page'),c1+.9,c2-.28,"Minutes of December 8–9",40,-190,COR),('D',*P_('D','edge'),w_('l4a','follow')-.1,c5-.28,"Variable rate",40,200,COR),('E',*P_('E','one'),w_('l5a','dollar')+.1,c7-.28,"1 hike",60,190,COR),('S',*P_('S','s3'),s_('l5b')+.35,c8-.28,"More hikes",-250,250,COR),('L',*P_('L','jar'),w_('l6b','less')+.3,c10-.28,"43¢ a year on $100",40,220,COR)]
 def ease(x):x=min(1,max(0,x));return 1-(1-x)**3
 def smooth(x):x=min(1,max(0,x));return x*x*(3-2*x)
-def rr(c,x,y,w,h,r):c.new_sub_path();c.arc(x+w-r,y+r,r,-math.pi/2,0);c.arc(x+w-r,y+h-r,r,0,math.pi/2);c.arc(x+r,y+h-r,r,math.pi/2,math.pi);c.arc(x+r,y+r,r,math.pi,1.5*math.pi);c.close_path()
+def rr(c,x,y,w,h,r):h=max(h,1);r=max(.1,min(r,w/2,h/2));c.new_sub_path();c.arc(x+w-r,y+r,r,-math.pi/2,0);c.arc(x+w-r,y+h-r,r,0,math.pi/2);c.arc(x+r,y+h-r,r,math.pi/2,math.pi);c.arc(x+r,y+r,r,math.pi,1.5*math.pi);c.close_path()
 def pill(c,x,y,w,h,r,col):rr(c,x,y,w,h,r);c.set_source_rgba(*col);c.fill()
 def tw(c,s,f,z):c.set_font_face(font(f));c.set_font_size(z);return c.text_extents(s)[4]
 def put(c,s,x,y,f,z,col,a=1):c.set_font_face(font(f));c.set_font_size(z);c.move_to(x,y);c.set_source_rgba(*col,a);c.show_text(s)
