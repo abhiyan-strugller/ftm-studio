@@ -8,7 +8,7 @@ def word(line,w,k=0):return [x['s'] for x in TL['words'] if x['line']==line and 
 w_=word;mid=lambda a,b:(e_(a)+s_(b))/2
 ORDER=['l1b','l2','l3a','l3b','l4a','l4b','l5a','l5b','l6a','l6b','l7','l8','l9']
 CT=[mid(a,b) for a,b in zip(ORDER,ORDER[1:])];c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12=CT;cz=END-.30
-# A cards, B minutes, M clip close, C cart, D card stack, K chip, E one token, S stacks, J full jar, L nearly empty jar, G mug in the snow, H calendar, Q cards from the other side, Z = first frame
+# A cards, B minutes, M the same pages closer (pen tip), C cart, D card stack, K chip, E one token, S stacks, J full jar, L nearly empty jar, G mug in the snow, H calendar, Q cards from the other side, Z = first frame
 NM='ABMCDKESJLGHQ';CUT=[(NM[i],([0]+CT)[i],(CT+[cz])[i]) for i in range(13)]+[('Z',cz,END)]
 S0="Our math: $5,000 x 22.36% / 12 months. Rate: Fed G.19,\naverage for accounts charged interest, 3rd quarter 2026"
 SRC=[(0,S0),(c1,"Source: Fed minutes of Dec 8–9, released Dec 30, 2026.\nThe officials’ own view, not a decision"),(c2,"Source: Federal Reserve. Hikes of a quarter point\non September 16 and December 9, 2026"),(c3,"Source: Fed minutes, released Dec 30, 2026: “most\nparticipants” on progress toward the 2% goal"),(c4,"Source: CNBC, Sept 16, 2026. Most cards have a\nvariable rate. Not every card moves"),(c5,"Source: Federal Reserve G.19, 3rd quarter 2026.\nAverage for accounts charged interest"),(c6,"Our math: $5,000 x 0.25% = $12.50 a year"),(c7,"True for variable rates.\nFixed-rate debt doesn’t move"),(c8,"Sources: Bankrate and Yahoo Finance, December 2026.\nTop offers, often with conditions"),(c9,"Source: FDIC national rate for savings accounts,\nDecember 2026, via FRED"),(c10,"Sources: Bank of Canada, Dec 9, 2026. The big banks’\nprime rate is 4.95% since Dec 10"),(c11,"Sources: Federal Reserve and Bank of Canada\ncalendars for 2027"),(c12,"Averages. Your own rate can be higher or lower"),(cz,S0)]
@@ -17,7 +17,7 @@ for k in NM:
     for d in('s','t'):
         p=f'{H}/../frames/{d}/points_{k}.json'
         if os.path.exists(p):PT[k]=json.load(open(p));break
-BASE=dict(Z='A');b_=lambda s:BASE.get(s,s);PT['Z']=PT.get('A',{})
+BASE=dict(Z='A',M='B');b_=lambda s:BASE.get(s,s);PT['Z']=PT.get('A',{});PT['M']=PT.get('B',{})
 def P_(sc,k,d=(.5,.5)):return PT.get(sc,{}).get(k,d)
 # scene, spot x, y, from, to, words, offset, lamp colour
 TAGS=[('B',*P_('B','page'),c1+.9,c2-.28,"Minutes of December 8–9",40,-190,COR),('D',*P_('D','edge'),w_('l4a','follow')-.1,c5-.28,"Variable rate",40,200,COR),('E',*P_('E','one'),w_('l5a','dollar')+.1,c7-.28,"1 hike",60,190,COR),('S',*P_('S','s3'),s_('l5b')+.35,c8-.28,"More hikes",-250,250,COR),('L',*P_('L','jar'),w_('l6b','less')+.3,c10-.28,"43¢ a year on $100",40,220,COR)]

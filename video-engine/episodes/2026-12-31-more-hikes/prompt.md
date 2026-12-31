@@ -10,7 +10,7 @@ Make a vertical news film of about one minute about the price of owing money. On
 ## Shots
 1. CARD (hook). A worn dark card on a walnut table beside a coffee cup. In the first half second "$93 a month" is pressed into the plate, digit by digit, then "just the interest on $5,000 of card debt". Must work without sound.
 2. MINUTES. A thick clipped stack of paper. "Almost all Fed officials see more rate hikes ahead."
-3. CLIP, CLOSE. "2 hikes this year. Fed rate now:", then the plate shows "4–4.25%".
+3. PEN TIP on the same pages, closer. "2 hikes this year. Fed rate now:", then the plate shows "4–4.25%".
 4. CART. Empty wire cart, blurred shop shelves. "Progress on inflation: stalled".
 5. CARD STACK, edge on. "Most credit cards follow the Fed."
 6. CHIP, MACRO. "22.4%", with its period.
