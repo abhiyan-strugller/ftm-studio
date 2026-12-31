@@ -3,17 +3,17 @@ from parts import *
 END=FR/30;mid=lambda a,b:(e_(a)+s_(b))/2
 CUTS=[('S1',0),('S1b',mid('l1a','l1b')),('S2',mid('l1b','l2')),('S3',mid('l2','l3')),('S4',mid('l3','l4')),('S5',mid('l4','l5')),('S6a',mid('l5','l6a')),('S6b',mid('l6a','l6b')),('S7',mid('l6b','l7')),('S8',mid('l7','l8')),('S9',mid('l8','l9a')),('S10',mid('l9b','l10')),('S11',mid('l10','l11')),('S12',mid('l11','l12')),('S13a',mid('l12','l13')),('S13b',w_('l13','so')-.14),('S14',mid('l14a','l14b')),('S15',mid('l14b','l15')),('S16',mid('l15','l16')),('S9b',w_('l16','but')-.10),('S17',mid('l16','l17')),('S18',mid('l17','l18')-.15)]
 IDS=[k for k,_ in CUTS];B={k:t for k,t in CUTS};_n=dict(zip(IDS,[t for _,t in CUTS[1:]]+[END]));E={k:_n[k] for k in IDS};SHOT={k:(int(round(B[k]*30)),int(round(E[k]*30))) for k in IDS}
-STEP=dict(S1=7,S1b=5,S2=6,S3=8,S4=4,S6a=5,S7=8,S8=6,S10=6,S11=8,S12=6,S13a=6,S13b=3,S15=10,S17=9,S18=7)
+STEP=dict(S1=7,S1b=5,S2=6,S3=8,S4=4,S6a=5,S7=8,S8=6,S10=5,S11=8,S12=6,S13a=6,S13b=3,S15=10,S17=9,S18=7)
 LOOP=dict(S5=(48,48),S6b=(40,40),S9=(18,18),S16=(64,32))      # frames in one turn, pictures rendered for it
 _d=lambda a,b,q:(int(a*30),int(b*30),q)              # the line of light in S1b is drawn in comp.py, so that shot needs few pictures
-DENSE=dict(S1=(0,46,1),S2=_d(w_('l2',"let's")-.35,w_('l2','up')+.42,1),S3=_d(w_('l3','$100')-.05,w_('l3','$100')+.62,2),S8=_d(w_('l8','drop')-.15,w_('l8','box')+.22,1),S10=_d(w_('l10','shutter')-.15,w_('l10','$100')+.30,2),S13b=_d(B['S13b']-.2,w_('l13','so')+3.2,1),S17=_d(B['S17']-.2,w_('l17','cash')+.25,2))   # stretches with closer keys
+DENSE=dict(S1=(0,46,1),S2=_d(w_('l2',"let's")-.35,w_('l2','up')+.42,1),S3=_d(w_('l3','$100')-.05,w_('l3','$100')+.62,2),S8=_d(w_('l8','drop')-.15,w_('l8','box')+.22,1),S10=[_d(w_('l10','shutter')-.15,w_('l10','opens')+.02,2),_d(w_('l10','opens')+.02,w_('l10','$100')+.36,1)],S13b=_d(B['S13b']-.2,w_('l13','so')+3.2,1),S17=_d(B['S17']-.2,w_('l17','cash')+.25,2))   # stretches with closer keys
 PAD=5
 def lt(k):return LOOP[k][0]/30
 def keys(k):
     """times of the rendered pictures; the spacing may change inside a shot"""
     if k in LOOP:n,m=LOOP[k];return [i*n/m/30 for i in range(m)]
-    a,b=SHOT[k];a=max(0,a-PAD);b=min(FR-1,b+PAD);c,d,q=DENSE.get(k,(1e9,1e9,1));T=[a]
-    while T[-1]<b:x=T[-1];y=x+(q if c<=x<d else STEP[k]);T.append(c if x<c<y else y)
+    a,b=SHOT[k];a=max(0,a-PAD);b=min(FR-1,b+PAD);R=DENSE.get(k,[]);R=R if isinstance(R,list) else [R];T=[a]
+    while T[-1]<b:x=T[-1];y=x+next((q for c,d,q in R if c<=x<d),STEP[k]);T.append(min([y]+[c for c,_,_ in R if x<c<y]))
     return [x/30 for x in T]
 def fl(x):return math.floor(x)
 # ---------------- S5 the peel: rubber rollers pull the front note up, the next one waits (loop, slow motion)

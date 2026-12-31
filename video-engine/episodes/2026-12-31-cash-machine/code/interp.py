@@ -125,7 +125,7 @@ if __name__=='__main__':
             while not os.path.exists(f'{KD}/{s}.json'):time.sleep(5)
             n=count(s);L=[i for i in range(n)]
             for i in L:
-                while not all(j is None or os.path.exists(f'{KD}/{s}_{j:03d}.exr') for j in(nb(s,i,-1),i,nb(s,i,1))):time.sleep(4)
+                while not os.path.exists(f'{PD}/{s}_{i:03d}.npz') and not all(j is None or os.path.exists(f'{KD}/{s}_{j:03d}.exr') for j in(nb(s,i,-1),i,nb(s,i,1))):time.sleep(4)
                 prep(s,i)
             print(time.strftime('%H:%M:%S'),'prepared',s,n,flush=True)
         print('PREPDONE',flush=True)
