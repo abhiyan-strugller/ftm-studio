@@ -19,6 +19,11 @@ def fx(s,im,z,t):
     if s=='S1':                                        # red warning lamp turns until the doors are open
         a=(1-sm(t,.8,1.7));u=(t*1.15+.12)%1.;cx=(u*1.9-.45)*W
         if a>0:band=np.exp(-((xx+.22*(yy-900)-cx)/230)**2);l=im.max(2);im=np.clip(im+(band*a*(.10+.95*l))[...,None]*np.array([.04,.05,1.],np.float32),0,1)
+    if s=='S1b':                                       # one line of light runs down over both notes
+        a=sm(t,Z.SC[0]-.12,Z.SC[0]+.05)*(1-sm(t,Z.SC[1]-.05,Z.SC[1]+.12))
+        if a>0:
+            (x0,y0,_),(x1,y1,_)=I.point(s,'barl',t),I.point(s,'barr',t);d=yy-(y0+(y1-y0)*(xx-x0)/(x1-x0));l=im.max(2);c=np.array([1.,.86,.12],np.float32)
+            im=1-(1-im)*(1-np.clip((np.exp(-(d/85)**2)*(.10+.60*l)*a)[...,None]*c,0,1));im=1-(1-im)*(1-np.clip((np.exp(-(d/24)**2)*.55*a)[...,None]*c,0,1));im=1-(1-im)*(1-np.clip((np.exp(-(d/6.5)**4)*a)[...,None]*np.array([1.,.98,.86],np.float32),0,1))
     if s=='S9':
         for k in range(5):
             q=t-(Z.C0+.6*k)

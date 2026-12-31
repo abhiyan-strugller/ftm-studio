@@ -15,3 +15,18 @@
 - Thin ghost lines at the edges of moving notes: edge pixels must take the motion of the nearest surface (`front()`).
 - A Curve modifier with `Z_UP` twist flips the paper where the path is vertical. Use `MINIMUM`.
 - A tag point on an object with a Curve modifier is wrong (the point does not follow the bend). Give the tag its own position.
+
+# Second run (2026-12-30 evening, Edmonton): voice, pictures, sound, film
+**State.** 21:22 voice made, timeline identical to the saved one. 21:35 every shot checked as a still (`render.py still`, `code/mock.py` puts the words on the stills), fixes below. 21:45 big render running.
+
+**Machine.** 4 cores. Two processes with two threads each: 85 % size and 3 samples about 13 s per picture per process, full size 18 to 24 s. More samples than 3 made no visible difference, full size made thin lines and edges a little cleaner, so only slow shots with fine print are full size (`FULL` in `render.py`).
+
+**Fixed after looking at the stills**
+- Falling hundreds (S13b) cut through each other: the notes now bend only in the air and lie flat on the pile (`flexible()` in `parts.py`, `flex=` in `move()`).
+- The back of a note showed a mirrored print (S8): `paper(den,glow,two=True)`.
+- Hidden or cut parts: $20 plate in S5, sensor in S6b, light beam in S11, wide notes in S15 and S17, CASH sign behind the words in S10 (sign removed).
+- A blank blue plate on the counting bridge (S9) is now a plate with an eye.
+- S8 starts close to the double note, then follows it down.
+
+**In-between frames**
+- They looked fine on small sheets, but at full size the opening doors had thin ghost lines and the sweeping light line had a ragged edge. Fast parts are now rendered frame by frame (`DENSE` step 1), loops have one picture per film frame and start on a whole frame (`AL` in `film.py`), and the light line in S1b is drawn in `comp.py`.

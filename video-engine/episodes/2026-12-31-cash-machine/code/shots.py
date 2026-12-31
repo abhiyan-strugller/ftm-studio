@@ -3,10 +3,10 @@ from parts import *
 END=FR/30;mid=lambda a,b:(e_(a)+s_(b))/2
 CUTS=[('S1',0),('S1b',mid('l1a','l1b')),('S2',mid('l1b','l2')),('S3',mid('l2','l3')),('S4',mid('l3','l4')),('S5',mid('l4','l5')),('S6a',mid('l5','l6a')),('S6b',mid('l6a','l6b')),('S7',mid('l6b','l7')),('S8',mid('l7','l8')),('S9',mid('l8','l9a')),('S10',mid('l9b','l10')),('S11',mid('l10','l11')),('S12',mid('l11','l12')),('S13a',mid('l12','l13')),('S13b',w_('l13','so')-.14),('S14',mid('l14a','l14b')),('S15',mid('l14b','l15')),('S16',mid('l15','l16')),('S9b',w_('l16','but')-.10),('S17',mid('l16','l17')),('S18',mid('l17','l18')-.15)]
 IDS=[k for k,_ in CUTS];B={k:t for k,t in CUTS};_n=dict(zip(IDS,[t for _,t in CUTS[1:]]+[END]));E={k:_n[k] for k in IDS};SHOT={k:(int(round(B[k]*30)),int(round(E[k]*30))) for k in IDS}
-STEP=dict(S1=7,S1b=4,S2=6,S3=8,S4=4,S6a=5,S7=8,S8=6,S10=6,S11=8,S12=6,S13a=6,S13b=3,S15=10,S17=9,S18=7)
+STEP=dict(S1=7,S1b=5,S2=6,S3=8,S4=4,S6a=5,S7=8,S8=6,S10=6,S11=8,S12=6,S13a=6,S13b=3,S15=10,S17=9,S18=7)
 LOOP=dict(S5=(48,48),S6b=(40,40),S9=(18,18),S16=(64,32))      # frames in one turn, pictures rendered for it
-_d=lambda a,b,q:(int(a*30),int(b*30),q)
-DENSE=dict(S1=(3,41,2),S2=_d(w_('l2',"let's")-.35,w_('l2','up')+.52,3),S3=_d(w_('l3','$100')-.05,w_('l3','$100')+.62,3),S8=_d(w_('l8','drop')-.15,w_('l8','box')+.45,2),S10=_d(w_('l10','shutter')-.15,w_('l10','$100')+.30,3),S17=_d(B['S17']-.2,w_('l17','cash')+.25,4))   # stretches with closer keys
+_d=lambda a,b,q:(int(a*30),int(b*30),q)              # the line of light in S1b is drawn in comp.py, so that shot needs few pictures
+DENSE=dict(S1=(0,46,1),S2=_d(w_('l2',"let's")-.35,w_('l2','up')+.42,1),S3=_d(w_('l3','$100')-.05,w_('l3','$100')+.62,2),S8=_d(w_('l8','drop')-.15,w_('l8','box')+.45,1),S10=_d(w_('l10','shutter')-.15,w_('l10','$100')+.30,2),S13b=_d(B['S13b']-.2,w_('l13','so')+3.2,1),S17=_d(B['S17']-.2,w_('l17','cash')+.25,2))   # stretches with closer keys
 PAD=5
 def lt(k):return LOOP[k][0]/30
 def keys(k):
@@ -33,10 +33,10 @@ def S5():
     box('gd',(2.1,.05,.80),(0,.12,1.16),clear('gd',(.5,.9,1.),.08),.01);box('bk',(3.4,.1,4),(0,2.3,1.2),dsteel('bk',(.10,.13,.17)),.01)
     [box('br',(.16,.5,.30),(s*1.16,-R_-.02+.02,NH*.80),st,.03) for s in(-1,1)];[screw((s*1.16,-R_-.29,NH*.80+d),hs) for s in(-1,1) for d in(-.08,.08)]
     glow((1.7,.03,.03),(0,-.13,.11),CY,4);glow((.03,.03,1.1),(-.93,-.02,1.05),CY,4);glow((.03,.03,1.1),(.93,-.02,1.05),CY,4)
-    quad('lb',.56,.288,(-.50,-.147,-.0),(math.pi/2,0,0),picture('lb',TEX+'b20.png',.3,.7))
+    box('lbb',(.60,.03,.33),(-.50,-.268,.03),st,.012);quad('lb',.56,.288,(-.50,-.2845,.03),(math.pi/2,0,0),picture('lb',TEX+'b20.png',.3,.7))
     light((-2.2,-2.4,2.6),(0,0,.6),(1.2,1.2),150,(.80,.95,1));light((2.4,-1.6,.6),(0,0,.5),(.5,1.6),70,(.10,.75,1));light((0,-1.2,3.6),(0,0,1.0),(1.6,.5),90,(1,.93,.82))
     cassette(100,z=-1.18,y=.12,depth=1.6);cassette(10,z=-2.2,y=.12,depth=1.6)
-    camera(lambda t:((1.15,-4.4,1.60),(.0,.05,.42),0),51);P('roll',(.62,-R_-.24,NH*.95));P('front',(-.05,0,.22));P('next',(-.62,.1,.58))
+    camera(lambda t:((1.15,-4.4,1.60),(.0,.05,.42),0),51);P('roll',(.62,-R_-.24,NH*.95));P('front',(-.20,0,.60));P('next',(-.62,.1,.58))
 # ---------------- S6b the squeeze: seen along the shafts, one roller moves aside by a hair when paper comes (loop)
 def gap6(t):
     """how far the measuring roller is pushed: 1 while a note is between the rollers"""
@@ -53,13 +53,13 @@ def S6b():
     ax=cyl('ax',.10,.14,(0,0,0),hs,.02,40,(0,math.pi/2,0));move(ax,lambda t:dict(loc=(-.30,R_+G(t),0),rot=(0,math.pi/2,0)))
     ax2=cyl('ax2',.10,.14,(-.22,-R_-.01,0),hs,.02,40,(0,math.pi/2,0))
     # sensor head beside the arm: its light touches the moving arm
-    sn=box('sn',(.22,.18,.28),(-.17,R_-.31,.66),dsteel('sn',(.05,.09,.13)),.04);glow((.015,.09,.17),(-.285,R_-.31,.66),CY,4);k=glow((.18,.015,.22),(-.17,R_-.205,.66),CY,6)
+    sn=box('sn',(.22,.18,.28),(-.17,R_-.31,.59),dsteel('sn',(.05,.09,.13)),.04);glow((.015,.09,.17),(-.285,R_-.31,.59),CY,4);k=glow((.18,.015,.22),(-.17,R_-.205,.59),CY,6)
     for y in(-.13,.13):
         for zz,ln in((1.55,1.1),(-1.55,1.1)):box('gd',(1.7,.03,ln),(.75,y*1.0,zz),clear('gd%d'%random.randrange(10**6),(.45,.9,1.),.10),.01)
     glow((1.5,.02,.03),(.75,-.20,1.02),GR,3.5);glow((1.5,.02,.03),(.75,.22,-1.02),CY,3.5)
     light((-2.4,-1.6,1.8),(0,0,0),(.8,1.4),70,(.78,.93,1));light((-1.6,2.2,-.6),(0,.2,0),(.5,1.8),50,(.06,.70,1));light((.6,0,-2.6),(.3,0,0),(1,.6),46,(.15,1,.5));light((1.0,-2.6,.6),(.6,0,0),(.6,1.5),40,(1,.70,.35))
     light((-3.9,.5,2.0),(0,0,0),(1.8,1.2),230,(.80,.93,1));light((-3.4,-1.9,-1.4),(0,-.3,0),(1.0,1.2),110,(.10,.75,1));light((.9,-1.2,-1.6),(1.9,0,.2),(.5,1.6),120,(.03,.55,1));light((.9,1.4,1.8),(1.9,.2,.2),(.5,1.6),90,(.04,1,.45))
-    camera(lambda t:((-4.6,-1.15,.62),(.10,.03,.10),0),66);P('note',(-.10,-.01,-.35));P('B',(-.12,R_*1.55,-.18));P('sens',(-.29,R_-.31,.66));P('A',(-.12,-R_*1.5,-.25))
+    camera(lambda t:((-4.6,-1.15,.62),(.10,.03,.10),0),66);P('note',(-.10,-.01,-.35));P('B',(-.12,R_*1.55,-.18));P('sens',(-.29,R_-.31,.59));P('A',(-.12,-R_*1.5,-.25))
 # ---------------- S9 the electric eye: notes race through a cyan beam (loop, played so that a note crosses on every counted word)
 def S9():
     T=lt('S9');world('studio',.26,(.002,.005,.010),(.003,.012,.026),rot=100);st=dsteel();hs=steel('hs',(.62,.66,.70),(.09,.20));rb=rubber();L=1.1;pm=paper(20,.10);r=L/2/math.pi
@@ -142,7 +142,7 @@ SC=(w_('l1b','kind')-.15,w_('l1b','hundred')+.25)
 def S1b():
     world('studio',.42,(.003,.004,.008),(.006,.016,.030),rot=70);a,b=B['S1b'],E['S1b']
     for k,(d,z) in enumerate(((20,.60),(100,-.40))):n=noteo('n%d'%d,paper(d,.16),lambda x,y,k=k:.05*np.cos(x*3.2+k)+.02*np.sin(y*4),nu=30,nv=12);move(n,lambda t,k=k,z=z:dict(loc=(0,.05*k,z+.012*math.sin(t*2+k*2)),rot=(math.pi/2-.10+.05*math.sin(t*1.3+k),.02*math.sin(t*1.1+k*2),(-.16+.24*(t-a)/(b-a))*(1 if k==0 else -1))))
-    g=glow((2.6,.02,.022),(0,0,0),CY,7);move(g,lambda t:dict(loc=(0,-.24,1.15-2.25*sm(t,*SC))));l=light((0,-.8,0),(0,0,0),(2.2,.10),26,(.05,.75,1));move(l,lambda t:dict(loc=(0,-.9,1.15-2.25*sm(t,*SC)),rot=(math.pi/2,0,0)))
+    g=bpy.data.objects.new('line',None);bpy.context.collection.objects.link(g);move(g,lambda t:dict(loc=(0,-.24,1.15-2.25*sm(t,*SC))));P('barl',(-1.3,0,0),g);P('barr',(1.3,0,0),g)
     st=dsteel('w',(.09,.13,.19));box('w',(8,.1,8),(0,2.2,0),st,.01);[box('rb',(.16,.2,8),(x,2.05,0),dsteel('rb%d'%i,(.14,.20,.28)),.04) for i,x in enumerate((-1.5,-.75,0,.75,1.5))];light((0,1.0,-2.6),(0,2.2,.4),(3,.4),130,(.04,.45,1));light((.2,1.0,2.8),(0,2.2,.3),(3,.4),90,(.9,.25,.02))
     light((-2.0,-3.4,2.2),(0,0,0),(1.4,1.4),150,(1,.97,.92));light((2.6,-1.6,-.6),(0,0,0),(.5,1.8),60,(.25,.75,1));camera(lambda t:(lerp((.35,-5.55,.30),(-.25,-5.05,.10),sm(t,a-.3,b+.3)),(0,0,.0)),52);P('n20',(.45,.20,0),bpy.data.objects['n20']);P('n100',(.45,.20,0),bpy.data.objects['n100'])
 # ---------------- S2 the whole machine opens
@@ -249,9 +249,9 @@ def S11():
     a,b=B['S11'],E['S11'];world('studio',.30,(.002,.005,.010),(.004,.012,.024),rot=80);n=noteo('n',paper(20,.10),lambda x,y:.045*np.cos(x*3.4+.5)+.012*np.sin(y*6),nu=60,nv=24);n.rotation_euler=(0,0,.0)
     box('bed',(6,6,.1),(0,1,-.22),dsteel('bed',(.09,.13,.18),(60,2,60),(.12,.28)),0);[box('blt',(.24,6,.05),(x,1,-.10),paint('blt%d'%i,(.012,.03,.045),.32),.01) for i,x in enumerate((-.95,-.30,.35,1.0))]
     # the eye only ever touches the edge
-    box('hd',(3.6,.26,.24),(0,.66,.44),dsteel('hd',(.16,.20,.26)),.05);glow((3.0,.04,.02),(0,.58,.315),CY,4);cyl('bm',.012,.62,(.98,.36,-.20),emit('bm',CY,8),0,12);cyl('ey',.05,.05,(.98,.36,-.17),emit('ey',CY,5),0,24);cyl('bm2',.012,.62,(-.50,.36,-.20),emit('bm2',CY,8),0,12)
+    box('hd',(3.6,.26,.24),(0,.66,.44),dsteel('hd',(.16,.20,.26)),.05);glow((3.0,.04,.02),(0,.58,.315),CY,4);cyl('bm',.012,.62,(.60,.37,-.20),emit('bm',CY,8),0,12);cyl('ey',.05,.05,(.60,.37,-.17),emit('ey',CY,5),0,24);cyl('bm2',.012,.62,(-.60,.37,-.20),emit('bm2',CY,8),0,12)
     light((-1.6,-1.8,2.0),(.3,0,0),(1.0,1.0),70,(1,.97,.92));light((2.4,-.4,.7),(.4,0,0),(.4,1.4),44,(.25,1,.55));light((.2,1.2,.5),(.4,.2,0),(1.6,.3),20,(.05,.72,1))
-    camera(lambda t:(lerp((-.60,-1.75,1.05),(.74,-1.50,1.25),sm(t,a-.4,b+.2)),lerp((-.05,.02,0),(.50,.03,0),sm(t,a-.3,b))),38);P('num',(.46,-.02,.03));P('eye',(.98,.36,.24))
+    camera(lambda t:(lerp((-.60,-1.75,1.05),(.74,-1.50,1.25),sm(t,a-.4,b+.2)),lerp((-.05,.02,0),(.50,.03,0),sm(t,a-.3,b))),38);P('num',(.46,-.02,.03));P('eye',(.60,.37,.17))
 # ---------------- S12 / S13a a person fills a box: right notes, then wrong notes
 def fill(lab,den,t0,t1,cam,bad=False):
     world('studio',.32,(.003,.004,.008),(.010,.012,.020),rot=50 if not bad else 200);st=dsteel();e=openbox(lab,den,label=True,g=3.5)
@@ -278,7 +278,7 @@ def S13b():
     light((2.0,-3.0,2.4),(0,-.3,.1),(1.2,1.2),130,(1,.95,.88));light((-2.6,-1.6,.6),(0,-.2,.2),(.5,1.6),80,(1,.32,.03));light((0,-1.4,2.0),(0,-.5,0),(1.8,.4),46,(1,.70,.35));light((2.4,-1.4,-1.6),(0,0,-.6),(1.2,.5),46,(.6,.10,1))
     camera(lambda t:(lerp((-1.65,-4.5,2.35),(-.85,-4.3,2.05),sm(t,a-.3,b+.3)),(0,-.38,.0)),40);P('slot',(-.75,-.12,.44))
 # ---------------- S15 six is six: three of them turn over
-FL=[w_('l15','only')-.30+.16*k for k in range(3)];DENSE['S15']=(int((FL[0]-.05)*30),int((FL[2]+.85)*30),2)
+FL=[w_('l15','only')-.30+.16*k for k in range(3)];DENSE['S15']=(int((FL[0]-.05)*30),int((FL[2]+.85)*30),1)
 S15P=[(-.84,.78),(.84,.78),(-.84,0),(.84,0),(-.84,-.78),(.84,-.78)]
 def S15():
     a,b=B['S15'],E['S15'];world('studio',.36,(.003,.004,.008),(.006,.012,.020),rot=60);gl=Mat('blk');gl.set(Base_Color=(.004,.006,.010),Roughness=.10,Coat_Weight=1.,Coat_Roughness=.04)
