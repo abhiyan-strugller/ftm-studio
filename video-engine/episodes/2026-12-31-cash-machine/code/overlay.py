@@ -62,7 +62,7 @@ TAGS=[('S1b','n20',SC[0]+.45,E['S1b']-.2,"1 bill",-210,96,GR,(-330,288)),('S1b',
  ('S9','eye',w_('l9a','electric')-.1,E['S9']-.2,"Light beam",-60,240,CY),
  ('S10','shut',B['S10']+.35,Z.w_('l10','opens')+.05,"Shutter",60,-190,GR),
  ('S11','num',w_('l11','number')-.15,E['S11']-.2,"Not read",-190,230,AM),('S11','eye',B['S11']+1.0,E['S11']-.2,"Only counts",-240,30,CY),
- ('S12','pf',w_('l12','filled')+.45,E['S12']-.2,"$20 bills",-300,-150,GR),('S13a','pf',w_('l13','hundreds')+.2,E['S13a']-.2,"$100 bills",290,-150,AM),('S13a','lab',w_('l13','tens')-.1,E['S13a']-.2,"$10 box",-190,250,VI),
+ ('S12','pack',w_('l12','filled')+.45,E['S12']-.2,"$20 bills",60,-170,GR),('S13a','pack',w_('l13','hundreds')+.45,E['S13a']-.2,"$100 bills",60,-170,AM),('S13a','lab',w_('l13','tens')-.1,E['S13a']-.2,"$10 box",-190,250,VI),
  ('S16','num',B['S16']+.7,E['S16']-.2,lambda t:"Reads the value",-150,205,VI),('S9b','eye',B['S9b']+.4,E['S9b']-.2,"Only counts",-60,250,CY),
  ('S18','chip',w_('l18','tiny')-.05,END+9,"The chip",150,230,CY)]
 LH=lambda r:r[2]*(1.17 if r[0]=='t' else 1.10)
