@@ -3,7 +3,7 @@ from parts import *
 END=FR/30;mid=lambda a,b:(e_(a)+s_(b))/2
 CUTS=[('S1',0),('S1b',mid('l1a','l1b')),('S2',mid('l1b','l2')),('S3',mid('l2','l3')),('S4',mid('l3','l4')),('S5',mid('l4','l5')),('S6a',mid('l5','l6a')),('S6b',mid('l6a','l6b')),('S7',mid('l6b','l7')),('S8',mid('l7','l8')),('S9',mid('l8','l9a')),('S10',mid('l9b','l10')),('S11',mid('l10','l11')),('S12',mid('l11','l12')),('S13a',mid('l12','l13')),('S13b',w_('l13','so')-.14),('S14',mid('l14a','l14b')),('S15',mid('l14b','l15')),('S16',mid('l15','l16')),('S9b',w_('l16','but')-.10),('S17',mid('l16','l17')),('S18',mid('l17','l18')-.15)]
 IDS=[k for k,_ in CUTS];B={k:t for k,t in CUTS};_n=dict(zip(IDS,[t for _,t in CUTS[1:]]+[END]));E={k:_n[k] for k in IDS};SHOT={k:(int(round(B[k]*30)),int(round(E[k]*30))) for k in IDS}
-STEP=dict(S1=7,S1b=5,S2=6,S3=8,S4=4,S6a=5,S7=8,S8=6,S10=5,S11=8,S12=6,S13a=6,S13b=3,S15=10,S17=9,S18=7)
+STEP=dict(S1=7,S1b=5,S2=6,S3=8,S4=4,S6a=5,S7=8,S8=6,S10=5,S11=1,S12=6,S13a=6,S13b=3,S15=10,S17=9,S18=7)
 LOOP=dict(S5=(48,48),S6b=(40,40),S9=(18,54),S16=(64,32))      # frames in one turn, pictures rendered for it
 _d=lambda a,b,q:(int(a*30),int(b*30),q)              # the line of light in S1b is drawn in comp.py, so that shot needs few pictures
 def _mid(a,b):return [_d(a,a+.18*(b-a),3),_d(a+.18*(b-a),a+.84*(b-a),1),_d(a+.84*(b-a),b,3)]      # something travels from a to b: every frame while it is fast
