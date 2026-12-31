@@ -18,7 +18,7 @@ def say(t,v,s):
     if '+' in v:a,b=v.split('+');v=.6*K.get_voice_style(a)+.4*K.get_voice_style(b)
     a,sr=K.create(t,voice=v,speed=s,lang='en-us');e=np.abs(a)>.006;i=np.where(e)[0];return a[max(0,i[0]-int(.02*sr)):i[-1]+int(.09*sr)],sr
 def melody(a,sr):p=f0(a,sr);p=p[(p>np.percentile(p,4))&(p<np.percentile(p,96))];return float(p.std())
-NUM={'15 billion':'fifteen billion','18 quintillion':'eighteen quintillion','87 percent':'eighty-seven percent','87%':'eighty-seven percent','2027':'twenty twenty-seven','$4 trillion':'four trillion dollars','4 trillion':'four trillion','mastercards':'mastercards','one of':'one out of'}
+NUM={'1 out of':'one out of','15 billion':'fifteen billion','18 quintillion':'eighteen quintillion','87 percent':'eighty-seven percent','87%':'eighty-seven percent','2027':'twenty twenty-seven','$4 trillion':'four trillion dollars','4 trillion':'four trillion','mastercards':'mastercards'}
 def norm(s):
     s=s.lower().replace('u.s.','us').replace('u.s','us')
     for a,b in NUM.items():s=s.replace(a,b)

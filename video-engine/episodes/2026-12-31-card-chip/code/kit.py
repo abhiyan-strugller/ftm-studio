@@ -9,7 +9,7 @@ def live(name,col,fn):
     """glowing material whose strength follows fn(t)"""
     m=Mat(name);v=m.n.new('ShaderNodeValue');v.name='em';m.set(Base_Color=(0,0,0),Emission_Color=col,Emission_Strength=v.outputs[0]);m.m.cycles.emission_sampling='NONE';ANIM.append((v.outputs[0],lambda t:dict(em=fn(t))));return m
 s_=lambda k:LN[k][0];e_=lambda k:LN[k][1]
-def w_(line,w,k=0):return [x['s'] for x in TL['words'] if x['line']==line and x['w'].lower().strip('.,?!:')==w.lower()][k]
+def w_(line,w,k=0):return [x['s'] for x in TL['words'] if x['line']==line and x['w'].lower().strip('.,?!:')==w.lower().strip('.,?!:')][k]
 def sm(t,a,b):x=min(1,max(0,(t-a)/(b-a)));return x*x*(3-2*x)
 def sm5(t,a,b):x=min(1,max(0,(t-a)/(b-a)));return x*x*x*(x*(6*x-15)+10)
 def lerp(a,b,u):return tuple(x+(y-x)*u for x,y in zip(a,b))

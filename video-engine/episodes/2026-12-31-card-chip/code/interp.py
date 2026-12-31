@@ -2,13 +2,13 @@
 python interp.py prep S1 S2 ...   (waits for keys and prepares each one as soon as its neighbours exist)"""
 import sys,os,math,json,bisect,numpy as np,cv2;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import keyio as K,film as Z
-H,W=1920,1080;KD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','frames','keys');PD=KD+'/../prep';os.makedirs(PD,exist_ok=True)
+H,W=1920,1080;KD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','frames',os.environ.get('KEYS','keys'));PD=KD+'/../prep';os.makedirs(PD,exist_ok=True)
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
 rm=lambda a,fx,fy,m=1:cv2.remap(a,xx+fx,yy+fy,m,borderMode=cv2.BORDER_REPLICATE)
 LU=np.array([.114,.587,.299],np.float32)
 def look(r,expo):
     """bloom in real light, then film colour, then saturation and sharpness"""
-    s=cv2.resize(r,None,fx=.25,fy=.25,interpolation=cv2.INTER_AREA);hi=np.clip(s-1.05,0,6);g=cv2.GaussianBlur(hi,(0,0),3)*.16+cv2.GaussianBlur(hi,(0,0),10)*.13+cv2.GaussianBlur(hi,(0,0),34)*.13;r=r+cv2.resize(g,(r.shape[1],r.shape[0]),interpolation=cv2.INTER_LINEAR)
+    s=cv2.resize(r,None,fx=.25,fy=.25,interpolation=cv2.INTER_AREA);hi=np.clip(s-.85,0,6);g=cv2.GaussianBlur(hi,(0,0),2.5)*.20+cv2.GaussianBlur(hi,(0,0),9)*.17+cv2.GaussianBlur(hi,(0,0),32)*.20;r=r+cv2.resize(g,(r.shape[1],r.shape[0]),interpolation=cv2.INTER_LINEAR)
     a=K.tone(r,expo);a=cv2.resize(a,(W,H),interpolation=cv2.INTER_LANCZOS4);a=a+.55*(a-cv2.GaussianBlur(a,(0,0),1.25));l=(a@LU)[...,None];a=l+(a-l)*1.34;return np.clip(a,0,1)
 def clean(v,z):
     """clear covers leave speckles in the depth: take what is behind them. Empty background carries no motion: give it that of its surroundings"""
@@ -25,12 +25,15 @@ def front(v,z):
     for dy in(-1,0,1):
         for dx in(-1,0,1):q=P[1+dy:1+dy+h,1+dx:1+dx+w];m=q<bz*.995;bz[m]=q[m];bv[m]=Q[1+dy:1+dy+h,1+dx:1+dx+w][m]
     return bv,bz
+def fno(s,i):return int(round(info(s)['times'][i]*30))
+def kf(s,i):return f'{KD}/{s}_{fno(s,i):04d}.exr'
+def pf(s,i):return f'{PD}/{s}_{fno(s,i):04d}.npz'
 _raw={}
 def raw(s,i):
     """film colour, depth, motion to previous key, motion to next key (pixels, y down)"""
     if (s,i) not in _raw:
         if len(_raw)>4:_raw.pop(next(iter(_raw)))
-        r,z,v=K.load(f'{KD}/{s}_{i:03d}.exr');k=H/r.shape[0];v,z=front(*clean(v,np.minimum(z,1e4)));up=lambda a:cv2.resize(a,(W,H),interpolation=cv2.INTER_NEAREST);v=up(v)*k;z=up(z)
+        r,z,v=K.load(kf(s,i));k=H/r.shape[0];v,z=front(*clean(v,np.minimum(z,1e4)));up=lambda a:cv2.resize(a,(W,H),interpolation=cv2.INTER_NEAREST);v=up(v)*k;z=up(z)
         _raw[s,i]=(look(r,Z.EXPO.get(s,1.12)).astype(np.float32),z.astype(np.float32),np.dstack([v[...,0],-v[...,1]]).astype(np.float32),np.dstack([-v[...,2],v[...,3]]).astype(np.float32))
     return _raw[s,i]
 _j={}
@@ -38,10 +41,16 @@ def info(s):
     if s not in _j:_j[s]=json.load(open(f'{KD}/{s}.json'))
     return _j[s]
 def count(s):return len(info(s)['times'])
+def camera(s,t):
+    """-> position, axes (columns), focal length in pixels"""
+    s2,t2=Z.source(s,t);J=info(s2);x=min(len(J['cam'])-1.001,max(0,t2*30-J['cam0']));i=int(x);f=x-i;q=np.array(J['cam'][i])*(1-f)+np.array(J['cam'][i+1])*f;return q[:3],q[3:].reshape(3,3),J['lens']/36*1920
+def proj(s,t,P):
+    """points in space -> x, y, distance (n,3)"""
+    c,R,f=camera(s,t);q=(np.atleast_2d(np.asarray(P,float))-c)@R;d=np.maximum(-q[:,2],1e-3);return np.stack([540+f*q[:,0]/d,960-f*q[:,1]/d,np.where(-q[:,2]>.01,-q[:,2],-1)],1)
 def nb(s,i,d):
     n=count(s);j=i+d;return j%n if s in Z.LOOP else (j if 0<=j<n else None)
 def prep(s,i):
-    p=f'{PD}/{s}_{i:03d}.npz'
+    p=pf(s,i)
     if os.path.exists(p):return
     a,z,P,N=raw(s,i);acc=a*.5;w=np.full((H,W,1),.5,np.float32)
     for j,F in((nb(s,i,-1),P),(nb(s,i,1),N)):
@@ -51,7 +60,7 @@ _c={}
 def key(s,i):
     if (s,i) not in _c:
         while len(_c)>(16 if s in Z.LOOP and count(s)<=16 else 3):_c.pop(next(iter(_c)))
-        d=np.load(f'{PD}/{s}_{i:03d}.npz');_c[s,i]=(d['c'],d['z'],d['P'],d['N'])
+        d=np.load(pf(s,i));_c[s,i]=(d['c'],d['z'],d['P'],d['N'])
     c,z,P,N=_c[s,i];return c.astype(np.float32)/65535,z,P.astype(np.float32),N.astype(np.float32)
 def movers(F):
     """typical motions of things that move on their own (up to 4), so fast parts are found even where the picture behind them stands still"""
@@ -100,6 +109,7 @@ def place(s,t):
     t=min(T[-1]-1e-6,max(T[0],t));i=min(n-2,bisect.bisect_right(T,t+1e-6)-1);f=(t-T[i])/(T[i+1]-T[i]);return (s,i+1,min(n-1,i+2),0.) if f>.996 else (s,i,i+1,max(0,f))
 def frame(s,t):s2,i,j,f=place(s,t);return between(s2,i,j,f)
 def point0(s,name,t):
+    if not isinstance(name,str):return tuple(proj(s,t,name)[0])
     s2,i,j,f=place(s,t);p=info(s2)['pts'][name];return tuple((p[i][k]*(1-f)+p[j][k]*f)*(W,H,1)[k] for k in(0,1,2))
 def view(s,t):
     """extra camera move on top of the picture: scale, centre, shift, parallax (pixels at the reference depth), reference depth"""
@@ -125,7 +135,7 @@ if __name__=='__main__':
             while not os.path.exists(f'{KD}/{s}.json'):time.sleep(5)
             n=count(s);L=[i for i in range(n)]
             for i in L:
-                while not os.path.exists(f'{PD}/{s}_{i:03d}.npz') and not all(j is None or os.path.exists(f'{KD}/{s}_{j:03d}.exr') for j in(nb(s,i,-1),i,nb(s,i,1))):time.sleep(4)
+                while not os.path.exists(pf(s,i)) and not all(j is None or os.path.exists(kf(s,j)) for j in(nb(s,i,-1),i,nb(s,i,1))):time.sleep(4)
                 prep(s,i)
             print(time.strftime('%H:%M:%S'),'prepared',s,n,flush=True)
         print('PREPDONE',flush=True)

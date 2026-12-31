@@ -3,7 +3,7 @@ from kit import *
 import cv2
 GOLD=(1.,.66,.26)
 def gold(name='gold',rough=(.16,.30)):
-    m=Mat(name);n=m.noise(3.2,6,.62,.3);f=m.noise(60,3,.6,0,m.co((1,9,1)));m.set(Base_Color=m.ramp(n,[(.3,(.86,.50,.17)),(.68,GOLD)]),Metallic=1.,Roughness=m.ramp(f,[(.3,rough[0]),(.7,rough[1])]),Normal=m.bump(f,.05,.003));return m
+    m=Mat(name);n=m.noise(3.2,6,.62,.3);f=m.noise(60,3,.6,0,m.co((1,9,1)));m.set(Base_Color=m.ramp(n,[(.3,(.88,.42,.12)),(.68,(1.,.575,.205))]),Metallic=1.,Roughness=m.ramp(f,[(.3,rough[0]),(.7,rough[1])]),Normal=m.bump(f,.05,.003));return m
 def plastic(name,col,glow=.05,rough=.30):
     m=Mat(name);n=m.noise(240,2,.5);m.set(Base_Color=col,Roughness=rough,Coat_Weight=.35,Coat_Roughness=.15,Emission_Color=col,Emission_Strength=glow,Normal=m.bump(n,.06,.002));return m
 def silicon(name,path,mask=None,k=0.):
