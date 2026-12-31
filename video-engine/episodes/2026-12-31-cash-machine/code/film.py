@@ -2,7 +2,8 @@
 import math
 from shots import *
 EXPO=dict(S1=1.25,S1b=1.10,S2=1.35,S3=1.25,S4=1.3,S5=1.25,S6a=1.25,S6b=1.2,S7=1.12,S8=1.12,S9=1.3,S10=1.25,S11=1.3,S12=1.15,S13a=1.15,S13b=1.2,S15=1.15,S16=1.15,S17=1.1,S18=1.0)
-C0=s_('l9b')+.05                                   # the moment the first counted note breaks the beam; then one every .6 s
+AL=lambda t:round(t*30)/30                        # loops start on a whole film frame, so every rendered picture is shown as it is
+C0=AL(s_('l9b')+.05)                                   # the moment the first counted note breaks the beam; then one every .6 s
 def phi(t):
     """S9: slow before the count, then one note per beat"""
     if t>=C0:return (t-C0)/.6
@@ -11,9 +12,9 @@ def source(s,t):
     if s=='S14':return 'S13b',max(B['S13b'],62.15-(t-B['S14'])*1.12)
     if s=='S9b':return 'S9',(t-B['S9b'])*.62+.30
     if s=='S9':return 'S9',phi(t)*lt('S9')
-    if s=='S5':return 'S5',t-w_('l5','grab')+.30
-    if s=='S6b':return 'S6b',t-w_('l6b','squeezed')-.15+lt('S6b')*.5
-    if s=='S16':return 'S16',t-B['S16']
+    if s=='S5':return 'S5',t-AL(w_('l5','grab')-.30)
+    if s=='S6b':return 'S6b',t-AL(w_('l6b','squeezed')+.15-lt('S6b')*.5)
+    if s=='S16':return 'S16',t-AL(B['S16'])
     return s,t
 MOVE=dict(S5=(1.09,1.03,540,820,0,0,34,-30,0,0,4.6),S6b=(1.03,1.10,560,900,0,0,-26,26,10,-10,4.9),S9=(1.04,1.10,560,820,0,0,30,-30,0,-16,4.0),S9b=(1.30,1.38,640,800,-20,10,-16,16,0,0,4.0),S16=(1.10,1.04,560,980,0,0,-24,24,8,-8,3.4),S14=(1.02,1.10,520,760,0,0,0,0,0,0,4.4))
 def view(s,t):

@@ -3,13 +3,13 @@ import sys,os,time;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import shots as Z;from parts import *
 mode=sys.argv[1];OUT=HERE+'/../frames/keys';os.makedirs(OUT,exist_ok=True);os.makedirs(HERE+'/../frames/still',exist_ok=True)
 if mode=='keys':
-    sp,th=min(3,int(sys.argv[2])),int(sys.argv[3])      # three samples are enough at this size: checked side by side with six
+    sp,th=int(sys.argv[2]),int(sys.argv[3])
     for k in sys.argv[4:]:
         T=Z.keys(k);todo=[i for i in range(len(T)) if not os.path.exists(f'{OUT}/{k}_{i:03d}.exr')]
         if not todo:continue
         s=reset(sp,.85);s.render.threads_mode='FIXED';s.render.threads=th;getattr(Z,k)();bake(T);points(f'{OUT}/{k}.json',T);exr();t0=time.time()
         for i in todo:
-            s.frame_set(i+1);s.render.filepath=f'{OUT}/tmp_{k}_{i:03d}.exr';s.cycles.seed=i;bpy.ops.render.render(write_still=True);os.replace(f'{OUT}/tmp_{k}_{i:03d}.exr',f'{OUT}/{k}_{i:03d}.exr')
+            s.frame_set(i+1);s.render.filepath=f'{OUT}/tmp_{k}_{i:03d}.exr';s.cycles.seed=0 if k in Z.LOOP else i;bpy.ops.render.render(write_still=True);os.replace(f'{OUT}/tmp_{k}_{i:03d}.exr',f'{OUT}/{k}_{i:03d}.exr')
         print(time.strftime('%H:%M:%S'),k,len(todo),'keys',round((time.time()-t0)/len(todo),1),'s each',flush=True)
     print('DONE',sys.argv[4:],flush=True)
 else:

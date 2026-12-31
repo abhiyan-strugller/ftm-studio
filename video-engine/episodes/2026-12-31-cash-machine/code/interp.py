@@ -93,7 +93,10 @@ def flow(s,t):
 def place(s,t):
     """-> source shot, key index, next key index, fraction"""
     s,t=Z.source(s,t);T=info(s)['times'];n=len(T)
-    if s in Z.LOOP:u=(t/Z.lt(s))%1*n;i=int(u)%n;return s,i,(i+1)%n,u-int(u)
+    if s in Z.LOOP:
+        u=(t/Z.lt(s))%1*n;i=int(u);f=u-i
+        if f>.996:i+=1;f=0.
+        return s,i%n,(i+1)%n,f
     t=min(T[-1]-1e-6,max(T[0],t));i=min(n-2,bisect.bisect_right(T,t+1e-6)-1);f=(t-T[i])/(T[i+1]-T[i]);return (s,i+1,min(n-1,i+2),0.) if f>.996 else (s,i,i+1,max(0,f))
 def frame(s,t):s2,i,j,f=place(s,t);return between(s2,i,j,f)
 def point0(s,name,t):

@@ -10,13 +10,22 @@ def dsteel(name='dst',col=(.24,.27,.32),brush=(1.5,60,60),rough=(.18,.36)):retur
 def clear(name='clr',tint=(.62,.90,1.),a=.16,rough=.05):
     """thin clear cover: mostly see-through, shiny on top"""
     m=Mat(name);m.set(Base_Color=tint,Roughness=rough,Metallic=0.);tr=m.n.new('ShaderNodeBsdfTransparent');tr.inputs[0].default_value=(*[1-(1-x)*.35 for x in tint],1);mx=m.n.new('ShaderNodeMixShader');fr=m.n.new('ShaderNodeLayerWeight');fr.inputs[0].default_value=.35;f=m.math('ADD',m.math('MULTIPLY',fr.outputs['Facing'],.45),a);m.l.new(f,mx.inputs[0]);m.l.new(tr.outputs[0],mx.inputs[1]);m.l.new(m.p.outputs[0],mx.inputs[2]);m.l.new(mx.outputs[0],m.o.inputs[0]);return m
-def paper(den,glow=.10):
-    m=Mat('pap%d'%den);i=m.n.new('ShaderNodeTexImage');i.image=bpy.data.images.load(TEX+'note%d.png'%den,check_existing=True);i.extension='EXTEND';m.l.new(m.tc.outputs['UV'],i.inputs[0]);m.set(Base_Color=i.outputs[0],Roughness=.55,Emission_Color=i.outputs[0],Emission_Strength=glow,Normal=m.bump(m.noise(26,4,.6),.10,.012));return m
+def paper(den,glow=.10,two=False):
+    """two=True: the back is printed the right way round as well (seen from behind, a plain picture is mirrored)"""
+    m=Mat('pap%d'%den);i=m.n.new('ShaderNodeTexImage');i.image=bpy.data.images.load(TEX+'note%d.png'%den,check_existing=True);i.extension='EXTEND';uv=m.tc.outputs['UV']
+    if two:
+        g=m.n.new('ShaderNodeNewGeometry');x=m.n.new('ShaderNodeSeparateXYZ');y=m.n.new('ShaderNodeCombineXYZ');m.l.new(uv,x.inputs[0]);q=m.math('ADD',x.outputs[0],m.math('MULTIPLY',g.outputs['Backfacing'],m.math('SUBTRACT',1.,m.math('MULTIPLY',x.outputs[0],2.))));m.l.new(q,y.inputs[0]);m.l.new(x.outputs[1],y.inputs[1]);uv=y.outputs[0]
+    m.l.new(uv,i.inputs[0]);m.set(Base_Color=i.outputs[0],Roughness=.55,Emission_Color=i.outputs[0],Emission_Strength=glow,Normal=m.bump(m.noise(26,4,.6),.10,.012));return m
 def noteo(name,mat,curl=None,lead='long',nu=26,nv=12):
     """one note in the XY plane, face up. lead='short': X is the short side (for paths)"""
     c=curl or (lambda x,y:0*x)
     if lead=='long':f=lambda u,v:np.stack([(u-.5)*NW,(v-.5)*NH,c(u-.5,v-.5)],1);return grid(name,f,nu,nv,mat)
     o=grid(name,lambda u,v:np.stack([(u-.5)*NH,(v-.5)*NW,c(u-.5,v-.5)],1),nu,nv,mat);L=o.data.uv_layers[0].data;q=np.empty(len(L)*2,np.float32);L.foreach_get('uv',q);q=q.reshape(-1,2);L.foreach_set('uv',np.stack([1-q[:,1],q[:,0]],1).ravel().astype(np.float32));return o
+def flexible(o,c):
+    """second shape of a note, bent by c(x,y); move() blends to it with flex=0..1"""
+    o.shape_key_add(name='flat');k=o.shape_key_add(name='bent')
+    for v,p in zip(o.data.vertices,k.data):p.co=(v.co.x,v.co.y,v.co.z+float(c(v.co.x/NW,v.co.y/NH)))
+    return o
 def edges(den):
     m=Mat('edg%d'%den);a=m.n.new('ShaderNodeAttribute');a.attribute_name='rnd';t=TINT[den];d=tuple(x*.34 for x in t);h=tuple(.45+.55*x for x in t);m.set(Base_Color=m.ramp(a.outputs['Fac'],[(0,d),(.35,t),(.8,h),(1,(.95,.96,.90))]),Roughness=.7);return m
 def block(name,den,depth,n=70,seed=1,jit=.007,face=True):

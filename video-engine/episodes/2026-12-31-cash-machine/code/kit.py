@@ -92,7 +92,7 @@ def light(loc,target,size,power,col=(1,1,1),cam=False):
     o=area(loc,target,size,power,col);o.visible_camera=cam;return o
 # ------------ animation, tag points, rendering
 def move(o,fn):
-    """fn(t)->dict(loc=,rot=,scale=)"""
+    """fn(t)->dict(loc=,rot=,scale=,flex=)"""
     ANIM.append((o,fn));return o
 def camera(fn,lens=40):
     cd=bpy.data.cameras.new('c');c=bpy.data.objects.new('c',cd);bpy.context.collection.objects.link(c);bpy.context.scene.camera=c;cd.lens=lens;cd.sensor_width=36;cd.clip_start=.01;cd.clip_end=400
@@ -109,6 +109,7 @@ def bake(times):
             q=fn(t)
             for a,p in(('loc','location'),('rot','rotation_euler'),('scale','scale')):
                 if a in q:setattr(o,p,q[a]);o.keyframe_insert(p,frame=i)
+            if 'flex' in q:kb=o.data.shape_keys.key_blocks[1];kb.value=q['flex'];kb.keyframe_insert('value',frame=i)      # bends the paper
     s=bpy.context.scene;s.frame_start,s.frame_end=1,n
 def points(path,times):
     from bpy_extras.object_utils import world_to_camera_view as W

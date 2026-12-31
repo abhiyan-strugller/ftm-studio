@@ -62,14 +62,21 @@ def card():
         x,y=480+R.uniform(-60,60),620+R.uniform(-60,60);c.move_to(x,y);d=R.randrange(8)
         for j in range(6):q=R.uniform(60,260);a=d*math.pi/4;x+=q*math.cos(a);y+=q*math.sin(a);c.line_to(x,y);d+=R.choice((-1,0,1))
         c.set_source_rgba(.25,.75,1,.34);c.stroke();c.arc(x,y,9,0,7);c.fill()
-    txt(c,'FOLLOW THE MONEY',1240,220,96,(1,1,1),'xb',0,.9) if 0 else None;txt(c,'SPECIMEN CARD',190,230,92,(1,1,1),'xb',0,.92);txt(c,'0000 0000 0000 0000',190,1010,140,(.92,.95,1),'mono',0,.95);txt(c,'NOT A REAL CARD',190,1200,74,(.85,.9,1),'sb',0,.9);s.write_to_png(D+'/card.png')
+    txt(c,'FOLLOW THE MONEY',1240,220,96,(1,1,1),'xb',0,.9) if 0 else None;txt(c,'SPECIMEN CARD',190,230,92,(1,1,1),'xb',0,.92);txt(c,'0000 0000 0000 0000',250,1010,140,(.92,.95,1),'mono',0,.95);txt(c,'NOT A REAL CARD',470,1200,74,(.85,.9,1),'sb',0,.9);s.write_to_png(D+'/card.png')
 def keycap(t,col,name):
     s,c=new(400,300,col);txt(c,t,200,205 if len(t)<3 else 185,170 if len(t)<3 else 96,(.96,.97,1));s.write_to_png(f'{D}/k_{name}.png')
 def screen(n,rows):
     s,c=new(1440,980,(.01,.10,.22));g=C.LinearGradient(0,0,0,980);g.add_color_stop_rgb(0,.02,.30,.55);g.add_color_stop_rgb(1,.0,.08,.22);c.set_source(g);c.paint();c.set_line_width(10);c.set_source_rgba(.4,.9,1,.8);c.rectangle(30,30,1380,920);c.stroke()
     for t,y,z,k in rows:txt(c,t,720,y,z,k)
     s.write_to_png(f'{D}/screen{n}.png')
+def eye():
+    """plate on the counting bridge: an eye, nothing else"""
+    s,c=new(1240,320,(.0,.035,.06));c.set_line_width(12);c.set_source_rgb(.10,.62,.85);c.rectangle(16,16,1208,288);c.stroke();cx,cy=620,160
+    for x in(-1,1):
+        for k in range(5):c.set_source_rgba(.25,.85,1,.9-.16*k);c.arc(cx+x*(290+62*k),cy,13,0,7);c.fill()
+    c.move_to(cx-205,cy);c.curve_to(cx-110,cy-125,cx+110,cy-125,cx+205,cy);c.curve_to(cx+110,cy+125,cx-110,cy+125,cx-205,cy);c.close_path();c.set_source_rgb(.55,.95,1.);c.set_line_width(17);c.stroke();c.arc(cx,cy,62,0,7);c.fill();c.arc(cx,cy,27,0,7);c.set_source_rgb(.0,.05,.09);c.fill();s.write_to_png(D+'/eye.png')
 def all():
+    eye()
     w=(1,1,1);gr=(.45,1,.62);screen(0,[('Hello',560,330,w)]);screen(1,[('Cash, please',290,120,(.7,.95,1)),('$100',680,400,w)]);screen(2,[('$100',290,190,w),('5 x $20',640,310,gr),('One moment',850,90,(.7,.95,1))])
     [note(k) for k in(5,10,20,50,100)];hazard();card()
     for d,bg in((5,(.02,.22,.60)),(10,(.24,.06,.52)),(20,(.0,.34,.18)),(50,(.62,.03,.20)),(100,(.74,.24,.0))):label(f'b{d}',f'${d}',700,360,bg,(1,1,1),250,(1,1,1))
