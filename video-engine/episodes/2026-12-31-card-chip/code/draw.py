@@ -153,20 +153,21 @@ def stream(i,u0,u1,n=70):
     for u in np.linspace(u0,u1,n):
         if u<.5:r=5.2-(5.2-1.55)*u/.5;o.append((r*math.cos(A),r*math.sin(A),.10))
         elif u<.85:q=(u-.5)/.35;r=1.55*(1-q)**.8+.13;an=A+4.4*q*q;o.append((r*math.cos(an),r*math.sin(an),.10+.35*q))
-        else:q=(u-.85)/.15;an=A+4.4+9*q;o.append((.13*math.cos(an),.13*math.sin(an),.45+1.15*q))
+        else:q=(u-.85)/.15;an=A+4.4+9*q;o.append((.13*math.cos(an),.13*math.sin(an),.45+.55*q))
     return o
-def streams(im,s,z,t,t0,a=1.,n=1):
+def streams(im,s,z,t,t0,a=1.,top=1.,hide=()):
     k=Ink()
     for i in range(4):
         u=(t-t0)/.85+.42-.04*i
         if u<=0:continue
-        K=I.proj(s,t,stream(i,max(0,u-.62),min(1,u)));k.line(K,FOUR[i],5.5,np.linspace(.08,1,len(K))*a,z);k.dot(K[-1],6,FOUR[i],a if u<1 else 0)
-    return k.on(im,1.)
+        K=I.proj(s,t,stream(i,max(0,min(top,u)-.62),min(top,u)));k.line(K,FOUR[i],5.5,np.linspace(.08,1,len(K))*a,z);k.dot(K[-1],6,FOUR[i],a if u<top else 0)
+    lit=k.on(im,1.);m=np.ones((H,W),np.float32)
+    for cx,cy,rx,ry,h in hide:m*=1-h*np.exp(-(((I.xx-cx)/rx)**4+((I.yy-cy)/ry)**4))      # the light dies away behind letters
+    return im+(lit-im)*m[...,None]
 def fx_S10a(im,z,t):
-    t0=B['S10a'];im=streams(im,'S10a',z,t,t0,1-sm(t,E['S10a']-.5,E['S10a']));x,y,d=I.point('S10a','mid',t);c=w_('l9a','code')+.02;u=sm(t,E['S10a']-.30,E['S10a']+.12);im=shade(im,x,y-70,470,190,.72*sm(t,c-.2,c+.2)*(1-u));return codepic(im,x+(540-x)*u,(y-70)+(960-y+70)*u,110*(1-.62*u),t,c)
+    t0=B['S10a'];x,y,d=I.point('S10a','mid',t);c=w_('l9a','code')+.02;v=sm(t,c-.12,c+.22);im=streams(im,'S10a',z,t,t0,1-sm(t,E['S10a']-.5,E['S10a']),1.,((540,300,700,250,1.),(x,y-70,520,205,.97*v)));u=sm(t,E['S10a']-.30,E['S10a']+.12);im=shade(im,x,y-70,470,190,.72*sm(t,c-.2,c+.2)*(1-u));return codepic(im,x+(540-x)*u,(y-70)+(960-y+70)*u,110*(1-.62*u),t,c)
 def fx_S14(im,z,t):
-    x,y,d=I.point('S14','mid',t);T=(w_('l13','never')-.35,w_('l13','gives')+.02,w_('l13','answer')-.20);im=shade(im,540,780,560,330,.70)
-    k=max([i for i in range(3) if t>=T[i]],default=0);im=streams(im,'S14',z,t,T[k]-.52,1.)
+    x,y,d=I.point('S14','mid',t);T=(w_('l13','never')-.35,w_('l13','gives')+.02,w_('l13','answer')-.20);im=shade(im,540,780,560,330,.70);k=max([i for i in range(3) if t>=T[i]],default=0);n=sum(sm(t,T[i]-.1,T[i]+.1) for i in(1,2));im=streams(im,'S14',z,t,T[k]-.52,1.,.84,((540,960-95*n,760,130+95*n,.96),(540,300,700,250,1.)))
     for i in range(3):
         if t<T[i]:continue
         sl=sum(sm5(t,T[j]-.05,T[j]+.22) for j in range(i+1,3));im=codepic(im,620,960-190*sl,66,t,T[i],CODES[i],.022,1-.22*sl);im=flat(im,label((('%d'%(418+i),(*LM,1.)),),'rd',120,8),165,960-190*sl,92,min(1,(t-T[i])/.12)*(1-.22*sl),.6)

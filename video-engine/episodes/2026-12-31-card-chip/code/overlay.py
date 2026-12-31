@@ -34,7 +34,7 @@ REC=[(B['S2a'],E['S2a'],[R_("one of them is",56,s_('l2a')+.02,GY),N("in your ban
  (B['S12a'],E['S12a'],[N("pull away…",124,w0('l11','pull'),WH)]),(B['S12b'],E['S12b'],[N("dark",176,w0('l11','dark'),GY)]),
  (B['S13'],s_('l12b')-.10,[R_("the old stripe says the",54,w0('l12a','stripe'),GY),N("same thing every time",98,w0('l12a','same'),WH)]),(s_('l12b')-.10,E['S13'],[N("so a copy can pass",106,w0('l12b','copy'),WH)]),
  (B['S14'],E['S14'],[R_("the chip",56,s_('l13'),GY),N("never the same twice",100,w0('l13','never'),OG)]),
- (B['S15'],Z.FELL[0]-.30,[R_("US shops that switched to chips",60,w0('l14','shops'),GY),N("copied-card fraud",112,w0('l14','visa'),WH)]),(Z.FELL[0]-.30,e_('l14')-.08,[R_("copied-card fraud fell",60,Z.FELL[0]-.28,GY),N(lambda t:'−%d%%'%round(100-Z.left15(t)),210,Z.FELL[0]-.05,OG)]),(e_('l14')-.08,E['S15'],[R_("Canada, copied debit cards",60,e_('l14')-.06,GY),N(lambda t:'−%d%%'%round(100-Z.left15b(t)),210,e_('l14')-.04,OG)]),
+ (B['S15'],Z.FELL[0]-.30,[R_("US shops that switched to chips",60,w0('l14','shops'),GY),N("copied-card fraud",112,w0('l14','visa'),WH)]),(Z.FELL[0]-.30,e_('l14')-.08,[R_("copied-card fraud",60,Z.FELL[0]-.28,GY),N(lambda t:'−%d%%'%round(100-Z.left15(t)),210,Z.FELL[0]-.05,OG)]),(e_('l14')-.08,E['S15'],[R_("Canada, copied debit cards",60,e_('l14')-.06,GY),N(lambda t:'−%d%%'%round(100-Z.left15b(t)),210,e_('l14')-.04,OG)]),
  (B['S16'],w0('l15','usually')-.05,[R_("a US shop that",56,w0('l15','us'),GY),N("can’t read chips",116,w0('l15',"can't"),WH)]),(w0('l15','usually')-.05,E['S16'],[R_("for a fake card",56,w0('l15','usually'),GY),N("the shop usually pays",98,w0('l15','pays'),OG)]),
  (B['S17'],w0('l16','new')-.05,[N("April 1, 2027",132,w0('l16','april'),OG),R_("stripe optional on new US Mastercards",54,w0('l16','us'),WH)]),(w0('l16','new')-.05,E['S17'],[N("2033: no stripes",116,w0('l16','new'),WH),R_("that is the Mastercard plan",56,w0('l16','mastercards.'),GY)]),
  (B['S18a'],E['S18a'],[R_("in a store",56,s_('l17')+.1,GY),N("tap or insert",128,w0('l17','tap'),OG)]),
@@ -82,10 +82,12 @@ def power(c,t):
 def top(c,t):
     a=1;put(c,'Follow the Money',52,186,'rd',31,WH,a*.96,.8);s='Simplified 3D model';q=tw(c,s,'rr',31);put(c,s,1028-q,186,'rr',31,WH,a*.92,.8)
     c.new_path();c.set_line_cap(1);c.set_line_width(4)
-def source(c,t,sc):
+def source(c,t,sc,cb):
     s=SRC[sc];t0=B[sc]
     for k,q,v in SRC2:
         if k==sc and t>=q:s,t0=v,q
+    if sc=='S1a':                                        # the light under the plate is behind this line at first
+        q=.72*(1-smooth((t-.5)/.8));g=C.LinearGradient(0,1440,0,1690);[g.add_color_stop_rgba(p,.03,0,.01,v*q) for p,v in((0,0),(.30,1),(.62,1),(1,0))];cb.set_source(g);cb.rectangle(0,1440,1080,250);cb.fill()
     a=ease((t-t0)/.22) if t>.3 else 1;L=s.split('\n');z=33
     for i,l in enumerate(L):q=tw(c,l,'rr',z);zz=z*min(1,968/q);q=tw(c,l,'rr',zz);put(c,l,540-q/2,1562-41*(len(L)-1-i),'rr',zz,WH,a*.95,.95)
 def chunks():
@@ -139,6 +141,6 @@ def draw(t,sc,pt):
     for r in REC:
         if r[0]<=t<r[1]:panel(c,t,r)
     if sc in('S2b','S2c'):power(c,t)
-    top(c,t);caption(c,t,cb);source(c,t,sc);s.flush();b.flush();A=lambda q:np.frombuffer(q.get_data(),np.uint8).reshape(H_,W_,4).astype(np.float32)/255
+    top(c,t);caption(c,t,cb);source(c,t,sc,cb);s.flush();b.flush();A=lambda q:np.frombuffer(q.get_data(),np.uint8).reshape(H_,W_,4).astype(np.float32)/255
     X,Y=A(s),A(b);al=X[...,3];q=cv2.resize(al,(W_//4,H_//4),interpolation=cv2.INTER_AREA);g=lambda sg,k:np.minimum(1,cv2.resize(cv2.GaussianBlur(q,(0,0),sg/4),(W_,H_),interpolation=cv2.INTER_LINEAR)*k)
     sh=1-(1-.62*np.minimum(1,cv2.GaussianBlur(al,(0,0),3.2)*1.5))*(1-.55*g(11,1.5))*(1-.42*g(30,1.6));Y[...,:3]*=(1-sh)[...,None];Y[...,:3]+=(sh[...,None]*np.array([.018,.005,.02],np.float32));Y[...,3]=1-(1-Y[...,3])*(1-sh);return X+Y*(1-X[...,3:])
