@@ -36,7 +36,7 @@ REC=[(B['S1b'],E['S1b'],[T("The basic kind",50,s_('l1b')-.02,GY,'sb'),N("can’t
  (B['S4'],E['S4'],[T("One box",60,w_('l4','each')-.08),N("one kind of bill",106,w_('l4','one')-.12,GR)]),
  (B['S5'],E['S5'],[T("Rubber rollers",56,s_('l5')-.02,GY,'sb'),N("peel off 1 bill",112,w_('l5','peel')-.12,CY)]),
  (B['S6a'],E['S6a'],[N("Stuck together?",112,w_('l6a','bills')-.05,AM)]),
- (B['S6b'],E['S6b'],[T("Feels how thick it is",60,w_('l6b','squeezed')-.12),N(lambda t:f"{.11*Z.gap6(Z.source('S6b',t)[1]):.2f} mm",112,w_('l6b','to')-.10,CY)]),
+ (B['S6b'],E['S6b'],[T("Feels how thick it is",60,w_('l6b','squeezed')-.12),N(lambda t:f"{.11*max(Z.gap6(Z.source('S6b',q)[1]) for q in np.linspace(min(t,w_('l6b','to')),t,24)):.2f} mm",112,w_('l6b','to')-.10,CY)]),
  (B['S7'],E['S7'],[T("One bill is about",50,s_('l7'),GY,'sb'),N("0.11 mm",156,w_('l7','tenth')-.12,CY),T("a tenth of a millimeter",52,w_('l7','millimeter')-.10),T("like a sheet of paper",52,w_('l7','like')-.05,CY)]),
  (B['S8'],w_('l8','so')-.10,[N("0.22 mm",150,s_('l8')-.05,RD),T("Too thick: probably 2 bills",60,w_('l8',"that's")-.05)]),(w_('l8','so')-.10,w_('l8','never')-.35,[T("Both go into the",52,w_('l8','drop')-.10,GY,'sb'),N("reject box",128,w_('l8','reject')-.12,RD)]),(w_('l8','never')-.35,E['S8'],[T("You never see them",80,w_('l8','never')-.30)]),
  (B['S9'],C0-.12,[T("Counted by",50,s_('l9a'),GY,'sb'),N("an electric eye",112,w_('l9a','electric')-.12,CY)]),(C0-.12,E['S9'],[N(lambda t:str(max(1,count(t))),180,C0-.10,GR),T("counted",46,C0-.10,WH,'sb')]),
@@ -58,7 +58,7 @@ TAGS=[('S1b','n20',SC[0]+.45,E['S1b']-.2,"1 bill",-210,96,GR,(-330,288)),('S1b',
  ('S6a','stuck',w_('l6a','stick')-.05,E['S6a']-.12,"Two bills",-40,190,AM,lambda t:(330,1040)),
  ('S6b','A',B['S6b']+.5,E['S6b']-.2,"This one moves",-10,250,CY,lambda t:(405-34*Z.gap6(Z.source('S6b',t)[1]),1010)),
  ('S6b','sens',w_('l6b','feel')-.10,E['S6b']-.2,"Sensor",285,20,GR),
- ('S8','flap',w_('l8','probably')+.05,w_('l8','box')-.05,"Flap",170,-120,AM),('S8','dbl',s_('l8')+.35,w_('l8','drop')-.20,"2 bills",150,190,RD),
+ ('S8','flap',w_('l8','probably')+.05,w_('l8','box')-.05,"Flap",170,-120,AM),('S8','dbl',s_('l8')+.80,w_('l8','drop')-.20,"2 bills",150,190,RD),
  ('S9','eye',w_('l9a','electric')-.1,E['S9']-.2,"Light beam",-60,240,CY),
  ('S10','shut',B['S10']+.35,Z.w_('l10','opens')+.05,"Shutter",60,-190,GR),
  ('S11','num',w_('l11','number')-.15,E['S11']-.2,"Not read",-190,230,AM),('S11','eye',B['S11']+1.0,E['S11']-.2,"Only counts",-240,30,CY),
@@ -126,7 +126,7 @@ def caption(c,t,sc):
         for j,l in enumerate(L):
             q=S(l);x=540-WD[j]/2;y=y0+lh*j
             for v,qq in zip(l,q):
-                on=v['s']-.03<=t<max(v['e'],v['s']+.12)-.03
+                nx=[w['s'] for w in ch if w['s']>v['s']];on=v['s']-.03<=t<min([max(v['e'],v['s']+.12)]+nx[:1])-.03      # only one word lights up at a time
                 if on:pill(c,x-10,y-55,qq+20,73,14,(*col,kk));put(c,v['w'],x,y,'xb',z,(.01,.03,.05),kk)
                 else:put(c,v['w'],x,y,'xb',z,WH,kk*(1 if t>=v['s']-.03 else .74),.7)
                 x+=qq+sp

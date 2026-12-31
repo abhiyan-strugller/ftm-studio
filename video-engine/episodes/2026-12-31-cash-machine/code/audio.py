@@ -117,7 +117,7 @@ rm_=bp(noise(D)[:N],50,300)*.0045;S+=np.stack([rm_,np.roll(rm_,900)],1);S=verb(S
 v,_=sf.read('audio/voice.wav');v=np.pad(v,(0,max(0,N-len(v))))[:N];v=bp(v,65,None);v=v+.12*bp(v,2800,7500)+.10*bp(v,110,240)
 en=np.sqrt(uniform_filter1d(v**2,int(.03*SR))+1e-9);ref=np.percentile(en[en>.01],80);g=np.where(en>.004,np.minimum(1.6,(ref/np.maximum(en,1e-6))**.28),1);v=v*uniform_filter1d(g,int(.02*SR));v/=np.abs(v).max()
 V=verb(np.stack([v,v],1)*.80,.35,.030,500,5);act=uniform_filter1d(maximum_filter1d((en>.012).astype(float),int(.30*SR)),int(.22*SR));on=en>.02;rms=lambda x:20*np.log10(np.sqrt((x[on]**2).mean())+1e-9)
-M*=10**((rms(V)-rms(M)-2.0)/20);M*=(1-act*(1-10**(-9.0/20)))[:,None];S*=(1-act*.30)[:,None];fo=np.minimum(1,(D-np.arange(N)/SR)/.6)[:,None];M*=fo;S*=fo
+M*=10**((rms(V)-rms(M)-2.0)/20);M*=(1-act*(1-10**(-9.0/20)))[:,None];S*=(1-act*.45)[:,None];fo=np.minimum(1,(D-np.arange(N)/SR)/.6)[:,None];M*=fo;S*=fo
 Q=M+S;print('voice minus music dB',round(rms(V)-rms(M),1),'| effects',round(rms(V)-rms(S),1),'| voice minus everything else',round(rms(V)-rms(Q),1));mix=V+Q
 def limit(x,c=.70):n=int(.004*SR);p=maximum_filter1d(np.abs(x).max(1),2*n+1);g=np.minimum(1,c/np.maximum(p,1e-9));return x*uniform_filter1d(g,n)[:,None]
 def lufs(f):o=subprocess.run(['ffmpeg','-nostats','-i',f,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr;return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',o)[-1]),float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS',o)[-1])

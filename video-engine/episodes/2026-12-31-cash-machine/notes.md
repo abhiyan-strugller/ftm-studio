@@ -33,3 +33,4 @@
 - Time per picture when two processes, preparing and compositing all run together: about 8.5 s overall, so 775 pictures take close to two hours. Plan for that.
 - 22:10: door, light line, whole machine and box shots finished and checked at full size.
 - 22:35: tray rail in S13b cut through the notes lying on it (seen only at full size); rail lowered and the shot rendered again.
+- 22:52: sound mixed again (effects 5 dB lower under the voice), S6b, S8 and S13b checked at full size. Speech recognition reads "five twenties" as "520s" in both programs: same words, only their way of writing it.

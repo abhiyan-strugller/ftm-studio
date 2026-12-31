@@ -24,4 +24,5 @@ FOCUS=dict(S1=('box',3.5),S1b=('n20',26),S2=(11.,12),S4=('b20',12),S5=('front',2
 def focus(s,t,pt):
     if s=='S3':
         a,b=pt(s,'ok',t)[2],pt(s,'scr',t)[2];u=sm(t,KEY+.05,KEY+.65);return a+(b-a)*u,11
+    if s=='S8':a=pt(s,'dbl',t)[2];u=sm(t,w_('l8','drop')-.35,w_('l8','drop')+.30);return a+(6.0-a)*u,10+6*u
     q,k=FOCUS[s];return (q if not isinstance(q,str) else pt(s,q,t)[2]),k
