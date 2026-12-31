@@ -4,7 +4,7 @@ import shots as Z;from parts import *
 mode=sys.argv[1];FULL=('S1b','S2','S4','S11','S12','S13a','S17','S18')      # slow shots with fine print: full size
 OUT=HERE+'/../frames/keys';os.makedirs(OUT,exist_ok=True);os.makedirs(HERE+'/../frames/still',exist_ok=True)
 if mode=='keys':
-    sp,th=int(sys.argv[2]),int(sys.argv[3])
+    sp,th=min(3,int(sys.argv[2])),int(sys.argv[3])
     for k in sys.argv[4:]:
         T=Z.keys(k);todo=[i for i in range(len(T)) if not os.path.exists(f'{OUT}/{k}_{i:03d}.exr')]
         if not todo:continue

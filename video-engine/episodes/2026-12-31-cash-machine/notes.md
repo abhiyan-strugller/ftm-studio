@@ -30,3 +30,5 @@
 
 **In-between frames**
 - They looked fine on small sheets, but at full size the opening doors had thin ghost lines and the sweeping light line had a ragged edge. Fast parts are now rendered frame by frame (`DENSE` step 1), loops have one picture per film frame and start on a whole frame (`AL` in `film.py`), and the light line in S1b is drawn in `comp.py`.
+- Time per picture when two processes, preparing and compositing all run together: about 8.5 s overall, so 775 pictures take close to two hours. Plan for that.
+- 22:10: door, light line, whole machine and box shots finished and checked at full size.

@@ -6,7 +6,7 @@ IDS=[k for k,_ in CUTS];B={k:t for k,t in CUTS};_n=dict(zip(IDS,[t for _,t in CU
 STEP=dict(S1=7,S1b=5,S2=6,S3=8,S4=4,S6a=5,S7=8,S8=6,S10=6,S11=8,S12=6,S13a=6,S13b=3,S15=10,S17=9,S18=7)
 LOOP=dict(S5=(48,48),S6b=(40,40),S9=(18,18),S16=(64,32))      # frames in one turn, pictures rendered for it
 _d=lambda a,b,q:(int(a*30),int(b*30),q)              # the line of light in S1b is drawn in comp.py, so that shot needs few pictures
-DENSE=dict(S1=(0,46,1),S2=_d(w_('l2',"let's")-.35,w_('l2','up')+.42,1),S3=_d(w_('l3','$100')-.05,w_('l3','$100')+.62,2),S8=_d(w_('l8','drop')-.15,w_('l8','box')+.45,1),S10=_d(w_('l10','shutter')-.15,w_('l10','$100')+.30,2),S13b=_d(B['S13b']-.2,w_('l13','so')+3.2,1),S17=_d(B['S17']-.2,w_('l17','cash')+.25,2))   # stretches with closer keys
+DENSE=dict(S1=(0,46,1),S2=_d(w_('l2',"let's")-.35,w_('l2','up')+.42,1),S3=_d(w_('l3','$100')-.05,w_('l3','$100')+.62,2),S8=_d(w_('l8','drop')-.15,w_('l8','box')+.22,1),S10=_d(w_('l10','shutter')-.15,w_('l10','$100')+.30,2),S13b=_d(B['S13b']-.2,w_('l13','so')+3.2,1),S17=_d(B['S17']-.2,w_('l17','cash')+.25,2))   # stretches with closer keys
 PAD=5
 def lt(k):return LOOP[k][0]/30
 def keys(k):
