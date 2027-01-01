@@ -1,0 +1,164 @@
+[
+ {
+  "id": "l1",
+  "text": "There are over fifteen billion of these tiny computers on Earth.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l2a",
+  "text": "One is hiding in your bank card.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l2b",
+  "text": "No battery.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l2c",
+  "text": "Right now, it's switched off.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l3a",
+  "text": "So what wakes it up?",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l3b",
+  "text": "Let's buy a coffee.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l4",
+  "text": "You tap. The reader makes a small magnetic field.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l5",
+  "text": "A loop of wire in the plastic turns that into power.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l6a",
+  "text": "The gold square isn't the chip. It's the plug.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l6b",
+  "text": "The real chip is a tiny piece of silicon, underneath.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l7",
+  "text": "The reader sends in the price, and a random number.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l8",
+  "text": "The chip adds a counter, and a secret key that never leaves the card.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l9a",
+  "text": "Out comes a code, just for this coffee.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l9b",
+  "text": "One out of eighteen quintillion.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l10a",
+  "text": "Your bank has the same key. Same math.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l10b",
+  "text": "If they match, the card is real.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l11",
+  "text": "You pull away, and the chip goes dark.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l12a",
+  "text": "The old stripe says the same thing every time.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l12b",
+  "text": "So a copy can pass for your card.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l13",
+  "text": "The chip never gives the same answer twice.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l14",
+  "text": "At U.S. shops that switched to chips, Visa says copied-card fraud fell eighty-seven percent.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l15",
+  "text": "And a U.S. shop that can't read chips usually pays for the fakes.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l16",
+  "text": "From April twenty twenty-seven, U.S. banks can leave the stripe off new Mastercards.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l17",
+  "text": "So in a store, tap or insert.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l18a",
+  "text": "But type your number online, and the chip never wakes up.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l18b",
+  "text": "So check your statements.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ },
+ {
+  "id": "l19",
+  "text": "Next time, the quiet system moving over four trillion dollars a day.",
+  "voice": "am_fenrir+am_michael",
+  "speed": 1.03
+ }
+]
