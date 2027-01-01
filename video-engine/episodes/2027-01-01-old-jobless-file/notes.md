@@ -19,3 +19,13 @@
 - On-screen text: edit REC, SRC or TAGS in code/overlay.py, compose the parts that hold those seconds again (`sh code/parts.sh 4 0 <from>:<to> ...`, frames = seconds x 30, same start frames as before), then `MR=4850k BS=9700k P="0 45 95 145 195 246 300 349 367 420 480 539 600 660 708 760 809 870 930 998 1060 1128 1146 1200 1260 1320 1380 1418 1460 1510 1535" sh code/finish.sh` (45 s).
 - Spoken line: edit code/lines.json (and SHOW in code/timeline.py if it has numbers), `python code/voice.py x <line id>`, `python code/timeline.py`, `python code/audio.py`, then all parts again and finish.sh. About 5 minutes.
 - Picture: edit the shot in code/scenes.py, delete its still in frames/s, `sh code/render.sh <shot>:55` or `sh code/hires.sh 1.35 <shot>:75d`, compose its parts, finish.sh.
+
+# Publishing (14:54 Edmonton, 44 minutes after the start)
+- Published file: out/old-jobless-file.mp4, sha256 1cc49007. The raw GitHub copy has the same bytes.
+- New: GitHub Pages can be checked here after all. github.io is refused, but `gh api "repos/abhiyan-strugller/ftm-media/actions/runs?per_page=2"` shows the "pages build and deployment" run with its commit and result.
+- Reviewed by a second pair of eyes before publishing, on that exact file: every two seconds, every flagged jump (all of them stamps), the fastest cut, the loop, every on-screen text against the facts, both speech recognisers (149 of 149 words), loudness, text area and the tag in every frame, side by side with the first news test video of Dec 23.
+- Changed because of looking at pictures early: the letterbox (snow cap looked like plastic), a padlock that stood on its own, stamps cut off on the left. Previews at small size after 10 minutes are worth it: every one of these was free to fix at that point.
+- A separate fact checker worked next to the build: it waits for a marker file, writes FACTCHECK.md, and the builder reads it before the word timing is made.
+- Both agents were started for the foreground, this machine ran them in the background anyway. The session stayed awake by checking on them.
+- The voice is the Kokoro fallback. Nobody has listened to it, only recognisers and level meters have.
+- Tools ready in 1 minute with the recipe in episodes/2026-12-31-more-hikes/notes.md. The newest X lead file in Google Drive is still from Dec 25.

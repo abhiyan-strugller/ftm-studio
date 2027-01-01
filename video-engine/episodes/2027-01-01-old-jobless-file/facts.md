@@ -38,3 +38,10 @@ The bill-payment cyberattack film of Dec 25 was about a different attack (a paym
 - Number of people without money in Maryland: counts differ (8,000, 9,000, 21,000) and mean different things.
 - Canada: no sign that Canada's system was hit, and we found no source that says it was not. So the film stays with the US. The caption says so.
 - Nothing about blame or parties. Governors of both parties declared emergencies.
+
+## Third pass, independent (done by the session that started this build and published it, 14:18 to 14:52 Edmonton, search results only)
+- Virginia: fifth state this month, declared Thursday Dec 31, after Maryland (Dec 11), Missouri (Dec 15), Kansas (Dec 21) and Wyoming (Dec 28): CBS News, Axios, NBC News, Virginia Mercury (https://virginiamercury.com/2026/12/31/spanberger-cites-cyberattacks-at-2-more-state-agencies-declares-emergency-over-escalating-digital-threats-in-virginia/). No sixth state found. The attempt on its unemployment system was fended off (WTVR via Yahoo).
+- Connecticut: 66,399 people, names, birth dates, bank details and employer data, about 3 % of 2.2 million filers, most of them inactive, no benefit money stolen: Bloomberg Law (https://news.bloomberglaw.com/privacy-and-data-security/connecticut-says-personal-info-of-66-399-exposed-in-cyberattack), WTNH.
+- Maryland: no date for new claims, searched again at 14:52, nothing had changed. The state's own notice is from Dec 26, the Dec 30 status comes from CBS Baltimore and Southern Maryland News Net.
+- "Even years ago" is fair: Kansas warned everyone who filed since July 1, 2018 (KSNT, WIBW, Quartz).
+- At least 17 states: AP, one unnamed official. Other counts are higher, none is lower.
