@@ -20,7 +20,9 @@ if __name__=='__main__':
             s,T=setup(k,sp,1. if k in FULL else .85,f'{OUT}/{k}.json');s.render.threads_mode='FIXED';s.render.threads=th;exr();t0=time.time()
             for i in (todo[::-1] if os.environ.get('REV') else todo):
                 if os.path.exists(name(T[i])):continue
-                [h(T[i]) for h in HOOK];s.frame_set(i+1);TMP=f'{OUT}/tmp{os.getpid()}_{k}.exr';s.render.filepath=TMP;s.cycles.seed=i;bpy.ops.render.render(write_still=True);os.replace(TMP,name(T[i]))
+                [h(T[i]) for h in HOOK];s.frame_set(i+1);TMP=f'{OUT}/tmp{os.getpid()}_{k}.exr';s.render.filepath=TMP;s.cycles.seed=i;bpy.ops.render.render(write_still=True)
+                if os.statvfs(OUT).f_bavail*os.statvfs(OUT).f_frsize<3e8 or os.path.getsize(TMP)<5e6:os.remove(TMP);sys.exit('DISK FULL or broken picture, stopped at '+name(T[i]))
+                os.replace(TMP,name(T[i]))
             print(time.strftime('%H:%M:%S'),k,len(todo),'keys',round((time.time()-t0)/len(todo),1),'s each',flush=True)
         print('DONE',sys.argv[4:],flush=True)
     elif mode=="test":
