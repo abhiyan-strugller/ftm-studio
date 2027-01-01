@@ -1,0 +1,7 @@
+# the unattended build of this film: python3 video-engine/unattended.py start <this folder> --slot "2027-01-02 12:00" --slug card-chip
+plan | 15 | $PY code/render.py plan
+voice | 30 | $PY code/rebuild_voice.py
+sound | 15 | $PY code/audio.py
+render | 270 | sh code/render_all.sh
+film | 25 | sh code/finish.sh
+check | 25 | sh code/check_all.sh
