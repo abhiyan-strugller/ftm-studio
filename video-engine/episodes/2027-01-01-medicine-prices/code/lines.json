@@ -1,0 +1,15 @@
+[
+ {"id":"l1a","text":"From today, Medicare's price for one popular inhaler is one hundred and seventy-five dollars a month.","voice":"af_heart","speed":1.05},
+ {"id":"l1b","text":"The list price? Six hundred and fifty-four.","voice":"af_heart","speed":1.0},
+ {"id":"l2a","text":"It's one of fifteen drugs that get a lower Medicare price today.","voice":"af_heart","speed":1.04},
+ {"id":"l2b","text":"Ozempic is on the list, too.","voice":"af_heart","speed":1.0},
+ {"id":"l3","text":"But here's the catch. If you pay a fixed amount for every refill, you may not see any difference.","voice":"af_heart","speed":1.05},
+ {"id":"l4a","text":"And two limits go up today. First, the deductible. That's what you pay before your drug plan starts to help.","voice":"af_heart","speed":1.07},
+ {"id":"l4b","text":"It can now be up to seven hundred dollars. Last year, the limit was six hundred and fifteen.","voice":"af_heart","speed":1.05},
+ {"id":"l5a","text":"Second, the most you can pay in a year for covered drugs. It goes from twenty-one hundred to twenty-four hundred dollars.","voice":"af_heart","speed":1.07},
+ {"id":"l5b","text":"After that, they cost you nothing for the rest of the year.","voice":"af_heart","speed":1.02},
+ {"id":"l6","text":"So, who can save? People who take one of the fifteen, and pay a share of the price.","voice":"af_heart","speed":1.04},
+ {"id":"l7","text":"Before your next refill, ask your plan two things. Is my drug on the list? And what's my deductible?","voice":"af_heart","speed":1.05},
+ {"id":"l8","text":"In Canada, cheaper generic versions of Ozempic have been on sale since May.","voice":"af_heart","speed":1.06},
+ {"id":"l9","text":"So, is your family paying more for medicine this year, or less?","voice":"af_heart","speed":0.98}
+]
