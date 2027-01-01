@@ -132,7 +132,7 @@ def caption(c,t):
         for j,l in enumerate(L):
             q=S(l);x=540-WD[j]/2;y=y0+lh*j
             for v,qq in zip(l,q):
-                on=v['s']-.03<=t<max(v['e'],v['s']+.12)-.03
+                on=v['s']-.03<=t<v['e']-.03
                 if on:pill(c,x-9,y-54,qq+18,68,10,(*AMB,kk))
                 put(c,v['w'],x,y,'xb',z,INK if on else WH,kk*(1 if t>=v['s']-.03 else .74));x+=qq+sp
         return
