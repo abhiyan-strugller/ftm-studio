@@ -13,3 +13,9 @@
 - Straight-down cameras roll by themselves: `cam(..., up=UPY)`.
 - Light bursting from the cracks: drawn from the pad outlines (`rays`), not from bright pixels, otherwise the gold itself burns out.
 - Dark glow behind letters: one blurred copy of all letters, not stacked outlines (those show steps).
+
+# Second run (2026-12-31 evening, Edmonton): finishing the film for 2027-01-01 12:00
+**State.** 21:10 the first run had died at 01:19 while composing; its pictures and sound were not saved, everything else was. Work goes on in branch `claude/pensive-cori-tlmeev`. Folder renamed to the new slot date. Tools ready in 1 minute (pip list from the cash-machine notes), models in 2 minutes in `video-engine/.models/` (`ASR_DIR`).
+- 21:16 every shot rendered as two rough pictures in four parallel processes (62 s) and sent through the whole film chain (15 s).
+- 21:19 big render started again from the saved timeline, two workers with two threads each. 1,525 pictures, 10 s (city) to 14 s (reader, card) each per worker, so about 2 h 40 min. Four workers with one thread: same speed. Denoiser: only 2 s of it.
+- Held back from the queue until fixed: S8, S11, S16, S18b (words on top of things that carry words themselves).
