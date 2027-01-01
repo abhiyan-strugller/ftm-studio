@@ -17,3 +17,11 @@
 - On-screen text: edit REC, SRC or TAGS in code/overlay.py, compose the parts that hold those seconds again (`sh code/parts.sh 4 0 <from>:<to> ...`, frames = seconds x 30, same start frames as before), then `P="0 189 238 288 388 404 444 535 625 797 843 889 935 980 1074 1167 1222 1280 1352 1424 1509 1593 1740 1820" sh code/finish.sh`.
 - Spoken line: edit code/lines.json (and SHOW in code/timeline.py if it has numbers), `python code/voice.py x <line id>`, `python code/timeline.py`, `python code/audio.py`, then all parts again (every time moves) and finish.sh. About 5 minutes.
 - Picture: edit the shot in code/scenes.py, delete frames/s/<shot>.png and its _depth.png, `sh code/render.sh <shot>:55` (80 s), compose its parts, finish.sh.
+
+# Publishing (05:56 Edmonton)
+- Published file: out/medicine-prices.mp4, sha256 75b8eac7. The raw GitHub copy has the same bytes. GitHub Pages could not be checked here (github.io is refused).
+- Reviewed by a second pair of eyes before publishing: every second of the film, the loop, the fastest cut, every changed label, both speech recognisers, loudness, the tag in every frame, and side by side with the first news test video of Dec 23 (in the history of ftm-media, commit 8e6f893).
+- Changed because of that review: "Example inhaler, not the real one" (the real product has another shape and gives no spray), a coin that sank into the table, and seven label lines that came too late to be read.
+- The newest X lead file in Google Drive is from Dec 25, so this story came from web search only.
+- Tools were ready within a few minutes: the pip line from episodes/2026-12-31-more-hikes/notes.md, and the models with curl from the GitHub releases named there, all four at the same time in the background, archives piped straight into tar.
+- The build agent was started in the background although the foreground was asked for. The session stayed awake by checking on it until its report came.
