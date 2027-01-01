@@ -12,7 +12,7 @@ Times are estimates from the word count (from shot 10b on they move about 3 s la
 | # | Time | Line | Picture: cause and visible effect | Camera | On screen | Pics |
 |---|---|---|---|---|---|---|
 | 1 | 0-4.2 | l1 | **Restricted access.** The gold plate fills the frame, already cracked open in frame one, orange light bursting from its engraved lines. A thin red line runs once around its edge. The pads slide apart along those same lines, like a hatch. Under it: the glowing chip city | Straight down, then falls through the hatch and tilts to the skyline | Small sign "RESTRICTED ACCESS" with "our animation". **15.6 billion** huge from frame one with "tiny computers" right under it, so it works with the sound off. Then "almost 2 for every person on Earth" | 60 (D while the pads move, then 4) |
-| 2 | 4.2-9.0 | l2 | On "No battery" the districts switch off one after another, back to front. The last window dies on "off". Cut to the closed plate, asleep on the dark counter | Slow pull back, straight up through the plate | "no battery", then a small power symbol fading out | 45 (3) |
+| 2 | 4.2-9.0 | l2 | On "No battery" the districts switch off one after another, back to front. The last window dies on "off". Cut to the closed plate, asleep | First straight up through the closing plate until the whole card lies there with the gold plate between title and captions; then the city from inside | "no battery", then a small power symbol fading out | 45 (3) |
 | 3 | 9.0-12.2 | l3 | The coral SPECIMEN card slides across the counter past a coffee cup to a small reader. The reader's screen lights up and lights the cup | Low, on the counter, sideways glide | reader screen: $4.50 "our example" | 32 (3) |
 | 4 | 12.2-15.3 | l4 | The card stops 2 cm above the reader. Orange rings rise from the reader and pass through the card. The first ring that crosses makes the card's edge glow | Side view at counter height, slow push in | tags: reader, magnetic field. "about 4 cm" | 24 (closed loop) |
 | 5 | 15.3-19.2 | l5 | The card's top layer lifts off like a lid. A copper wire loops around inside, five turns. The rings turn into an orange pulse that races along the wire to the chip, and district after district lights up | Three-quarter macro, chases the pulse, ends above the city | tag: antenna wire | 60 (D while the pulse runs, then 3) |
@@ -32,6 +32,18 @@ Times are estimates from the word count (from shot 10b on they move about 3 s la
 | 18a | l17 | l17 | One card dips to a reader, one slides into a slot, and both wake up orange | Split view, slow push in | "tap" and "insert" | 30 (D for the slide in, 3) |
 | 18b | l18 | l18 | Typed digits hop from a glowing phone straight over the dark card to a web page: the card stays black. On "check your statements" a plain list of payments lights up line by line | Top view, then a small tilt | "typed online: chip asleep", "54% of US debit card fraud losses, 2023: card not there", then "check your statements" | 45 (3) |
 | 19 | 72.9-77.0 | l19 | From the dark card one orange thread runs over the counter to the horizon, where countless threads cross like a night map. Then they go out, and the dark gold plate lies there, closed, exactly as in shot 2. A first crack of light: loop to shot 1 | Follows the thread, rises, falls back on the plate | "over $4 trillion a day", "next time" | 48 (3) |
+
+**As built (2027-01-01 version, where it differs from the table):**
+- 2: the order follows the voice: plate closes and the camera rises over the card ("in your bank card"), then the city loses its lights ("no battery"), then the closed plate.
+- 8: both parcels land early and roll on into the street, clear of the wire; wires pass in front of the letters. The digits stop tumbling on "number".
+- 11: the two rooms lie one above the other, "chip" on top, "your bank" below, everything in the same place in both.
+- 12: the lights start to go on "the chip" and are out on "dark".
+- 13: the white strip is empty where the captions are; the example lines fade before they reach them.
+- 15: one stack for US shops (100 to 13), one behind it for Canada (100 to 8), camera far enough away that neither touches the big number.
+- 16: the paper is short and wide ("who pays?", "fake card ... bill", SPECIMEN) and stops in front of the old box, above the captions.
+- 18b: web page on top, phone at the left, dark card at the right; the digits hop from the phone to the page past the card.
+- 19: no source line over the last crack of light.
+- Captions always stay on one line; a long one is set a little smaller.
 
 Total about 850 pictures as a minimum. This machine is faster than the last one, so use the spare time for more real pictures (see the build notes), first in shots 1, 5, 8 and 10. If time runs short, save first on shots 16, 3 and 17, never on 1, 5 and 10.
 

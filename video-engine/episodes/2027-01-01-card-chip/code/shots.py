@@ -1,7 +1,7 @@
 """Every shot: when it plays, what stands in it, where the camera is."""
 from parts import *
 FR=TL['frames'];END=FR/30
-CUTS=[('S1a',0.),('S1b',2.0),('S2a',s_('l2a')-.10),('S2b',s_('l2b')-.12),('S2c',e_('l2c')+.15),('S3',s_('l3a')-.10),('S4',s_('l4')-.15),('S5a',s_('l5')-.10),('S5b',w_('l5','into')-.18),('S6',s_('l6a')-.15),('S7',s_('l6b')-.12),('S8',s_('l7')-.15),('S9',s_('l8')-.18),('S10a',s_('l9a')-.18),('S10b',s_('l9b')-.12),('S11',s_('l10a')-.20),('S12a',s_('l11')-.18),('S12b',w_('l11','chip')-.10),('S13',s_('l12a')-.15),('S14',s_('l13')-.15),('S15',s_('l14')-.18),('S16',s_('l15')-.18),('S17',s_('l16')-.20),('S18a',s_('l17')-.20),('S18b',s_('l18a')-.12),('S19a',s_('l19')-.20),('S19b',END-1.55)]
+CUTS=[('S1a',0.),('S1b',2.0),('S2a',s_('l2a')-.10),('S2b',s_('l2b')-.12),('S2c',e_('l2c')+.15),('S3',s_('l3a')-.10),('S4',s_('l4')-.15),('S5a',s_('l5')-.10),('S5b',w_('l5','into')-.18),('S6',s_('l6a')-.15),('S7',s_('l6b')-.12),('S8',s_('l7')-.15),('S9',s_('l8')-.18),('S10a',s_('l9a')-.18),('S10b',s_('l9b')-.12),('S11',s_('l10a')-.20),('S12a',s_('l11')-.18),('S12b',w_('l11','chip')-.10),('S13',s_('l12a')-.15),('S14',s_('l13')-.15),('S15',s_('l14')-.18),('S16',e_('l14')+1.02),('S17',s_('l16')-.20),('S18a',s_('l17')-.20),('S18b',s_('l18a')-.12),('S19a',s_('l19')-.20),('S19b',END-1.55)]
 fr=lambda t:int(round(t*30));IDS=[k for k,_ in CUTS];SHOT={k:(fr(t),fr(CUTS[i+1][1]) if i+1<len(CUTS) else FR) for i,(k,t) in enumerate(CUTS)};B={k:a/30 for k,(a,b) in SHOT.items()};E={k:b/30 for k,(a,b) in SHOT.items()}
 XF=dict(S1b=5,S5b=4,S10b=5,S19b=5)               # soft joins: half length in frames; everything else is a straight cut
 NOPIC=('S10b','S19a');BACK=dict(S12b='S5b');LOOP=()

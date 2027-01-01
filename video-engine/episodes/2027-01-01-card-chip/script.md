@@ -1,4 +1,4 @@
-# Script: the computer in your bank card (education, about 85 s)
+# Script: the computer in your bank card (education, 84.5 s)
 Title: **The tiny computer hiding in your bank card**
 Voice: Kokoro, the same narrator as the last two films (am_fenrir + am_michael), line by line, liveliest correct take kept. Numbers are spelled out for the voice and shown as digits on screen.
 
@@ -34,7 +34,7 @@ Voice: Kokoro, the same narrator as the last two films (am_fenrir + am_michael),
 
 **l14** At US shops that switched to chips, Visa says copied-card fraud fell eighty-seven percent.
 
-**l15** And a US shop that can't read chips usually pays for the fakes.
+**l15** But a US shop that can't read chips usually pays for the fakes.
 
 **l16** From April twenty twenty-seven, US banks can leave the stripe off new Mastercards.
 
@@ -57,7 +57,7 @@ Voice: Kokoro, the same narrator as the last two films (am_fenrir + am_michael),
 | l7 | random number 5D 2A 90 E7 | made-up example |
 | l8 | payment no. 418 | made-up example |
 | l9b | 1 of 18,446,744,073,709,551,616 possible codes | the code is 8 bytes, so 2^64. Our math |
-| l10 | match | simplified. A card network may check for the bank |
+| l10 | same key, same math; if they match, the card is real | simplified: a card network may check for the bank |
 | l14 | -87% | Visa cards, fraud dollars, Mar 2019 vs Sep 2015, shops that finished the upgrade |
 | l14 | Canada: -92% | losses from copied Interac debit cards, $142M in 2009 to $11.8M in 2015. Source: Interac |
 | l15 | who pays? | since October 2015, card network rules. Copied cards used in stores; not lost or stolen cards |

@@ -20,7 +20,7 @@ l12a The old stripe says the same thing every time.
 l12b So a copy can pass for your card.
 l13 The chip never gives the same answer twice.
 l14 At US shops that switched to chips, Visa says copied-card fraud fell eighty-seven percent.
-l15 And a US shop that can't read chips usually pays for the fakes.
+l15 But a US shop that can't read chips usually pays for the fakes.
 l16 From April twenty twenty-seven, US banks can leave the stripe off new Mastercards.
 l17 So in a store, tap or insert.
 l18a But type your number online, and the chip never wakes up.
@@ -28,5 +28,5 @@ l18b So check your statements.
 l19 Next time, the quiet system moving over four trillion dollars a day.'''
 L=[]
 for r in T.split('\n'):
-    i,t=r.split(' ',1);t=re.sub(r'\bUS\b','U.S.',t);L.append(dict(id=i,text=t,voice='am_fenrir+am_michael',speed=1.03))
+    i,t=r.split(' ',1);t=re.sub(r'\bUS\b','U.S.',t) if i!='l15' else t;L.append(dict(id=i,text=t,voice='am_fenrir+am_michael',speed=1.03))
 json.dump(L,open('code/lines.json','w'),indent=1)

@@ -18,9 +18,9 @@ def times(a):
     return [L['l15'][0]+q for w,q in W if w in('usually','pays')],W
 if __name__=='__main__':
     best=None;k=0
-    for t in ["But a U.S. shop that can't read chips usually pays for the fakes.","But a US shop that can't read chips usually pays for the fakes.","But, a U.S. shop that can't read chips usually pays for the fakes."]:
-        for vo in V[:3]:
-            for s in(.98,1.02,1.06,1.10):
+    for t in ["But a US shop that can't read chips usually pays for the fakes."]:
+        for vo in (V[2],V[0]):
+            for s in(.92,.90,.88,.94):
                 a,sr=make(t,vo,s);h=[cl(hear(a,sr)),cl(hw(a,sr))];k+=1
                 if not all(x=='but a us shop that can\'t read chips usually pays for the fakes' for x in h):print('no',h,flush=True);continue
                 w=whole(a);tt,W=times(a);ok='but a us shop that' in w;off=max(abs(x-y) for x,y in zip(tt,t16)) if len(tt)==2 else 9;m=melody(a,sr);print(vo[0],s,'whole',ok,'dur',round(len(a)/sr,2),'off',round(off,2),'melody',round(m,2),'' if ok else w[w.find('87'):][:60],flush=True)
