@@ -1,7 +1,7 @@
 """Join the voice lines with natural pauses, take real word times from speech recognition, write audio/voice.wav and code/timeline.json"""
 import json,re,subprocess,sys,difflib,os,numpy as np,soundfile as sf,soxr
 SR=48000;L=json.load(open('code/lines.json'));HERE=os.path.dirname(os.path.abspath(__file__))
-GAP=dict(l1=.45,l2a=.30,l2b=.38,l2c=.95,l3a=.25,l3b=.42,l4=.40,l5=.75,l6a=.38,l6b=.50,l7=.45,l8=.55,l9a=.38,l9b=.95,l10a=.38,l10b=.75,l11=.85,l12a=.26,l12b=.48,l13=.55,l14=1.20,l15=.48,l16=.60,l17=.42,l18a=.32,l18b=.60,l19=1.75)
+GAP=dict(l1=.45,l2a=.30,l2b=.38,l2c=.95,l3a=.25,l3b=.42,l4=.40,l5=.75,l6a=.38,l6b=.50,l7=.45,l8=.55,l9a=.38,l9b=.95,l10a=.38,l10b=.75,l11=.85,l12a=.26,l12b=.48,l13=.55,l14=1.20,l15=.473,l16=.60,l17=.42,l18a=.32,l18b=.60,l19=1.75)
 SHOW=dict(l1="There are over 15 billion of these tiny computers on Earth.",l9b="One out of 18 quintillion.",l14="At US|2 shops that switched to chips, Visa says copied-card|2 fraud fell 87%|3.",l15="And a US|2 shop that can't read chips usually pays for the fakes.",l16="From April 2027|3, US|2 banks can leave the stripe off new Mastercards.",l19="Next time, the quiet system moving over $4 trillion|2 a day.")
 n=lambda w:re.sub(r"[^a-z0-9']",'',w.lower());V=[np.zeros(int(.25*SR))];t=.25;W=[];LN={}
 for x in L:

@@ -69,7 +69,7 @@ def hook(c,t):
     for lw,al in((16,.10),(9,.16),(3.6,1.)):rr(c,x,y,w,76,38);c.set_line_width(lw);c.set_source_rgba(1,.20,.15,al*a*(.72+.28*b));c.stroke()
     for r,al in((26,.18),(18,.30),(11,1.)):c.new_path();c.arc(x+44,y+38,r,0,7);c.set_source_rgba(1,.25+.35*b*(r<12),.18+.3*b*(r<12),al*a*(.25+.75*b));c.fill()
     put(c,s,x+80,y+54,'rd',z,(1.,.86,.82),a,.4);s='our animation, not a real file';q=tw(c,s,'rr',34);put(c,s,540-q/2,y+118,'rr',34,WH,a*.95)
-    pop=1+.05*math.exp(-t*5)*math.cos(t*15);s='15.6 billion';z=200;q=tw(c,s,'rd',z);z*=965/q*pop;q=tw(c,s,'rd',z);put(c,s,540-q/2,512,'rd',z,OG if 0 else WH,a,1.25,.5,3);k=smooth((t-w_('l1','on')+.10)/.22);s='tiny computers';q=tw(c,s,'rd',98);put(c,s,540-q/2,620-10*k,'rd',98,OG,a*(1-k),1.15,.5,1.6)
+    pop=1+.032*math.exp(-t*5)*math.cos(t*15);s='15.6 billion';z=200;q=tw(c,s,'rd',z);z*=965/q*pop;q=tw(c,s,'rd',z);put(c,s,540-q/2,512,'rd',z,OG if 0 else WH,a,1.25,.5,3);k=smooth((t-w_('l1','on')+.10)/.22);s='tiny computers';q=tw(c,s,'rd',98);put(c,s,540-q/2,620-10*k,'rd',98,OG,a*(1-k),1.15,.5,1.6)
     if k>0:s='almost 2 for every person on Earth';z=62;q=tw(c,s,'rd',z);z*=min(1,950/q);q=tw(c,s,'rd',z);put(c,s,540-q/2,612+14*(1-k),'rd',z,OG,a*k,1.15,.5,1.)
 def power(c,t):
     """a small power sign that goes out together with the last window"""

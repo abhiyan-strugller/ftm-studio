@@ -64,12 +64,12 @@ def hole(z):
     """walnut with an opening right under the plate"""
     a,b=1.33,1.21;W=140;m=walnut('wal',.27);V=[(-W,-W,z),(W,-W,z),(W,W,z),(-W,W,z),(-a,-b,z),(a,-b,z),(a,b,z),(-a,b,z)];return obj('cnt',V,[(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)],m,False)
 def S2a():
-    a,b=B['S2a'],E['S2a'];world('night',.16,(.010,.006,.012),(.02,.012,.03),rot=30);hatchset(op2,lambda t:.25+.75*(1-sm(t,b-.5,b+.4)));hole(-TH-.006);goldlight(1.1);light((-6,14,9),(CX,CY,0),(8,3),1500,(1,.70,.45));light((22,-6,5),(CX,CY,0),(2,9),700,(.45,.50,1));cup((19,-20,0),None,2.)
+    a,b=B['S2a'],E['S2a'];world('night',.16,(.010,.006,.012),(.02,.012,.03),rot=30);hatchset(op2,lambda t:.25+.75*(1-sm(t,b-.5,b+.4)));hole(-TH-.006);goldlight(1.1);light((-6,14,9),(CX,CY,0),(8,3),1500,(1,.70,.45));light((22,-6,5),(CX,CY,0),(2,9),700,(.45,.50,1))
     def f(t):
-        u=sm(t,a-.15,b-.15);z=1.9*(1-u)+25.5*u;x=CX*u*.98;y=CY*u;r=math.radians(-90*sm(t,a+.05,b-.1));tl=.20*u;return (x+z*tl*math.sin(r)*-1,y-z*tl*math.cos(r),z),(x,y,0),0
+        u=sm(t,a-.15,b-.15);z=1.9*(1-u)+27.5*u;x=(CX-2.7)*u*.98;y=CY*u;r=math.radians(84*sm(t,a+.05,b-.1));tl=.20*u;return (x+z*tl*math.sin(r),y-z*tl*math.cos(r),z),(x,y,0),0      # turned so that the gold plate ends up between title and captions
     c=camera(lambda t:((0,0,1),(0,0,0)),40);ANIM.pop()
     def g(t):
-        l,tg,_=f(t);r=-90*sm(t,a+.05,b-.1);d=(Vector(tg)-Vector(l)).normalized();up=Vector((-math.sin(math.radians(r)),math.cos(math.radians(r)),0));zz=-d;xx_=up.cross(zz).normalized();yy_=zz.cross(xx_);M=Matrix((xx_,yy_,zz)).transposed();return dict(loc=l,rot=M.to_euler())
+        l,tg,_=f(t);r=84*sm(t,a+.05,b-.1);d=(Vector(tg)-Vector(l)).normalized();up=Vector((-math.sin(math.radians(r)),math.cos(math.radians(r)),0));zz=-d;xx_=up.cross(zz).normalized();yy_=zz.cross(xx_);M=Matrix((xx_,yy_,zz)).transposed();return dict(loc=l,rot=M.to_euler())
     move(c,g)
 def off2(t):return ku(t,(B['S2b']+.10,(1.32,)),(w_('l2c','off')+.12,(-.22,)))[0]
 def S2b():

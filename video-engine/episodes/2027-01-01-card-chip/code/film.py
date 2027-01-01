@@ -4,7 +4,7 @@ EXPO=dict(S1a=1.15,S1b=1.35,S2a=1.45,S2b=1.4,S2c=1.15,S5a=1.2,S5b=1.4,S8=1.3,S10
 KM={}
 def source(s,t):
     if s in BACK:
-        q=BACK[s];a,b=B[s],E[s];return q,E[q]+.05-(t-a)*(E[q]-B[q]+.05)/(b-a-.35)
+        q=BACK[s];a,b=B[s],E[s];p=1-(1-min(1,max(0,(t-a)/(b-a))))**1.9;return q,E[q]-.38-p*(E[q]-B[q]-.28)          # the lights start to go at once and are out on the word 'dark'
     return s,t
 def lt(s):return 1.
 def view(s,t):return None
