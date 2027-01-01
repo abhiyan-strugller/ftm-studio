@@ -190,7 +190,7 @@ def fx_S11(im,z,t):
             if q<0:continue
             ch=CODE[i//2][i%2];loc=t>=lk[i];col=FOUR[i%4] if not loc else (1.,1.,1.);u=min(1,q/.12);y0=yy*(1-sm(t,lk[i]-.06,lk[i]+.06));im=onplane(im,s,t,label(((ch,(*col,1.)),),'mono',150,4,110,None,190),((i-7.5)*.335+((i//2)-3.5)*.13,y0,1.02),(.165,0,0),(0,.285,0),u,.5+1.5*math.exp(-max(0,t-lk[i])*9)*loc)
     q=t-m-.30
-    if q>0:im=1-(1-im)*(1-.34*math.exp(-q*3.4)*np.array([.86,.96,1.],np.float32))
+    if q>0:g=np.exp(-(((I.xx-540)/560)**2+((I.yy-925)/400)**2)**1.3)[...,None].astype(np.float32);im=1-(1-im)*(1-.42*math.exp(-q*3.4)*g*np.array([.86,.96,1.],np.float32))      # the match lights up the two rooms, not the whole screen
     return im
 LINE='0000 1234 5678'
 def fx_S13(im,z,t):

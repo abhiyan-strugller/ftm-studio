@@ -24,13 +24,13 @@ while P or R:
                 else:print('FAILED',a,flush=True)
             del D_[a]
     live=int(subprocess.run('pgrep -fc "[r]ender.py keys"',shell=True,capture_output=True,text=True).stdout or 0);N=1 if live>=2 else 2 if live==1 else 4
-    # compose first, then prepare the next shot: never more than about 200 prepared pictures (7 GB) at once
+    # compose first, then prepare the next shot: never more than about 130 prepared pictures (5 GB) at once
     for q in list(P):
         if len(R)+len(Q)>=N:break
         if os.path.exists(F+f'part_{q[0]}.mp4'):P.remove(q);continue
         if all(ready(k) for k in q[2]):P.remove(q);R[q[0]]=subprocess.Popen(['nice','-n','10',PY,H+'/comp.py',str(q[0]),str(q[1]),F+f'tmp_{q[0]}.mp4']);print(time.strftime('%H:%M:%S'),'part',q[0],q[1],flush=True)
     for k in list(PREP):
         if ready(k):PREP.remove(k);continue
-        if rendered(k) and k not in Q and len(R)+len(Q)<N and len(glob.glob(F+'prep/*.npz'))<200:Q[k]=subprocess.Popen(['nice','-n','10',PY,H+'/interp.py','prep',k],stdout=subprocess.DEVNULL);print(time.strftime('%H:%M:%S'),'prep',k,flush=True)
+        if rendered(k) and k not in Q and len(R)+len(Q)<N and len(glob.glob(F+'prep/*.npz'))<130:Q[k]=subprocess.Popen(['nice','-n','10',PY,H+'/interp.py','prep',k],stdout=subprocess.DEVNULL);print(time.strftime('%H:%M:%S'),'prep',k,flush=True)
     sweep();time.sleep(2)
 print('ALLDONE',flush=True)
