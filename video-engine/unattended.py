@@ -5,8 +5,10 @@ that, not the film, used up the 5-hour and the weekly limit in December 2026 (se
   python3 video-engine/unattended.py start <episode folder> --slot "2027-01-02 12:00" --slug card-chip
       starts the build detached from the session (a tracked background command is stopped after 2 hours) and returns at once
   python3 video-engine/unattended.py wait  <episode folder>
-      returns when the film is READY, FAILED or DIED. Run THIS one as a tracked background command, timeout 7200000,
-      end the turn, and do nothing until its notice comes. If it times out, start the same wait again.
+      waits 9.5 minutes at most and says READY, FAILED, DIED or still RUNNING. Call it in the FOREGROUND (timeout 600000)
+      from the MAIN session, again and again, with nothing in between. Do not end the turn: a machine without activity is
+      paused after a few minutes and the render stops with it. Never wait inside an Agent: its memory is dropped after
+      5 minutes, so every look from there loads everything again.
   python3 video-engine/unattended.py fetch <episode folder> <ftm-media branch>
       brings back a film that a dead run left behind
 
@@ -162,6 +164,7 @@ def main():
     p.add_argument("branch", nargs="?")
     p.add_argument("--slot", default="")
     p.add_argument("--slug", default="")
+    p.add_argument("--minutes", type=float, default=9.5)
     a = p.parse_args()
     ep = os.path.abspath(a.episode)
     os.makedirs(os.path.join(ep, "out"), exist_ok=True)
@@ -180,7 +183,11 @@ def main():
     elif a.what == "run":
         sys.exit(build(ep, a.slot, a.slug))
     elif a.what == "wait":
+        end = time.time() + a.minutes * 60
         while status(ep).split(" ")[0] not in ("READY", "FAILED"):
+            if time.time() > end:
+                print(f"still {status(ep)} (now {now()}). Call the same wait again, nothing else.")
+                return
             if not alive():
                 time.sleep(3)
                 if status(ep).split(" ")[0] not in ("READY", "FAILED"):
