@@ -201,8 +201,8 @@ def fx_S13(im,z,t):
         x=11-15.6*q**1.15;y=I.proj(s,t,[(x-.7,0,.03)])[0];im=onplane(im,s,t,L,(x,0,.03),(0,-1.18,0),(.74,0,0),min(1,q*5)*.92*(1-sm(y[1],1200,1370)) if y[2]>.1 else 0)      # gone before it reaches the captions
     u=w_('l12b','pass')-.10
     if t>s_('l12b')-.1:
-        im=onplane(im,s,t,L,(2.6,0,.03),(0,-1.18,0),(.74,0,0),sm(t,s_('l12b')-.1,s_('l12b')+.2)*.92);v=sm5(t,u-.42,u+.10);p=1-(1-v)
-        if v>0:c0=np.array([2.6,0,.05]);c1=np.array([3.3,-4.45,.18]);c=c0+(c1-c0)*v+np.array([0,0,1.6*math.sin(math.pi*v)]);g=.92-.80*v;im=onplane(im,s,t,label(((LINE,(g,g,g+.01,1.)),),'mono',150,0,1290,None,190),c,(0,-1.18-.42*v,0),(.74+.20*v,0,0),1.)
+        im=onplane(im,s,t,L,(2.6,.13,.03),(0,-1.03,0),(.68,0,0),sm(t,s_('l12b')-.1,s_('l12b')+.2)*.92);v=sm5(t,u-.42,u+.10);p=1-(1-v)
+        if v>0:c0=np.array([2.6,.13,.05]);c1=np.array([3.3,-4.45,.18]);c=c0+(c1-c0)*v+np.array([0,0,1.6*math.sin(math.pi*v)]);g=.92-.80*v;im=onplane(im,s,t,label(((LINE,(g,g,g+.01,1.)),),'mono',150,0,1290,None,190),c,(0,-1.03-.57*v,0),(.68+.26*v,0,0),1.)
     return im
 def count15(im,s,name,t,v,a):
     x,y,d=I.point(s,name,t);return flat(im,label((('%d'%round(v),(.09,.09,.10,1.)),),'rd',150,6),x,y,1.7*I.camera(s,t)[2]/d*.52,a)
