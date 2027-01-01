@@ -20,7 +20,7 @@ BASE=dict(Y='A');BASE.update({k:v for k,v in(('Z','A'),('K','E'),('L','F')) if n
 for k,v in BASE.items():PT[k]=PT.get(v,{})
 def P_(sc,k,d=(.5,.5)):return PT.get(sc,{}).get(k,d)
 # scene, spot x, y, from, to, words, offset, lamp colour
-TAGS=[('A',*P_('A','can'),1.3,cA-.30,"Example inhaler,\nnot the real one",330,190,GRN),('C',*P_('C','pen'),s_('l2b')+.30,cD-.28,"Example pen",170,210,GRN),('D',*P_('D','coin'),w_('l3','fixed')-.1,cE-.28,"The same every time",150,210,RED),('E',*P_('E','box'),s_('l4a')+.9,cK-.28,"Pill box, 7 days",210,230,GRN),('G',*P_('G','q'),w_('l6','share')-.25,cH-.28,"Your share",-60,215,GRN),('I',*P_('I','pen'),s_('l8')+.8,cY-.28,"Example pens",250,-10,GRN)]
+TAGS=[('A',*P_('A','can'),1.3,cA-.30,"Example inhaler,\nnot the real one",330,190,GRN),('C',*P_('C','pen'),s_('l2b')+.30,cD-.28,"Example pen",70,-235,GRN),('D',*P_('D','coin'),w_('l3','fixed')-.1,cE-.28,"The same every time",150,210,RED),('E',*P_('E','box'),s_('l4a')+.9,cK-.28,"Pill box, 7 days",70,-235,GRN),('G',*P_('G','q'),w_('l6','share')-.25,cH-.28,"Your share",-60,215,GRN),('I',*P_('I','pen'),s_('l8')+.8,cY-.28,"Example pens",250,-10,GRN)]
 def ease(x):x=min(1,max(0,x));return 1-(1-x)**3
 def smooth(x):x=min(1,max(0,x));return x*x*(3-2*x)
 def rr(c,x,y,w,h,r):h=max(h,1);r=max(.1,min(r,w/2,h/2));c.new_sub_path();c.arc(x+w-r,y+r,r,-math.pi/2,0);c.arc(x+w-r,y+h-r,r,0,math.pi/2);c.arc(x+r,y+h-r,r,math.pi/2,math.pi);c.arc(x+r,y+r,r,math.pi,1.5*math.pi);c.close_path()
@@ -103,7 +103,7 @@ def panel(c,t,r):
             if q>850:z*=850/q;q=850
             printed(c,540-q/2,yb,q,z,min(1,(t-l[4])/.30),al,lambda:put(c,l[1],540-q/2,yb,'xb',z,l[3],al))
             if len(l)>5 and t>l[5]:k=ease((t-l[5])/.25);c.set_line_width(15);c.set_line_cap(1);c.move_to(540-q/2-22,yb-z*.28);c.line_to(540-q/2-22+(q+44)*k,yb-z*.28-22*k);c.set_source_rgba(*INK,.92*al);c.stroke()
-        else:_,a,b,_,ca,cb,tt,d=l;wheels(c,a,b,540,yb,z,min(1,max(0,(t-tt)/(.85 if t0==0 else .75))),ca,cb,d,al)
+        else:_,a,b,_,ca,cb,tt,d=l;wheels(c,a,b,540,yb,z,max(0,(t-tt)/(.85 if t0==0 else .75)),ca,cb,d,al)
     c.restore()
 def top(c,t):
     y=160;hh=46;w=tw(c,'Follow the Money','xb',26)+66;pill(c,48,y,w,hh,23,(.050,.055,.050,.76));c.set_line_width(4.5);c.set_line_join(1);c.set_line_cap(1);c.move_to(66,y+31);c.line_to(74,y+23);c.line_to(80,y+28);c.line_to(92,y+14);c.set_source_rgb(1.,.72,.30);c.stroke();put(c,'Follow the Money',102,y+32,'xb',26,WH)

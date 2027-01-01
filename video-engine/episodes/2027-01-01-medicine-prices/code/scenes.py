@@ -207,12 +207,17 @@ def shot_L():
 # ---------------- one tablet in four parts
 def quarter(k,off,R=.0105,h=.0054,rz=0.):
     mt=M_('big',lambda:chalk((.82,.81,.77)));br=M_('brk',lambda:chalk((.84,.83,.79)));q=np.random.default_rng(k);zt=lambda r:h/2-.0011*np.clip((r/R-.80)/.20,0,1)**2;a0=k*math.pi/2;ph=q.uniform(0,6,8)
-    edge=lambda r,z,i:.00050*np.sin(r*900+ph[i]+1.3*np.sin(r*410+ph[i+2]))+.00022*np.sin(r*2900+z*1500+ph[i+1]+2*np.sin(z*900))+.00030*np.sin(z*1100+r*500+ph[i+2])+.00012*np.sin(r*7100-z*5300)
+    import cv2
+    def field(seed):
+        n=np.random.default_rng(seed);o=np.zeros((128,256),np.float32);a=1.
+        for c in(4,9,19,41,83):o+=a*cv2.resize(n.standard_normal((max(3,c//2+1),c)).astype(np.float32),(256,128),interpolation=cv2.INTER_CUBIC);a*=.56
+        return o
+    FL={0:field(k*2+50),3:field(k*2+51)};edge=lambda r,z,i:.00030*FL[i][np.clip(((z/h+.5)*127).astype(int),0,127),np.clip((r/R*255).astype(int),0,255)]
     def P3(r,th,z):return np.stack([r*np.cos(th),r*np.sin(th),z],1)
     G=[];gr=lambda d:.0010*np.exp(-(d/.0009)**2)
     def top(u,v):
         r=R*u;th=a0+(math.pi/2)*v;x,y=r*np.cos(th),r*np.sin(th);z=zt(r)-gr(np.abs(np.sin(th-a0))*r)-gr(np.abs(np.cos(th-a0))*r);return np.stack([x,y,z],1)
-    G.append(grid('t',top,60,60,mt));G.append(grid('b',lambda u,v:P3(R*u,a0+math.pi/2*v,-zt(R*u)),30,30,mt));G.append(grid('r',lambda u,v:P3(R*np.ones_like(u),a0+math.pi/2*u,-zt(R)+2*zt(R)*v),60,16,mt))
+    G.append(grid('t',top,60,60,mt));G.append(grid('b',lambda u,v:P3(R*u,a0+math.pi/2*v,-zt(R*u)),30,30,mt));G.append(grid('r',lambda u,v:P3(R*np.ones_like(u),a0+math.pi/2*u,-zt(R)+(2*zt(R)-gr(np.sin(math.pi/2*u)*R)-gr(np.cos(math.pi/2*u)*R))*v),90,16,mt))
     for i,th0 in((0,a0),(3,a0+math.pi/2)):
         def face(u,v,th0=th0,i=i):
             r=R*u;zz=zt(r)-.0010;z=-zt(r)+(zz+zt(r))*v;n=edge(r,z,i)*np.clip(np.minimum(v,1-v)*8,0,1)*np.clip(np.minimum(u,1-u)*12,0,1);s=1 if i else -1;return np.stack([r*np.cos(th0)-s*n*np.sin(th0),r*np.sin(th0)+s*n*np.cos(th0),z],1)
@@ -227,7 +232,7 @@ def shot_G():
         d=(math.cos(k*math.pi/2+math.pi/4),math.sin(k*math.pi/2+math.pi/4));f=g if k!=2 else .0098;x,y=d[0]*f,d[1]*f
         quarter(k,(x*c-y*s,x*s+y*c),rz=rz-(.22 if k==2 else 0))
     crumbs(420,((-.022,.012),(-.022,.012)),M_('tab',chalk),0,(.00006,.0006),5);crumbs(90,((-.05,.05),(-.05,.05)),M_('tab',chalk),0,(.00005,.0003),9);bottle((-.030,.090,0),.2,0,pills=6);tb,cc=pastel();tablet((.040,.022,.0021),(0,0,1),tb[0]);capsule((.046,.036,.0030),(0,0,.9),*cc[0])
-    area((-.42,.20,.34),(0,0,0),(.26,.4),5.0,WIN);area((.36,-.26,.20),(0,0,0),(.16,.2),1.6,WRM);area((.05,.55,.30),(0,.0,0),(.5,.2),2.6,(1,.92,.80));camera((.020,-.108,.082),(-.001,.003,.011),58,5.6,(-.002,-.006,.005),-4);bokeh(22,(1.1,1.9),(-.3,.3),(.08,.5),31,[(1,.74,.44),(1,.86,.66)],(3,8),(.010,.020));PTS.update(q=(-.0095*c+.0095*s,-.0095*s-.0095*c,.0055))
+    area((-.42,.20,.34),(0,0,0),(.26,.4),5.0,WIN);area((.36,-.26,.20),(0,0,0),(.16,.2),1.6,WRM);area((.05,.55,.30),(0,.0,0),(.5,.2),2.6,(1,.92,.80));camera((.0238,-.133,.088),(-.001,-.002,.0042),58,5.6,(-.002,-.006,.005),-4);bokeh(22,(1.1,1.9),(-.3,.3),(.08,.5),31,[(1,.74,.44),(1,.86,.66)],(3,8),(.010,.020));PTS.update(q=(-.0095*c+.0095*s,-.0095*s-.0095*c,.0055))
 # ---------------- notepad
 def shot_H():
     """notepad, pencil, bottle"""
