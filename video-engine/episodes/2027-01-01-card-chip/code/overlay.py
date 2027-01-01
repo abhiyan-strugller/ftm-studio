@@ -12,9 +12,12 @@ def put(c,s,x,y,f,z,col,a=1,dark=1.,halo=0,rnd=0):
     """letters with a soft dark glow; rnd = extra roundness"""
     if a<=.01:return
     c.set_font_face(font(f));c.set_font_size(z);c.new_path();c.move_to(x,y);c.text_path(s);p=c.copy_path();c.set_line_join(1);k=max(.55,min(1.5,z/90))
-    c.new_path();c.append_path(p);c.set_source_rgba(*[.10+.90*q if halo else q for q in col],a);c.fill_preserve()
+    g=rnd and a<.995                                    # fade letter and roundness together, otherwise the inner outlines show
+    if g:c.push_group()
+    c.new_path();c.append_path(p);c.set_source_rgba(*[.10+.90*q if halo else q for q in col],1 if g else a);c.fill_preserve()
     if rnd:c.set_line_width(rnd);c.stroke()
     c.new_path()
+    if g:c.pop_group_to_source();c.paint_with_alpha(a)
 # rows: (text or fn(t), size, colour, from, font)
 R_=lambda s,z,t0,col=WH,f='rr':(s,z,col,t0,f)
 N=lambda s,z,t0,col:(s,z,col,t0,'rd')
