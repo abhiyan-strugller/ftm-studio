@@ -1,9 +1,9 @@
 """Join the voice lines with natural pauses, take real word times from speech recognition, write audio/voice.wav and code/timeline.json"""
 import json,re,subprocess,sys,difflib,os,numpy as np,soundfile as sf,soxr
 SR=48000;L=json.load(open('code/lines.json'));HERE=os.path.dirname(os.path.abspath(__file__))
-GAP=dict(l1=.26,l2a=.16,l2b=.36,l3a=.22,l3b=.36,l4=.40,l5a=.24,l5b=.40,l6=.40,l7=.42,l8=.44,l9=1.0)
-SHOW=dict(l1="There's about 440|4 pounds of copper inside an average American house.",l2b='At midday in New York, it was up about 10%|2.',l3a="Here's why. Starting January 1|1, the US puts a 15%|2 tax on refined copper from other countries.",l3b='A year later, it doubles to 30%|1.',l5a="So, what does that mean for you? With today's jump, that much raw copper costs about $250|5 more.",l6='But it comes on top. The wire that builders buy was already up almost 19%|2 in a year.',l8='And Canada is not exempt. More than 99%|3 of its refined copper exports went to the US, in 2024|3.')
-n=lambda w:re.sub(r"[^a-z0-9']",'',w.lower());V=[np.zeros(int(.20*SR))];t=.20;W=[];LN={}
+GAP=dict(l1a=.22,l1b=.38,l2a=.16,l2b=.38,l3=.42,l4a=.20,l4b=.36,l5a=.16,l5b=.42,l6=.40,l7=.42,l8=.42,l9=1.0)
+SHOW=dict(l1a="From today, Medicare's price for one popular inhaler is $175|6 a month.",l1b='The list price? $654.|5',l2a="It's one of 15|1 drugs that get a lower Medicare price today.",l2b='Ozempic is on the list, too.',l4b='It can now be up to $700.|3 Last year, the limit was $615.|4',l5a='Second, the most you can pay in a year for covered drugs. It goes from $2,100|3 to $2,400|4.',l6='So, who can save? People who take one of the 15|1, and pay a share of the price.',l8='In Canada, cheaper generic versions of Ozempic have been on sale since May.')
+n=lambda w:re.sub(r"[^a-z0-9']",'',w.lower());V=[np.zeros(int(.16*SR))];t=.16;W=[];LN={}
 for x in L:
     a,sr=sf.read(f"audio/lines/{x['id']}.wav");b=soxr.resample(a,sr,SR);d=len(b)/SR;f=int(.006*SR);b[:f]*=np.linspace(0,1,f);b[-f:]*=np.linspace(1,0,f);LN[x['id']]=(round(t,3),round(t+d,3))
     sp=re.findall(r"[A-Za-z']+",x['text']);sf.write('audio/one.wav',np.concatenate([np.zeros(4800),b,np.zeros(9600)]),SR);print(x['id'],subprocess.run([sys.executable,HERE+'/asr.py','audio/one.wav','parakeet'],check=True,capture_output=True,text=True).stdout.split('\n')[0]);A=json.load(open('audio/one.wav.words.json'))

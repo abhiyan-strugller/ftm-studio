@@ -52,9 +52,36 @@ def coin(k):
         c.set_line_width(.07);c.set_source_rgb(.9,.9,.9);c.set_line_cap(1)
         for i in range(8):a=i/8*2*math.pi;c.move_to(.16*math.cos(a),.16*math.sin(a));c.curve_to(.4*math.cos(a+.3),.4*math.sin(a+.3),.5*math.cos(a-.2),.5*math.sin(a-.2),.66*math.cos(a),.66*math.sin(a));c.stroke()
         c.arc(0,0,.12,0,7);c.fill()
-    c.set_font_face(font('xb'));c.set_font_size(.125);q=c.text_extents('SPECIMEN')[4];c.set_source_rgb(0,0,0);c.rectangle(-q/2-.03,.60,q+.06,.17);c.fill();c.set_source_rgb(.9,.9,.9);c.move_to(-q/2,.735);c.show_text('SPECIMEN')
-    a=arr(s,N,N)[...,0].astype(np.float32)/255;yy,xx=np.mgrid[0:N,0:N];r=np.hypot(xx-N/2,yy-N/2)/(N/2);d=cv2.distanceTransform((a>.3).astype(np.uint8),cv2.DIST_L2,5);rel=cv2.GaussianBlur((np.clip(d/20,0,1)**.6*(a>.3)).astype(np.float32),(0,0),2.6);h=.55*rel+.9/(1+np.exp(-(r-.93)/.006))
+    c.set_font_face(font('xb'));c.set_font_size(.185);q=c.text_extents('SPECIMEN')[4];c.set_source_rgb(0,0,0);c.rectangle(-q/2-.05,.42,q+.10,.24);c.fill();c.set_source_rgb(1,1,1);c.move_to(-q/2,.605);c.show_text('SPECIMEN')
+    a=arr(s,N,N)[...,0].astype(np.float32)/255;yy,xx=np.mgrid[0:N,0:N];r=np.hypot(xx-N/2,yy-N/2)/(N/2);d=cv2.distanceTransform((a>.3).astype(np.uint8),cv2.DIST_L2,5);rel=cv2.GaussianBlur((np.clip(d/9,0,1)**.6*(a>.3)).astype(np.float32),(0,0),2.6);h=.55*rel+.9/(1+np.exp(-(r-.93)/.006))
     q=np.random.default_rng(k);sc=np.zeros((N,N),np.float32)
     for _ in range(150):x,y=q.uniform(0,N,2);a_=q.uniform(0,math.pi);L=q.exponential(70);cv2.line(sc,(int(x),int(y)),(int(x+L*math.cos(a_)),int(y+L*math.sin(a_))),float(q.uniform(.2,1)),1,cv2.LINE_AA)
     h=h-.035*cv2.GaussianBlur(sc,(0,0),1.);cv2.imwrite(f'{O}/coin{k}.png',(np.clip(h/1.5+.05,0,1)*65535).astype(np.uint16))
 coin(0);coin(1)
+# ---- this film: pharmacy labels (grey bars only) and a notepad with two empty boxes
+def label(n,band,seed):
+    w,h=1500,760;s,c=ctx(w,h,(.96,.955,.93));r=random.Random(seed);c.set_source_rgb(*band);c.rectangle(0,0,w,120);c.fill();c.set_source_rgb(.93,.92,.89);c.rectangle(70,44,430,34);c.fill();g=(.16,.16,.18);y=190
+    for i,(a,hh) in enumerate(((.55,40),(.42,24),(.78,24),(.70,24),(.50,40),(.34,24),(.62,24))):
+        x=70;e=70+a*900
+        while x<e:q=min(r.uniform(50,190),e-x);c.set_source_rgb(*g);c.rectangle(x,y,q,hh);c.fill();x+=q+22
+        y+=hh+38
+    c.set_source_rgb(*band);c.arc(1250,280,78,0,7);c.fill();pass
+    for i in range(46):
+        if r.random()<.62:c.set_source_rgb(*g);c.rectangle(1080+i*7.4,470,5,190);c.fill()
+    cv2.imwrite(f'{O}/lab{n}.png',cv2.GaussianBlur(arr(s,w,h),(0,0),1.1))
+label(0,(.13,.38,.31),1);label(1,(.72,.24,.12),2);label(2,(.16,.26,.42),3)
+def pad_():
+    w,h=1300,1800;s,c=ctx(w,h,(.97,.96,.92));r=random.Random(4);c.set_source_rgb(.62,.74,.80);c.set_line_width(4)
+    for y in range(300,h,112):c.move_to(0,y);c.line_to(w,y+r.uniform(-1,1));c.stroke()
+    c.set_source_rgb(.85,.45,.40);c.move_to(170,0);c.line_to(170,h);c.stroke();c.set_source_rgb(.17,.17,.20);c.set_line_cap(1)
+    for y0 in(560,1010):
+        for k in range(2):
+            P=[(260,y0),(410,y0-4),(414,y0+148),(262,y0+152),(258,y0-3)];c.set_line_width(13-5*k)
+            for i,(x,y) in enumerate(P):x+=r.uniform(-5,5);y+=r.uniform(-5,5);(c.move_to if i==0 else c.line_to)(x,y)
+            c.stroke()
+        for j,(a,b) in enumerate(((480,1130),(480,930))):
+            y=y0+30+j*92;c.set_line_width(9);c.move_to(a,y);x=a
+            while x<b:x+=r.uniform(16,34);c.line_to(x,y+r.uniform(-15,15))
+            c.stroke()
+    cv2.imwrite(f'{O}/pad.png',cv2.GaussianBlur(arr(s,w,h),(0,0),1.3))
+pad_()

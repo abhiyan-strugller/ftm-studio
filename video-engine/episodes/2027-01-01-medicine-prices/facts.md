@@ -40,5 +40,7 @@ Checked 2027-01-01, 05:14 to 05:18 Edmonton, in two passes with differently word
 - Advice on which plan or medicine to choose.
 
 ## Invented or simplified on screen
-- All pictures are made in code: inhaler, bottles, pills, pen, pill box, coins, notepad. No real product, pharmacy or brand, the inhaler shown is a generic one. Labels show only grey bars, coins are invented and say SPECIMEN. "AI illustration" is on every frame.
+- All pictures are made in code: inhaler, bottles, pills, pen, pill box, coins, notepad. No real product, pharmacy or brand.
+- The inhaler shown is an invented L-shaped spray inhaler. The real Trelegy Ellipta is a dry powder inhaler with another shape and it gives no spray cloud. On screen for more than 4 seconds: "Example inhaler, not the real one". The pens are marked as examples, too.
+- Labels show only grey bars, coins are invented and say SPECIMEN. "AI illustration" is on every frame.
 - People with low income get Extra Help and pay much less. Left out of the film, named in the caption.
