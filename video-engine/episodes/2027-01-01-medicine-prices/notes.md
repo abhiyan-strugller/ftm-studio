@@ -7,3 +7,13 @@
 - White puff needs a dark wall. The first version (cream tiles, green inhaler) was thrown away.
 - Panel, captions and sources leave about y 540 to 1300 free for the subject. Two stills (coins, broken tablet) sat too low at first and were rendered again with the camera aimed lower.
 - A spinning counter wheel needs its blur from the speed of the digit, not from its position, otherwise it stays blurred when it stands still.
+- Label lines need time to be read: `python code/readtime.py` prints for every line how long it is complete before the cut. Rule used here: at least 1 second.
+- Shot K (pill box, closer) was rendered twice: at 5 mm depth of field the plastic looked soft. f/9 instead of f/3.8.
+- To change one line: see the end of this file.
+
+**Result.** out/medicine-prices.mp4: 63.20 s, 33.9 MB, 4.1 Mbps video (CRF 17, maxrate 4050k), 1080x1920, 30 fps, -14.2 LUFS, true peak -2.5 dBTP, voice 11 dB above music. Started 05:13, story 05:16, facts and script 05:18, voice 05:25, last still 05:47, first full film 05:49, final film 05:53.
+
+# Changing something quickly (run inside this folder, `export ASR_DIR=../../.models`)
+- On-screen text: edit REC, SRC or TAGS in code/overlay.py, compose the parts that hold those seconds again (`sh code/parts.sh 4 0 <from>:<to> ...`, frames = seconds x 30, same start frames as before), then `P="0 189 238 288 388 404 444 535 625 797 843 889 935 980 1074 1167 1222 1280 1352 1424 1509 1593 1740 1820" sh code/finish.sh`.
+- Spoken line: edit code/lines.json (and SHOW in code/timeline.py if it has numbers), `python code/voice.py x <line id>`, `python code/timeline.py`, `python code/audio.py`, then all parts again (every time moves) and finish.sh. About 5 minutes.
+- Picture: edit the shot in code/scenes.py, delete frames/s/<shot>.png and its _depth.png, `sh code/render.sh <shot>:55` (80 s), compose its parts, finish.sh.

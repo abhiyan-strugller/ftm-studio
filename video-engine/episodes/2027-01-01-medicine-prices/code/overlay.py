@@ -31,18 +31,18 @@ def put(c,s,x,y,f,z,col,a=1):c.set_font_face(font(f));c.set_font_size(z);c.move_
 ROLL=.40
 A0=[('t',"Trelegy inhaler, one month",60,'sb',INK,-9),('r',"$654","$175",214,RED,GRN,ROLL,-1),('s',"2024 list price","Medicare’s price, from today",60,'xb',RED,GRN,ROLL+.42)]
 REC=[(0,cA,GRN,A0),
- (cA,cB,GRN,[('t',"2024 list price",60,'sb',INK,s_('l1b')-.10),('n',"$654",196,RED,w_('l1b','$654')-.20,w_('l1b','$654')+.95),('t',"Medicare’s price now: $175",60,'xb',GRN,w_('l1b','$654')+1.05)]),
+ (cA,cB,GRN,[('t',"2024 list price",60,'sb',INK,s_('l1b')-.10),('n',"$654",196,RED,w_('l1b','$654')-.20,w_('l1b','$654')+.25),('t',"Medicare’s price now: $175",60,'xb',GRN,w_('l1b','$654')+.18)]),
  (cB,cC,GRN,[('n',"15 drugs",152,GRN,w_('l2a','15')-.35),('t',"lower Medicare prices, today",60,'xb',INK,w_('l2a','lower')-.15)]),
- (cC,cD,GRN,[('t',"Ozempic",138,'xb',GRN,s_('l2b')-.05),('t',"is on the list",84,'xb',INK,w_('l2b','on')-.20)]),
+ (cC,cD,GRN,[('t',"Ozempic",138,'xb',GRN,s_('l2b')-.05),('t',"is on the list",84,'xb',INK,s_('l2b')+.20)]),
  (cD,cE,RED,[('t',"Fixed amount for every refill?",60,'sb',INK,w_('l3','if')-.10),('t',"Maybe no change",104,'xb',RED,w_('l3','you',1)-.10)]),
  (cE,cK,RED,[('t',"Goes up today, no. 1",56,'sb',RED,w_('l4a','two')-.10),('t',"Deductible",134,'xb',INK,w_('l4a','deductible')-.20),('t',"you pay this before your plan helps",52,'xb',INK,w_('l4a','pay')-.30)]),
  (cK,cF,RED,[('t',"Deductible can be up to",62,'sb',INK,-9),('r',"$615","$700",214,GRY,RED,w_('l4b','$700')-.30,1),('s',"limit in 2026","limit in 2027. It was $615",58,'xb',GRY,RED,w_('l4b','$700')+.35)]),
- (cF,cL,RED,[('t',"Goes up today, no. 2",56,'sb',RED,s_('l5a')-.05),('t',"Most you can pay in a year",64,'xb',INK,w_('l5a','most')-.15),('r',"$2,100","$2,400",196,GRY,RED,w_('l5a','$2,400')-.10,1),('s',"covered drugs, 2026","covered drugs, 2027",58,'xb',GRY,RED,w_('l5a','$2,400')+.45)]),
- (cL,cG,GRN,[('t',"After that, covered drugs cost",58,'sb',INK,s_('l5b')-.05),('n',"$0",220,GRN,w_('l5b','nothing')-.30),('t',"for the rest of the year",62,'xb',INK,w_('l5b','rest')-.20)]),
- (cG,cH,GRN,[('t',"Who can save?",70,'sb',INK,w_('l6','who')-.10),('t',"If you pay a share",100,'xb',GRN,w_('l6','pay')-.15),('t',"25% of $175 = about $44",62,'xb',INK,w_('l6','share')+.15)]),
- (cH,cI,GRN,[('t',"Ask your plan",62,'sb',INK,w_('l7','ask')-.10),('t',"1. Is my drug on the list?",74,'xb',GRN,w_('l7','is')-.10),('t',"2. What’s my deductible?",74,'xb',RED,w_('l7',"what's")-.10)]),
+ (cF,cL,RED,[('t',"Goes up today, no. 2",56,'sb',RED,s_('l5a')-.05),('t',"Most you can pay in a year",64,'xb',INK,w_('l5a','most')-.15),('r',"$2,100","$2,400",196,GRY,RED,w_('l5a','to')-.44,1),('s',"covered drugs, 2026","covered drugs, 2027",58,'xb',GRY,RED,w_('l5a','to')-.02)]),
+ (cL,cG,GRN,[('t',"After that, covered drugs cost",58,'sb',INK,s_('l5b')-.05),('n',"$0",220,GRN,w_('l5b','nothing')-.30),('t',"for the rest of the year",62,'xb',INK,w_('l5b','rest')-.55)]),
+ (cG,cH,GRN,[('t',"Who can save?",70,'sb',INK,w_('l6','who')-.10),('t',"If you pay a share",100,'xb',GRN,w_('l6','take')-.15),('t',"25% of $175 = about $44",62,'xb',INK,w_('l6','15')-.05)]),
+ (cH,cI,GRN,[('t',"Ask your plan",62,'sb',INK,w_('l7','ask')-.10),('t',"1. Is my drug on the list?",74,'xb',GRN,w_('l7','is')-.10),('t',"2. What’s my deductible?",74,'xb',RED,w_('l7',"what's")-.33)]),
  (cI,cY,GRN,[('t',"In Canada",62,'sb',INK,s_('l8')-.05),('t',"Cheaper generic Ozempic",76,'xb',GRN,w_('l8','cheaper')-.12),('t',"on sale since May 2026",64,'xb',INK,w_('l8','on')-.25)]),
- (cY,cz,RED,[('t',"Paying more for medicine,",70,'xb',INK,s_('l9')-.08),('t',"or less?",138,'xb',RED,w_('l9','or')-.15)]),(cz,END+1,GRN,[A0[0],('r',"$654","$175",214,RED,GRN,9e9,-1),('s',*A0[2][1:7],9e9)])]
+ (cY,cz,RED,[('t',"Paying more for medicine,",70,'xb',INK,s_('l9')-.08),('t',"or less?",138,'xb',RED,w_('l9','or')-.26)]),(cz,END+1,GRN,[A0[0],('r',"$654","$175",214,RED,GRN,9e9,-1),('s',*A0[2][1:7],9e9)])]
 T0=lambda r:{'t':5,'s':99,'n':4,'r':99}[r[0]]
 def start(r):k=T0(r);return r[k] if k<9 else -9
 SZ=lambda r:r[3] if r[0] in'sr' else r[2]
@@ -77,6 +77,7 @@ def panel(c,t,r):
     for l in L:tr=start(l)-.12;u=1 if tr<0 and t0==0 or start(l)<0 else smooth((t-tr)/.20);Y.append((hh,u));hh+=LH(l)*u
     if hh<2:return
     h=hh+PAD*2*min(1,hh/60)+BAND;x,w=60,960;y=TOP-18*out;R=20
+    if t0==cz:al=smooth((t-cz+.034)/.20);y=TOP-18*(1-al)
     for d in range(8):pill(c,x-d*3+4,y+12-d,w+d*6-6,h+d*4,R+d*3,(.05,.03,.0,.040*al))
     c.push_group();rr(c,x,y,w,h,R);g=C.LinearGradient(x,y,x+w*.5,y+h);g.add_color_stop_rgba(0,.995,.990,.975,1);g.add_color_stop_rgba(1,.955,.945,.915,1);c.set_source(g);c.fill();c.save();rr(c,x,y,w,h,R);c.clip();c.rectangle(x,y,w,BAND);c.set_source_rgb(*band);c.fill();c.rectangle(x,y+BAND,w,2);c.set_source_rgba(0,0,0,.10);c.fill();c.restore()
     if h>90:                                               # punched feed holes at both sides
