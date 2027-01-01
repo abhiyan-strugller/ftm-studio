@@ -1,0 +1,13 @@
+[
+ {"id":"l1a","text":"Did you ever file for unemployment? Even years ago?","voice":"af_heart","speed":1.04},
+ {"id":"l1b","text":"Your file may still be in a state computer. And hackers have been going after them.","voice":"af_heart","speed":1.06},
+ {"id":"l2","text":"In December, they hit unemployment systems in at least seventeen states.","voice":"af_heart","speed":1.06},
+ {"id":"l3","text":"And yesterday, Virginia became the fifth state to declare an emergency over cyberattacks.","voice":"af_heart","speed":1.06},
+ {"id":"l4a","text":"In Connecticut, personal and bank details of more than sixty-six thousand people were exposed.","voice":"af_heart","speed":1.07},
+ {"id":"l4b","text":"Most of them didn't even have an open claim.","voice":"af_heart","speed":1.04},
+ {"id":"l5","text":"Maryland shut its system down in early December. As of Wednesday, you still couldn't file a new claim.","voice":"af_heart","speed":1.07},
+ {"id":"l6","text":"So, what can you do? Freeze your credit, at all three credit bureaus. It's free.","voice":"af_heart","speed":1.04},
+ {"id":"l7a","text":"And watch your mail for a tax form called the ten ninety-nine G.","voice":"af_heart","speed":1.06},
+ {"id":"l7b","text":"If it shows unemployment money you never got, tell your state. Somebody may have used your name.","voice":"af_heart","speed":1.06},
+ {"id":"l8","text":"So, have you ever filed? And did your state tell you anything?","voice":"af_heart","speed":1.02}
+]
