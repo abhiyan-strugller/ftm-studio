@@ -19,3 +19,5 @@
 - 21:16 every shot rendered as two rough pictures in four parallel processes (62 s) and sent through the whole film chain (15 s).
 - 21:19 big render started again from the saved timeline, two workers with two threads each. 1,525 pictures, 10 s (city) to 14 s (reader, card) each per worker, so about 2 h 40 min. Four workers with one thread: same speed. Denoiser: only 2 s of it.
 - Held back from the queue until fixed: S8, S11, S16, S18b (words on top of things that carry words themselves).
+- 21:31 the four held shots fixed as rough pictures and queued behind the others. S8: both parcels land earlier and roll on into the street, past the gold wire; wires now pass in front of the letters, not behind them (depth test in `fx_S8`). S11: the same things in the same place in both rooms, a little smaller. S16: a short wide bill (`billpic`) that lies above the captions. S18b: new layout, web page on top, phone left, card right, tag under the card, nothing under the captions. Captions that are a little too long are now set slightly smaller and stay on one line (62 px at the least), so they cover less picture.
+- Third fact check: nothing had to change.

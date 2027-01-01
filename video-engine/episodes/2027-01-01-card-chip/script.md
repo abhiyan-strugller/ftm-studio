@@ -65,4 +65,4 @@ Voice: Kokoro, the same narrator as the last two films (am_fenrir + am_michael),
 | l18 | 54% | of US debit card fraud losses in 2023 happened without the card there. Source: Federal Reserve, large card issuers |
 | l19 | over $4 trillion a day | average business day, 2025, Fedwire. Source: Federal Reserve Financial Services |
 
-Never say "tomorrow" about the stripe: the film posts on New Year's Eve and the date is April 1.
+Never say "this year" or "soon" about the stripe: the film posts on New Year's Day 2027 and the date is April 1.

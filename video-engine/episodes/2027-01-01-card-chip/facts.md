@@ -39,6 +39,18 @@ Searched again without using the table:
 - Row 15: exact US day found, script changed from "From 2027" to "From April 2027".
 - Row 16 confirmed: $4,593,069 million average per business day in 2025.
 
+## Third check (2026-12-31 21:25 Edmonton, before the voice was made again; the film now posts on New Year's Day 2027)
+Searched again, and asked of every sentence whether what it means is true, not only its number.
+- 15.6 billion at the end of 2025: still EMVCo's newest count, the one for the end of 2026 is not out. The screen says "end of 2025". The PCI council slides give the same figure for December 2025.
+- 87 percent: Visa, fraud dollars, March 2019 against September 2015, only shops that finished the upgrade (all US shops: 62 percent). All of that is on screen with the number, and the voice says "at US shops that switched" and "Visa says".
+- Canada 92 percent: Interac says 92 percent itself, $142 million (2009) to $11.8 million (2015). Most of the 2015 rest ($9.8 million) happened outside Canada at stripe machines. The screen says "losses from copied Interac debit cards", which is what was counted.
+- Who pays: card network rule since October 1, 2015 (gas pumps later), not a law. Still described as the rule by a merchant guide of February 2026. "Usually" and "card network rules" stay.
+- Mastercard: nobody reports a delay. "1 April 2027" for US banks is now also named by a third company (emerchantpay). 2033: no stripes, prepaid cards in the US and Canada excepted; the source line says prepaid cards may differ. US shop terminals have to keep the option to swipe for now; the film says nothing else.
+- 54 percent: Federal Reserve table 11, all transactions: without the card 9.50, lost or stolen 3.87, counterfeit 3.07, all together 17.6 basis points. 9.50 / 17.6 = 54 percent. Large issuers, 2023: on screen.
+- Fedwire: average $4,593,069 million per business day in 2025, still the newest full year (the page was updated on January 26, 2026). The screen says "average business day, 2025".
+- Posting day: no sentence in the voice, on screen or in the caption says "today", "tomorrow", "this year" or "next year". "From April 2027" is right on January 1, 2027 too.
+Result: nothing had to change.
+
 ## Left out on purpose
 - An exact chip size (one hobby measurement only). "Smaller than a grain of rice" would need a second source.
 - The date as one of the ingredients: not the same for every card type.

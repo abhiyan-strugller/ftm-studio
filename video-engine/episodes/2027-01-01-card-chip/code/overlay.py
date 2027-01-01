@@ -48,7 +48,7 @@ TAGS=[('S4','read',w_('l4','reader')-.05,E['S4']-.1,"reader",-150,150,WH),('S4',
  ('S9','wall',w_('l8','never')-.05,E['S9']-.1,"stays inside",70,175,VI),
  ('S15','top',B['S15']+.5,Z.FELL[0]-.05,"100 copied cards",120,-190,WH),('S15','top',Z.FELL[1]+.02,e_('l14')-.05,"13 left",-190,-170,OG),('S15','top2',Z.FELL2[1]+.05,E['S15']-.05,"8 left",-60,-170,OG),
  ('S16','good',B['S16']+.35,B['S16']+1.55,"reads chips",60,190,OG),('S16','old',w_('l15',"can't")-.1,E['S16']-.1,"swipe only",-140,-190,GY),
- ('S18b','chip',w_('l18a','online,'),s_('l18b')-.1,"chip asleep",-140,140,GY)]
+ ('S18b','chip',w_('l18a','online,'),s_('l18b')-.1,"chip asleep",95,215,GY)]
 LH=lambda r:r[1]*(1.22 if r[4]=='rr' else 1.06)
 TOP=236
 def rowtext(r,t):return r[0](t) if callable(r[0]) else r[0]
@@ -105,8 +105,9 @@ def caption(c,t,cb):
     for i,ch in enumerate(CH):
         a=ch[0]['s']-.06;q_=CH[i+1][0]['s']-.06 if i+1<len(CH) else END;q_=min(q_,ch[-1]['e']+.6)
         if not a<=t<q_:continue
-        z=68;S=lambda ws:[tw(c,x['w'],'rd',z) for x in ws];sp=z*.27;s=S(ch);L=[ch]
-        if sum(s)+sp*(len(ch)-1)>880:k=min(range(1,len(ch)),key=lambda k:abs(sum(s[:k])-sum(s[k:])));L=[ch[:k],ch[k:]]
+        z=68;S=lambda ws:[tw(c,x['w'],'rd',z) for x in ws];sp=z*.27;s=S(ch);L=[ch];q=sum(s)+sp*(len(ch)-1)
+        if 880<q<=965:z*=872/q;sp=z*.27;s=S(ch)          # slightly long lines stay on one line
+        if sum(s)+sp*(len(ch)-1)>892:k=min(range(1,len(ch)),key=lambda k:abs(sum(s[:k])-sum(s[k:])));L=[ch[:k],ch[k:]]
         lh=82;y0=1446-lh*(len(L)-1);kk=1. if i and CH[i-1][-1]['e']+.6>=a-.001 else ease((t-a)/.12)
         g=C.LinearGradient(0,y0-110,0,1640);[g.add_color_stop_rgba(p,.02,0,.015,v) for p,v in((0,0),(.32,.50*kk),(.75,.50),(1,0))];cb.set_source(g);cb.rectangle(0,y0-110,1080,1750-y0);cb.fill()
         for j,l in enumerate(L):

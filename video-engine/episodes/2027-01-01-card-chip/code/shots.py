@@ -112,9 +112,10 @@ STREET=[(0,-4.85,.12),(0,1.2,.12)];ROAD=BR[2][:-1]+[(0,-4.8+.12*k,.16) for k in 
 _rl=np.r_[0,np.cumsum([math.dist(a,b) for a,b in zip(ROAD,ROAD[1:])])]
 def onroad(s):s=min(_rl[-1]-1e-6,max(0,s));i=min(len(ROAD)-2,int(np.searchsorted(_rl,s,'right')-1));f=(s-_rl[i])/(_rl[i+1]-_rl[i]+1e-9);return lerp(ROAD[i],ROAD[i+1],f)
 EDGE=_rl[len(BR[2])-1]
+LAND8=(w_('l7','price')-.24,w_('l7','random')+.20);ROLL8=(7.,3.4);SPEED8=(3.9,5.2)
 def bead(t,k):
-    """distance along the road: k=0 the price, k=1 the random number"""
-    land=(w_('l7','price')+.20,w_('l7','number')+.02)[k];u=t-land;v=3.9;return EDGE+(u*v if u<0 else v*(1-math.exp(-u*1.15))/1.15)
+    """distance along the road: k=0 the price, k=1 the random number; both roll on into the street until the wire no longer crosses them"""
+    u=t-LAND8[k];v=SPEED8[k];return EDGE+(u*v if u<0 else ROLL8[k]*(1-math.exp(-u*v/ROLL8[k])))
 def beadpose(t,k):p=onroad(bead(t,k));q=onroad(bead(t,k)+.06);return p,math.atan2(q[2]-p[2],q[1]-p[1])
 def S8():
     cityworld();metro(wave=lambda t:1.4,k=.95,skip=lambda x,y:abs(x)<.72 and y<1.9,seed=4);citylight();g=gold('gw',(.10,.18))
@@ -125,7 +126,7 @@ def S8():
     for i in range(6):box('gl%d'%i,(.05,30,.05),(-6.2+2.5*i,-24,-1.12),emit('gl',OR,2.2),0)
     for k,c in enumerate((WHT,MAG)):
         o=slab('bd%d'%k,1.40,.86,.80,.36,parcel('bm%d'%k,c),parcel('bs%d'%k,c,1.2),None,.12,8);e=empty(lambda t,k=k:(lambda q:dict(loc=q[0],rot=(q[1],0,0)))(beadpose(t,k)));o.parent=e;o.location=(0,0,-.16);l=light((0,0,0),(0,0,-1),(.8,.4),30,c);l.parent=e;l.location=(0,0,.9);P('bead%d'%k,(0,0,.24),e)
-    a,b=B['S8'],E['S8'];camera(lambda t:(*(lambda q:(q[:3],q[3:6]))(ku(t,(a-.6,(2.2,-13.4,4.9,.1,-7.4,2.2)),(a+1.35,(1.9,-10.4,4.4,.1,-5.0,1.5)),(b+.4,(1.4,-8.3,3.3,.1,-2.6,.65)))),0),30)
+    a,b=B['S8'],E['S8'];camera(lambda t:(*(lambda q:(q[:3],q[3:6]))(ku(t,(a-.6,(2.2,-13.4,4.9,.1,-7.4,2.2)),(a+1.35,(2.1,-10.2,4.5,.1,-5.0,1.35)),(b+.4,(2.0,-8.3,3.9,.05,-2.4,.42)))),0),30)
 # ================================================= the round square where four colours meet
 D4=[('sea',-2.95,2.95,4.4,4.4,.20,(.18,.75),WHT),('cpu',2.95,2.95,4.4,4.4,.20,(.18,.75),MAG),('mem2',-2.95,-2.95,4.4,4.4,.20,(.18,.75),LIM),('sea2',2.95,-2.95,4.4,4.4,.20,(.18,.75),VIO)]
 def plaza(wave=lambda t:1.4):
@@ -234,11 +235,11 @@ def S11():
         else:
             R=random.Random(5)
             for i in range(13):
-                X=x-w/2+.4+(i%13)*.485;Y=y+h/2-.26-(i//13)*.36;box('tb',(.32,.28,.12+.5*R.random()),(X,Y,.2),block('q%d'%i,VIO if i%3 else (1.,.36,.04),lambda t:1.4,(7,5),.5),.02)
-        e=empty(lambda t,x=x,y=y:dict(loc=(x-2.0,y+(.16 if y>0 else -.16),.55),rot=(0,0,math.radians(90+3*math.sin(t*1.7)))));keyobj(e,.86);light((x-1.9,y,1.5),(x-1.9,y,0),(.9,.9),30,VIO);P('room%d'%r,(x,y+h/2-.2,1.0));P('key%d'%r,(x-1.95,y,.6))
+                X=x-w/2+.4+(i%13)*.485;Y=y-h/2+.44;box('tb',(.32,.28,.5+.35*R.random()),(X,Y,.3),block('q%d'%i,VIO if i%3 else (1.,.36,.04),lambda t:1.4,(7,5),.5),.02)
+        e=empty(lambda t,x=x,y=y:dict(loc=(x-2.0,y-.14,.55),rot=(0,0,math.radians(90+3*math.sin(t*1.7)))));keyobj(e,.78);light((x-1.9,y,1.5),(x-1.9,y,0),(.9,.9),30,VIO);P('room%d'%r,(x,y+h/2-.2,1.0));P('key%d'%r,(x-1.95,y,.6))
     light((0,-13,5),(0,0,0),(12,2),900,(1,.7,.5));light((0,13,6),(0,0,0),(12,2),700,(.55,.45,1));light((-12,0,5),(0,0,0),(2,12),500,(.8,.5,1))
     light((0,0,15),(0,0,0),(9,9),900,(.85,.75,1))
-    cam([(a-.5,(0,-4.0,17.0,0,-.55,0)),(b+.5,(0,-3.0,15.4,0,-.55,0))],36,UPY)
+    cam([(a-.5,(0,-3.6,18.0,0,-.30,0)),(b+.5,(0,-2.9,16.7,0,-.30,0))],36,UPY)
 # ================================================= the stripe
 def S13():
     a,b=B['S13'],E['S13'];art();world('studio',.55,(.10,.10,.105),(.16,.16,.17),rot=10);m=cardskin('bk',TEX+'back.png',.02,.1,.42)
@@ -273,9 +274,9 @@ def swiper(loc,rz=0):
     return e
 def S16():
     a,b=B['S16'],E['S16'];night(.14);bokeh(66,34,15,w=80);counter();nightlight(.95);reader((-8.0,1,0),-.12,'tap.png',on_=lambda t:1.4,ring=lambda t:2.6);swiper((8.0,1,0),.12)
-    m=picture('bill',TEX+'bill.png',.55,.10);n=24;o=grid('paper',lambda u,v:np.stack([7.6*(u-.5),9.9*(v-.5),.05+.25*np.abs(u-.5)**2*4+.05*np.sin(v*5)],1),n,n,m)
-    move(o,lambda t:(lambda u:dict(loc=(7.4,-28+17.8*u,.02),rot=(0,0,math.radians(9-16*u))))(1-(1-sm(t,PAY[0]-.25,PAY[1]+.15))**1.7))
-    cam([(a-.2,(-9.4,-28,16.5,-7.8,-1.2,1.6)),(a+.9,(-8.0,-28,16.5,-6.6,-1.2,1.6)),(PAY[0]-.25,(6.6,-31,19,7.4,-3.4,1.0)),(b+.4,(7.2,-28.5,18.5,7.5,-3.8,.8))],40);P('good',(-8.0,-2.4,2.6));P('old',(10.2,1,5));P('bill',(0,2,.3),o)
+    m=picture('bill',billpic(),.55,.10);n=24;o=grid('paper',lambda u,v:np.stack([9.8*(u-.5),5.9*(v-.5),.05+.25*np.abs(u-.5)**2*4+.05*np.sin(v*5)],1),n,n,m)
+    move(o,lambda t:(lambda u:dict(loc=(7.4,-28+19.9*u,.02),rot=(0,0,math.radians(9-15*u))))(1-(1-sm(t,PAY[0]-.25,PAY[1]+.15))**1.7))
+    cam([(a-.2,(-9.4,-28,16.5,-7.8,-1.2,1.6)),(a+.9,(-8.0,-28,16.5,-6.6,-1.2,1.6)),(PAY[0]-.25,(6.0,-36,23,7.4,-3.5,.9)),(b+.4,(6.9,-33.6,22.4,7.4,-3.9,.8))],40);P('good',(-8.0,-2.4,2.6));P('old',(10.2,1,5));P('bill',(0,2,.3),o)
 # ================================================= the stripe comes off
 PEEL=(w_('l16','leave')-.45,w_('l16','off')+.75)
 def S17():
@@ -299,13 +300,13 @@ def S18a():
     card(tap,.5,edge=lambda t:3*sm(t,TP,TP+.2),lines=lambda t:4*sm(t,TP,TP+.2));card(ins,.5,edge=lambda t:3*sm(t,INS,INS+.2),lines=lambda t:4*sm(t,INS,INS+.2))
     cam([(a-.4,(0,-33,31,-.1,1.3,1.0)),(b+.4,(0,-29,28,-.1,1.6,1.0))],42)
 # ================================================= typed online
-PH=((-3.5,-7.6),(6.8,12.0));WB=((.4,11.2),(14.2,8.8));CDY=1.55      # phone and page: middle, size
+PH=((-4.4,-3.9),(7.0,8.8));WB=((0,5.0),(16.6,7.0));CDY=-2.5      # phone and page: middle, size
 def S18b():
     a,b=B['S18b'],E['S18b'];art();night(.10);counter(0,.8);bokeh(66,20,25);light((-22,20,26),(0,0,2),(14,8),8000,(1,.62,.36));light((20,6,18),(0,0,2),(5,16),2500,(.42,.48,1));light((0,-24,24),(0,2,0),(12,6),1500,(1,.8,.65))
     (px,py),(pw,ph)=PH;slab('phone',pw,ph,.85,.95,soft('pg',(.006,.006,.008),.12),soft('ps',(.05,.05,.06),.3),None,.10,10,None,(px,py,0));quad('pscr',pw-.5,ph-.5,(px,py,.86),(0,0,0),emit('psc',(.16,.10,.16),.55))
     (wx,wy),(ww,wh)=WB;slab('page',ww,wh,.55,.5,soft('wg',(.006,.006,.008),.12),soft('ws',(.05,.05,.06),.3),None,.10,10,None,(wx,wy,0));quad('wscr',ww-.5,wh-.5,(wx,wy,.56),(0,0,0),emit('wsc',(.16,.10,.16),.55))
-    c=card(lambda t:dict(loc=(2.5-CX*.5,CDY+.1,.12),rot=(0,0,math.radians(3))),.5,skin=.0)
-    P('card',(CX,CY,0),c);P('chip',(0,0,0),c);cam([(a-.4,(0,-13,43,.2,2.8,0)),(b+.4,(0,-15,40,.2,3.0,0))],42,UPY)
+    c=card(lambda t:dict(loc=(4.6-CX*.5,CDY,.12),rot=(0,0,math.radians(3))),.5,skin=.0)
+    P('card',(CX,CY,0),c);P('chip',(0,0,0),c);cam([(a-.4,(0,-10.6,44,.1,-.6,0)),(b+.4,(0,-12.6,42,.1,-.7,0))],42,UPY)
 def scr(which,x,y):
     """picture position (0..1, y down) on phone or page -> place in space"""
     (cx,cy),(w,h)=PH if which=='phone' else WB;z=.87 if which=='phone' else .57;return (cx+(x-.5)*(w-.5),cy+(.5-y)*(h-.5),z)

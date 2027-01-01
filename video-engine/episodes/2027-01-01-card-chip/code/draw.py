@@ -121,13 +121,14 @@ def fx_S6(im,z,t):
     return im
 def fx_S8(im,z,t):
     for k in(1,0) if Z.bead(t,1)<Z.bead(t,0) else (0,1):
-        x,y,d=I.point('S8','bead%d'%k,t);f=I.camera('S8',t)[2];w=1.12*f/d;land=(w_('l7','price')+.20,w_('l7','number')+.02)[k]
+        x,y,d=I.point('S8','bead%d'%k,t);f=I.camera('S8',t)[2];w=1.12*f/d;land=w_('l7','number')+.02;im0=im
         if d<.3 or x<-300 or x>1380:continue
         x,y,_=I.proj('S8',t,[np.array(Z.beadpose(t,k)[0])+np.array([0,-.10,.24])])[0]
         if k==0:im=flat(im,label((('$4.50',(.16,.07,.03,1.)),),'rd',150),x,y,w*.46)
         else:
             q=np.random.default_rng(int(t*20));T=RND if t>land-.05 else ['%02X'%q.integers(256) for _ in range(4)]
             for j in(0,1):im=flat(im,label(((T[2*j]+' '+T[2*j+1],(1.,.95,.97,1.)),),'mono',140,10),x,y+(j-.5)*w*.235,w*.27)
+        m=cv2.GaussianBlur((z>.80*d).astype(np.float32),(0,0),1.2)[...,None];im=im0+(im-im0)*m      # wires pass in front of the letters
     return im
 def fx_S9(im,z,t):
     x,y,w,h=Z.TW;q=sm(t,Z.CLICK-.10,Z.CLICK+.12);n=label((('41',(*LM,1.)),),'mono',260,0,330,None,330);Y=y-w/2-.105;zc=h-.80;im=onplane(im,'S9',t,n,(x-.225,Y,zc),(.44,0,0),(0,0,.44),1.,.5)
@@ -178,8 +179,8 @@ def fx_S11(im,z,t):
     for r in(0,1):
         x,y=Z.RM[r]
         for j,(tx,f,col) in enumerate((('$4.50','rd',WH),(' '.join(RND),'mono',MG),('no. 418','rd',LM))):
-            u=sm5(t,T[j]-.25,T[j]+.12);im=onplane(im,s,t,label(((tx,(*col,1.)),),f,110,6,760,None,140),(x+1.02+1.2*(1-u),y+(.62,.0,-.62)[j]-(.20 if r==0 else -.20),.08),(1.55,0,0),(0,.285,0),u,.35)
-    for r in(0,1):x,y=Z.RM[r];im=onplane(im,s,t,label(((('chip','your bank')[r],(1.,.97,.93,1.)),),'rd',110,6,560,None,140),(x-2.0,y+(-1.02 if r==0 else 1.10),.10),(1.10,0,0),(0,.275,0),sm(t,B[s]+.1+.2*r,B[s]+.35+.2*r),.3)
+            u=sm5(t,T[j]-.25,T[j]+.12);im=onplane(im,s,t,label(((tx,(*col,1.)),),f,110,6,760,None,140),(x+1.02+1.2*(1-u),y+(.62,.0,-.62)[j]+.22,.08),(1.55,0,0),(0,.285,0),u,.35)
+    for r in(0,1):x,y=Z.RM[r];im=onplane(im,s,t,label(((('chip','your bank')[r],(1.,.97,.93,1.)),),'rd',110,6,560,None,140),(x-2.0,y+1.08,.10),(1.10,0,0),(0,.275,0),sm(t,B[s]+.1+.2*r,B[s]+.35+.2*r),.3)
     lk=[m-.55+.055*i for i in range(16)];gap=Ink()                       # two answers slide together, pair by pair they lock
     for r in(0,1):
         v=sm5(t,run+.45,m-.5);yy=(1 if r==0 else -1)*(.36-.08*v)
@@ -211,23 +212,23 @@ def fx_S18a(im,z,t):
 DIG='0000123456780000'
 @functools.lru_cache(64)
 def phoneui(n):
-    w,h=630,1150;s=C.ImageSurface(C.FORMAT_ARGB32,w,h);c=C.Context(s);g=C.LinearGradient(0,0,0,h);g.add_color_stop_rgb(0,.10,.05,.09);g.add_color_stop_rgb(1,.05,.03,.07);c.set_source(g);c.paint();c.set_font_face(font('rr'));c.set_font_size(54);c.move_to(46,110);c.set_source_rgba(1,.9,.85,.9);c.show_text('card number');c.set_source_rgba(1,.5,.18,.9);c.rectangle(46,250,w-92,5);c.fill();q=DIG[:n];c.set_font_face(font('mono'));c.set_font_size(54);c.move_to(46,220);c.set_source_rgba(1,1,1,1);c.show_text(' '.join(q[i:i+4] for i in range(0,len(q),4))[-16:])
+    w,h=780,1000;s=C.ImageSurface(C.FORMAT_ARGB32,w,h);c=C.Context(s);g=C.LinearGradient(0,0,0,h);g.add_color_stop_rgb(0,.10,.05,.09);g.add_color_stop_rgb(1,.05,.03,.07);c.set_source(g);c.paint();c.set_font_face(font('rr'));c.set_font_size(70);c.move_to(50,105);c.set_source_rgba(1,.9,.85,.9);c.show_text('card number');c.set_source_rgba(1,.5,.18,.9);c.rectangle(50,250,w-100,6);c.fill();q=DIG[:n];c.set_font_face(font('mono'));c.set_font_size(66);c.move_to(50,222);c.set_source_rgba(1,1,1,1);c.show_text(' '.join(q[i:i+4] for i in range(0,len(q),4))[-16:])
     for i,k in enumerate('123456789 0 '):
         if k==' ':continue
-        x,y=46+190*(i%3),330+195*(i//3);hot=n>0 and DIG[n-1]==k;c.new_path();c.arc(x+80,y+80,78,0,7);c.set_source_rgba(*((1,.5,.18,.95) if hot else (1,.8,.75,.13)));c.fill();c.set_font_face(font('rd'));c.set_font_size(76);e=c.text_extents(k);c.move_to(x+80-e[4]/2,y+106);c.set_source_rgba(1,.96,.93,1);c.show_text(k)
+        x,y=w/2+226*(i%3-1),358+172*(i//3);hot=n>0 and DIG[n-1]==k;c.new_path();c.arc(x,y,76,0,7);c.set_source_rgba(*((1,.5,.18,.95) if hot else (1,.8,.75,.13)));c.fill();c.set_font_face(font('rd'));c.set_font_size(84);e=c.text_extents(k);c.move_to(x-e[4]/2,y+30);c.set_source_rgba(1,.96,.93,1);c.show_text(k)
     s.flush();return np.frombuffer(s.get_data(),np.uint8).reshape(h,w,4).astype(np.float32)/255
 @functools.lru_cache(200)
 def pageui(n,mode,lit):
-    w,h=1370,830;s=C.ImageSurface(C.FORMAT_ARGB32,w,h);c=C.Context(s);g=C.LinearGradient(0,0,0,h);g.add_color_stop_rgb(0,.11,.06,.10);g.add_color_stop_rgb(1,.05,.03,.07);c.set_source(g);c.paint()
+    w,h=1400,566;s=C.ImageSurface(C.FORMAT_ARGB32,w,h);c=C.Context(s);g=C.LinearGradient(0,0,0,h);g.add_color_stop_rgb(0,.11,.06,.10);g.add_color_stop_rgb(1,.05,.03,.07);c.set_source(g);c.paint()
     def tx(q,x,y,z,f,col,al=0):c.set_font_face(font(f));c.set_font_size(z);c.move_to(x-c.text_extents(q)[4]*al,y);c.set_source_rgba(*col);c.show_text(q)
     if mode==0:
-        tx('web shop',70,120,72,'rd',(1,.92,.88,1));tx('example',w-70,120,60,'rr',(1,.8,.7,.7),1);c.rectangle(70,250,w-140,190);c.set_source_rgba(1,.8,.75,.12);c.fill();q=DIG[:n];tx(' '.join(q[i:i+4] for i in range(0,len(q),4)),110,380,104,'mono',(1,1,1,1));c.rectangle(70,560,520,150);c.set_source_rgba(1,.5,.18,.95 if n>=16 else .28);c.fill();tx('pay',330,660,92,'rd',(.12,.04,.02,1) if n>=16 else (1,.8,.7,.6),.5)
+        tx('web shop',60,92,66,'rd',(1,.92,.88,1));tx('example',w-60,90,54,'rr',(1,.8,.7,.7),1);c.rectangle(60,150,w-120,170);c.set_source_rgba(1,.8,.75,.12);c.fill();q=DIG[:n];tx(' '.join(q[i:i+4] for i in range(0,len(q),4)),100,270,104,'mono',(1,1,1,1));c.rectangle(60,370,480,140);c.set_source_rgba(1,.5,.18,.95 if n>=16 else .28);c.fill();tx('pay',300,467,88,'rd',(.12,.04,.02,1) if n>=16 else (1,.8,.7,.6),.5)
     else:
-        tx('statement',70,115,72,'rd',(1,.92,.88,1));tx('example',w-70,115,60,'rr',(1,.8,.7,.7),1)
+        tx('statement',60,80,60,'rd',(1,.92,.88,1));tx('example',w-60,78,50,'rr',(1,.8,.7,.7),1)
         for i,(a,b) in enumerate((('coffee','$4.50'),('groceries','$62.18'),('bus','$3.25'),('not mine?','$89.99'))):
-            on=i<lit;y=225+i*148;hot=i==3
-            if on:c.rectangle(50,y-88,w-100,128);c.set_source_rgba(*((1,.5,.18,.30) if hot else (1,.8,.75,.13)));c.fill()
-            tx(a,90,y,84,'rr' if not hot else 'rd',(1,.96,.93,1 if on else .22));tx(b,w-90,y,84,'rd',(1,.96,.93,1 if on else .22),1)
+            on=i<lit;y=175+i*113;hot=i==3
+            if on:c.rectangle(40,y-70,w-80,101);c.set_source_rgba(*((1,.5,.18,.30) if hot else (1,.8,.75,.13)));c.fill()
+            tx(a,80,y,74,'rr' if not hot else 'rd',(1,.96,.93,1 if on else .22));tx(b,w-80,y,74,'rd',(1,.96,.93,1 if on else .22),1)
     s.flush();return np.frombuffer(s.get_data(),np.uint8).reshape(h,w,4).astype(np.float32)/255
 TYPE=[s_('l18a')+.12+i*(w_('l18a','the')-s_('l18a')-.45)/16 for i in range(16)]
 def fx_S18b(im,z,t):
@@ -236,7 +237,7 @@ def fx_S18b(im,z,t):
         P=[Z.scr(which,*q) for q in((0,0),(1,0),(1,1),(0,1))];im=decal(im,pic,I.proj(s,t,P),1.,.12)
     for i,q in enumerate(TYPE):
         u=(t-q)/hop
-        if 0<u<1:a=np.array(Z.scr('phone',.45,.16));b=np.array(Z.scr('page',.10+.05*i,.42));p=a+(b-a)*u+np.array([0,0,7.5*math.sin(math.pi*u)]);x,y,d=I.proj(s,t,[p])[0];im=flat(im,label(((DIG[i],(1.,.78,.55,1.)),),'mono',150,12),x,y,2.6*I.camera(s,t)[2]/d,1.,1.2)
+        if 0<u<1:a=np.array(Z.scr('phone',.45,.20));b=np.array(Z.scr('page',.09+.0446*(i+i//4),.415));p=a+(b-a)*u+np.array([0,0,7.5*math.sin(math.pi*u)]);x,y,d=I.proj(s,t,[p])[0];im=flat(im,label(((DIG[i],(1.,.78,.55,1.)),),'mono',150,12),x,y,2.6*I.camera(s,t)[2]/d,1.,1.2)
     return im
 # ---------------- pictures made only of points and threads
 def pin(c,tg,f):
