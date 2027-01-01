@@ -123,7 +123,7 @@ for i,k in enumerate((1,2,3,5,7,4,6,8)):add(S,metal(520+45*i,.35,.5),Z.touch(k),
 add(S,swish(1.1,220,2600),B['S7']-.05,.10);add(S,metal(130,.7,.5),B['S7']+1.0,.08);add(S,shimmer(2.2,81),B['S7']+1.35,.034);add(S,shimmer(1.8,86),B['S7']+2.4,.022)
 # 8 two parcels
 d=E['S8']-B['S8'];t=T(d);add(S,bp(noise(d),70,420)*(.6+.4*np.sin(2*np.pi*5.3*t))*env(d,.25,.4),B['S8'],.050)
-a,b=w_('l7','price')+.20,w_('l7','number')+.02;add(S,bell(72,1.7),a,.10,-.2);add(S,wood(),a,.07);add(S,bell(76,1.7),b,.10,.2);add(S,bell(81,1.4),b+.03,.05,.2);add(S,wood(),b,.07)
+a,b=Z.LAND8[0],w_('l7','number')+.02;add(S,bell(72,1.7),a,.10,-.2);add(S,wood(),a,.07);add(S,wood(),Z.LAND8[1],.07);add(S,bell(76,1.7),b,.10,.2);add(S,bell(81,1.4),b+.03,.05,.2)
 q=a+.15
 while q<b-.05:add(S,click(float(r.uniform(1900,3100)),.03),q,.030,float(r.uniform(-.3,.5)));q+=.05
 # 9 counter and key

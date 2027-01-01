@@ -197,7 +197,7 @@ def fx_S13(im,z,t):
     for i,t0 in enumerate(T):
         q=(t-t0)/1.55
         if not 0<q<1.25:continue
-        x=11-15.6*q**1.15;im=onplane(im,s,t,L,(x,0,.03),(0,-1.18,0),(.74,0,0),min(1,q*5)*.92)
+        x=11-15.6*q**1.15;y=I.proj(s,t,[(x-.7,0,.03)])[0];im=onplane(im,s,t,L,(x,0,.03),(0,-1.18,0),(.74,0,0),min(1,q*5)*.92*(1-sm(y[1],1200,1370)) if y[2]>.1 else 0)      # gone before it reaches the captions
     u=w_('l12b','pass')-.10
     if t>s_('l12b')-.1:
         im=onplane(im,s,t,L,(2.6,0,.03),(0,-1.18,0),(.74,0,0),sm(t,s_('l12b')-.1,s_('l12b')+.2)*.92);v=sm5(t,u-.42,u+.10);p=1-(1-v)

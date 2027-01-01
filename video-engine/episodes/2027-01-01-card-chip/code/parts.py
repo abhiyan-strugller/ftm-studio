@@ -43,6 +43,12 @@ def billpic():
         s,c=canvas(1300,783);c.set_source_rgb(.95,.93,.88);c.paint();text(c,'who pays?',80,250,215,'rd',(.12,.10,.10,1));c.rectangle(80,340,1140,10);c.set_source_rgb(.2,.18,.18);c.fill();text(c,'fake card',80,500,128,'rr',(.12,.10,.10,1));text(c,'bill',1220,500,128,'rd',(.80,.17,.12,1),1)
         c.rectangle(80,570,1140,6);c.set_source_rgba(.2,.18,.18,.45);c.fill();text(c,'SPECIMEN',80,695,88,'rr',(.2,.18,.18,.72));s.write_to_png(f+'.tmp.png');os.replace(f+'.tmp.png',f)
     return f
+def backpic():
+    """the back of the card for the stripe shot: the word sits at the far end of the strip, clear of the captions"""
+    f=TEX+'back13.png';w,h=2568,1620
+    if not os.path.exists(f):
+        s,c=canvas(w,h);g=C.LinearGradient(0,0,w,h);g.add_color_stop_rgb(0,.93,.34,.27);g.add_color_stop_rgb(1,.80,.19,.20);c.set_source(g);c.paint();c.rectangle(0,140,w,380);c.set_source_rgb(.035,.033,.035);c.fill();c.rectangle(130,700,1500,230);c.set_source_rgb(.90,.87,.82);c.fill();text(c,'SPECIMEN',1262,842,70,'rd',(.40,.36,.34,.9));s.write_to_png(f+'.tmp.png');os.replace(f+'.tmp.png',f)
+    return f
 # ---------------- materials
 def cardskin(name,path,glow=.03,coat=.45,rough=.30,dim=1.):
     m=Mat(name);i=m.n.new('ShaderNodeTexImage');i.image=bpy.data.images.load(path);i.extension='EXTEND';m.l.new(m.tc.outputs['UV'],i.inputs[0]);n=m.noise(34,4,.7);n2=m.noise(.55,3,.5);m.set(Base_Color=m.mix(1.,i.outputs[0],m.ramp(m.math('ADD',m.math('MULTIPLY',n,.5),m.math('MULTIPLY',n2,.5)),[(.34,(.52*dim,.40*dim,.42*dim)),(.64,(dim,dim,dim))]),'MULTIPLY'),Roughness=rough,Coat_Weight=coat,Coat_Roughness=.12,Normal=m.bump(n,.16,.006),Emission_Color=i.outputs[0],Emission_Strength=glow);return m
