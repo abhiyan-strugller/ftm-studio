@@ -132,8 +132,9 @@ def fx_S8(im,z,t):
     return im
 def fx_S9(im,z,t):
     x,y,w,h=Z.TW;q=sm(t,Z.CLICK-.10,Z.CLICK+.12);n=label((('41',(*LM,1.)),),'mono',260,0,330,None,330);Y=y-w/2-.105;zc=h-.80;im=onplane(im,'S9',t,n,(x-.225,Y,zc),(.44,0,0),(0,0,.44),1.,.5)
-    for d,o in(('7',-q),('8',1-q)):
-        if abs(o)<.98:im=onplane(im,'S9',t,label(((d,(*LM,1.)),),'mono',260,0,165,None,330),(x+.435,Y,zc+o*-.62),(.22,0,0),(0,0,.44),1-abs(o)**1.5,.5)
+    L7,L8=(label(((k,(*LM,1.)),),'mono',260,0,165,None,330) for k in'78');s=int(round(q*236));o=np.zeros_like(L7);o[:330-s]+=L7[s:]      # the last digit rolls behind its own little window
+    if s:o[236-s:236-s+330][:330]+=L8[:330-max(0,236-s)]
+    r=np.arange(330.);o=np.clip(o,0,1)*(np.clip((r-44)/22,0,1)*np.clip((286-r)/18,0,1))[:,None,None].astype(np.float32);im=onplane(im,'S9',t,o,(x+.435,Y,zc),(.22,0,0),(0,0,.44),1.,.5)
     im=onplane(im,'S9',t,label((('payment no.',(*LM,.95)),),'rr',90,0,560,None,120),(x,Y,h-1.27),(.60,0,0),(0,0,.128),1.,.3);im=spot(im,*I.proj('S9',t,[(x,Y,zc)])[0][:2],230,LM,.35*math.exp(-max(0,t-Z.CLICK)*4)*(t>Z.CLICK))
     if t>Z.CLICK+.4:
         a,b=(np.array(p) for p in Z.beam9(t));P=[a+(b-a)*u for u in np.linspace(.16,1,30)];k=Ink();K=I.proj('S9',t,P);k.line(K,VI,7,np.linspace(.35,1,30),z);k.line(K,(.9,.82,1.),2.4,np.linspace(.35,1,30),z);im=k.on(im,1.)

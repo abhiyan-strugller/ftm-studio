@@ -26,3 +26,4 @@
 - 21:58 l15 solved: "But a US shop ..." (and "US" written without dots for the voice) is read right by both recognisers alone AND inside the whole film; "And a U.S. shop" never was (84 takes). Logic fits too. The line starts 84 ms later, no cut moved. Sound mixed: -14.1 LUFS, true peak -2.7 dBTP, voice 12 dB above the music, 10.6 dB above everything else.
 - 22:16 455 of 1,522 pictures, parts up to 9.5 s composed and looked at full size. Only the render workers, preparing and composing run now (8.7 pictures a minute); every test picture costs speed.
 - 22:37 670 pictures, composed up to 20 s, all looked at full size: clean.
+- 22:50 831 pictures, composed up to 32.7 s except S8. The counter's last digit now rolls inside its own window (before, the 8 crossed the words "payment no." for a moment).
