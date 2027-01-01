@@ -1,0 +1,15 @@
+run,lane,slug,usage_dollars,cache_written_million,cache_read_million,output_million,result
+2026-12-24 05:10,news,small-bills,11.0,0.57,17.8,0.21,published
+2026-12-24 14:10,news,same-house,14.0,0.66,26.4,0.22,published
+2026-12-24 21:10,education,gold-vault,31.8,3.36,35.4,0.35,died: 5-hour limit
+2026-12-25 05:10,news,stuck-payment,12.3,0.61,21.0,0.21,published
+2026-12-25 14:10,news,gas-half-dollar,12.8,0.64,23.2,0.22,published
+2026-12-25 21:10,education,gold-vault,24.5,2.69,24.9,0.26,published
+2026-12-26 00:10,education,cash-machine,28.2,2.98,33.8,0.29,died: weekly limit (nothing ran until Dec 30)
+2026-12-30 21:10,education,cash-machine,43.0,5.83,43.5,0.21,published
+2026-12-31 00:10,education,card-chip,22.3,1.38,30.1,0.41,died: 5-hour limit
+2026-12-31 05:10,news,more-hikes,14.2,0.71,24.9,0.25,published
+2026-12-31 14:10,news,copper-wall,12.1,0.57,23.3,0.19,published
+2026-12-31 21:10,education,card-chip,38.5,5.29,35.8,0.18,died: 5-hour limit
+2027-01-01 00:10,education,fedwire,5.5,0.35,4.7,0.14,died: 5-hour limit
+2027-01-01 05:10,news,medicine-prices,18.0,0.74,42.5,0.26,published

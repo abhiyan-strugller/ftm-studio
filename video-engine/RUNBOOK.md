@@ -11,31 +11,40 @@ Replaces the old intraday card+reel system. 4 videos a day, fully automatic.
 
 A separate laptop task puts finished videos into Post Planner (04:40 and 13:40 it also collects story leads from X).
 
+## Three rules that keep the videos coming (2027-01-01)
+Every video lost so far was lost to the account's usage limits, never to a bug: the 5-hour limit killed education runs on Dec 25, Dec 31 and Jan 1, and the weekly limit stopped everything from Dec 26 to Dec 30. `usage.csv` has the numbers: an education run cost 22 to 43 dollars of usage, and more than half of that was waking up to look at a render. One look loads the whole conversation again (1 to 2 dollars each).
+1. **Never watch a render.** Everything that takes longer than 10 minutes runs through `unattended.py`. Start it, wait ONCE, do nothing in between. No progress checks, no extra test pictures, no improvements while it runs.
+2. **Keep the main session small.** It claims the slot, starts one build Agent, waits, looks at the finished film, publishes. Research, code and test pictures stay inside the Agent, which ends as soon as the unattended build runs.
+3. **Nothing finished lives only on this machine.** Text and code go to the work branch after every milestone; `unattended.py` saves the finished film itself and writes into topics.csv where it is.
+
 ## One build run makes ONE video
-Pick the row from the current Edmonton hour (21 -> education for tomorrow 12:00; 0 -> education 20:00; 5 -> news 08:00; 14 -> news 17:00). Run at any other hour: build the next row whose video is missing.
+Pick the row from the current Edmonton hour (21 -> education for tomorrow 12:00; 0 -> education 20:00; 5 -> news 08:00; 14 -> news 17:00). Run at any other hour: build the next row whose video is missing. Slot already READY or claimed by a live run: EDUCATION takes the next free 12:00 or 20:00 with the next topic; NEWS stops and says so.
 
-1. Clone ftm-studio. `git log`, `video-engine/topics.csv` and `videos/queue.txt` in ftm-media show what exists. If this slot already has a READY line, stop and say so.
-2. `sh video-engine/setup.sh` (installs tools, a few minutes).
-3. Read FEEL.md, PRODUCTION.md and the lane skill in `skills/`. Follow all three.
-4. Research and fact check. Save `video-engine/episodes/<date>-<slug>/facts.md` (every claim, its source link, checked yes/no).
-5. Write the script, then write a NEW production prompt for this video (`prompt.md` in the same folder). Never reuse a previous prompt or storyboard.
-6. Build the video. Keep code in the episode folder.
-7. Pass the yes/no check at the end of FEEL.md. Any "no": fix and re-check. Cannot fix: publish nothing and report why.
-8. `python3 video-engine/publish.py --lane <news|education> --date <slot date> --time <HH:MM> --slug <slug> --video <file.mp4> --caption-file <caption.txt>`
-   It refuses bad files and past times. If the slot has already passed for NEWS, use the next quarter hour at least 30 minutes away. For EDUCATION use the same slot next day.
-9. Append a row to topics.csv, commit episode text files and code (not video or frames) and push ftm-studio main.
-10. Report in a few lines: title, slot, length, size, what was checked, anything doubtful.
+1. Clone ftm-studio. `git log`, `video-engine/topics.csv` and `videos/queue.txt` in ftm-media show what exists. Then **finish what is waiting, it takes minutes and does not count as this run's video**:
+   - Row says "film finished ... saved on ftm-media branch X", no READY line, older than 45 minutes: `python3 video-engine/unattended.py fetch <episode> X`, look at it, FEEL.md check, publish it in its slot or the next free 12:00 / 20:00.
+   - EDUCATION row `building` or `failed`, and its run is dead (past its "do not resume before" time): take the episode folder from its branch and go on from there. Same topic, same teaser promise. An education run makes this its video. A news run publishes its news first, then starts that build unattended and publishes it when it is ready.
+2. Claim the slot: row in topics.csv, status `building since <time> on <branch> - ready about <time> - do not resume before <time>` (an unattended build makes no commits, so the times are the only sign of life). Push main.
+3. `sh video-engine/setup.sh` (1 to 2 minutes). It says which voice and picture tools this network allows.
+4. Build in ONE Agent, model "opus", effort "xhigh" (Abhiyan's choice), in the foreground. Give it FEEL.md, PRODUCTION.md, the lane skill, and notes.md of the newest episode of the same lane, nothing else to read. It does:
+   - research and fact check, `video-engine/episodes/<date>-<slug>/facts.md` (every claim, its source link, checked yes/no)
+   - script.md, then a NEW production prompt (prompt.md). Never reuse a previous prompt or storyboard. caption.txt.
+   - code in the episode folder; every shot approved as a still with its words on it; voice checked by both recognisers
+   - `steps.txt`, a commit, `unattended.py start <episode> --slot "<date HH:MM>" --slug <slug>`, and then it ends with a report of at most 300 words.
+5. Main session: `unattended.py wait <episode>` as ONE tracked background command (timeout 7200000), end the turn. If it times out after 2 hours, start the same wait again.
+6. READY: look at the film once (contact sheet, every cut, the loop, out/check.txt) and pass the yes/no check at the end of FEEL.md. Any "no": fix only that and re-check. Cannot fix: publish nothing and report why.
+7. `python3 video-engine/publish.py --lane <news|education> --date <slot date> --time <HH:MM> --slug <slug> --video <file.mp4> --caption-file <caption.txt>`
+   It refuses bad files and past times. If the slot has already passed for NEWS, use the next quarter hour at least 30 minutes away. For EDUCATION use the next free 12:00 or 20:00.
+8. Row in topics.csv -> `queued`. One line in usage.csv (`get_session` of the claude-code-remote tools, no arguments, field usage). Commit episode text files and code (not video or frames) and push ftm-studio main.
+9. Report in a few lines: title, slot, length, size, usage, what was checked, anything doubtful.
 
-## Effort
-Abhiyan asked for Claude Opus 5.6 at xhigh effort. Do steps 4-7 in an Agent with model "opus", effort "xhigh", in the foreground, and give it these files. If the Agent tool is missing, do the work yourself and say so in the report.
+## Usage
+- At the start call `get_session` without arguments and read `rate_limit_info`. If status is not `allowed`, or the type is `seven_day`: finish what is waiting, start nothing new, and say so in the notification. A half-made film helps nobody, a dry weekly limit stops all four videos for days.
+- Guide per run: news 12 dollars, education 15. Above that: no new ideas, finish what is approved.
+- Small contexts are cheap, long ones are not: read parts of files, print few lines, put machine work into one script instead of ten calls.
+- If the limit warning appears: push everything saved, set the row to `failed - resume from <branch>`, push main, report.
 
-## If a run dies (usage limit, crash) - added 2026-12-26 after the gold-vault failure
-On 2026-12-25 two education slots were never made: the run hit the usage limit after about 2 hours with nothing pushed, and everything it did was lost. Then an old video was re-queued into the empty slot and posted twice. Rules from now on:
-1. SAVE EARLY. After the facts, after the script + prompt, and after each milestone (voice, keyframes, final encode) commit the episode folder (text and code) and push the work branch. Do not wait for the end. Push the topics.csv row (`building`) to main at the very start.
-2. RESUME, DO NOT RESTART. At step 1, read topics.csv. If a row is `failed` or `building` and its slot has no READY line, run `git ls-remote origin` for its work branch, check it out and continue from the saved facts, script, prompt and code. Keep the same topic and teaser promise.
-3. CATCH UP. Build the oldest missing slot first. For EDUCATION whose slot has passed, use the next free 12:00 or 20:00 (never a time in the past). For NEWS whose slot has passed, skip it. A missing slot is never filled by re-posting an old video.
-4. WHEN THE LIMIT WARNING APPEARS, stop starting new work: push everything saved, set the topics.csv row to `failed - resume from <branch>`, push main, and report. The next scheduled run (every build run already fires on its own schedule, including right after a limit resets) resumes from step 2.
-5. Never queue an education video whose slot date is before today. It has already posted.
+## Never
+- Never fill a missing slot by re-posting an old video. Never queue an education video whose slot date is before today: it has already posted. (On Dec 25 an old video was queued into an empty slot and posted twice.) For NEWS whose slot has passed, skip it.
 
 ## Limits that do not move
 - Never post to Facebook. Only the upload task touches Post Planner.

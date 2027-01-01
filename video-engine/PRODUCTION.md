@@ -2,6 +2,10 @@
 Format: 1080x1920, 30 fps, H.264 yuv420p + AAC 48k, faststart. 2 CPU cores, no GPU.
 - 3D: Blender as a Python module (bpy), Cycles, 2-3 samples + denoising (about 4 s for a trivial frame; time real frames first and budget). Render shots in parallel with 2 processes; render at lower fps and interpolate only if frames stay clean. Restartable: skip frames already on disk.
 - Plan render time first. News: publish within 55 minutes of the run starting (the upload run is 70 minutes after the morning start and 70 after the afternoon start). Education: within 2.5 hours.
+- Render budget, education: at most 90 minutes of rendering. Time two real frames of every shot, then pictures x seconds / 2 workers (4 cores: two workers with two threads each). Over budget: every second picture plus interpolation, fewer samples, or calm shots from one still with a depth picture. The card-chip film needed 1,522 pictures and 3 hours, and was lost twice at the very end.
+- Long work only through `unattended.py` (see RUNBOOK, rule 1). Shots are approved as stills BEFORE it starts.
+- Disk: about 50 GB free. A rendered EXR is 25 MB, so 1,500 pictures are 38 GB. Delete prepared pictures of finished shots.
+- This network (2027-01): huggingface.co and news or agency sites are blocked. Voice = Kokoro, line by line with several takes; facts from search results, say so.
 - Compose in OpenCV: crossfades, colour grade, glow. Tags, captions and graphics drawn with cairocffi.
 - Voice, education: Qwen3-TTS "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", speaker Aiden, instruct "A warm, curious documentary narrator talking to a friend. Relaxed, natural pace with small pauses, gentle excitement, clear words." About 6x realtime on CPU. Make line by line, re-roll bad lines.
 - Voice, news: Qwen3-TTS speaker Ryan, as written in skills/ftm-news-video (since 2026-12-23; Kokoro only as a fallback).
