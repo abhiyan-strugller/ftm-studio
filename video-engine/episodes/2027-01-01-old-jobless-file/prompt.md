@@ -11,7 +11,7 @@ Make a vertical news film of about 50 seconds that lives in a records room after
 ## Shots
 1. DRAWER (hook). Folders packed tight, one rises by itself, a cold light runs over the tabs. Works without sound.
 2. CARD CABINET: fifty small wooden drawers, one for each state, seventeen pulled open. The number is in the picture.
-3. WARNING LAMP on a grey wall, the beam turns. "5th state".
+3. WARNING LAMP on a grey wall, the beam turns. "5th state in December".
 4. FOLDER on a desk with a bank card clipped to it. "66,000 people", then closer: "no open claim".
 5. CLOSED COUNTER: roller shutter down, padlock, a desk bell nobody rings.
 6. CARD IN ICE: a credit card frozen into a clear block, water around it. "Freeze your credit".

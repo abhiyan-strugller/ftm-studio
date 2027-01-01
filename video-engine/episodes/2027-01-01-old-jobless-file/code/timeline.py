@@ -1,8 +1,8 @@
 """Join the voice lines with natural pauses, take real word times from speech recognition, write audio/voice.wav and code/timeline.json"""
 import json,re,subprocess,sys,difflib,os,numpy as np,soundfile as sf,soxr
 SR=48000;L=json.load(open('code/lines.json'));HERE=os.path.dirname(os.path.abspath(__file__))
-GAP=dict(l1a=.22,l1b=.38,l2a=.16,l2b=.38,l3=.42,l4a=.20,l4b=.36,l5a=.16,l5b=.42,l6=.40,l7=.42,l8=.42,l9=1.0)
-SHOW=dict(l1a="From today, Medicare's price for one popular inhaler is $175|6 a month.",l1b='The list price? $654.|5',l2a="It's one of 15|1 drugs that get a lower Medicare price today.",l2b='Ozempic is on the list, too.',l4b='It can now be up to $700.|3 Last year, the limit was $615.|4',l5a='Second, the most you can pay in a year for covered drugs. It goes from $2,100|3 to $2,400|4.',l6='So, who can save? People who take one of the 15|1, and pay a share of the price.',l8='In Canada, cheaper generic versions of Ozempic have been on sale since May.')
+GAP=dict(l1a=.16,l1b=.34,l2=.34,l3=.38,l4a=.18,l4b=.38,l5=.40,l6=.38,l7a=.16,l7b=.40,l8=1.05)
+SHOW=dict(l2='In December, they hit unemployment systems in at least 17|1 states.',l3='And yesterday, Virginia became the 5th|1 state in December to declare an emergency over cyberattacks.',l4a='In Connecticut, personal and bank details of more than 66,000|3 people were exposed.',l7a='And watch your mail for a tax form called the 1099-G|4.')
 n=lambda w:re.sub(r"[^a-z0-9']",'',w.lower());V=[np.zeros(int(.16*SR))];t=.16;W=[];LN={}
 for x in L:
     a,sr=sf.read(f"audio/lines/{x['id']}.wav");b=soxr.resample(a,sr,SR);d=len(b)/SR;f=int(.006*SR);b[:f]*=np.linspace(0,1,f);b[-f:]*=np.linspace(1,0,f);LN[x['id']]=(round(t,3),round(t+d,3))
