@@ -3,7 +3,7 @@ import sys,os;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np,subprocess,re
 if sys.argv[1]=='safe':
     import comp as M;O=M.O;lo,hi,le,ri=9999,0,9999,0;bad=[];ai=[]
-    for fr in range(0,O.FR,6):
+    for fr in range(0,O.FR,int(sys.argv[2]) if len(sys.argv)>2 else 6):
         sc=max((c for c in M.CUT if c[1]<=fr),key=lambda c:c[1])[0];P=[M.track(sc,fr,q[1],q[2]) if q[0]==sc else (0,0) for q in O.TAGS];al=O.draw(fr,sc,P)[...,3];ys=np.where((al>20).any(1))[0];xs=np.where((al>20).any(0))[0];lo,hi,le,ri=min(lo,ys[0]),max(hi,ys[-1]),min(le,xs[0]),max(ri,xs[-1])
         if ys[0]<154 or ys[-1]>1574 or xs[0]<40 or xs[-1]>1040:bad.append((fr,int(ys[0]),int(ys[-1]),int(xs[0]),int(xs[-1])))
         ai.append((al[160:206,860:1030]>20).mean())

@@ -61,7 +61,7 @@ def typed(c,l,yb,t,al):
 def stamp(c,l,y,h,t,al,k):                                 # drawn on its own layer, then the worn rubber takes ink away
     _,s,z,col,t0=l;u=(t-t0)/.13
     if u<=0:return
-    q=tw(c,s,'xb',z);m=min(1,796/q);z*=m;q*=m;u=min(1,u);sc=1+.42*(1-u)**2;w,hh=q+62,z*1.24;c.save();c.translate(540,y+h/2);c.rotate(math.radians((-2.0,1.5,-1.4)[k%3]));c.scale(sc,sc);c.push_group();c.set_line_width(7);rr(c,-w/2,-hh/2,w,hh,14);c.set_source_rgb(*col);c.stroke();c.set_line_width(2.5);rr(c,-w/2+9,-hh/2+9,w-18,hh-18,8);c.stroke();put(c,s,-q/2,z*.355,'xb',z,col);p=c.pop_group();c.push_group();c.set_source(p);c.mask_surface(INKTEX,-512+(37*k)%141-70,-256+(23*k)%141-70);g=c.pop_group();c.set_source(g);c.paint_with_alpha(al*min(1,u*1.6));c.restore()
+    q=tw(c,s,'xb',z);m=min(1,796/q);z*=m;q*=m;u=min(1,u);sc=1+.42*(1-u)**2;w,hh=q+62,z*1.24;sc=min(sc,max(1,950/w));c.save();c.translate(540,y+h/2);c.rotate(math.radians((-2.0,1.5,-1.4)[k%3]));c.scale(sc,sc);c.push_group();c.set_line_width(7);rr(c,-w/2,-hh/2,w,hh,14);c.set_source_rgb(*col);c.stroke();c.set_line_width(2.5);rr(c,-w/2+9,-hh/2+9,w-18,hh-18,8);c.stroke();put(c,s,-q/2,z*.355,'xb',z,col);p=c.pop_group();c.push_group();c.set_source(p);c.mask_surface(INKTEX,-512+(37*k)%141-70,-256+(23*k)%141-70);g=c.pop_group();c.set_source(g);c.paint_with_alpha(al*min(1,u*1.6));c.restore()
 def panel(c,t,r,n):
     t0,t1,name,L=r;a_in=1 if t0==0 else smooth((t-t0-.04)/.22);out=smooth((t-(t1-.22))/.16) if t1<END else 0
     if t0==cz:a_in=smooth((t-cz+.034)/.20);out=0

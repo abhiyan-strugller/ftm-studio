@@ -1,0 +1,11 @@
+# Build notes (2027-01-01 afternoon run, times are Edmonton)
+- Fallbacks, as in the last news films: Kokoro voice (Qwen3-TTS cannot be loaded, its host is refused), photo-looking Blender stills with a depth picture (the photo model cannot be loaded), parakeet and whisper through sherpa-onnx instead of faster-whisper. No web page could be opened, facts were read in search results.
+- An independent fact check ran while the scenes were written. It changed two spoken lines ("fifth state in December", "the state that sent it"). Doing it before the timeline is built costs one minute, after that it costs five.
+- The folder that comes up by itself is two stills and a mask: `shot_A` (up), `shot_O` (down), `shot_M` (red = folder, green = everything in front of it). `hook()` in comp.py moves the folder part down between the front folders. The corner points come from `code/points.py A`. Same trick works for anything that slides in its own plane: a drawer, a card, a letter.
+- Stills that are used again as a close crop are rendered at 135 % (`code/hires.sh 1.35 ...`, 100 to 120 s each), the others at 100 %. Two crops of one still are joined by a short camera glide (`GLIDE` in comp.py), not by a cut.
+- Thin things on paper: a card that lies 1 mm too low cuts through the sheet and gets a wavy edge. Seen only at full size. Keep 2 mm of air and almost no tilt.
+- Snow: a smooth cap looks like whipped cream. A thin layer with a broken edge from a noise field (`cap()` in `shot_G`) and late light look real.
+- Ice: IOR 1.29, a small displacement, rough patches, air bubbles with IOR 0.8 inside, a wet puddle. 67 s at full size.
+- A rubber stamp needs its own layer: push_group, then mask_surface with a noise picture. The mask must be much wider than the stamp, otherwise a shifted mask cuts letters off.
+- `python code/check.py safe 1` looks at every frame. Every 6th frame missed stamps that were too wide in their first two frames.
+- Label lines: `python code/readtime.py` (at least 1 second each).

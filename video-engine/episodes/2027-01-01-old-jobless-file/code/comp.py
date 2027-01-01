@@ -4,14 +4,14 @@ import sys,os;HERE=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,
 import subprocess,math,json,numpy as np,cv2,overlay as O
 cv2.setNumThreads(1);FR=O.FR;S=HERE+'/../frames/s/';X=9;W,H=1080,1920;src=O.b_
 # zoom from, zoom to, sideways parallax px, up-down parallax px, slide of the whole frame px, roll degrees, extra depth push, centre x, centre y (0..1)
-CAM=dict(A=(1.03,1.10,14,-10,-10,.3,.03,.45,.58),P=(1.30,1.40,-14,8,12,-.3,.03,.43,.50),S=(1.42,1.34,20,-10,-24,.4,.03,.52,.74),B=(1.00,1.05,16,-6,-8,.2,.02,.50,.60),C=(1.10,1.02,-22,8,20,-.4,.02,.5,.56),D=(1.03,1.13,26,-10,-20,.4,.02,.45,.60),E=(1.03,1.11,24,-10,-18,.4,.02,.36,.60),T=(1.36,1.44,20,-8,-14,.3,.02,.97,.55),F=(1.12,1.03,-26,8,22,-.4,.02,.5,.48),G=(1.03,1.10,20,-8,-16,.4,.02,.52,.55),U=(1.30,1.40,-20,8,14,-.4,.02,.52,.56))
+CAM=dict(A=(1.03,1.10,14,-10,-10,.3,.03,.45,.58),P=(1.30,1.40,-14,8,12,-.3,.03,.43,.50),S=(1.42,1.34,20,-10,-24,.4,.03,.52,.74),B=(1.00,1.05,16,-6,-8,.2,.02,.50,.60),C=(1.10,1.02,-22,8,20,-.4,.02,.5,.56),D=(1.03,1.13,26,-10,-20,.4,.02,.45,.60),E=(1.03,1.11,24,-10,-18,.4,.02,.36,.60),T=(1.36,1.44,20,-8,-14,.3,.02,.97,.55),F=(1.12,1.03,-26,8,22,-.4,.02,.5,.48),G=(1.03,1.11,8,-4,-22,.4,.006,.52,.55),U=(1.31,1.41,-8,4,20,-.4,.006,.52,.56))
 OFY=dict(B=-66,F=48);_a=CAM['A'];CAM['Y']=(1.15,_a[0],-_a[2],-_a[3],-_a[4],-_a[5],-_a[6],_a[7],_a[8])            # ends exactly where the film begins
 CUT=[(s,int(round(a*30)),int(round(b*30))) for s,a,b in O.CUT];CUT[-1]=(CUT[-1][0],CUT[-1][1],FR);_im={};NAMES=[c[0] for c in CUT];GLIDE={('A','P'),('E','T'),('G','U')};GX=9
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
 def load(s):
     if s not in _im:
         a=None
-        for p in(S+s+'.png',HERE+f'/../frames/t/{s}.png'):
+        for p in(S+'hi_'+s+'.png',S+s+'.png',HERE+f'/../frames/t/{s}.png'):
             if a is None and os.path.exists(p):a=cv2.imread(p,-1)
         d=next((cv2.imread(p,0) for p in(S+s+'_depth.png',HERE+f'/../frames/t/{s}_depth.png') if os.path.exists(p)),None)
         if a is None:a=np.full((H,W,3),90,np.uint8)
@@ -19,7 +19,7 @@ def load(s):
         d=cv2.dilate(d,np.ones((7,7),np.uint8))
         if a.dtype==np.uint8:a=a.astype(np.uint16)*257
         f=a.astype(np.float32)
-        if a.shape[1]!=W:f=np.clip(cv2.resize(f,(W,H),interpolation=cv2.INTER_LANCZOS4),0,65535)
+        if a.shape[1]<W:f=np.clip(cv2.resize(f,(W,H),interpolation=cv2.INTER_LANCZOS4),0,65535)
         f=np.clip(f+.32*(f-cv2.GaussianBlur(f,(0,0),1.0)),0,65535);_im[s]=(f.astype(np.uint16),cv2.GaussianBlur(cv2.resize(d,(W,H)),(0,0),13).astype(np.float32)/255)
     return _im[s]
 # ---------------- the old folder: its picture (taken when it is up) is moved down behind the front folders
@@ -35,9 +35,9 @@ def hook(r):
     B,dB=load('O')
     if r<=.0001:return B,dB
     if not _h:
-        m=cv2.imread(S+'M.png',-1).astype(np.float32);m/=m.max();_h['r'],_h['g']=np.clip(m[...,2],0,1),np.clip(m[...,1],0,1);p=json.load(open(S+'points_A.json'));_h['p']=np.array([[p[k][0]*W,p[k][1]*H] for k in('u1','u2','d1','d2')],np.float64);_h['far']=cv2.GaussianBlur(1-cv2.dilate(_h['r'],np.ones((25,25),np.uint8)),(0,0),9)[...,None];_h['A']=A.astype(np.float32);_h['B']=B.astype(np.float32)
+        hh,ww=A.shape[:2];_h['s']=ww/W;m=cv2.resize(cv2.imread(S+'M.png',-1).astype(np.float32),(ww,hh),interpolation=cv2.INTER_CUBIC);m/=m.max();_h['r'],_h['g']=np.clip(m[...,2],0,1),np.clip(m[...,1],0,1);p=json.load(open(S+'points_A.json'));_h['p']=np.array([[p[k][0]*ww,p[k][1]*hh] for k in('u1','u2','d1','d2')],np.float64);_h['far']=cv2.GaussianBlur(1-cv2.dilate(_h['r'],np.ones((25,25),np.uint8)),(0,0),9)[...,None];_h['A']=A.astype(np.float32);_h['B']=B.astype(np.float32)
     u1,u2,d1,d2=_h['p'];q1,q2=d1+(u1-d1)*r,d2+(u2-d2)*r;k=complex(*(q2-q1))/complex(*(u2-u1));M=np.float64([[k.real,-k.imag,0],[k.imag,k.real,0]]);M[:,2]=q1-M[:,:2]@u1
-    hero=cv2.warpAffine(_h['A'],M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);al=cv2.warpAffine(_h['r'],M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)*np.clip(1-_h['g'],0,1);al=(al*min(1,r/.05))[...,None];bg=_h['B']+(_h['A']-_h['B'])*(_h['far']*r)
+    hero=cv2.warpAffine(_h['A'],M,(A.shape[1],A.shape[0]),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);al=cv2.warpAffine(_h['r'],M,(A.shape[1],A.shape[0]),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)*np.clip(1-_h['g'],0,1);al=(al*min(1,r/.05))[...,None];bg=_h['B']+(_h['A']-_h['B'])*(_h['far']*r)
     return np.clip(bg*(1-al)+hero*al,0,65535).astype(np.uint16),dB*(1-r)+dA*r
 def still(s,fr):b=src(s);return hook(rise(s,fr)) if b=='A' else load(b)
 def par(s,fr):
@@ -51,7 +51,10 @@ def geom(s,fr):
             p=(fr-(CUT[k][1]-GX))/(2*GX)
             if 0<=p<=1:p=p*p*p*(p*(6*p-15)+10);q=g(NAMES[j])*(1-p)+g(NAMES[k])*p
     return [float(v) for v in q]
-def view(s,fr):a,d=still(s,fr);z,dp,sx,sy,ox,oy,r=geom(s,fr);zz=z*(1+dp*(d-.5));c,q=math.cos(r),math.sin(r);X_=xx-540;Y_=yy-960;mx=(540-ox)/z+(c*X_+q*Y_)/zz+sx*(d-.5)*2;my=(960-oy)/z+(-q*X_+c*Y_)/zz+sy*(d-.5)*2;return cv2.remap(a,mx,my,cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)
+def view(s,fr):a,d=still(s,fr);z,dp,sx,sy,ox,oy,r=geom(s,fr);zz=z*(1+dp*(d-.5));c,q=math.cos(r),math.sin(r);X_=xx-540;Y_=yy-960;mx=(540-ox)/z+(c*X_+q*Y_)/zz+sx*(d-.5)*2;my=(960-oy)/z+(-q*X_+c*Y_)/zz+sy*(d-.5)*2;k=a.shape[1]/W;return cv2.remap(a,mx*k+(k-1)/2,my*k+(k-1)/2,cv2.INTER_CUBIC if k*z>.95 else cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+def near(s,fr,w=270,h=480):
+    """how near things are, as the camera sees them in this frame (small picture)"""
+    d=load(src(s))[1];z,dp,sx,sy,ox,oy,r=geom(s,fr);y,x=np.mgrid[0:h,0:w].astype(np.float32);return cv2.remap(d,(x+.5)*(W/w)/z-ox/z,(y+.5)*(H/h)/z-oy/z,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
 def track(s,fr,x,y):
     d=load(src(s))[1][min(H-1,max(0,int(y*H))),min(W-1,max(0,int(x*W)))];z,dp,sx,sy,ox,oy,r=geom(s,fr);zz=z*(1+dp*(d-.5));X_=(x*W-sx*(d-.5)*2-(540-ox)/z)*zz;Y_=(y*H-sy*(d-.5)*2-(960-oy)/z)*zz;c,q=math.cos(r),math.sin(r);return 540+c*X_-q*Y_,960+q*X_+c*Y_
 VG=(1-.26*np.clip(np.hypot((xx-540)/820,(yy-960)/1350)-.40,0,1)**1.4)[...,None]
@@ -83,14 +86,14 @@ def picture(s,fr):
     if b in 'AO':                                          # somebody goes along the tabs with a cold light
         u=((T-.15)*.42 if T<8 else T*.30+.2)%1.9-.25;c=np.exp(-((sx_-u*W+(sy_-1000)*.28)/150)**2)*np.exp(-((sy_-980)/620)**2);im=im*(1+up(c)*np.array([.62,.40,.20],np.float32))
     if b=='C':                                             # the beam turns: over the wall, then past the lens
-        an=2*math.pi*(.52*(T-O.cC)+.10);lx,ly=track(s,fr,*O.P_('C','lamp',(.5,.55)));im=im*(.80+.14*math.cos(an)**2);co,si=math.cos(an),math.sin(an);far=1-.85*np.clip(cv2.resize(load('C')[1],(135,240))*1.6-.35,0,1)
+        an=2*math.pi*(.52*(T-O.cC)+.10);lx,ly=track(s,fr,*O.P_('C','lamp',(.5,.55)));im=im*(.80+.14*math.cos(an)**2);co,si=math.cos(an),math.sin(an);far=1-.85*np.clip(near(s,fr,135,240)*1.6-.35,0,1)
         for sg in(1,-1):
             ca,sa=co*sg,si*sg
             if ca>.10:x=lx+sa/ca*300;w=90/ca+60;g=np.exp(-((sx_-x)/w)**2)*np.exp(-((sy_-(ly-150))/(210+70/ca))**2)*min(1,(ca-.10)*3)*(.50/(1+.25*abs(sa/ca)));im=im+up(g*far)*np.array([.045,.075,.72],np.float32)
         im=im+up(np.exp(-((sx_-lx)**2+(sy_-ly)**2)/(2*150**2))*max(0,co)**18*.34)*np.array([.16,.30,1.],np.float32)
     if b=='F':                                             # cold air sinks over the ice
         ix,iy=track(s,fr,*O.P_('F','ice',(.3,.36)));n=cv2.warpAffine(N2,np.float32([[.62,0,-40-T*9],[0,.62,-60+T*17]]),(135,240),borderMode=cv2.BORDER_REFLECT);m=np.clip((n-.42)*2.4,0,1)*np.exp(-((sy_-(iy+250))/270)**2)*np.exp(-((sx_-560)/470)**2);im=im*(1-.34*up(m))+.34*up(m)*np.array([.90,.84,.78],np.float32)
-    if b=='G':far=np.clip((.42-load('G')[1])/.12,0,1)[...,None];sn=snow(im,T);im=im*(1-far)+sn*far
+    if b=='G':far=np.clip((.36-cv2.resize(near(s,fr),(W,H)))/.12,0,1)[...,None];sn=snow(im,T);im=im*(1-far)+sn*far
     im=im*LOW
     if b in 'ABDEO':im=motes(im,T)
     return im
