@@ -6,13 +6,13 @@ Make a vertical news film of about 50 seconds that lives in a records room after
 - Night light: one cool ceiling tube, one warm desk lamp far away. Blue-grey steel, buff manila card, oxblood stamp ink, a little brass. Deep but readable shadows.
 - Real things at real size: folder edges that are soft and uneven, tabs with blank labels, steel with fingerprints and rubbed paint, brass that is dark in the corners, frost that melts.
 - 40 to 65 mm, close, f/3 to f/8. The subject sits in the lower middle, the words hang above it.
-- No people, no brand, no state seal, no readable form, no login page. Labels are blank, paper has grey bars only. The card says CREDIT and SPECIMEN.
+- No people, no brand, no state seal, no readable form, no login page. Paper and labels carry grey bars only, except one typed word on the old folder: UNEMPLOYMENT. The card says CREDIT and SPECIMEN.
 
 ## Shots
-1. DRAWER (hook). Folders packed tight, one rises by itself, a cold light runs over the tabs. Works without sound.
+1. DRAWER (hook). Folders packed tight, one rises by itself in the first second and shows its label, a cold light runs over the tabs. Works without sound.
 2. CARD CABINET: fifty small wooden drawers, one for each state, seventeen pulled open. The number is in the picture.
 3. WARNING LAMP on a grey wall, the beam turns. "5th state in December".
-4. FOLDER on a desk with a bank card clipped to it. "66,000 people", then closer: "no open claim".
+4. FOLDER on a desk with a sheet and a bank card on it. "66,000 people", then closer: "no open claim".
 5. CLOSED COUNTER: roller shutter down, padlock, a desk bell nobody rings.
 6. CARD IN ICE: a credit card frozen into a clear block, water around it. "Freeze your credit".
 7. LETTERBOX in the snow, door open, post inside. "1099-G".

@@ -35,7 +35,7 @@ def hook(r):
     B,dB=load('O')
     if r<=.0001:return B,dB
     if not _h:
-        hh,ww=A.shape[:2];_h['s']=ww/W;m=cv2.resize(cv2.imread(S+'M.png',-1).astype(np.float32),(ww,hh),interpolation=cv2.INTER_CUBIC);m/=m.max();_h['r'],_h['g']=np.clip(m[...,2],0,1),np.clip(m[...,1],0,1);p=json.load(open(S+'points_A.json'));_h['p']=np.array([[p[k][0]*ww,p[k][1]*hh] for k in('u1','u2','d1','d2')],np.float64);_h['far']=cv2.GaussianBlur(1-cv2.dilate(_h['r'],np.ones((25,25),np.uint8)),(0,0),9)[...,None];_h['A']=A.astype(np.float32);_h['B']=B.astype(np.float32)
+        hh,ww=A.shape[:2];_h['s']=ww/W;m=cv2.imread(S+'M.png',-1).astype(np.float32);m=cv2.resize(np.clip(m/np.percentile(m[...,2],99.5),0,1),(ww,hh),interpolation=cv2.INTER_LINEAR);_h['r'],_h['g']=np.clip(m[...,2],0,1),np.clip(m[...,1],0,1);p=json.load(open(S+'points_A.json'));_h['p']=np.array([[p[k][0]*ww,p[k][1]*hh] for k in('u1','u2','d1','d2')],np.float64);_h['far']=cv2.GaussianBlur(1-cv2.dilate(_h['r'],np.ones((25,25),np.uint8)),(0,0),9)[...,None];_h['A']=A.astype(np.float32);_h['B']=B.astype(np.float32)
     u1,u2,d1,d2=_h['p'];q1,q2=d1+(u1-d1)*r,d2+(u2-d2)*r;k=complex(*(q2-q1))/complex(*(u2-u1));M=np.float64([[k.real,-k.imag,0],[k.imag,k.real,0]]);M[:,2]=q1-M[:,:2]@u1
     hero=cv2.warpAffine(_h['A'],M,(A.shape[1],A.shape[0]),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);al=cv2.warpAffine(_h['r'],M,(A.shape[1],A.shape[0]),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)*np.clip(1-_h['g'],0,1);al=(al*min(1,r/.05))[...,None];bg=_h['B']+(_h['A']-_h['B'])*(_h['far']*r)
     return np.clip(bg*(1-al)+hero*al,0,65535).astype(np.uint16),dB*(1-r)+dA*r
@@ -82,9 +82,9 @@ def motes(im,t):
     m=cv2.resize(cv2.GaussianBlur(m,(0,0),1.3),(W,H))[...,None]*.13;return im+m*np.array([.90,.95,1.],np.float32)*(.25+im.max(2)[...,None])
 up=lambda a:cv2.resize(a.astype(np.float32),(W,H),interpolation=cv2.INTER_LINEAR)[...,None]
 def picture(s,fr):
-    T=fr/30;b=src(s);im=view(s,fr).astype(np.float32)/65535;im*=up(1+.030*np.sin(sx_*.0021+sy_*.0011-T*.8))
+    T=fr/30-(O.END if s=='Y' else 0);b=src(s);im=view(s,fr).astype(np.float32)/65535;im*=up(1+.030*np.sin(sx_*.0021+sy_*.0011-T*.8))
     if b in 'AO':                                          # somebody goes along the tabs with a cold light
-        u=((T-.15)*.42 if T<8 else T*.30+.2)%1.9-.25;c=np.exp(-((sx_-u*W+(sy_-1000)*.28)/150)**2)*np.exp(-((sy_-980)/620)**2);im=im*(1+up(c)*np.array([.62,.40,.20],np.float32))
+        u=((T-.15)*.42)%1.9-.25 if s in 'AP' else (fr/30-(O.cY if s=='Y' else O.cS))*.44-.22;c=np.exp(-((sx_-u*W+(sy_-1000)*.28)/150)**2)*np.exp(-((sy_-980)/620)**2);im=im*(1+up(c)*np.array([.62,.40,.20],np.float32))
     if b=='C':                                             # the beam turns: over the wall, then past the lens
         an=2*math.pi*(.52*(T-O.cC)+.10);lx,ly=track(s,fr,*O.P_('C','lamp',(.5,.55)));im=im*(.80+.14*math.cos(an)**2);co,si=math.cos(an),math.sin(an);far=1-.85*np.clip(near(s,fr,135,240)*1.6-.35,0,1)
         for sg in(1,-1):
@@ -100,7 +100,7 @@ def picture(s,fr):
 # ---------------- the cut: manila folders are flipped through, big and out of focus, blurred by their own speed
 CO=[((.44,.68,.84),.30),((.34,.57,.74),.70),((.50,.74,.88),.44),((.39,.63,.79),.62)]
 def flip(i,j,fr,p,n):
-    o=picture(i,fr);q=picture(j,fr);N=4;FH=900;gap=230;y0=H+150-p*(H+FH+gap*(N-1)+380);last=y0+gap*(N-1)+FH;a=np.clip((yy-last)/90+.5,0,1)[...,None];im=(o*(1-a)+q*a)*(1-.45*np.exp(-np.clip(yy-last,0,None)/150)[...,None]*a)
+    o=picture(i,fr);q=picture(j,fr);N=4;FH=900;gap=230;y0=H+150-p*(H+FH+gap*(N-1)+380);last=y0+gap*(N-1)+FH;a=np.clip((yy-last+190)/90+.5,0,1)[...,None];im=(o*(1-a)+q*a)*(1-.45*np.exp(-np.clip(yy-last,0,None)/150)[...,None]*a)
     for k in range(N):                                     # the first one is the farthest away from us
         col,tx=CO[(k+n)%4];tx=(tx+.17*n)%.7+.15;v=np.clip((np.abs(xx-tx*W)-170)/60,0,1);top=y0+gap*k-78*(1-v*v*(3-2*v))+.03*(xx-540)*(1 if (k+n)%2 else -1);u=yy-top
         if top.min()>H+90 or top.max()+FH<-90:continue

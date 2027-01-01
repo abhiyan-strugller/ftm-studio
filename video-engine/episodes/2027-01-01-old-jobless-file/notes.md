@@ -9,3 +9,13 @@
 - A rubber stamp needs its own layer: push_group, then mask_surface with a noise picture. The mask must be much wider than the stamp, otherwise a shifted mask cuts letters off.
 - `python code/check.py safe 1` looks at every frame. Every 6th frame missed stamps that were too wide in their first two frames.
 - Label lines: `python code/readtime.py` (at least 1 second each).
+- Two bugs that only showed up in moving frames: the mask of the sliding folder was scaled with a cubic filter and then divided by its maximum, which made the folder see-through (use linear and clip first). And in the flipped-folder cut the old picture shone through under the last folder (the new picture must start above the folder's lower edge).
+- Snow and light masks must be moved with the camera (`near()` in comp.py), otherwise flakes fall inside the letterbox when the view is a close crop.
+- Parallax on the letterbox is only 8 px: at 20 px its round edge got a kink against the far background.
+
+**Result.** out/old-jobless-file.mp4: 51.97 s, 33.2 MB, 4.9 Mbps video (CRF 17, maxrate 4850k), 1080x1920, 30 fps, -14.2 LUFS, true peak -2.4 dBTP, voice 11 dB above music. Run started 14:10, this build 14:14, story 14:17, facts and script 14:18, fact check built in 14:22, voice 14:23, first stills 14:26, last still 14:44, first full film 14:47, final film 14:52.
+
+# Changing something quickly (run inside this folder, `export ASR_DIR=../../.models`)
+- On-screen text: edit REC, SRC or TAGS in code/overlay.py, compose the parts that hold those seconds again (`sh code/parts.sh 4 0 <from>:<to> ...`, frames = seconds x 30, same start frames as before), then `MR=4850k BS=9700k P="0 45 95 145 195 246 300 349 367 420 480 539 600 660 708 760 809 870 930 998 1060 1128 1146 1200 1260 1320 1380 1418 1460 1510 1535" sh code/finish.sh` (45 s).
+- Spoken line: edit code/lines.json (and SHOW in code/timeline.py if it has numbers), `python code/voice.py x <line id>`, `python code/timeline.py`, `python code/audio.py`, then all parts again and finish.sh. About 5 minutes.
+- Picture: edit the shot in code/scenes.py, delete its still in frames/s, `sh code/render.sh <shot>:55` or `sh code/hires.sh 1.35 <shot>:75d`, compose its parts, finish.sh.

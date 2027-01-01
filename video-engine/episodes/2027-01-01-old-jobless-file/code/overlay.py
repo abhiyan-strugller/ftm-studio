@@ -40,7 +40,7 @@ REC=[(0,cP,"Old file",A0+[('s',"Even years ago?",84,OXB,1.72)]),
  (cF,cG,"What to do: 1",[('s',"Freeze your credit",88,BLU,w_('l6','freeze')-.15),('t',"at all 3 credit bureaus",62,INK,w_('l6','at')-.15),('b',"It’s free",92,BLU,w_('l6','bureaus')-.05)]),
  (cG,cU,"What to do: 2",[('t',"Watch your mail for the",62,INK,w_('l7a','watch')-.15),('s',"1099-G tax form",96,BLU,w_('l7a','tax')-.10)]),
  (cU,cY,"What to do: 2",[('t',"Shows money you never got?",60,INK,w_('l7b','shows')-.15),('s',"Tell the state that sent it",66,BLU,w_('l7b','tell')-.10),('t',"Somebody may have used your name",60,INK,w_('l7b','somebody')-.30)]),
- (cY,cz,"Old file",[('t',"Have you ever filed?",66,INK,w_('l8','have')-.15),('s',"Did your state tell you?",74,OXB,w_('l8','did')-.15)]),(cz,END+1,"Old file",A0)]
+ (cY,cz,"Old file",[('t',"Have you ever filed?",66,INK,w_('l8','have')-.15),('s',"Did your state tell you?",74,OXB,w_('l8','did')-.15)]),(cz,END+1,"Old file",A0+[('s',"Even years ago?",84,OXB,9e9)])]
 start=lambda l:l[4];CPS=34.;TOP=262;X0,WW=60,960
 LH=lambda l:l[2]*{'t':1.26,'b':1.13,'s':1.56}[l[0]]
 q_=np.random.default_rng(7);_n=sum(cv2.resize(q_.standard_normal((h,2*h)).astype(np.float32),(1024,512),interpolation=cv2.INTER_CUBIC)*a for h,a in((9,.8),(40,.6),(140,.55),(330,.5)));_n=(_n-_n.mean())/_n.std()
