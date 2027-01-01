@@ -63,7 +63,7 @@ def drawer(rise=0.):
     for s in(-1,1):bk.append(rbox('side',(.0035,.86,.20),.0012,st,3,(s*.1585,.25,.085)));bk.append(tube('rim',[(s*.1585,-.17,.187),(s*.1585,.1,.187),(s*.1585,.3,.187),(s*.1585,.68,.187)],.0036,st,16))
     fr.append(rbox('front',(.345,.016,.245),.0035,st,5,(0,-.182,.085)));br=M_('brass',brass);fr.append(rbox('hold',(.085,.003,.040),.0010,br,4,(0,-.1915,.135)));bk.append(rbox('floor',(.33,.9,.004),.0005,st,2,(0,.25,-.006)))
     for x in(-.35,.35):bk.append(rbox('cab',(.33,.90,.5),.004,st,4,(x,.25,-.10)))
-    PTS.update(tab=(.0,HY-.002,.222+.006+rise),old=(0,HY,.18+rise),low=(0,HY-.002,.222+.006));return H,fr,bk
+    PTS.update(u1=(-.15,HY+.01,.222+rise),u2=(.15,HY+.01,.222+rise),d1=(-.15,HY+.01,.222),d2=(.15,HY+.01,.222),face=(.045,HY,rise+.150),tab=(.0,HY-.002,.222+.006+rise),old=(0,HY,.18+rise),low=(0,HY-.002,.222+.006));return H,fr,bk
 def lightA():
     world('interior',.25,.11,0,(.78,.90,1.));area((-.42,.02,.95),(0,.05,.24),(.12,.9),11.5,COLD);area((.62,.50,.60),(0,.1,.2),(.22,.22),9.5,(1,.62,.30));area((.10,-.80,.70),(0,0,.26),(.4,.3),3.4,(.90,.95,1.))
 def camA():camera((.050,-.455,.600),(.004,.062,.225),44,5.0,(.0,.0,.262),-1.5)
@@ -134,7 +134,7 @@ def shot_D():
     for i in range(9):
         a=R.uniform(-.018,.018);dx,dy=R.uniform(-.004,.005),R.uniform(-.006,.004)-.004;sh(lambda u,v:(lambda x,y:np.stack([x*math.cos(a)-y*math.sin(a)+dx,x*math.sin(a)+y*math.cos(a)+dy,.0016+.00045*i+.0008*np.sin(u*3+v*2+i)**2*v],1))((u-.5)*.214,(v-.5)*.285),pg if i==8 else wp,30,30,.0002)
     sh(lambda u,v:np.stack([(u-.5)*W-.0030,(v-.5)*Hh-.006,.0066+.0016*np.sin(u*2.2+.3)+.020*np.maximum(0,u-.72)**1.6*(1.2-v)],1),mt,90,90)
-    nt=paper((.87,.86,.82),.6,.05,f'{TEX}/page0.png');sh(lambda u,v:(lambda x,y:np.stack([x*math.cos(.10)-y*math.sin(.10)+.016,x*math.sin(.10)+y*math.cos(.10)-.030,.0094+.0005*np.sin(u*3)+.010*np.maximum(0,.16-v)**1.2*u],1))((u-.5)*.125,(v-.5)*.160),nt,40,50,.0002);c=cardobj((-.012,-.050,.0112),(rad(1.0),rad(1.6),rad(-7)),0);c.parent=e;pass
+    nt=paper((.87,.86,.82),.6,.05,f'{TEX}/page0.png');sh(lambda u,v:(lambda x,y:np.stack([x*math.cos(.10)-y*math.sin(.10)+.016,x*math.sin(.10)+y*math.cos(.10)-.030,.0094+.0005*np.sin(u*3)+.010*np.maximum(0,.16-v)**1.2*u],1))((u-.5)*.125,(v-.5)*.160),nt,40,50,.0002);c=cardobj((-.012,-.050,.0122),(rad(.4),rad(.5),rad(-7)),0);c.parent=e;pass
     lb=paper((.84,.82,.76),.5,.03,f'{TEX}/face.png',.06);g=grid('lb',lambda u,v:np.stack([-.062+.090*u,.066+.043*v,.0092+.0004*np.sin(u*3)],1),20,10,lb);P.append(g)
     for o in P:o.parent=e
     for j,(x,y,rz) in enumerate(((-.155,.190,.25),(.150,.235,-.2))):
@@ -199,7 +199,7 @@ def shot_G():
     s=grid('cap',cap,300,420,sn);s.parent=e
     ps=wood(2);rbox('post',(.10,.10,1.3),.006,ps,4,(-.06,.17,-.66),(0,0,rad(20)));rbox('arm',(.09,.44,.035),.004,ps,4,(-.07,.20,-.021),(0,0,rad(20)))
     grid('ground',lambda u,v:np.stack([(u-.5)*16,.3+v*9,-1.15+.13*lk(u,v)+.10*np.sin(v*60+u*25+lk(u,v))+.35*v],1),400,400,sn);area((-1.2,-1.3,1.5),(0,0,.1),(.7,.9),17,(.78,.89,1.));area((.95,-.55,.42),(0,0,.09),(.3,.35),9.5,(1,.66,.36));camera((.210,-.760,.330),(.004,.0,.075),50,4.5,(-.01,-.06,.06),-1);bokeh(9,(4.5,8.),(-.20,.20),(.02,.13),3,[(1,.62,.28),(1,.72,.40)],(5,12),(.02,.035));bpy.context.view_layer.update();PTS.update(env=tuple(e.matrix_world@Vector((.01,-.045,.058))),box=tuple(e.matrix_world@Vector((.08,.02,.11))))
-EXP=dict(A=.05,O=.05,M=0,B=.10,C=.05,D=.05,E=.05,F=.05,G=.0)
+EXP=dict(A=.05,O=.05,M=0,B=.10,C=.05,D=-.22,E=.05,F=.05,G=.0)
 if __name__=='__main__':
     s,sc,n,out=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]),os.path.abspath(sys.argv[4]);fl=sys.argv[5] if len(sys.argv)>5 else ''
     reset(sc,n,EXP[s]);bpy.context.scene.cycles.time_limit=float(os.environ.get('TL','0'));bpy.context.scene.render.threads_mode='FIXED';bpy.context.scene.render.threads=int(os.environ.get('TH','4'));import time;t0=time.time();globals()['shot_'+s]();bpy.context.view_layer.update();S=bpy.context.scene;print('built',round(time.time()-t0,1))
