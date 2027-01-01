@@ -13,7 +13,7 @@ A separate laptop task puts finished videos into Post Planner (04:40 and 13:40 i
 
 ## Three rules that keep the videos coming (2027-01-01)
 Every video lost so far was lost to the account's usage limits, never to a bug: the 5-hour limit killed education runs on Dec 25, Dec 31 and Jan 1, and the weekly limit stopped everything from Dec 26 to Dec 30. `usage.csv` has the numbers: an education run cost 22 to 43 dollars of usage, and more than half of that was waking up to look at a render. One look loads the whole conversation again (1 to 2 dollars each).
-1. **Never watch a render.** Everything that takes longer than 10 minutes runs through `unattended.py`. Start it, wait ONCE, do nothing in between. No progress checks, no extra test pictures, no improvements while it runs.
+1. **Never watch a render.** Everything that takes longer than 10 minutes runs through `unattended.py`. Shots are approved before it starts. While it runs: only the `wait` command, no progress checks, no extra test pictures, no improvements.
 2. **Keep the main session small.** It claims the slot, starts one build Agent, waits, looks at the finished film, publishes. Research, code and test pictures stay inside the Agent, which ends as soon as the unattended build runs.
 3. **Nothing finished lives only on this machine.** Text and code go to the work branch after every milestone; `unattended.py` saves the finished film itself and writes into topics.csv where it is.
 
@@ -30,7 +30,7 @@ Pick the row from the current Edmonton hour (21 -> education for tomorrow 12:00;
    - script.md, then a NEW production prompt (prompt.md). Never reuse a previous prompt or storyboard. caption.txt.
    - code in the episode folder; every shot approved as a still with its words on it; voice checked by both recognisers
    - `steps.txt`, a commit, `unattended.py start <episode> --slot "<date HH:MM>" --slug <slug>`, and then it ends with a report of at most 300 words.
-5. Main session: `unattended.py wait <episode>` as ONE tracked background command (timeout 7200000), end the turn. If it times out after 2 hours, start the same wait again.
+5. Main session: `unattended.py wait <episode>` in the foreground (timeout 600000), again and again until it says READY, FAILED or DIED, nothing in between. Do not end the turn while it runs: a machine without activity is paused after a few minutes. Do not wait inside the Agent: there every look costs the full price, here it costs cents.
 6. READY: look at the film once (contact sheet, every cut, the loop, out/check.txt) and pass the yes/no check at the end of FEEL.md. Any "no": fix only that and re-check. Cannot fix: publish nothing and report why.
 7. `python3 video-engine/publish.py --lane <news|education> --date <slot date> --time <HH:MM> --slug <slug> --video <file.mp4> --caption-file <caption.txt>`
    It refuses bad files and past times. If the slot has already passed for NEWS, use the next quarter hour at least 30 minutes away. For EDUCATION use the next free 12:00 or 20:00.
@@ -42,6 +42,8 @@ Pick the row from the current Edmonton hour (21 -> education for tomorrow 12:00;
 - Guide per run: news 12 dollars, education 15. Above that: no new ideas, finish what is approved.
 - Small contexts are cheap, long ones are not: read parts of files, print few lines, put machine work into one script instead of ten calls.
 - If the limit warning appears: push everything saved, set the row to `failed - resume from <branch>`, push main, report.
+
+- If a run died with the film nearly done: its machine is only paused, with its files saved for a while. No other session may wake it. Abhiyan can: open that session in the Claude app and write "continue". Say so in the notification, with the session link (it is in the commit messages).
 
 ## Never
 - Never fill a missing slot by re-posting an old video. Never queue an education video whose slot date is before today: it has already posted. (On Dec 25 an old video was queued into an empty slot and posted twice.) For NEWS whose slot has passed, skip it.
