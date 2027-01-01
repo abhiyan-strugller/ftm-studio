@@ -213,7 +213,7 @@ def fx_S18a(im,z,t):
 DIG='0000123456780000'
 @functools.lru_cache(64)
 def phoneui(n):
-    w,h=780,1000;s=C.ImageSurface(C.FORMAT_ARGB32,w,h);c=C.Context(s);g=C.LinearGradient(0,0,0,h);g.add_color_stop_rgb(0,.10,.05,.09);g.add_color_stop_rgb(1,.05,.03,.07);c.set_source(g);c.paint();c.set_font_face(font('rr'));c.set_font_size(70);c.move_to(50,105);c.set_source_rgba(1,.9,.85,.9);c.show_text('card number');c.set_source_rgba(1,.5,.18,.9);c.rectangle(50,250,w-100,6);c.fill();q=DIG[:n];c.set_font_face(font('mono'));c.set_font_size(66);c.move_to(50,222);c.set_source_rgba(1,1,1,1);c.show_text(' '.join(q[i:i+4] for i in range(0,len(q),4))[-16:])
+    w,h=780,1000;s=C.ImageSurface(C.FORMAT_ARGB32,w,h);c=C.Context(s);g=C.LinearGradient(0,0,0,h);g.add_color_stop_rgb(0,.10,.05,.09);g.add_color_stop_rgb(1,.05,.03,.07);c.set_source(g);c.paint();c.set_font_face(font('rr'));c.set_font_size(70);c.move_to(50,105);c.set_source_rgba(1,.9,.85,.9);c.show_text('card number');c.set_source_rgba(1,.5,.18,.9);c.rectangle(50,250,w-100,6);c.fill();q=DIG[:n];c.set_font_face(font('mono'));c.set_font_size(58);c.move_to(50,222);c.set_source_rgba(1,1,1,1);c.show_text(' '.join(q[i:i+4] for i in range(0,len(q),4)))
     for i,k in enumerate('123456789 0 '):
         if k==' ':continue
         x,y=w/2+226*(i%3-1),358+172*(i//3);hot=n>0 and DIG[n-1]==k;c.new_path();c.arc(x,y,76,0,7);c.set_source_rgba(*((1,.5,.18,.95) if hot else (1,.8,.75,.13)));c.fill();c.set_font_face(font('rd'));c.set_font_size(84);e=c.text_extents(k);c.move_to(x-e[4]/2,y+30);c.set_source_rgba(1,.96,.93,1);c.show_text(k)

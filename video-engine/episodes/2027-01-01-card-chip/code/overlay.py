@@ -88,6 +88,7 @@ def source(c,t,sc,cb):
         if k==sc and t>=q:s,t0=v,q
     if sc=='S1a':                                        # the light under the plate is behind this line at first
         q=.72*(1-smooth((t-.5)/.8));g=C.LinearGradient(0,1440,0,1690);[g.add_color_stop_rgba(p,.03,0,.01,v*q) for p,v in((0,0),(.30,1),(.62,1),(1,0))];cb.set_source(g);cb.rectangle(0,1440,1080,250);cb.fill()
+    if not s:return
     a=ease((t-t0)/.22) if t>.3 and sc!='S1b' else 1;L=s.split('\n');z=33
     for i,l in enumerate(L):q=tw(c,l,'rr',z);zz=z*min(1,968/q);q=tw(c,l,'rr',zz);put(c,l,540-q/2,1562-41*(len(L)-1-i),'rr',zz,WH,a*.95,.95)
 def chunks():
