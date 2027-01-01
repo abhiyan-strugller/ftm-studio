@@ -166,7 +166,7 @@ def streams(im,s,z,t,t0,a=1.,top=1.,hide=()):
     for cx,cy,rx,ry,h in hide:m*=1-h*np.exp(-(((I.xx-cx)/rx)**4+((I.yy-cy)/ry)**4))      # the light dies away behind letters
     return im+(lit-im)*m[...,None]
 def fx_S10a(im,z,t):
-    t0=B['S10a'];x,y,d=I.point('S10a','mid',t);c=w_('l9a','code')+.02;v=sm(t,c-.12,c+.22);im=streams(im,'S10a',z,t,t0,1-sm(t,E['S10a']-.5,E['S10a']),1.,((540,300,700,250,1.),(x,y-70,520,205,.97*v)));u=sm(t,E['S10a']-.30,E['S10a']+.12);im=shade(im,x,y-70,470,190,.72*sm(t,c-.2,c+.2)*(1-u));return codepic(im,x+(540-x)*u,(y-70)+(960-y+70)*u,110*(1-.62*u),t,c)
+    t0=B['S10a'];x,y,d=I.point('S10a','mid',t);c=w_('l9a','code')+.02;v=sm(t,c-.12,c+.22);im=streams(im,'S10a',z,t,t0,1-sm(t,E['S10a']-.5,E['S10a']),1.,((540,300,700,250,1.),(x,y-70,520,205,.97*v)));u=sm(t,E['S10a']-.30,E['S10a']+.12);im=shade(im,x,y-70,470,190,.72*sm(t,c-.2,c+.2)*(1-u));im=shade(im,540,310,680,230,.55*sm(t,t0,t0+.3));return codepic(im,x+(540-x)*u,(y-70)+(960-y+70)*u,110*(1-.62*u),t,c)
 def fx_S14(im,z,t):
     x,y,d=I.point('S14','mid',t);T=(w_('l13','never')-.35,w_('l13','gives')+.02,w_('l13','answer')-.20);im=shade(im,540,780,560,330,.70);k=max([i for i in range(3) if t>=T[i]],default=0);n=sum(sm(t,T[i]-.1,T[i]+.1) for i in(1,2));im=streams(im,'S14',z,t,T[k]-.52,1.,.84,((540,960-95*n,760,130+95*n,.96),(540,300,700,250,1.)))
     for i in range(3):
