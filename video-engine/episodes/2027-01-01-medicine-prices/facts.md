@@ -44,3 +44,7 @@ Checked 2027-01-01, 05:14 to 05:18 Edmonton, in two passes with differently word
 - The inhaler shown is an invented L-shaped spray inhaler. The real Trelegy Ellipta is a dry powder inhaler with another shape and it gives no spray cloud. On screen for more than 4 seconds: "Example inhaler, not the real one". The pens are marked as examples, too.
 - Labels show only grey bars, coins are invented and say SPECIMEN. "AI illustration" is on every frame.
 - People with low income get Extra Help and pay much less. Left out of the film, named in the caption.
+
+## Third pass, independent (done by the session that started this build, other searches)
+- Every line of the script stands: $175 against the $654 list price of 2024 (CMS table hosted by NORC, AMCP, Kiplinger), $615 to $700 and $2,100 to $2,400 (Optum, Newsweek, AHA), 15 drugs from January 1 with no delay or block reported, fixed copay may see no change (American Action Forum), Canadian generics on sale since May 2026 (Health Canada, CTV, Global News).
+- Ozempic: the $274 price applies, the separate $245 deal is on hold for Medicare. We still name no price for it.
