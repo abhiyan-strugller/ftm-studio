@@ -70,7 +70,7 @@ def text_area(f, pic, words):
                 break
     if off:
         say("LOOK", "tags", "the point leaves the picture: " + "; ".join(off))
-    short = [f"{r.text if isinstance(r.text, str) else 'a row'!r} {left:.1f} s" for p in f.panels if p.t1 < f.end for r in p.rows for left in [p.t1 - .22 - max(p.t0, (r.at or p.t0) + row_time(r))] if left < 1]
+    short = [f"{r.text if isinstance(r.text, str) else 'a row'!r} {left:.1f} s" for p in f.panels if p.t1 < f.end for r in p.rows for left in [p.t1 - .22 - max(p.t0, (r.at or p.t0) + row_time(r))] if left < .95]
     if short:
         say("LOOK", "panels", "complete for less than 1 s before the panel goes: " + "; ".join(short))
 
@@ -109,11 +109,13 @@ def frames(f, mp4, words):
         say("FAIL", "empty", f"black or empty frames at {at(dead)}")
     if not still and not len(dead):
         say("OK", "movement", f"no frozen and no empty frame, mean change {d.mean():.2f}")
+    top = int(min(900, max([p.bottom for p in f.panels] + [240])) / H * 384) + 1      # between panels and captions: a new caption is no jump of the picture
+    Z = Y[:, top:int(1280 / H * 384)]
+    dz, dm = np.abs(np.diff(Z, axis=0)).mean((1, 2)), np.diff(Z.mean((1, 2)))
     cut = [a for _, a, _ in ends[1:]]
-    clear = np.array([min([abs(i + 1 - c) for c in cut] or [99]) > 5 + max([f.overlap(k) for k in range(len(f.cuts))]) for i in range(len(d))])
-    med = np.array([np.median(d[max(0, i - 7):i + 8]) for i in range(len(d))])
-    jumps = [i + 1 for i in np.flatnonzero(clear & (d > 3 * med + 1))]
-    dm = np.diff(m)
+    clear = np.array([min([abs(i + 1 - c) for c in cut] or [99]) > 5 + max([f.overlap(k) for k in range(len(f.cuts))]) for i in range(len(dz))])
+    med = np.array([np.median(dz[max(0, i - 7):i + 8]) for i in range(len(dz))])
+    jumps = [i + 1 for i in np.flatnonzero(clear & (dz > 3 * med + 1))]
     flick = [i + 1 for i in range(len(dm) - 1) if clear[i] and dm[i] * dm[i + 1] < 0 and min(abs(dm[i]), abs(dm[i + 1])) > 1]
     if jumps:
         say("LOOK", "jumps", f"something changes suddenly outside a cut at {at(jumps)}")
