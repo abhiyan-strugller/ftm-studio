@@ -21,7 +21,7 @@ REC=[(B['S1b'],E['S1b'],[N("12 coins",330,B['S1b']+.02,WH),N("every second, one 
  (B['S3'],E['S3'],[R_("punched from a strip",60,w0('l4','punched'),GY),N("one flat blank",160,w0('l4','flat'),WH)]),
  (B['S4'],E['S4'],[N("heat makes it soft",140,w0('l5a','heat'),CU)]),
  (B['S5'],E['S5'],[R_("squeeze the edge",60,w0('l5b','squeezes'),GY),N("up comes a rim",160,w0('l5b','up'),WH)]),
- (B['S6'],s_('l6b')-.10,[N("into a steel ring",150,w0('l6a','drops'),WH)]),(s_('l6b')-.10,E['S6'],[N("two dies",190,s_('l6b')-.05,WH),R_("the stamps that carry the design",56,w0('l6b','above'),GY)]),
+ (B['S6'],s_('l6b')-.10,[N("into a steel ring",150,w0('l6a','drops'),WH)]),(s_('l6b')-.10,E['S6'],[N("two dies",190,s_('l6b')-.05,WH)]),
  (B['S7'],E['S7'],[N("35 to 100 tons",190,Z.HIT1-.06,WH),R_("metric tons, depending on the coin",54,Z.HIT1+.10,GY)]),
  (B['S8'],s_('l8b')-.10,[N("nothing melts",180,w0('l8a','nothing'),WH)]),(s_('l8b')-.10,E['S8'],[N("solid metal flows",154,w0('l8b','solid'),CU),R_("up into every line of the die",58,w0('l8b','into'),WH)]),
  (B['S9'],s_('l9b')-.10,[N("the ring makes the edge",120,w0('l9a','ring'),WH)]),(s_('l9b')-.10,E['S9'],[N("119 ridges",220,w0('l9b','119'),WH),R_("on a US quarter",60,w0('l9b','119')+.25,GY)]),
@@ -101,7 +101,7 @@ def tags(c,t,sc,pt):
     """a square on the part, a line that first runs up or down (the axis of the press), then to the word"""
     for (s,p,a,b_,txt,dx,dy,col) in TAGS:
         if s!=sc or not a<=t<b_:continue
-        k=min(ease((t-a)/.26),ease((b_-t)/.14));ax,ay=pt(s,p,t)[:2];z=46;q=tw(c,txt,'rd',z);cx=min(1028-q/2,max(56+q/2,ax+dx));cy=min(1318,max(560,ay+dy));up=cy>ay;ey=cy-44 if up else cy+15;side=abs(cx-ax)>q/2+26
+        k=min(ease((t-a)/.26),ease((b_-t)/.14));ax,ay=pt(s,p,t)[:2];ay=min(ay,1338) if p=='lo' else ay;z=46;q=tw(c,txt,'rd',z);cx=min(1028-q/2,max(56+q/2,ax+dx));cy=min(1318,max(560,ay+dy));up=cy>ay;ey=cy-44 if up else cy+15;side=abs(cx-ax)>q/2+26
         if side:ey=cy-16;ex=cx-q/2-14 if cx>ax else cx+q/2+14
         c.set_line_cap(1);c.set_line_join(1)
         for lw,cl in((8,(.015,0,.03,.35*k)),(2.6,(*col,k))):

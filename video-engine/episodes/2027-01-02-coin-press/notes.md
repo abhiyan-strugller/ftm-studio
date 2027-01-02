@@ -53,3 +53,10 @@ Composing runs next to the render (one process, low priority) and needs about 10
 
 ## When it is finished
 out/coin-press.mp4, out/check.txt, out/sheet_seconds_*.jpg (one picture per second), out/sheet_cuts_*.jpg (both sides of every cut).
+
+## After the build (main session, 03:40 to 03:55)
+- Looked at every second, both sides of every cut and six strips of neighbouring pictures: no smears, no ghosts.
+- One fault: in S6 the line of the tag "lower die" ran into the caption, and the line of "upper die" through a subline that stood there for only half a second. Fixed in `code/overlay.py` (the square of "lower die" never goes below 1338, subline taken out). Only the stretches 521 and 578 were composed again: move `frames/part_521.mp4` and `frames/part_578.mp4` away, run `code/driver.py` (under two minutes), then `code/finish.sh` and the checks.
+- `check.py safe` cannot see a tag that lies on a caption. Look at every tag whose part moves down.
+- The Agent call went to the background although the foreground was asked for. The main session stayed awake with short waits and used them for its own fact check and a look at the stills, which found the 100 tons title and four misplaced words before the big render.
+- **Result.** out/coin-press.mp4: 76.67 s, 69.4 MB, 6.96 Mbps video, -14.2 LUFS, peak -2.7 dB, 215 of 215 words, strobe check passed. Published at 03:51 for 2027-01-03 12:00.
