@@ -11,8 +11,8 @@ HIT0=1.20                                                   # the opening strike
 PUN=w_('l4','punched')+.10;HIT1=e_('l7')+.42;F0,F1=w_('l8b','solid')-.15,w_('l8b','every')+.35
 LF0,LF1=B['S9']+.25,w_('l9b','119')+.1
 GRAB=w_('l15b','grabs')+.05;LOST=w_('l14b','lost')-.05;GO=w_('l13','goes')-.15;PAY=w_('l12','25¢')-.45;BITE=w_('l16a','keep')-.1;BACK_=w_('l16b','ask')+.05
-def dense(k):return dict(S2=[(B['S2']-.2,B['S2']+1.5)],S3=[(PUN-.25,PUN+.35)],S7=[(HIT1-.16,HIT1+.20)],S16=[(GRAB-.05,GRAB+.45)],S1a=[(HIT0-.20,HIT0+.14)],S13=[(GO,GO+1.9)],S14=[(LOST,LOST+1.35)]).get(k,())
-DN=dict(S2=3,S3=2,S7=1,S16=2,S1a=1,S13=3,S14=2)
+def dense(k):return dict(S2=[(B['S2']-.2,B['S2']+1.5)],S3=[(PUN-.25,PUN+.35)],S7=[(HIT1-.16,HIT1+.20)],S16=[(GRAB-.05,GRAB+.45)],S1a=[(HIT0-.20,HIT0+.14)],S12=[(PAY,PAY+1.0)],S13=[(GO,GO+1.9)],S14=[(LOST,LOST+1.35)]).get(k,())
+DN=dict(S12=2,S2=3,S3=2,S7=1,S16=2,S1a=1,S13=3,S14=2)
 def keys(k):
     a,b=SHOT[k]
     if k=='S1b':return [(a+i)/30 for i in range(12)]            # twelve moments of one stroke; the film averages them (draw.real)

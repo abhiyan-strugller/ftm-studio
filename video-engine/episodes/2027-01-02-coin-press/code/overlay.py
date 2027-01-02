@@ -46,7 +46,6 @@ TAGS=[('S2','fly',s_('l3b')-.3,w_('l3b','follow')-.1,"flywheel",150,-170,WH),('S
  ('S14','five',w_('l14b','nickel'),E['S14']-.1,"worth 5¢",60,-130,IC),
  ('S15','core',w_('l15a','mostly')-.1,E['S15']-.08,"steel",130,230,WH),('S15','skin',w_('l15a','winnipeg')+.1,E['S15']-.08,"nickel and copper skin",-30,-230,CU),
  ('S16','ca',B['S16']+.35,E['S16']-.1,"newer Canadian quarter",0,200,IC),('S16','us',w_('l15b','american')-.3,E['S16']-.1,"US quarter",0,150,CU),
- ('S17','fee',w_('l16a','3¢')-.1,w_('l16b','ask')-.15,"3¢",255,-190,CO),
  ('S18','t0',w_('l17','towers')+.1,w_('l17','market')+.5,"relay tower",250,70,WH)]
 TOP=226
 LH=lambda l:l[1]*(1.24 if l[4]=='rr' else .98)

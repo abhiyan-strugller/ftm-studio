@@ -93,7 +93,7 @@ def fx_S18(im,z,t):
 @functools.lru_cache(None)
 def _m(i):return (np.load(I.pf('S1b',i))['c'].astype(np.float32)/65535)**2
 @functools.lru_cache(12)
-def _avg(p):w=(.45,.8,1.,1.,1.,1.,1.,.8,.45);return np.sqrt(sum(k*_m((p+j)%12) for j,k in enumerate(w))/sum(w)).astype(np.float32)
+def _avg(p):w=(.7,1.05,1.25,1.25,1.25,1.25,1.25,1.05,.7,.25,.25,.25);return np.sqrt(sum(k*_m((p+j)%12) for j,k in enumerate(w))/sum(w)).astype(np.float32)
 def real(t):
     n=int(round((t-B['S1b'])*30));z=I.key('S1b',0)[1];return _avg(5*n%12).copy(),z
 PURE={}
