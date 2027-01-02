@@ -1,0 +1,10 @@
+# Production prompt: "What a quarter really costs to make"
+**World.** A press hall at blue hour. Violet-indigo air, blackened tool steel, dies polished like mirrors, a press body in midnight-violet lacquer. The one warm thing is copper: the raw heart of the disc, seen in every cut. Everything is invented; the coin is our own design (a keyhole in a twelve-ray star, SPECIMEN around it).
+**Grade.** Shadows deep indigo, lights cool ice-white, accents coral and copper. No green, no brass, no cream.
+**Type.** Big Shoulders Bold, tall and narrow like stamped plates, for numbers and headings; Instrument Sans for captions and small notes. Ice white, copper, coral; gains are ice blue. Sentence case only.
+**Camera.** The camera obeys the axis of the press. Everything happens up and down: slow lifts and sinks, small orbits round one vertical line, long lens, shallow focus. Soft joins are a vertical whip, like the ram passing the lens. The coin stays near the middle of the frame, so the eye never searches.
+**Cutaways.** Die, ring and disc are cut in half like a cake. Like the cut-open engines in a museum, every cut steel face is painted coral red; the disc itself shows its sandwich, copper between two silver layers. When the die comes down the sandwich bends and climbs into the engraving while you look at it.
+**Time.** Real speed once, for two seconds, as an honest blur (twelve and a half strikes a second averaged over each picture, calm and dark, no flicker). Then one strike stretched over several seconds.
+**Force.** Arrows of light that grow with the load, a shiver through the steel, a ring of pressure running outwards.
+**Sound.** Made of the machine: a deep press stroke as the kick, coin clinks as hi-hats, a rubbery bass and a soft electric piano in D minor, 100 beats a minute. Everything drops to half speed when time slows, and there is silence just before the strike.
+**Opening.** A coral shutter marked as our own "restricted access" animation splits, a die comes down on one small disc, and "100 metric tons" fills the picture from the very first frame.
