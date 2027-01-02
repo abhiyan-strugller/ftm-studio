@@ -4,10 +4,16 @@ Replaces the old intraday card+reel system. 4 videos a day, fully automatic. Abh
 
 | Build run (Edmonton) | Makes | Posts at |
 |---|---|---|
-| 21:10 | EDUCATION | tomorrow 12:00 |
-| 00:10 | EDUCATION | today 20:00 |
+| 21:10 | EDUCATION | next free 12:00 or 20:00 |
+| 10:10 | EDUCATION | next free 12:00 or 20:00 |
 | 05:10 | NEWS | today 08:00 |
 | 14:10 | NEWS | today 17:00 |
+| 03:10 | BACKUP (education, only if needed) | next free 12:00 or 20:00 |
+
+## Backup: education stays two videos ahead (Abhiyan, 2027-01-01)
+A build that dies must not leave a slot empty, so education is made before it is needed: two finished videos wait for future slots (a full day). News is never made ahead, it goes stale.
+- **03:10 backup run:** count education rows in topics.csv that are `queued` with a slot still in the future, plus rows `building` by a live run. Two or more: build nothing, reply with one line and end. No agent, no setup. Fewer: this run makes one education video (finish a dead or waiting one first).
+- The 21:10 and 10:10 runs always make one, for the next free slot. They are no longer three hours apart: on Dec 31 and Jan 1 the second education build shared the 5-hour limit with the first and died.
 
 A separate laptop task puts finished videos into Post Planner (04:40 and 13:40 it also collects story leads from X).
 
@@ -18,7 +24,7 @@ Every video lost so far was lost to the account's usage limits, never to a bug: 
 3. **Nothing finished lives only on this machine.** Text and code go to the work branch after every milestone; `unattended.py` saves the finished film itself and writes into topics.csv where it is.
 
 ## One build run makes ONE video
-Pick the row from the current Edmonton hour (21 -> education for tomorrow 12:00; 0 -> education 20:00; 5 -> news 08:00; 14 -> news 17:00). Run at any other hour: build the next row whose video is missing. Slot already READY or claimed by a live run: EDUCATION takes the next free 12:00 or 20:00 with the next topic; NEWS stops and says so.
+Pick the row from the current Edmonton hour (21 or 10 -> education, next free slot; 3 -> backup; 5 -> news 08:00; 14 -> news 17:00). Run at any other hour: build the next row whose video is missing. Slot already READY or claimed by a live run: EDUCATION takes the next free 12:00 or 20:00 with the next topic; NEWS stops and says so.
 
 1. Clone ftm-studio. `git log`, `video-engine/topics.csv` and `videos/queue.txt` in ftm-media show what exists. Then **finish what is waiting, it takes minutes and does not count as this run's video**:
    - Row says "film finished ... saved on ftm-media branch X", no READY line, older than 45 minutes: `python3 video-engine/unattended.py fetch <episode> X`, look at it, FEEL.md check, publish it in its slot or the next free 12:00 / 20:00.
