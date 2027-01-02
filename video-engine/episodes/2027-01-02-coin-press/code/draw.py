@@ -89,11 +89,11 @@ def fx_S18(im,z,t):
             g=v-k
             if 0<g<1.6:x=I.proj('S18',t,[T[k]])[0];i.dot(x,max(3,150./x[2]*(1+.5*g)),ICE,.55*(1-g/1.6)**2)
     P=I.proj('S18',t,T);i.line(P,(.35,.48,.75),2.,.5);return i.on(im,.95)
-# ---------------- real speed, honest: 12.5 strikes a second are 5 of our 12 moments per film picture; every picture is the average of the moments its shutter sees
+# ---------------- real speed, honest: 12.5 strikes a second are 5 of our 12 moments per film picture; every picture is the average of the moments its shutter sees (shutter open for a picture and a half, so nothing flickers)
 @functools.lru_cache(None)
 def _m(i):return (np.load(I.pf('S1b',i))['c'].astype(np.float32)/65535)**2
 @functools.lru_cache(12)
-def _avg(p):w=(.7,1.,1.,1.,1.,.7);return np.sqrt(sum(k*_m((p+j)%12) for j,k in enumerate(w))/sum(w)).astype(np.float32)
+def _avg(p):w=(.45,.8,1.,1.,1.,1.,1.,.8,.45);return np.sqrt(sum(k*_m((p+j)%12) for j,k in enumerate(w))/sum(w)).astype(np.float32)
 def real(t):
     n=int(round((t-B['S1b'])*30));z=I.key('S1b',0)[1];return _avg(5*n%12).copy(),z
 PURE={}

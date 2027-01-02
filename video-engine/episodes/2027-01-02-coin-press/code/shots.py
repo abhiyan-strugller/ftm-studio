@@ -11,8 +11,8 @@ HIT0=1.20                                                   # the opening strike
 PUN=w_('l4','punched')+.10;HIT1=e_('l7')+.42;F0,F1=w_('l8b','solid')-.15,w_('l8b','every')+.35
 LF0,LF1=B['S9']+.25,w_('l9b','119')+.1
 GRAB=w_('l15b','grabs')+.05;LOST=w_('l14b','lost')-.05;GO=w_('l13','goes')-.15;PAY=w_('l12','25¢')-.45;BITE=w_('l16a','keep')-.1;BACK_=w_('l16b','ask')+.05
-def dense(k):return dict(S2=[(B['S2']-.2,B['S2']+1.5)],S3=[(PUN-.25,PUN+.35)],S7=[(HIT1-.16,HIT1+.20)],S16=[(GRAB-.05,GRAB+.45)],S1a=[(HIT0-.20,HIT0+.14)],S12=[(PAY,PAY+1.2)]).get(k,())
-DN=dict(S2=3,S3=2,S7=1,S16=2,S1a=1,S12=3)
+def dense(k):return dict(S2=[(B['S2']-.2,B['S2']+1.5)],S3=[(PUN-.25,PUN+.35)],S7=[(HIT1-.16,HIT1+.20)],S16=[(GRAB-.05,GRAB+.45)],S1a=[(HIT0-.20,HIT0+.14)],S13=[(GO,GO+1.9)],S14=[(LOST,LOST+1.35)]).get(k,())
+DN=dict(S2=3,S3=2,S7=1,S16=2,S1a=1,S13=3,S14=2)
 def keys(k):
     a,b=SHOT[k]
     if k=='S1b':return [(a+i)/30 for i in range(12)]            # twelve moments of one stroke; the film averages them (draw.real)
@@ -69,7 +69,7 @@ def S1b():
 def phi2(t):d=max(0,t-B['S2']+.2);return TAU*(.10+.10*d+.46*(1-math.exp(-1.5*d))/1.5)
 def S2():
     room(1.,.9,s=2.6,z=2.,strips=9);floor(-4.4);ram=press(phi2);front_set();u=cyl('ud',.62,.70,(0,0,0),mirror(),.03);move(u,lambda t:dict(loc=(0,-.1,ram(t)-2.37)));c=coin('c','rim',n=60,na=300);c.scale=(.66,)*3;c.location=(0,-.1,.44)
-    e=E['S2'];b=B['S2'];cam([(b-.4,(2.2,-25.5,3.6,0,0,1.75)),(b+1.5,(-5.5,-21.5,5.4,0,0,2.6)),(e+.5,(-3.2,-8.2,2.55,0,-.1,.95))],50);P('fly',(-2.3,2.2,CZ0+2.6));P('crank',(0,-.7,CZ0));P('disc',(-.55,-.35,.55))
+    e=E['S2'];b=B['S2'];cam([(b-.4,(2.2,-25.5,3.6,0,0,1.75)),(b+1.5,(-5.5,-21.5,5.4,0,0,2.6)),(e+.5,(-3.2,-8.2,2.55,0,-.1,.95))],50);P('fly',(-1.75,2.25,CZ0-2.74));P('crank',(0,-.7,CZ0));P('disc',(-.55,-.35,.55))
 # 3 the strip
 PT=2.34
 def S3():
@@ -139,31 +139,33 @@ def S10():
 PC=.62;TILT=math.radians(68)
 def well(i):return ((i%5-2)*PC,(2-i//5)*PC)
 def chipmat(kind):
-    if kind=='cu':return metal('cu',COP,(.16,.30))
+    if kind=='cu':return metal('cu',(.82,.27,.10),(.30,.42))
     if kind=='co':return lacq('chipc',(.95,.085,.045),.2)
-    m=metal('ic',(.80,.86,.95),(.10,.22));m.set(Emission_Color=(.45,.70,1.),Emission_Strength=.16);return m
+    m=metal('ic',(.80,.86,.95),(.28,.40));m.set(Emission_Color=(.45,.70,1.),Emission_Strength=.16);return m
 def chip(par,mat,i,fn,a0=0,a1=TAU):
     q=np.array([0,.70,.75,.79,.84,.95,1.]);z=np.array([.085,.085,.085,.105,.105,.105,.090]);o=solid('chip',q*.262,z,np.array([0,0,0,0,0,0,.012]),(mat,)*3,a0,a1,96 if a1-a0>6 else 64,1);o.data.set_sharp_from_angle(angle=.5);kid(o,par);x,y=well(i);move(o,lambda t:(lambda d:dict(loc=(x+d[0],y+d[1],.02+d[2]),**({'rot':d[3]} if len(d)>3 else {})))(fn(t)));return o
 def tray(slot=False):
-    T_=empty();T_.rotation_euler=(TILT,0,0);vi=lacq('tv');kid(box('tray',(3.62,3.62,.30),(0,0,-.16),vi,.10,4),T_);tr=torus('w',.285,.022,(0,0,0),metal('wm',(.42,.44,.55),(.2,.3)),(0,0,0),48,8);w=merge('wells',tr,[Matrix.Translation((*well(i),0)) for i in range(25)],metal('wm2',(.42,.44,.55),(.2,.3)));bpy.data.objects.remove(tr);kid(w,T_)
+    light((-.6,-9.5,6.6),(0,0,0),(8,5),190,WHT);T_=empty();T_.rotation_euler=(TILT,0,0);vi=lacq('tv');kid(box('tray',(3.62,3.62,.30),(0,0,-.16),vi,.10,4),T_);tr=torus('w',.285,.022,(0,0,0),metal('wm',(.42,.44,.55),(.2,.3)),(0,0,0),48,8);w=merge('wells',tr,[Matrix.Translation((*well(i),0)) for i in range(25)],metal('wm2',(.42,.44,.55),(.2,.3)));bpy.data.objects.remove(tr);kid(w,T_)
     if slot:
         kid(box('bank',(3.62,.62,1.5),(0,2.42,.35),vi,.10,4),T_);kid(box('lip',(3.0,.06,.07),(0,2.085,.62),emit('lip',(.55,.78,1.),2.2),.02),T_);kid(box('hole',(2.9,.03,.34),(0,2.108,.40),emit('hole',(.02,.03,.08),1.),0),T_)
     return T_
-def drop(t,t0,d=.55,h=2.6,dy=.5):u=sm(t,t0,t0+d);return (0,dy*(1-u),h*(1-u)**1.3+(0 if u<1 else 0))
+def drop(t,t0,d=.50):
+    """a cent is pushed up out of its well, a little too high, and settles: no jump into the picture, so nothing tears in between"""
+    return (0,0,-.16+.42*sm(t,t0,t0+d*.55)-.26*sm(t,t0+d*.50,t0+d))
 off=(0,0,60.)
 CST=14.53;FC=TAU*.53
 def traycam(k,a,b):drift(k,a,b,50)
 def S11():
     room(1.,1.);floor(-2.4);T_=tray();cu=chipmat('cu');t0,t1=w_('l11b','quarter')-.1,w_('l11b','14.5¢')+.75;g=lambda i:t0+(t1-t0)*i/14.
-    for i in range(14):chip(T_,cu,i,lambda t,i=i:off if t<g(i)-.02 else drop(t,g(i)))
-    chip(T_,cu,14,lambda t:off if t<g(14)-.02 else drop(t,g(14)),math.pi/2-FC,math.pi/2)
+    for i in range(14):chip(T_,cu,i,lambda t,i=i:drop(t,g(i)))
+    chip(T_,cu,14,lambda t:drop(t,g(14)),math.pi/2-FC,math.pi/2)
     c=coin('big','struck',n=170,na=952);b=B['S11'];s1=t0+.25;kid(c,T_);move(c,lambda t:(lambda u:dict(loc=(0,-.1+.3*u+3.9*u*u,.95+.9*u),rot=(-.10+.25*u,.12*math.sin((t-b)*1.1),.20*(t-b)),scale=(1.28,)*3))(sm5(t,s1-.75,s1+.55)))
     traycam('S11',(-1.0,-11.6,2.0,0,0,.28),(.55,-11.0,2.3,0,0,.28));P('t',(0,0,.1),T_)
 def S12():
     room(1.,1.);floor(-2.4);T_=tray();cu,ic=chipmat('cu'),chipmat('ic');z=lambda t:(0,0,0)
     for i in range(14):chip(T_,cu,i,z)
     chip(T_,cu,14,z,math.pi/2-FC,math.pi/2);g=lambda i:PAY+.05*(i-14)
-    for i in range(14,25):chip(T_,ic,i,lambda t,i=i:off if t<g(i)-.02 else drop(t,g(i),.50,2.4,-.6),*((math.pi/2,math.pi/2+TAU-FC) if i==14 else (0,TAU)))
+    for i in range(14,25):chip(T_,ic,i,lambda t,i=i:drop(t,g(i)),*((math.pi/2,math.pi/2+TAU-FC) if i==14 else (0,TAU)))
     traycam('S12',(2.6,-11.0,2.6,0,0,.28),(1.2,-10.6,2.5,0,0,.28));P('ex',(*well(18),.15),T_)
 def S13():
     room(1.,1.);floor(-2.4);T_=tray(True);cu,ic=chipmat('cu'),chipmat('ic');z=lambda t:(0,0,0);LU_=w_('l13','10¢')-.15
@@ -172,16 +174,16 @@ def S13():
     for i in range(14,25):
         x,y=well(i);r=(i//5);k=(24-i) if 0 else (i-14)
         def f(t,x=x,y=y,k=k):
-            a=.42*sm(t,LU_+.03*k,LU_+.5+.03*k);t0=GO+.085*k;u=sm(t,t0,t0+.95);return (0,(2.95-y)*u,a+.10*math.sin(math.pi*u)) if u<1 else off
+            a=.42*sm(t,LU_+.03*k,LU_+.5+.03*k);t0=GO+.085*k;u=sm(t,t0,t0+.95);return ((-x*.12)*u,(2.46-y)*u,a+.10*math.sin(math.pi*u))
         chip(T_,ic,i,f,*((math.pi/2,math.pi/2+TAU-FC) if i==14 else (0,TAU)))
     traycam('S13',(-2.2,-12.4,2.7,0,0,.62),(-.6,-11.9,2.5,0,0,.66));P('ex',(*well(21),.5),T_);P('slot',(-1.2,2.10,.62),T_)
 def S14():
-    room(1.,1.05);floor(-2.4);T_=tray();cu,co,ic=chipmat('cu'),metal('cl',COP,(.16,.30)),chipmat('ic');warmup(co,(1.,.06,.03),lambda t:.85*sm(t,LOST-.25,LOST+.10));t0=s_('l14a')+.15;t1=w_('l14a','13¢')+.3;g=lambda i:t0+(t1-t0)*i/13.
+    room(1.,1.05);floor(-2.4);T_=tray();cu,co,ic=chipmat('cu'),metal('cl',(.82,.27,.10),(.30,.42)),chipmat('ic');warmup(co,(1.,.06,.03),lambda t:.85*sm(t,LOST-.25,LOST+.10));t0=s_('l14a')+.15;t1=w_('l14a','13¢')+.3;g=lambda i:t0+(t1-t0)*i/13.
     for i in range(14):
-        k=i-5;f0_=lambda t,i=i:off if t<g(i)-.02 else drop(t,g(i),.5)
+        k=i-5;f0_=lambda t,i=i:drop(t,g(i))
         def f(t,i=i,k=k,f0_=f0_):
             if i<5 or t<LOST:return f0_(t)
-            s=max(0,t-LOST-.05*k);return (0,-.9*s*s*1.6,1.1*sm(s,0,.5)) if s<1.9 else off
+            s=min(2.2,max(0,t-LOST-.05*k));return (0,-1.15*s*s-.3*sm(s,0,.4),.9*sm(s,0,.45))
         chip(T_,cu if i<5 else co,i,f,*((math.pi/2-TAU*.31,math.pi/2) if i==13 else (0,TAU)))
     traycam('S14',(1.9,-11.4,2.5,0,0,.28),(-.4,-10.8,2.2,0,0,.28));P('five',(*well(0),.15),T_)
 # 15 steel inside
