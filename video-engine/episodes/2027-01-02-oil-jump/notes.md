@@ -14,3 +14,15 @@
 - Spoken line: code/lines.json (and SHOW in code/timeline.py if it has numbers), `$PY code/voice.py x <line id>`, `$PY code/timeline.py`, `$PY code/audio.py > audio/mix_report.txt`, then `rm frames/part_*` and the three scripts above. About 10 minutes.
 - Picture: the shot in code/scenes.py, `rm frames/s/<shot>.png`, `sh code/final.sh <its entry in code/shots.txt>`, then its parts as above.
 - Single frames before building: `sh code/st.sh frames/t/a.jpg 800 <frame> <frame> ...`
+
+# Publishing (05:49 Edmonton, 39 minutes after the start)
+- Published file: out/oil-jump.mp4, sha256 5aa43fad, 54.7 s, 33.2 MB, 4.6 Mbps video (CRF 17, maxrate 4600k), -14.1 LUFS, true peak -2.5 dBTP, voice 11 dB above music, 173 of 173 words in both recognisers.
+- Clock: claimed 05:12, build agent 05:15, script 05:22, first finished stills 05:27, unattended build 05:40, film ready 05:47, published 05:49.
+- The main session checked along the way instead of only at the end, and every find was free to fix at that point: the script before the voice ("rocket" right after strikes on Iran), the first stills (white rim, feather like a net), the small print in code/overlay.py against facts.md (one badge said something that no source said). Reading the small print is worth it, pictures do not show a wrong claim.
+- The agent was started for the foreground, this machine ran it in the background again.
+- The voice is the Kokoro fallback. Nobody has listened to it, only recognisers and level meters have.
+
+# Leads left for the next news run (not checked to our standard)
+- US import tax on Canadian cars and car parts from 25 % to 35 %, signed Dec 31, said to start about a week later; for cars that follow the trade agreement only the non-US content counts (CNN, NBC, ABC, Fox Business). Close to copper-wall of Dec 31, so check the three-day rule.
+- Since Jan 1: 16 states raised the minimum wage; the IRS charges 8 % instead of 7 % on unpaid tax from January to March.
+- Oil trades again on Sunday at 6 p.m. New York time. A follow-up needs real prices, not guesses.
