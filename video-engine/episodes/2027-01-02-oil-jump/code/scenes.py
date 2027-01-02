@@ -50,7 +50,7 @@ def drumpaint(col=(.66,.37,.035)):
 def wet(seed=0.,scale=1.,lvl=.50):
     """old concrete after rain: pores, stains, water lying in the low spots"""
     m=Mat('wet');big=m.noise(1.15*scale,6,.55,.35,m.co((1,1,1),(0,0,0),'Object',(seed,seed*.7,0)));pu=m.ramp(big,[(lvl,0.),(lvl+.035,1.)]);dm=m.ramp(big,[(lvl-.16,0.),(lvl,1.)]);f=m.noise(60,9,.75);g=m.noise(420,4,.8);st=m.ramp(m.noise(3.2,8,.7,.8),[(.3,.62),(.7,1.14)]);c=m.mix(1,m.ramp(m.math('ADD',m.math('MULTIPLY',f,.6),m.math('MULTIPLY',g,.4)),[(.3,(.105,.102,.098)),(.7,(.255,.25,.24))]),st,'MULTIPLY');c=m.mix(dm,c,m.mix(1,c,(.42,.43,.45),'MULTIPLY'));jw=m.noise(1.1,7,.7,0,m.co((1,1,1),(0,0,0),'Object',(4.,2.,0)));cr=m.ramp(m.math('ABSOLUTE',m.math('SUBTRACT',jw,.5)),[(.0,0.),(.0022,1.)]);c=m.mix(m.math('ADD',cr,m.ramp(m.noise(.9,3),[(.45,1.),(.55,0.)]),True),(.03,.03,.03),c)
-    h=m.math('MULTIPLY',m.math('ADD',f,m.math('MULTIPLY',g,.5)),m.math('SUBTRACT',1.,pu));m.set(Base_Color=c,Roughness=m.mix(pu,m.mix(dm,(.78,.78,.78),(.30,.30,.30)),(.015,.015,.015)),IOR=1.36,Normal=m.bump(h,.55,.0035,m.bump(m.noise(7,2),m.p.inputs['Metallic'].default_value+.012,.004)));return m
+    m.pu=pu;h=m.math('MULTIPLY',m.math('ADD',f,m.math('MULTIPLY',g,.5)),m.math('SUBTRACT',1.,pu));m.set(Base_Color=c,Roughness=m.mix(pu,m.mix(dm,(.78,.78,.78),(.30,.30,.30)),(.015,.015,.015)),IOR=1.36,Normal=m.bump(h,.55,.0035,m.bump(m.noise(7,2),m.p.inputs['Metallic'].default_value+.012,.004)));return m
 def brickwall(col=(.33,.34,.33)):
     """painted blockwork with the paint coming off"""
     m=Mat('bw');q=m.n.new('ShaderNodeTexBrick');m.l.new(m.co((1,1,1),(rad(90),0,0)),q.inputs['Vector']);q.inputs['Scale'].default_value=1.;q.inputs['Brick Width'].default_value=.40;q.inputs['Row Height'].default_value=.20;q.inputs['Mortar Size'].default_value=.008;q.inputs['Mortar Smooth'].default_value=.3;q.inputs['Color1'].default_value=(.8,.8,.8,1);q.inputs['Color2'].default_value=(1,1,1,1);q.inputs['Mortar'].default_value=(.45,.45,.45,1)
@@ -130,6 +130,12 @@ def shot_F():
     S_=np.linspace(-.07,1.,24);tube('rachis',[tuple(ax(s)+np.array([0,-.0006,0])) for s in S_],[max(.00025,.0019*(1-.9*max(0,s))) for s in S_],plain('ra',(.74,.70,.60),.35),12)
     area((-.5,-.6,.5),(0,0,0),(.5,.5),9,(.86,.94,1.));area((.5,.35,.2),(0,0,0),(.3,.5),7,(1,.92,.82));camera((0,-1.5,0),(0,0,-.004),170,16,(0,0,0),0);r=bpy.context.scene.render;r.film_transparent=True;r.image_settings.color_mode='RGBA';r.resolution_x,r.resolution_y=500,1700
 # ---------------- 42 jugs in front of the drum
+def shot_w():
+    """where water lies: white = puddle"""
+    yard('p');m=wet(3.4,1.,.47);e=m.n.new('ShaderNodeEmission');m.l.new(m.pu,e.inputs[0]);m.l.new(e.outputs[0],m.o.inputs[0])
+    for o in bpy.data.objects:
+        if o.type=='MESH' or o.type=='CURVE':o.hide_render=o.name!='ground'
+    o=bpy.data.objects['ground'];o.data.materials.clear();o.data.materials.append(m.m);S=bpy.context.scene;S.world.node_tree.nodes['Background'].inputs[1].default_value=0;S.view_settings.view_transform='Raw';S.view_settings.look='None';S.view_settings.exposure=0;S.cycles.use_denoising=False
 def jugs(mode):
     """mode e = empty, f = full of crude oil, m = mask: red = which jug, green = height in the jug"""
     world('courtyard',.30,.60,0,(.82,.93,1.07),.45);gl=glass('jg',(.955,.985,.965),.0,True);pr=smooth_prof([(0,.004),(.050,.003),(.070,.004),(.0765,.011),(.0780,.030),(.0780,.165),(.0765,.182),(.066,.205),(.046,.226),(.030,.240),(.0235,.252),(.0225,.268)],4);pr=[(r,z) for r,z in pr]+[(.0250,.270),(.0255,.276),(.0225,.279),(.0195,.276)];ins=[(max(0,r-.0032),z+(.004 if z<.02 else 0)) for r,z in pr[:-4]][::-1]

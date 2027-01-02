@@ -1,0 +1,6 @@
+# the unattended build of this film: python3 video-engine/unattended.py start <this folder> --slot "2027-01-02 08:00" --slug oil-jump
+stills | 20 | sh code/final.sh $(cat code/shots.txt) w:.5:8
+sound | 4 | test -s audio/mix.wav -a -s audio/mix_report.txt || $PY code/audio.py > audio/mix_report.txt
+pictures | 14 | sh code/render_all.sh
+film | 4 | sh code/finish.sh
+check | 6 | sh code/check_all.sh
