@@ -66,7 +66,7 @@ def hook(c,t):
     b=.5+.5*math.cos(t*2*math.pi*1.2);s='RESTRICTED ACCESS';z=62;q=tw(c,s,'dg',z);x,y=56,214;w=q+118;rr(c,x,y,w,82,10);c.set_source_rgba(.10,.010,.02,.80);c.fill();rr(c,x,y,w,82,10);c.set_line_width(4);c.set_source_rgba(*CO,.75+.25*b);c.stroke()
     c.rectangle(x+24,y+24,34,34);c.set_source_rgba(1,.30,.20,.35+.65*b);c.fill();put(c,s,x+84,y+63,'dg',z,(1.,.90,.87));put(c,'our animation,',x+w+24,y+36,'rr',30,GY);put(c,'not a real file',x+w+24,y+70,'rr',30,GY)
     d=t-Z.HIT0;k=1+(.075*math.exp(-d*7)*math.cos(d*22) if d>0 else 0);sq=1-(.16*math.exp(-d*9)*math.cos(d*20) if d>0 else 0);z=520;q=tw(c,'100','dg',z);f=800/q;dy=18*math.exp(-d*8)*math.cos(d*20) if d>0 else 0
-    put(c,'up to',60,372,'rr',58,GY);c.save();c.translate(540,800+dy);c.scale(f*k*1.18,sq);put(c,'100',-q/2,0,'dg',z,WH);c.restore();s='metric tons on one coin';q=tw(c,s,'dg',118);put(c,s,540-q/2,930+dy,'dg',118,CU)
+    put(c,'up to',60,372,'rr',58,GY);c.save();c.translate(540,800+dy);c.scale(f*k*1.18,sq);put(c,'100',-q/2,0,'dg',z,WH);c.restore();s='metric tons on one coin';z=118*min(1,950/tw(c,s,'dg',118));q=tw(c,s,'dg',z);put(c,s,540-q/2,918+dy,'dg',z,CU)
 def top(c,t):put(c,'Follow the Money',56,190,'rd',29,WH,.96);s='Simplified model';q=tw(c,s,'rr',29);put(c,s,1024-q,190,'rr',29,WH,.92)
 def source(c,t,sc,cb):
     s=SRC.get(sc)

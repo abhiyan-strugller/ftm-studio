@@ -11,6 +11,11 @@ def empty(fn=None,parent=None):
     if fn:move(e,fn)
     return e
 def kid(o,e):o.parent=e;return o
+def tex(name,w,h,fn):
+    """draw once, keep as a picture"""
+    os.makedirs(TEX,exist_ok=True);f=TEX+name+'.png'
+    if not os.path.exists(f):s=C.ImageSurface(C.FORMAT_RGB24,w,h);fn(C.Context(s),w,h);q=f+'.%d.png'%os.getpid();s.write_to_png(q);os.replace(q,f)
+    return f
 # ---------------- the coin design, drawn once as a height picture
 def ring_text(c,s,r,z,mid,up=True):
     c.set_font_face(font('rd'));c.set_font_size(z);w=[c.text_extents(q)[4]+z*.10 for q in s];a=mid-(sum(w)/2)/r*(1 if up else -1)
@@ -35,7 +40,7 @@ def HT(r,a,flip=False):
     """height 0..1 of the design at radius r, angle a"""
     global _h
     if _h is None:_h=cv2.GaussianBlur(cv2.imread(design(),0).astype(np.float32)/255,(0,0),3.4)
-    r,a=np.broadcast_arrays(np.asarray(r,np.float32),np.asarray(a,np.float32));x=r*np.cos(a)*(-1 if flip else 1);y=r*np.sin(a);n=_h.shape[0]-1;sh=r.shape;q=cv2.remap(_h,((.5+.5*x)*n).reshape(-1,1).astype(np.float32),((.5-.5*y)*n).reshape(-1,1).astype(np.float32),1,borderMode=cv2.BORDER_REPLICATE);return q.reshape(sh)
+    r,a=np.broadcast_arrays(np.asarray(r,np.float32),np.asarray(a,np.float32));x=r*np.cos(a)*(-1 if flip else 1);y=r*np.sin(a);n=_h.shape[0]-1;sh=r.shape;k=sh if len(sh)==2 else (1,-1);q=cv2.remap(_h,((.5+.5*x)*n).reshape(k).astype(np.float32),((.5-.5*y)*n).reshape(k).astype(np.float32),1,borderMode=cv2.BORDER_REPLICATE);return q.reshape(sh)
 # ---------------- bodies of revolution that may be cut open
 def shell(r,zt,zb,a,nz,closed):
     na=len(a);r,zt,zb=(np.broadcast_to(np.asarray(q,float),(na,np.shape(q)[-1])) for q in(r,zt,zb));m=r.shape[1];ca,sa=np.cos(a)[:,None],np.sin(a)[:,None];V=[];F=[];M=[];U=[];o=0
@@ -81,11 +86,12 @@ def collar(a0=0,a1=TAU,z0=-.42,z1=.19,ro=1.95,na=1428,mats=None):
 # ---------------- materials
 def tool(name='tool',col=TOOL,rough=(.20,.36)):return steel(name,col,rough,None,5,.05)
 def mirror():return steel('mirror',(.72,.74,.80),(.05,.11),None,6,.02)
-def cutface():m=Mat('cutface');n=m.noise(9,4,.6);return m.set(Base_Color=m.ramp(n,[(.3,(.62,.058,.030)),(.7,COR)]),Roughness=.40,Emission_Color=COR,Emission_Strength=.10)
-def metal(name='nik',col=NIK,rough=(.13,.26)):return steel(name,col,rough,None,7,.03)
-def sand(name='sand',stops=((0.,NIK),(.16,NIK),(.18,COP),(.82,COP),(.84,NIK)),rough=.24,em=.0):
+def cutface():m=Mat('cutface');n=m.noise(9,4,.6);return m.set(Base_Color=m.ramp(n,[(.3,(.30,.022,.014)),(.7,(.46,.040,.024))]),Roughness=m.ramp(n,[(.3,.22),(.7,.40)]),Coat_Weight=.5,Coat_Roughness=.12)
+def metal(name='nik',col=NIK,rough=(.13,.26)):
+    m=Mat(name);n=m.noise(1.6,3,.5,.3);f=m.noise(60,2,.5);return m.set(Base_Color=m.ramp(n,[(.3,tuple(x*.88 for x in col)),(.7,col)]),Metallic=1.,Roughness=m.ramp(n,[(.3,rough[0]),(.7,rough[1])]),Normal=m.bump(f,.012,.003))
+def sand(name='sand',stops=((0.,NIK),(.16,NIK),(.18,COP),(.82,COP),(.84,NIK)),rough=.24,em=.0,met=1.):
     """layers, seen on the edge and on every cut: UV.y runs through the thickness"""
-    m=Mat(name);x=m.n.new('ShaderNodeSeparateXYZ');m.l.new(m.tc.outputs['UV'],x.inputs[0]);c=m.ramp(x.outputs[1],list(stops));m.set(Base_Color=c,Metallic=1.,Roughness=rough)
+    m=Mat(name);x=m.n.new('ShaderNodeSeparateXYZ');m.l.new(m.tc.outputs['UV'],x.inputs[0]);c=m.ramp(x.outputs[1],list(stops));m.set(Base_Color=c,Metallic=met,Roughness=rough)
     if em:m.set(Emission_Color=c,Emission_Strength=em)
     return m
 def coinmats(face=None,**k):s=sand(**k);return (face or metal(),s,s)
@@ -94,9 +100,9 @@ def warmup(m,col,fn):
     """a second life for a material: it starts to glow with fn(t)"""
     v=m.n.new('ShaderNodeValue');m.set(Emission_Color=col,Emission_Strength=v.outputs[0]);ANIM.append((v.outputs[0],lambda t:dict(em=fn(t))));return m
 # ---------------- light and room
-def room(k=1.,cor=1.,vio=1.,z=.2,s=1.,back=True,key=1.,strips=7):
+def room(k=1.,cor=.85,vio=1.,top=1.,z=.2,s=1.,back=True,key=1.,strips=7):
     world('studio',.34,(.0045,.0035,.014),(.016,.010,.046),(.85,.88,1.25));L=lambda p,sz,pw,c:light(tuple(s*x for x in p[:2])+(z+s*p[2],),(0,0,z),(s*sz[0],s*sz[1]),pw*s*s*k,c)
-    L((-3.2,-6.5,5.5),(3.5,3.5),330*key,ICE);L((.5,-9.5,1.6),(8,3.2),230*key,WHT);L((4.6,2.6,3.2),(1.6,4.5),420*cor,CORL);L((-4.8,3.4,2.4),(1.6,4.5),330*vio,VIOL)
+    L((-3.2,-6.5,5.5),(3.5,3.5),330*key,ICE);L((.5,-9.5,.2),(9,6.5),300*key,WHT);L((-.5,6.8,6.6),(9,5),430*top,(.86,.90,1.));L((0,-5.5,9.),(8,4),230*key,ICE);L((4.6,2.6,3.2),(1.6,4.5),420*cor,CORL);L((-4.8,3.4,2.4),(1.6,4.5),330*vio,VIOL)
     if back:
         v=emit('vst',VIOL,.55);c=emit('cst',CORL,1.5);w=lacq('wall',(.014,.011,.040),.35)
         for i in range(strips):x=(i-(strips-1)/2)*2.5;box('pil',(1.5*s,.5*s,16*s),(x*s,8.6*s,z),w,.06*s);box('str',(.10*s,.06*s,16*s),((x+1.25)*s,8.3*s,z),v,0)

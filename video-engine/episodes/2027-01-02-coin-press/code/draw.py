@@ -46,9 +46,8 @@ def fx_S1a(im,z,t):
 def fx_S7(im,z,t):
     l=sm(t,Z.HIT1-.02,Z.HIT1+.34)
     if l<=0:return im
-    i=Ink();j=.05*math.sin(t*9)
-    for x in(-1.95,1.95):
-        arrow(i,'S7',t,(x,-.2,2.15+j),(x,-.2,2.15+j-.95*l),ICE,17,.95*l);arrow(i,'S7',t,(x*1.12,-.2,-1.55-j),(x*1.12,-.2,-1.55-j+.62*l),COR,13,.8*l)
+    i=Ink();j=.04*math.sin(t*9)
+    for x in(-.62,.62):arrow(i,'S7',t,(x+.3,-1.05,1.95+j),(x+.3,-1.05,1.95+j-.95*l),WH,20,.95*l)
     for k in range(3):
         u=((t-Z.HIT1)/.9-k*.22)
         if 0<u<1:i.line(I.proj('S7',t,ring((0,0,.20),1.15+2.6*(1-(1-u)**2))),ICE,6*(1-u)+1.5,.6*(1-u)**1.4,z)

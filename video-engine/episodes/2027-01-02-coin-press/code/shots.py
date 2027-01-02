@@ -73,7 +73,7 @@ def S2():
 # 3 the strip
 PT=2.34
 def S3():
-    room(1.,1.);h=PT/2;mt=coinmats();a=lambda A:h/np.maximum(np.abs(np.cos(A)),np.abs(np.sin(A)));R=lambda A:.972+(a(A)[:,None]-.972)*np.array([0,.02,.5,.98,1.])[None];t0=solid('tile',R,np.array([TH0-.01,TH0,TH0,TH0,TH0-.008]),np.array([.01,0,0,0,.008]),mt,na=192,nz=6);d0=coin('d','flat',n=40,na=300,mats=mt)
+    room(1.,1.);light((0,-7.5,-5.5),(0,0,0),(8,4),260,ICE);h=PT/2;mt=coinmats();a=lambda A:h/np.maximum(np.abs(np.cos(A)),np.abs(np.sin(A)));R=lambda A:.972+(a(A)[:,None]-.972)*np.array([0,.02,.5,.98,1.])[None];t0=solid('tile',R,np.array([TH0-.01,TH0,TH0,TH0,TH0-.008]),np.array([.01,0,0,0,.008]),mt,na=192,nz=6);d0=coin('d','flat',n=40,na=300,mats=mt)
     e=empty(lambda t:dict(loc=(PT*(1-sm5(t,B['S3']-.15,PUN-.10)),0,0)));kid(heap('strip',t0,[Matrix.Translation((PT*i,PT*j,0)) for i in range(-6,7) for j in(0,1)],mt),e);kid(heap('plugs',d0,[Matrix.Translation((PT*i,PT*j,0)) for i in range(1,7) for j in(0,1)],mt),e);bpy.data.objects.remove(t0)
     pz=lambda t:.62-.95*sm(t,PUN-.14,PUN)+.95*sm(t,PUN+.22,PUN+.85);tl=metal('pm',(.50,.52,.60),(.12,.24));L=E['S3']-PUN
     for j in(0,1):
@@ -84,7 +84,7 @@ def S3():
             s=max(0,t-PUN);z=min(0,pz(t)) if s<=0 else -.33-.9*(s/L)-1.25*(s/L)**2;x=PT*(1-sm5(t,B['S3']-.15,PUN-.10));return dict(loc=(x+.25*(s/L),PT*j-.75*(s/L)*(1-j),z),rot=(1.02*sm(s,.0,L+.3),-.28*sm(s,0,L+.3),0))
         move(dd,f)
     box('stop',(3.6,.5,.5),(0,-1.9,2.9),lacq('st',COR,.22),.06);L0=E['S3']
-    cam([(B['S3']-.4,(3.3,-7.6,-.9,0,0,.25)),(PUN+.2,(2.6,-7.3,-.7,0,0,.05)),(L0+.4,(1.2,-6.6,-.95,.15,-.3,-1.15))],50);P('strip',(-1.5,-PT/2,TH0/2));P('d',(-.55,-.5,0),d0)
+    cam([(B['S3']-.4,(3.3,-7.6,-.9,0,0,.25)),(PUN+.2,(2.6,-7.3,-.7,0,0,.05)),(L0+.4,(1.2,-6.8,-1.15,.15,-.3,-1.55))],50);P('strip',(.35,-PT/2,TH0/2));P('d',(-.55,-.5,0),d0)
 # 4 the oven
 def S4():
     room(.55,.4,.8);b=B['S4'];L=E['S4']-b;hot=lambda t:sm(t,b+.1,b+L*.95);ec=live('coil',(1.,.25,.07),lambda t:4.2);ms=metal('ro',(.45,.46,.52),(.18,.32));lc=lacq('ov')
@@ -103,7 +103,7 @@ def S5():
     o=solid('shoe2',np.array([Rs+.45,Rs+.47,Rs+1.3,Rs+1.32]),np.full(4,.45),np.full(4,-.45),(vi,vi,vi),math.radians(20),math.radians(160),160);o.location=(0,0,C0);o.rotation_euler=(math.pi/2,0,0)
     c=coin('c','flat','rim',n=110,na=476,rimh=.052,TH0=.17);g=empty(lambda t:dict(loc=(Rd*math.sin(th(t)),.085,C0+Rd*math.cos(th(t))),rot=(0,0,0)));s=empty(lambda t:dict(rot=(0,-th(t)*Rs/rd,0)),g);kid(c,s);c.rotation_euler=(math.pi/2,0,0)
     u0,u1=w_('l5b','squeezes')-.1,w_('l5b','rim')+.05;move(c,lambda t:dict(flex=sm(t,u0,u1)));kid(cyl('dot',.055,.012,(.45,-.082,.1),lacq('dt',COR,.3),.003,24,X),s)
-    cam(lambda t:(lambda x,u:(x*.7+2.5-1.1*u,-6.0+.5*u,1.25-.2*u,x*.8,0,.08))(Rd*math.sin(th(t)),sm(t,b-.5,e+.5)),50);P('rim',(-.68,-.10,.64),g);P('wh',(-.5,-.32,C0+RW-.35))
+    cam(lambda t:(lambda x,u:(x*.7+2.5-1.1*u,-6.0+.5*u,1.25-.2*u,x*.8,0,.08))(Rd*math.sin(th(t)),sm(t,b-.5,e+.5)),50);P('rim',(-.68,-.10,.64),g);P('wh',(-.5,-.34,C0+RW-.09))
 # 6 and 7 ring and dies, cut open
 def dieset(upz,zc=None,n=90,hs=.030):
     cf=cutface();tl=tool();O=dies(True,True,CUT0,CUT1,hs,n,540,lambda t:dict(loc=(0,0,upz(t))),mats=(mirror(),tl,cf));collar(CUT0,CUT1,na=1071,mats=(tool('coltool',(.30,.31,.36),(.10,.24)),cf));return O
@@ -118,14 +118,14 @@ def S7():
         if t<HIT1:u=min(1,max(0,(t-b+.3)/(HIT1-b+.3)));return TH0+.02+1.55*(1-u**2.2)
         return lerp((TH0+.02,),(TH,),sm(t,HIT1,HIT1+.30))[0]
     dieset(up);c=coin('c','rim','struck',n=110,na=952);move(c,lambda t:dict(flex=sm(t,HIT1,HIT1+.30)));light((3.4,-3.2,.4),(0,0,.1),(1.2,.8),55,(1.,.75,.6))
-    drift('S7',(3.6,-6.9,1.55,0,0,.55),(2.2,-5.5,1.05,0,0,.42),50,(HIT1,.045));P('up',(.45,-.8,.9));P('mid',(0,0,TH));P('lo',(.45,-.8,-.5))
+    drift('S7',(4.6,-9.0,1.9,0,0,.42),(2.9,-7.9,1.25,0,0,.36),50,(HIT1,.045));P('up',(.45,-.8,.9));P('mid',(0,0,TH));P('lo',(.45,-.8,-.5))
 # 8 inside the strike: the cut through disc and dies, very close
-T8,T80,H8,R8=.27,.33,.078,.11
+T8,T80,H8,R8=.27,.33,.078,math.radians(105)
 def u8(t):return .10*sm(t,B['S8']-.3,B['S8']+.5)+.90*sm(t,F0,F1)
 def S8():
-    room(.9,1.);st=lacq('cs',(.085,.070,.27),.34);mi=mirror();fn=lambda t:dict(loc=(0,0,T80+(T8-T80)*u8(t)));dies(True,True,0,math.pi,H8,330,220,fn,rot=R8,mats=(mi,tool(),st),shoulder=True)
-    s=sand('s8',rough=.30,em=.035);c=coin('c','flat','struck',n=330,na=220,a0=0,a1=math.pi,mats=(metal(),s,s),TH=T8,TH0=T80,hs=H8,rot=R8);move(c,lambda t:dict(flex=u8(t)));light((.6,-4,2.2),(.5,0,.15),(2.5,1.),75,WHT);light((.5,-3,-1.6),(.5,0,.1),(2.5,.8),30,CORL)
-    drift('S8',(.20,-2.75,.34,.36,0,.17),(.72,-2.25,.26,.58,0,.16),60);P('cu',(.50,-.01,.15));P('die',(.45,-.01,.62));P('ni',(.30,-.01,.30))
+    room(.42,1.1);st=steel('cs',(.075,.070,.14),(.26,.44),(1,1,14),9,.12);mi=mirror();fn=lambda t:dict(loc=(0,0,T80+(T8-T80)*u8(t)));dies(True,True,0,math.pi,H8,330,220,fn,rot=R8,mats=(mi,tool(),st),shoulder=True)
+    s=sand('s8',rough=.34,em=.02);sf=sand('s8b',rough=.30,em=.10);n=sf.noise(26,4,.6,0,sf.co((1,1,7)));sf.set(Roughness=sf.ramp(n,[(.3,.20),(.7,.46)]),Normal=sf.bump(n,.10,.004));c=coin('c','flat','struck',n=330,na=230,a0=math.radians(-3.2),a1=math.pi,mats=(metal(),s,sf),TH=T8,TH0=T80,hs=H8,rot=R8);move(c,lambda t:dict(flex=u8(t)));light((1.6,-3.2,2.4),(.5,0,.15),(1.2,.6),70,WHT);light((-.6,-2.4,-1.2),(.5,0,.1),(1.5,.6),26,CORL)
+    drift('S8',(.10,-2.95,.95,.42,0,.13),(.86,-2.55,.72,.56,0,.14),60);P('cu',(.50,-.03,.15));P('die',(.45,-.01,.62));P('ni',(.30,-.01,.30))
 # 9 the edge
 def S9():
     room(1.,1.2);floor(-2.6);z=lambda t:.64*sm(t,LF0,LF1);lo=lambda t:dict(loc=(0,0,z(t)));dies(True,False,lofn=lo,n=60,na=300,shoulder=False);collar(z0=-.9);c=coin('c','struck',n=170,na=1428);move(c,lambda t:dict(loc=(0,0,z(t))))
@@ -185,12 +185,12 @@ def S14():
         chip(T_,cu if i<5 else co,i,f,*((math.pi/2-TAU*.31,math.pi/2) if i==13 else (0,TAU)))
     traycam('S14',(1.9,-11.4,2.5,0,0,.28),(-.4,-10.8,2.2,0,0,.28));P('five',(*well(0),.15),T_)
 # 15 steel inside
-STL=(.25,.29,.40)
-def casand():return sand('ca',((0.,NIK),(.055,NIK),(.065,COP),(.125,COP),(.135,STL),(.865,STL),(.875,COP),(.935,COP),(.945,NIK)),.30,.03)
+STL=(.34,.40,.56)
+def casand():return sand('ca',((0.,NIK),(.055,NIK),(.065,COP),(.125,COP),(.135,STL),(.865,STL),(.875,COP),(.935,COP),(.945,NIK)),.34,.10,.5)
 def S15():
-    room(1.05,1.);floor(-1.25);s=casand();g=empty(lambda t:dict(loc=(0,0,.15),rot=(.62,0,.28+.16*(t-B['S15']))));c=coin('c','struck',n=170,na=800,a0=math.radians(-20),a1=math.radians(250),mats=(metal('nk',(.70,.72,.77)),s,s),TH=.30);kid(c,g)
+    room(1.05,.35);floor(-1.25);s=casand();g=empty(lambda t:dict(loc=(0,0,.15),rot=(.62,0,.28+.16*(t-B['S15']))));c=coin('c','struck',n=170,na=800,a0=math.radians(-48),a1=math.radians(218),mats=(metal('nk',(.70,.72,.77)),s,s),TH=.30);kid(c,g)
     c2=coin('c2','struck',n=50,na=300,mats=(metal('nk2',(.70,.72,.77)),s,s));R=random.Random(8);heap('row',c2,[Matrix.Translation((R.uniform(-3.4,3.4),2.4+.55*i,-1.22+.02*(i%3)))@Matrix.Rotation(R.uniform(0,6),4,'Z') for i in range(13)],(metal('nk3',(.70,.72,.77)),s,s));bpy.data.objects.remove(c2)
-    drift('S15',(-.9,-5.9,1.9,0,0,.10),(.6,-5.4,1.6,0,0,.10),50);P('core',(.52*math.cos(math.radians(250)),.52*math.sin(math.radians(250)),.15),c);P('skin',(.80*math.cos(math.radians(-20)),.80*math.sin(math.radians(-20)),.285),c)
+    drift('S15',(-.8,-6.2,2.3,0,0,.02),(.7,-5.7,1.9,0,0,.02),50);P('core',(.52*math.cos(math.radians(218)),.52*math.sin(math.radians(218)),.15),c);P('skin',(.80*math.cos(math.radians(-48)),.80*math.sin(math.radians(-48)),.285),c)
 # 16 the magnet trick
 def magnet(fn):
     e=empty(fn);co=lacq('mg',COR,.16);ms=metal('mt',(.60,.62,.68),(.10,.22));kid(torus('m',.52,.20,(0,0,1.05),co,(math.pi/2,0,0),72,24,math.pi),e)
@@ -201,7 +201,7 @@ def S16():
     s=casand();ca=coin('ca','struck',n=150,na=952,mats=(metal('nk',(.70,.72,.77)),s,s));us=coin('us','struck',n=150,na=952);tch=TH*S_
     magnet(lambda t:dict(loc=(-X,0,mz(t,.42))));magnet(lambda t:dict(loc=(X,0,mz(t,tch+.05))))
     jump=lambda t:sm(t,GRAB,GRAB+.13);zc=lambda t:fz+jump(t)*(.42-tch-.03)+lift(t);move(ca,lambda t:dict(loc=(-X,0,zc(t)+.01),rot=(.0,0,.3),scale=(S_,)*3));us.location=(X,0,fz+.01);us.scale=(S_,)*3;us.rotation_euler=(0,0,-.2)
-    drift('S16',(.5,-10.4,2.6,0,0,.22),(-.3,-9.5,1.9,0,0,.36),50);P('ca',(0,-1.0,.05),ca);P('us',(0,-1.0,.05),us)
+    drift('S16',(.5,-10.6,2.4,0,0,-.22),(-.3,-9.9,1.8,0,0,-.10),50);P('ca',(0,-1.0,.05),ca);P('us',(0,-1.0,.05),us)
 def fz_mag(t):return -.9+.42+1.9*(1-sm(t,B['S16']-.5,GRAB-.10))+1.15*sm(t,GRAB+.35,GRAB+1.7)
 # 17 the slice
 def S17():
@@ -209,7 +209,7 @@ def S17():
     d=lambda t:.95*sm5(t,BITE,BITE+1.0)-.95*sm5(t,BACK_,BACK_+.75);move(f,lambda t:dict(loc=(d(t)*math.cos(am),d(t)*math.sin(am),.10*d(t))))
     co=lacq('mc',COR,.2);kid(box('mach',(1.9,.95,1.0),(.78,-2.12,.0),lacq('mv'),.10,4),T_);kid(box('slit',(1.15,.06,.34),(.76,-1.635,.10),emit('sl',(1.,.16,.06),1.6),.02),T_);kid(box('mtop',(1.9,.10,1.0),(.78,-1.66,-.12),co,.03),T_)
     c2=coin('c2','struck',n=50,na=300);R=random.Random(12);heap('heap',c2,[Matrix.Translation((R.uniform(-4,4),R.uniform(1.6,6.5),-1.7+R.uniform(0,.5)))@Matrix.Rotation(R.uniform(0,6),4,'Z')@Matrix.Rotation(R.uniform(-.5,.5),4,'X') for i in range(70)],coinmats());bpy.data.objects.remove(c2)
-    drift('S17',(-.9,-7.6,1.35,.05,0,-.05),(.5,-7.0,1.1,.05,0,-.05),50);P('fee',(.72*math.cos(am),.72*math.sin(am),TH),f)
+    drift('S17',(-.9,-8.9,1.35,.05,0,-.62),(.5,-8.3,1.1,.05,0,-.60),50);P('fee',(.72*math.cos(am),.72*math.sin(am),TH),f)
 # 18 the towers
 TW=[(-1.25,7.,8.2),(1.7,15.,8.6),(-2.5,27.,9.4),(3.2,44.,10.),(-4.6,70.,11.5)]
 TOPS=[(x,y-.45,h-1.1) for x,y,h in TW]
@@ -222,8 +222,8 @@ def tower(x,y,h,m,co,w=.62):
         beam((x-b,y-b,zs[i+1]),(x+b,y-b,zs[i+1]),.026);beam((x-b,y-b,zs[i+1]),(x-b,y+b,zs[i+1]),.026);beam((x-a,y-a,zs[i]),(x-b,y+b,zs[i+1]),.024)
     d=cyl('dish',.50,.26,(x,y-.30,h-1.1),metal('di',(.75,.78,.86),(.3,.45)),.05,48,(math.pi/2,0,0));cyl('dish2',.40,.03,(x,y-.57,h-1.1),co,.01,48,(math.pi/2,0,0));cyl('mast',.03,1.3,(x,y,h),m,0,12);cyl('bea',.07,.12,(x,y,h+1.25),emit('be',(1.,.12,.06),5.),.02,16)
 def S18():
-    world('studio',.30,(.34,.085,.060),(.012,.010,.060),(.80,.82,1.25));m=metal('tw',(.55,.57,.68),(.3,.45));co=lacq('tc',COR,.3);[tower(*q,m,co) for q in TW];box('ground',(300,300,.2),(0,120,-2.3),lacq('gr',(.010,.008,.028),.45),0)
+    world('studio',.30,(.34,.085,.060),(.012,.010,.060),(.80,.82,1.25));m=metal('tw',(.55,.57,.68),(.3,.45));co=lacq('tc',COR,.3);[tower(*q,m,co) for q in TW];box('ground',(300,300,.2),(0,120,-2.3),paint('gr',(.010,.008,.028),.8),0)
     R=random.Random(3);hl=lacq('hill',(.014,.010,.040),.6)
     for i in range(9):x=-60+15*i;o=cyl('hill',13+R.uniform(-3,4),3.2+R.uniform(0,2.6),(x,105+R.uniform(-8,8),-2.4),hl,0,48,r2=1.5)
-    light((-9,-6,9),(0,12,5),(6,6),1500,ICE);light((12,30,4),(0,14,5),(6,10),3800,CORL);light((-12,24,8),(0,20,6),(5,8),1700,VIOL)
+    light((-9,-6,9),(0,12,5),(6,6),1500,ICE);light((14,26,9),(0,14,6),(6,8),3000,CORL);light((-12,24,8),(0,20,6),(5,8),1700,VIOL)
     drift('S18',(-.3,-7.6,2.4,.1,10.,5.55),(.35,-5.4,3.3,.15,12.,6.1),36);P('t0',TOPS[0]);P('t1',TOPS[1])
