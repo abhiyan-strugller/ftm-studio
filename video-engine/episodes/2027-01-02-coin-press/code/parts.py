@@ -84,7 +84,9 @@ def dies(lo=True,up=True,a0=0,a1=TAU,hs=.030,n=110,na=720,fn=None,lofn=None,rot=
 def collar(a0=0,a1=TAU,z0=-.42,z1=.19,ro=1.95,na=1428,mats=None):
     tl,cu=mats or (tool('coltool',(.30,.31,.36),(.10,.24)),cutface());b=np.array([0,.016,.05,.6,.90,.96]);zt=z1-np.array([.030,.008,0,0,.0,.05]);r=lambda a:np.concatenate([(1.006-.014*teeth(a))[:,None]+b[None]*0+np.array([0,.018,.05,.55,.885,.945])[None]],1);return solid('collar',r,zt,np.full(6,z0),(tl,tl,cu),a0,a1,na,2)
 # ---------------- materials
-def tool(name='tool',col=TOOL,rough=(.20,.36)):return steel(name,col,rough,None,5,.05)
+def tool(name='tool',col=TOOL,rough=(.20,.36)):
+    """turned tool steel: fine lines round the axis, hardly any clouds"""
+    m=Mat(name);n=m.noise(1.3,2,.5);f=m.noise(7,3,.6,0,m.co((.25,.25,9)));return m.set(Base_Color=m.ramp(n,[(.3,tuple(x*.90 for x in col)),(.7,col)]),Metallic=1.,Roughness=m.ramp(f,[(.3,rough[0]),(.7,rough[1])]),Normal=m.bump(f,.06,.004))
 def mirror():return steel('mirror',(.72,.74,.80),(.05,.11),None,6,.02)
 def cutface():m=Mat('cutface');n=m.noise(9,4,.6);return m.set(Base_Color=m.ramp(n,[(.3,(.30,.022,.014)),(.7,(.46,.040,.024))]),Roughness=m.ramp(n,[(.3,.22),(.7,.40)]),Coat_Weight=.5,Coat_Roughness=.12)
 def metal(name='nik',col=NIK,rough=(.13,.26)):
@@ -107,7 +109,7 @@ def room(k=1.,cor=.85,vio=1.,top=1.,z=.2,s=1.,back=True,key=1.,strips=7):
         v=emit('vst',VIOL,.55);c=emit('cst',CORL,1.5);w=lacq('wall',(.014,.011,.040),.35)
         for i in range(strips):x=(i-(strips-1)/2)*2.5;box('pil',(1.5*s,.5*s,16*s),(x*s,8.6*s,z),w,.06*s);box('str',(.10*s,.06*s,16*s),((x+1.25)*s,8.3*s,z),v,0)
         for x,zz in((-5.6,1.9),(-1.9,3.4),(3.2,2.5),(6.,.3),(-3.9,-1.4)):cyl('lamp',.17*s,.05*s,(x*s,8.1*s,z+zz*s),c,0,24,(math.pi/2,0,0))
-def floor(z=0.,col=(.010,.008,.026),rough=.16):return box('floor',(60,60,.2),(0,0,z-.1),lacq('floor',col,rough),0)
+def floor(z=0.,col=(.010,.008,.026),rough=.16):return box('floor',(60,60,.2),(0,0,z-.1),lacq('floor',col,rough).set(Coat_Weight=.10,Specular_IOR_Level=.14),0)
 # ---------------- the press
 CZ0,EC,ROD=6.5,.50,3.1
 def press(phi,cutaway=True,flywheel=True):

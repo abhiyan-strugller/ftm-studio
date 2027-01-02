@@ -5,14 +5,14 @@ CUTS=[('S1a',0.),('S1b',s_('l2')-.12),('S2',s_('l3a')-.12),('S3',s_('l4')-.15),(
 fr=lambda t:int(round(t*30));IDS=[k for k,_ in CUTS];SHOT={k:(fr(t),fr(CUTS[i+1][1]) if i+1<len(CUTS) else FR) for i,(k,t) in enumerate(CUTS)};B={k:a/30 for k,(a,b) in SHOT.items()};E={k:b/30 for k,(a,b) in SHOT.items()}
 XF=dict(S2=4,S11=4,S18=4)               # soft joins (half length in frames): a vertical whip, like the ram passing the lens
 NOPIC=();BACK={};LOOP=()
-STEP=dict(S1a=2,S2=4,S3=4,S4=3,S5=4,S6=4,S7=3,S8=4,S9=5,S10=3,S11=5,S12=4,S13=5,S14=5,S15=5,S16=5,S17=6,S18=6)
+STEP=dict(S1a=3,S2=5,S3=4,S4=3,S5=4,S6=4,S7=4,S8=4,S9=6,S10=3,S11=5,S12=5,S13=5,S14=5,S15=6,S16=6,S17=8,S18=8)
 # ---------------- moments
 HIT0=1.20                                                   # the opening strike
 PUN=w_('l4','punched')+.10;HIT1=e_('l7')+.42;F0,F1=w_('l8b','solid')-.15,w_('l8b','every')+.35
 LF0,LF1=B['S9']+.25,w_('l9b','119')+.1
 GRAB=w_('l15b','grabs')+.05;LOST=w_('l14b','lost')-.05;GO=w_('l13','goes')-.15;PAY=w_('l12','25¢')-.45;BITE=w_('l16a','keep')-.1;BACK_=w_('l16b','ask')+.05
-def dense(k):return dict(S2=[(B['S2']-.2,B['S2']+1.5)],S3=[(PUN-.25,PUN+.35)],S7=[(HIT1-.30,HIT1+.25)],S16=[(GRAB-.05,GRAB+.45)],S1a=[(HIT0-.20,HIT0+.14)],S12=[(PAY,PAY+1.2)]).get(k,())
-DN=dict(S2=2,S3=2,S7=1,S16=2,S1a=1,S12=2)
+def dense(k):return dict(S2=[(B['S2']-.2,B['S2']+1.5)],S3=[(PUN-.25,PUN+.35)],S7=[(HIT1-.16,HIT1+.20)],S16=[(GRAB-.05,GRAB+.45)],S1a=[(HIT0-.20,HIT0+.14)],S12=[(PAY,PAY+1.2)]).get(k,())
+DN=dict(S2=3,S3=2,S7=1,S16=2,S1a=1,S12=3)
 def keys(k):
     a,b=SHOT[k]
     if k=='S1b':return [(a+i)/30 for i in range(12)]            # twelve moments of one stroke; the film averages them (draw.real)
@@ -84,7 +84,7 @@ def S3():
             s=max(0,t-PUN);z=min(0,pz(t)) if s<=0 else -.33-.9*(s/L)-1.25*(s/L)**2;x=PT*(1-sm5(t,B['S3']-.15,PUN-.10));return dict(loc=(x+.25*(s/L),PT*j-.75*(s/L)*(1-j),z),rot=(1.02*sm(s,.0,L+.3),-.28*sm(s,0,L+.3),0))
         move(dd,f)
     box('stop',(3.6,.5,.5),(0,-1.9,2.9),lacq('st',COR,.22),.06);L0=E['S3']
-    cam([(B['S3']-.4,(3.3,-7.6,-.9,0,0,.25)),(PUN+.2,(2.6,-7.3,-.7,0,0,.05)),(L0+.4,(1.2,-6.8,-1.15,.15,-.3,-1.55))],50);P('strip',(.35,-PT/2,TH0/2));P('d',(-.55,-.5,0),d0)
+    cam([(B['S3']-.4,(3.3,-7.6,-.9,0,0,.25)),(PUN+.2,(2.6,-7.3,-.7,0,0,.05)),(L0+.4,(1.2,-6.8,-1.15,.15,-.3,-1.55))],50);P('strip',(.35,-PT/2,TH0/2));P('d',(.30,.50,0),d0)
 # 4 the oven
 def S4():
     room(.55,.4,.8);b=B['S4'];L=E['S4']-b;hot=lambda t:sm(t,b+.1,b+L*.95);ec=live('coil',(1.,.25,.07),lambda t:4.2);ms=metal('ro',(.45,.46,.52),(.18,.32));lc=lacq('ov')
@@ -103,7 +103,7 @@ def S5():
     o=solid('shoe2',np.array([Rs+.45,Rs+.47,Rs+1.3,Rs+1.32]),np.full(4,.45),np.full(4,-.45),(vi,vi,vi),math.radians(20),math.radians(160),160);o.location=(0,0,C0);o.rotation_euler=(math.pi/2,0,0)
     c=coin('c','flat','rim',n=110,na=476,rimh=.052,TH0=.17);g=empty(lambda t:dict(loc=(Rd*math.sin(th(t)),.085,C0+Rd*math.cos(th(t))),rot=(0,0,0)));s=empty(lambda t:dict(rot=(0,-th(t)*Rs/rd,0)),g);kid(c,s);c.rotation_euler=(math.pi/2,0,0)
     u0,u1=w_('l5b','squeezes')-.1,w_('l5b','rim')+.05;move(c,lambda t:dict(flex=sm(t,u0,u1)));kid(cyl('dot',.055,.012,(.45,-.082,.1),lacq('dt',COR,.3),.003,24,X),s)
-    cam(lambda t:(lambda x,u:(x*.7+2.5-1.1*u,-6.0+.5*u,1.25-.2*u,x*.8,0,.08))(Rd*math.sin(th(t)),sm(t,b-.5,e+.5)),50);P('rim',(-.68,-.10,.64),g);P('wh',(-.5,-.34,C0+RW-.09))
+    cam(lambda t:(lambda x,u:(x*.7+2.6-1.1*u,-7.3+.5*u,1.25-.2*u,x*.8,0,-.04))(Rd*math.sin(th(t)),sm(t,b-.5,e+.5)),50);P('rim',(-.68,-.10,.64),g);P('wh',(-.62,-.34,C0+RW-.11))
 # 6 and 7 ring and dies, cut open
 def dieset(upz,zc=None,n=90,hs=.030):
     cf=cutface();tl=tool();O=dies(True,True,CUT0,CUT1,hs,n,540,lambda t:dict(loc=(0,0,upz(t))),mats=(mirror(),tl,cf));collar(CUT0,CUT1,na=1071,mats=(tool('coltool',(.30,.31,.36),(.10,.24)),cf));return O
@@ -143,7 +143,7 @@ def chipmat(kind):
     if kind=='co':return lacq('chipc',(.95,.085,.045),.2)
     m=metal('ic',(.80,.86,.95),(.10,.22));m.set(Emission_Color=(.45,.70,1.),Emission_Strength=.16);return m
 def chip(par,mat,i,fn,a0=0,a1=TAU):
-    q=np.array([0,.74,.76,.80,.82,.97,1.]);z=np.array([.085,.085,.105,.105,.105,.105,.090]);o=solid('chip',q*.262,z,np.array([0,0,0,0,0,0,.012]),(mat,)*3,a0,a1,96 if a1-a0>6 else 64,1);kid(o,par);x,y=well(i);move(o,lambda t:(lambda d:dict(loc=(x+d[0],y+d[1],.02+d[2]),**({'rot':d[3]} if len(d)>3 else {})))(fn(t)));return o
+    q=np.array([0,.70,.75,.79,.84,.95,1.]);z=np.array([.085,.085,.085,.105,.105,.105,.090]);o=solid('chip',q*.262,z,np.array([0,0,0,0,0,0,.012]),(mat,)*3,a0,a1,96 if a1-a0>6 else 64,1);o.data.set_sharp_from_angle(angle=.5);kid(o,par);x,y=well(i);move(o,lambda t:(lambda d:dict(loc=(x+d[0],y+d[1],.02+d[2]),**({'rot':d[3]} if len(d)>3 else {})))(fn(t)));return o
 def tray(slot=False):
     T_=empty();T_.rotation_euler=(TILT,0,0);vi=lacq('tv');kid(box('tray',(3.62,3.62,.30),(0,0,-.16),vi,.10,4),T_);tr=torus('w',.285,.022,(0,0,0),metal('wm',(.42,.44,.55),(.2,.3)),(0,0,0),48,8);w=merge('wells',tr,[Matrix.Translation((*well(i),0)) for i in range(25)],metal('wm2',(.42,.44,.55),(.2,.3)));bpy.data.objects.remove(tr);kid(w,T_)
     if slot:
