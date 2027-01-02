@@ -21,8 +21,8 @@ def keydown(t):return max([sm(t,a-.035,a+.01)*(1-sm(t,b-.01,b+.045)) for a,b in 
 DROP=[s_('l13')+.10+k*(w_('l13','more')+.35-s_('l13')-.10)/6 for k in range(7)]
 def dense(k):
     """stretches in which things move by themselves"""
-    return dict(S2=[(B['S2'],STOP+.14)],S5=[(a-.07,b+.07) for a,b in MORSE],S19=[(CLK-.45,CLK+.45)],S24=[(HIT-.20,HIT+.16)],S6=[(SEND-.07,SEND+.9)]).get(k,())
-DN=dict(S5=2,S19=2,S24=1,S2=2,S6=2)
+    return dict(S2=[(B['S2'],STOP+.14)],S5=[(a-.07,b+.07) for a,b in MORSE],S19=[(CLK-.45,CLK+.45)],S24=[(HIT-.20,HIT+.16)],S6=[(SEND-.07,SEND+.9)],S16=[(B['S16'],DROP[6]+.20)]).get(k,())
+DN=dict(S5=2,S19=2,S24=1,S2=2,S6=2,S16=1)
 def keys(k):
     a,b=SHOT[k];i=IDS.index(k);a-=XF.get(k,0);b+=XF.get(IDS[i+1],0) if i+1<len(IDS) else 0;n=STEP.get(k,4);F=set(range(a,b,n))|{b-1}
     for t0,t1 in dense(k):F|=set(range(max(a,fr(t0)),min(b,fr(t1)+1),DN.get(k,1)))

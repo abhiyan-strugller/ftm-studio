@@ -56,3 +56,12 @@ Composing took 64 minutes of one core for 2,615 frames and is spread over the re
 
 ## When it is finished
 out/fedwire.mp4, out/check.txt, out/sheet_seconds_1..5.jpg (one picture per second), out/sheet_cuts_1..3.jpg (both sides of every cut).
+
+# The unattended build and the review (22:43 to 00:27), published for 2027-01-02 20:00
+- 22:43 to 23:50 all 795 pictures (67 minutes), composing until 00:05, encode and checks until 00:10: 87 minutes in all. None damaged, lowest free disk space measured: 24 GB.
+- Looked at before publishing: every second, both sides of all 24 cuts, and eight or more neighbouring pictures of every shot with moving parts.
+- **One flaw found: the discs falling in S16.** Every third picture was rendered. In the computed pictures between them a fast falling disc dragged a faint ghost under it. The rough run was only looked at small, where it is hard to see.
+- **Fix, 13 minutes in all:** S16 is now in `dense` in `code/shots.py` (every picture from 1513 to 1600). Two workers can share one shot: start `render.py keys 2 2 S16` twice, the second with `REV=1`, and they meet in the middle (88 pictures in 5 minutes). Then delete the affected `frames/part_*.mp4`, cut `out/steps.done` back to plan, voice and sound, and `unattended.py start` does the rest (7 minutes).
+- **Rule for the next film:** put everything that falls or flies fast into `dense` from the start, and look at its neighbouring pictures at full size before the long render.
+- The flicker list in check.txt is harmless here: telegraph pulses (14 to 16 s), the flash of the Send button (21 s), rings passing the camera (27 to 29 s).
+- **Result.** out/fedwire.mp4: 87.17 s, 79.1 MB, 6.97 Mbps video, 1080x1920, 30 fps, -14.1 LUFS, peak -2.8 dB, voice 12 dB above the music. Both recognisers read all 212 words. Nobody has listened to it with human ears.
