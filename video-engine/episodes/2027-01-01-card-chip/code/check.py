@@ -4,14 +4,16 @@ import numpy as np,subprocess,re,cv2
 if sys.argv[1]=='safe':
     import overlay as O,interp as I;lo,hi,le,ri=9999,0,9999,0;bad=[]
     for fr in range(0,O.FR,6):
-        sc=[k for k in O.Z.IDS if O.Z.SHOT[k][0]<=fr][-1];a=O.draw(fr/30,sc,I.point)[...,:3].max(2)>115;ys=np.where(a.any(1))[0];xs=np.where(a.any(0))[0]
+        sc=[k for k in O.Z.IDS if O.Z.SHOT[k][0]<=fr][-1];a=O.draw(fr/30,sc,I.point)[...,:3].max(2)>.45;ys=np.where(a.any(1))[0];xs=np.where(a.any(0))[0]
         if len(ys):
             lo,hi,le,ri=min(lo,ys[0]),max(hi,ys[-1]),min(le,xs[0]),max(ri,xs[-1])
             if ys[0]<154 or ys[-1]>1574 or xs[0]<40 or xs[-1]>1040:bad.append((fr,int(ys[0]),int(ys[-1]),int(xs[0]),int(xs[-1])))
     print('text area y',lo,hi,'x',le,ri,'| outside:',bad[:8],len(bad))
     # tags: is the anchor inside the picture the whole time?
     for (s,p,a,b,txt,*_) in O.TAGS:
-        P=[I.point(s,p,a+(b-a)*u)[:2] for u in np.linspace(0,1,9)];m=[(int(x),int(y)) for x,y in P if not(20<x<1060 and 150<y<1570)]
+        try:P=[I.point(s,p,a+(b-a)*u)[:2] for u in np.linspace(0,1,9)]
+        except KeyError:print('no such point in the picture data:',s,p);continue
+        m=[(int(x),int(y)) for x,y in P if not(20<x<1060 and 150<y<1570)]
         if m:print('ANCHOR OUTSIDE',s,p,m[:3],len(m),'of 9')
 else:
     f=sys.argv[2];W,H=216,384;p=subprocess.run(['ffmpeg','-v','error','-i',f,'-vf',f'scale={W}:{H}:flags=area','-pix_fmt','gray','-f','rawvideo','-'],capture_output=True).stdout;V=np.frombuffer(p,np.uint8).reshape(-1,H,W).astype(np.float32)

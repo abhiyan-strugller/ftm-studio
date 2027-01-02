@@ -29,17 +29,17 @@ Pick the row from the current Edmonton hour (21 -> education for tomorrow 12:00;
    - research and fact check, `video-engine/episodes/<date>-<slug>/facts.md` (every claim, its source link, checked yes/no)
    - script.md, then a NEW production prompt (prompt.md). Never reuse a previous prompt or storyboard. caption.txt.
    - code in the episode folder; every shot approved as a still with its words on it; voice checked by both recognisers
-   - `steps.txt`, a commit, `unattended.py start <episode> --slot "<date HH:MM>" --slug <slug>`, and then it ends with a report of at most 300 words.
-5. Main session: `unattended.py wait <episode>` in the foreground (timeout 600000), again and again until it says READY, FAILED or DIED, nothing in between. Do not end the turn while it runs: a machine without activity is paused after a few minutes. Do not wait inside the Agent: there every look costs the full price, here it costs cents.
+   - `steps.txt` (example: episodes/2027-01-01-card-chip with steps.txt, code/render_all.sh, code/check_all.sh), a commit, `unattended.py start <episode> --slot "<date HH:MM>" --slug <slug>`, and then it ends with a report of at most 300 words.
+5. Main session: `unattended.py wait <episode>` in the foreground (timeout 600000), again and again until it says READY, FAILED or DIED, nothing in between. Put five of these waits into one message: then 47 minutes cost one look. Do not end the turn while it runs: a machine without activity is paused after a few minutes. Do not wait inside the Agent: there every look costs the full price, here it costs cents.
 6. READY: look at the film once (contact sheet, every cut, the loop, out/check.txt) and pass the yes/no check at the end of FEEL.md. Any "no": fix only that and re-check. Cannot fix: publish nothing and report why.
 7. `python3 video-engine/publish.py --lane <news|education> --date <slot date> --time <HH:MM> --slug <slug> --video <file.mp4> --caption-file <caption.txt>`
    It refuses bad files and past times. If the slot has already passed for NEWS, use the next quarter hour at least 30 minutes away. For EDUCATION use the next free 12:00 or 20:00.
-8. Row in topics.csv -> `queued`. One line in usage.csv (`get_session` of the claude-code-remote tools, no arguments, field usage). Commit episode text files and code (not video or frames) and push ftm-studio main.
-9. Report in a few lines: title, slot, length, size, usage, what was checked, anything doubtful.
+8. Row in topics.csv -> `queued`. Commit episode text files and code (not video or frames) and push ftm-studio main.
+9. Report in a few lines: title, slot, length, size, usage of the run before, what was checked, anything doubtful.
 
 ## Usage
 - At the start call `get_session` without arguments and read `rate_limit_info`. If status is not `allowed`, or the type is `seven_day`: finish what is waiting, start nothing new, and say so in the notification. A half-made film helps nobody, a dry weekly limit stops all four videos for days.
-- Guide per run: news 12 dollars, education 15. Above that: no new ideas, finish what is approved.
+- A run cannot see its own usage while it works. So every run first writes the line of the run before it into usage.csv: `get_session` with that run's session id (last line of its commit messages), fields usage and, if it died, status_detail. Aim: news 12 dollars, education 15. Last run above that: say so in the report.
 - Small contexts are cheap, long ones are not: read parts of files, print few lines, put machine work into one script instead of ten calls.
 - If the limit warning appears: push everything saved, set the row to `failed - resume from <branch>`, push main, report.
 

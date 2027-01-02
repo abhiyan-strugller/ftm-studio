@@ -7,7 +7,7 @@ that, not the film, used up the 5-hour and the weekly limit in December 2026 (se
   python3 video-engine/unattended.py wait  <episode folder>
       waits 9.5 minutes at most and says READY, FAILED, DIED or still RUNNING. Call it in the FOREGROUND (timeout 600000)
       from the MAIN session, again and again, with nothing in between. Do not end the turn: a machine without activity is
-      paused after a few minutes and the render stops with it. Never wait inside an Agent: its memory is dropped after
+      paused after a few minutes and the render stops with it. Five waits in one message make one look out of 47 minutes. Never wait inside an Agent: its memory is dropped after
       5 minutes, so every look from there loads everything again.
   python3 video-engine/unattended.py fetch <episode folder> <ftm-media branch>
       brings back a film that a dead run left behind

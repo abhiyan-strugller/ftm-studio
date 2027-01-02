@@ -31,3 +31,10 @@
 - 23:32 1,170 of 1,522 pictures, everything up to shot 7 and shots 9 to 14 composed. S8, S18b, S16, S11 and the two gaps left.
 - 00:05 1,470 pictures; only S16 and the gap in S13 left. S8, S11, S15, S18 looked at full size. Titles now fade as one piece (before, the inner outlines of the letters showed for a few frames), so the finished stretches are composed once more at the end.
 - 00:13 all 1,522 pictures rendered and checked (none damaged), first complete set of stretches composed. 30 stretches are being composed once more with the cleaner titles.
+
+# Third run (2027-01-01 16:34 to 19:55, Edmonton): built unattended from the saved code, published for 2027-01-02 12:00
+- Both runs before died on the usage limit, not on the film. This time nobody watched: `unattended.py` with `steps.txt` (plan, voice, sound, render, film, check). Voice 13 min, render and composing 2 h 57 min, encode 1 min, checks 5 min. 1,522 pictures, none damaged, smallest free disk space 9.6 GB.
+- `code/rebuild_voice.py` makes the approved voice again: the line lengths in timeline.json tell which take was kept. Every line within 1 ms.
+- **Result.** out/card-chip.mp4: 84.47 s, 75.3 MB, 6.85 Mbps video, 1080x1920, 30 fps, -14.4 LUFS, peak -3.0 dB. Whisper reads all 230 words, parakeet hears "switch" for "switched". AAC at 192k made two sharp sounds 2 dB louder, so the sound was encoded again at 256k from the same mix, picture untouched.
+- Looked at before publishing: every second, all nine flagged jumps (wanted: codes lock in, readers wake up, titles change).
+- `check.py safe` had a threshold on the wrong scale and found no text at all. Fixed (0.45 instead of 115).
