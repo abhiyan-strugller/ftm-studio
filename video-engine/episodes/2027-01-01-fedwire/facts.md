@@ -50,3 +50,17 @@ Direct page reading is blocked in this cloud session (frbservices.org does not r
 1. The customer fee ($25) rests on NerdWallet and Bankrate surveys, not on an official statistic. The voice says "may".
 2. The 2027 Fed fee is confirmed from the Federal Register notice, not from the fee page itself.
 3. The $18,000 median is for 2024; no 2025 median was found.
+
+## Checked again before the script (2027-01-01 21:20 to 21:35 Edmonton, fresh web searches, pages quoted by the search)
+| What is shown | Result today | Where |
+|---|---|---|
+| 2025 average: $4,593,069 million and 869,187 transfers a day | confirmed, page dated January 26, 2026. Year total 217,296,700 transfers and $1,148,267,267 million = 250 days | frbservices.org annual statistics |
+| One transfer: up to one penny less than $10 billion | confirmed, same words | Federal Reserve notice, October 2025 |
+| 2024: average $5.4 million, median about $18,000 | confirmed, same words | same notice |
+| Fed fee from January 1, 2027: $0.970 goes to $0.980 per transfer (tier 1), 0.300 to 0.305, 0.195 to 0.200 | confirmed in Table 14 of the notice (third search; the first two only found the page list) | federalregister.gov 2026-23289 |
+| US GDP 2025: $30,861.292 billion | confirmed as the newest version (September 30, 2026); older versions 30,767 and 30,779. Seven days ($32.15 trillion) is more than every one of them | fred.stlouisfed.org GDPA |
+
+## New lines that changed the wording (covered by the rows above)
+- l1 "Every second it's open" and l19 "On a working day" say out loud that it is an average of open hours (row 1, row 20), because the film posts on a Saturday.
+- l4a "Banks once shipped gold or cash to settle up" (row 5). l12 tower: one coin = $18,000, so $5.4 million = 300 coins and $9,999,999,999.99 = 555,556 coins; a 2 mm coin makes that 1.1 km. Our math.
+- Account balances in the film (your bank 83,540,000 to 83,480,000, their bank 51,200,000 to 51,260,000) are invented: "our example".
