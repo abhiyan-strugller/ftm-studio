@@ -127,7 +127,8 @@ def jugs(s,t):
     p=np.array([0.]+[(t-O.jt(k))/.42 for k in range(42)],np.float32);lev=p[_b['i'].astype(int)];lev=np.where(_b['i']>0,lev,(t-O.jS)/(O.jE-O.jS));m=np.where(_b['in'],np.clip((lev*.98-_b['z'])/.022+.5,0,1),np.clip(lev,0,1));m=cv2.GaussianBlur(m.astype(np.float32),(0,0),.8)[...,None];return _b['E']*(1-m)+_b['F']*m,d
 def coins(s,t):
     F,d=load('Cf');a,b=O.k0,O.k1
-    if t>b+.24:return F.astype(np.float32)/65535,d
+    w=min(1.,max(0.,(t-b-.02)/.22));w=w*w*(3-2*w)
+    if w>=1:return F.astype(np.float32)/65535,d
     im=load('C')[0].astype(np.float32)/65535;hh,ww=im.shape[:2]
     for n,t0 in(('c0',a),('c1',b)):
         u=t-t0
@@ -136,7 +137,7 @@ def coins(s,t):
         if u<-.02:
             z=cv2.copyMakeBorder(q,120,120,0,0,cv2.BORDER_CONSTANT);z[...,:3]=np.maximum(z[...,:3],0);pm=z.copy();pm[...,:3]*=pm[...,3:];pm=cv2.blur(pm,(1,121));z=np.dstack([pm[...,:3]/np.maximum(pm[...,3:],1e-3),pm[...,3]]);paste(im,z,(bb[0],bb[1]-120),r)
         else:paste(im,q,bb,r)
-    return im,d
+    return (im*(1-w)+F.astype(np.float32)/65535*w if w>0 else im),d
 def tiles(s,t):
     F,d=load('Df')
     if s!='D' or t>O.tt(3)+.45:return F.astype(np.float32)/65535,d
@@ -203,12 +204,12 @@ def spray(im,s,fr):
     return im
 up=lambda a:cv2.resize(a.astype(np.float32),(W,H),interpolation=cv2.INTER_LINEAR)[...,None]
 def picture(s,fr):
-    T=fr/30;b=src(s);im=view(s,fr).astype(np.float32);im=np.clip(im,0,1);im*=up(1+.030*np.sin(sx_*.0021+sy_*.0011-T*.8))
+    T=fr/30-(O.END if s=='Y' else 0);b=src(s);im=view(s,fr).astype(np.float32);im=np.clip(im,0,1);im*=up(1+.030*np.sin(sx_*.0021+sy_*.0011-T*.8))
     if b=='A':                                             # thin cold mist drifts over the wet ground
-        n=cv2.warpAffine(N2,np.float32([[.62,0,-60-T*9 if s!='Y' else -60-(T-O.END)*9],[0,.5,-70]]),(135,240),borderMode=cv2.BORDER_REFLECT);m=np.clip((n-.45)*2.,0,1)*np.exp(-((sy_-900)/260)**2)*.13;im=im*(1-up(m))+up(m)*np.array([.72,.70,.66],np.float32);im=spray(im,s,fr)
+        n=cv2.warpAffine(N2,np.float32([[.62,0,-60-T*9],[0,.5,-70]]),(135,240),borderMode=cv2.BORDER_REFLECT);m=np.clip((n-.45)*2.,0,1)*np.exp(-((sy_-900)/260)**2)*.13;im=im*(1-up(m))+up(m)*np.array([.72,.70,.66],np.float32);im=spray(im,s,fr)
     if b=='B':                                             # a cloud moves on, the light runs over the glass
         u=((T*.34)%1.7)-.35;c=np.exp(-((sx_-u*W+(sy_-1000)*.35)/170)**2);im=im*(1+up(c)*np.array([.26,.30,.34],np.float32)*(.35+im.max(2)[...,None]))
-    if b=='C':u=((T-O.cC)*.38)%1.6-.3;c=np.exp(-((sx_-u*W-(sy_-900)*.5)/190)**2);im=im*(1+up(c)*np.array([.34,.34,.34],np.float32))          # light of a passing street
+    if b=='C':u=((T-O.cC)*.38)%1.6-.3;c=np.exp(-((sx_-u*W-(sy_-900)*.5)/190)**2);im=im*(1+up(c)*np.array([.20,.20,.20],np.float32))          # light of a passing street
     if b=='D':far=np.clip((.52-cv2.resize(near(s,fr),(W,H)))/.12,0,1)[...,None];sn=snow(im,T);im=im*(1-far)+sn*far
     return im*LOW
 # ---------------- the cut: black oil runs down the picture with a dripping edge, the next scene is behind it
@@ -220,7 +221,7 @@ def oil(i,j,fr,p,n):
     o=picture(i,fr);q=picture(j,fr);e0=edge(n,0);e1=edge(n+50,0);lead=-330+p*(H+1000);f=(lead+e0*250*(.35+p))[None];b=(lead-560+e1*210*(.35+p)-60)[None];a=np.clip((yy-b)/3+.5,0,1)[...,None]                            # f = front with drips, b = where the film of oil ends
     u=f-yy;im=q*(1-a)+o*a;th=np.clip(u/5+.5,0,1)*np.clip((yy-b)/5+.5,0,1)
     if th.max()<=0:return im
-    sh=np.clip(yy-f,0,None);im=im*(1-.45*(np.exp(-sh/38)*(u<2))[...,None]);d=np.minimum(u,yy-b);rim=np.exp(-((d-11)/7)**2);gx=np.gradient(e0)[None]*9;w=up(cv2.warpAffine(N2,np.float32([[.5,0,-20*n],[0,.16,-30-p*40]]),(135,240),borderMode=cv2.BORDER_REFLECT))[...,0];st=np.clip((w-.52)*3.4,0,1)*np.clip(d/60,0,1);hl=rim*np.clip(.55-gx*1.4,0,1)+.34*st
+    sh=np.clip(yy-f,0,None);im=im*(1-.45*(np.exp(-sh/38)*(u<2))[...,None]);d=np.minimum(u,yy-b);rim=np.exp(-((d-11)/7)**2);gx=np.gradient(e0)[None]*9;w=up(cv2.warpAffine(N2,np.float32([[.27,0,-3-n%5],[0,1.5,-500+p*190]]),(135,240),borderMode=cv2.BORDER_REFLECT))[...,0];st=np.clip((w-.50)*3.0,0,1)*np.clip(d/60,0,1);hl=rim*np.clip(.55-gx*1.4,0,1)+.34*st
     c=np.array([.010,.014,.022],np.float32)+hl[...,None]*np.array([.62,.60,.56],np.float32)+np.exp(-np.clip(d-4,0,None)/26)[...,None]*np.array([.006,.022,.050],np.float32);m=(th*.985)[...,None];return im*(1-m)+c*m
 GR_=np.array([[.114,.587,.299]],np.float32)
 def finish(im,fr):

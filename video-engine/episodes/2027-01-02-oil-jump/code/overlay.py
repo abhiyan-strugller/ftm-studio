@@ -44,7 +44,7 @@ REC=[(0,s_('l1b')-.10,A0),
  (cR,s_('l6b')-.15,[('n',"Gas: up fast,",100,YEL,w_('l6a','gas')-.08),('n',"down like a feather",84,WH,w_('l6a','comes')-.05)]),
  (s_('l6b')-.15,cV,[('t',"35 years of prices:",62,WH,w_('l6b','checked')-.25),('t',"the pump reacts",62,WH,w_('l6b','pump')-.15),('n',"faster on the way up",86,YEL,w_('l6b','faster')-.10)]),
  (cV,cX,[('t',"Remember this:",60,WH,w_('l7','remember')-.10),('t',"$1 on a barrel of oil",64,WH,w_('l7','$1')-.10),('n',"≈ 2.4¢ a gallon",106,YEL,w_('l7','little')-.10)]),
- (cX,cY,[('t',"In Canada: $1 on a barrel",60,WH,w_('l7','in')-.05),('n',"≈ 1¢ a litre",112,YEL,w_('l7','about')-.05)]),
+ (cX,cY,[('t',"In Canada: US$1 on a barrel",60,WH,w_('l7','in')-.05),('n',"≈ 1¢ a litre",112,YEL,w_('l7','about')-.05)]),
  (cY,cz,[('t',"What does gas cost",66,WH,w_('l8','what')-.12),('n',"where you are?",100,YEL,w_('l8','where')-.12)]),(cz,END+1,A0)]
 REC=[(max(t0,min(l[4] for l in L)-.10) if t0 else 0,t1,L) for t0,t1,L in REC[:-1]]+REC[-1:];REC=[(a,(REC[i+1][0] if i+1<len(REC) and REC[i+1][0]-b<.3 and not any(abs(b-c)<.01 for c in CT) else b),L) for i,(a,b,L) in enumerate(REC)]      # a plate comes with its first line, never empty
 start=lambda l:l[4];TOP=232;LH=lambda l:l[2]*{'t':1.30,'n':1.17}[l[0]]

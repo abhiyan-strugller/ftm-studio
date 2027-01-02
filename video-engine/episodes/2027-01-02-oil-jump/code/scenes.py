@@ -187,7 +187,7 @@ def console(mode,k=0):
     P=[((-.050,-.070,-.0062),(rad(1.5),rad(1),rad(30))),((-.0315,-.0815,-.0035),(rad(-7.),rad(-12),rad(80)))];X=[coin(*p) for p in P] if mode!='p' else []
     if mode=='c':
         for o in O:o.visible_camera=False
-        X[1-k].visible_camera=False;r=bpy.context.scene.render;r.film_transparent=True;r.image_settings.color_mode='RGBA'
+        X[1-k].hide_render=True;r=bpy.context.scene.render;r.film_transparent=True;r.image_settings.color_mode='RGBA'
     PTS.update(c0=P[0][0],c1=P[1][0],cup=(C1[0],C1[1]-.03,.05))
 def shot_C():console('p')
 def shot_Cf():console('f')
