@@ -1,6 +1,6 @@
 # FTM Video Engine (since 2026-12-23)
 
-Replaces the old intraday card+reel system. 4 videos a day, fully automatic.
+Replaces the old intraday card+reel system. 4 videos a day, fully automatic. Abhiyan confirmed on 2027-01-01: it stays at four a day. No run skips or pauses a slot to save usage.
 
 | Build run (Edmonton) | Makes | Posts at |
 |---|---|---|
@@ -38,7 +38,7 @@ Pick the row from the current Edmonton hour (21 -> education for tomorrow 12:00;
 9. Report in a few lines: title, slot, length, size, usage of the run before, what was checked, anything doubtful.
 
 ## Usage
-- At the start call `get_session` without arguments and read `rate_limit_info`. If status is not `allowed`, or the type is `seven_day`: finish what is waiting, start nothing new, and say so in the notification. A half-made film helps nobody, a dry weekly limit stops all four videos for days.
+- At the start call `get_session` without arguments and read `rate_limit_info`. Type `seven_day` or a status other than `allowed` means a limit is close. Still build this slot's video, in the cheapest good way: what is waiting first, then a shorter film with 4 to 5 pictures or calm shots from stills, no extra tries. Push after every milestone so that the next run can go on. Say in the first sentence of the notification that the limit is close and when it resets (`resetsAt`).
 - A run cannot see its own usage while it works. So every run first writes the line of the run before it into usage.csv: `get_session` with that run's session id (last line of its commit messages), fields usage and, if it died, status_detail. Aim: news 12 dollars, education 15. Last run above that: say so in the report.
 - Small contexts are cheap, long ones are not: read parts of files, print few lines, put machine work into one script instead of ten calls.
 - If the limit warning appears: push everything saved, set the row to `failed - resume from <branch>`, push main, report.
