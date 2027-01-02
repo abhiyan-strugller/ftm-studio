@@ -205,8 +205,10 @@ def signs(full):
         if full:m=Mat('t%d'%i);c=m.img(f'{TEX}/t{i}.png',None,'EXTEND','sRGB');c=m.mix(1,c,m.ramp(m.noise(5,7,.7),[(.3,.80),(.7,1.05)]),'MULTIPLY');m.set(Base_Color=c,Roughness=m.ramp(m.noise(20,6),[(.3,.20),(.7,.38)]),Normal=m.bump(m.noise(6,2),.05,.01));o=grid('tl',lambda u,v:np.stack([(u-.5)*w,-.0035*np.sin(np.pi*u)-.0*u,v*ht],1),16,4,m);o.modifiers.new('s','SOLIDIFY').thickness=.004;o.location=(x,-.066,zb);o.rotation_euler=(rad((-.5,.4,-.3,.6)[i]),0,rad((.5,-.6,.3,-.4)[i]));P.append(o)
         for a,b,n in((-.5,0,'bl'),(.5,0,'br'),(-.5,1,'tl'),(.5,1,'tr')):PTS[f'{n}{i}']=(x+a*w,-.068,zb+b*ht)
     FB=fbmt(12);sn=Mat('snow');sn.set(Base_Color=(.86,.90,.95),Roughness=.55,Normal=sn.bump(sn.noise(120,6,.75),.55,.006,sn.bump(sn.noise(20,5),.45,.02)));sn.p.inputs['Subsurface Weight'].default_value=.4;sn.p.inputs['Subsurface Radius'].default_value=(.02,.028,.04);sn.p.inputs['Subsurface Scale'].default_value=1.
-    def cap(u,v):x=(u-.5)*2;y=(v-.5)*2;ed=np.minimum(1-np.abs(x),(1-np.abs(y))*.14)/.05;cov=np.clip(ed+.35*lk(FB,u,v*.25),0,1);return np.stack([x*(W_/2+.05),y*.082,zc+H_/2+.046+.052*cov**.5*(1+.28*lk(FB,u*.9,v*.2+.5))-.004],1)
-    P.append(grid('cap',cap,500,60,sn))
+    FS=fbmt(21,512,(4,9,19),.55);FQ=fbmt(22,512,(40,90,190),.6)
+    def cap(u,v):
+        x=(u-.5)*2;y=(v-.5)*2;a=np.clip((1-np.abs(x)+.010*lk(FS,u,v))/.055,0,1);b=np.sqrt(np.clip(1-np.abs(y)**2.6,0,1));H_s=.085*(1+.34*lk(FS,u,.3+.1*v))*np.sqrt(a)+.0022*lk(FQ,u,v*.3);return np.stack([x*(W_/2+.040),y*(.088+.010*lk(FS,u,.8+0*v)),zc+H_/2+.044+np.maximum(H_s,0)*b-.006],1)
+    P.append(grid('cap',cap,600,70,sn))
     for o in P:o.parent=e
     bpy.context.view_layer.update()
     for k,v in list(PTS.items()):PTS[k]=tuple(e.matrix_world@Vector(v))

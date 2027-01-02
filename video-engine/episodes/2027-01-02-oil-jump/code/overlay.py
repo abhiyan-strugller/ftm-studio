@@ -15,8 +15,7 @@ k0,k1=w_('l3b','$2')+.16,w_('l3b','$2')+.50                # the coins land
 tt=lambda i:w_('l4','jump')+.02+.27*i                      # the number tiles drop in
 rU,rD,rE=w_('l6a','up')-.02,w_('l6a','comes')+.05,s_('l6b')+4.2    # the drum goes up, starts to sink, is down
 S0="Brent crude, settled at $90.33 on Dec 31, 2026.\nSource: CNBC. Not a forecast"
-SRC=[(0,S0),(cB,"Brent: +$6.01 on Dec 31, 2026. Source: CNBC. A barrel is\na unit, 42 US gallons. A real steel drum holds about 55"),(cU,"Our math: $6.01 / 42 gallons = 14.3 cents.\nMath, not a forecast"),(cC,"Our math: 14.3 cents x 15 gallons = $2.15.\nPumps often move later, and not by the full amount"),(cD,"Forecasts for Jan 2, 2027: 7 cents, to 151.9 (En-Pro, via\nCityNews). 6 cents, to 152.9 (Canadians for Affordable Energy)"),(cE,"Source: CNBC, Dec 31, 2026"),(cW,"Sources: Investing.com, Daily Pioneer, Jan 2026/27.\nOil trades again Sunday, 6 p.m. New York time"),(cR,"Source: St. Louis Fed, August 2026.\nWeekly US prices, January 1991 to July 2026"),(cV,"Our math: $1 / 42 US gallons = 2.4 cents,\nif all of it reaches the pump"),(cX,"Our math: US$1 / 159 litres, at 69 US cents per Canadian\ndollar = 0.9 Canadian cents, plus sales tax"),(cY,"Station prices differ. General information,\nnot financial advice"),(cz,S0)]
-SRC[6]=(cW,"Sources: Investing.com, FinanceFeeds, January 2027.\nOil trades again Sunday, 6 p.m. New York time")
+SRC=[(0,S0),(cB,"Brent: +$6.01 on Dec 31, 2026. Source: CNBC. A barrel is\na unit, 42 US gallons. A real steel drum holds about 55"),(cU,"Our math: $6.01 / 42 gallons = 14.3 cents.\nMath, not a forecast"),(cC,"Our math: 14.3 cents x 15 gallons = $2.15.\nWhat reaches your pump can be more or less"),(cD,"Forecasts for Jan 2, 2027: 7 cents, to 151.9 (En-Pro, via\nCityNews). 6 cents, to 152.9 (Canadians for Affordable Energy)"),(cE,"Source: CNBC, Dec 31, 2026"),(cW,"Sources: CBS News, NBC News, Jan 1, 2027.\nOil trades again Sunday, 6 p.m. New York time"),(cR,"Source: St. Louis Fed, August 2026.\nUS prices, January 1991 to July 2026"),(cV,"Our math: $1 / 42 US gallons = 2.4 cents,\nif all of it reaches the pump"),(cX,"Our math: US$1 / 159 litres, at 69 US cents per Canadian\ndollar = 0.9 Canadian cents, plus sales tax"),(cY,"Station prices differ. General information,\nnot financial advice"),(cz,S0)]
 PT={}
 for k,f in dict(A='A',B='Bf',C='Cf',D='Df').items():
     for d in('s','t'):
@@ -52,7 +51,7 @@ start=lambda l:l[4];TOP=232;LH=lambda l:l[2]*{'t':1.30,'n':1.17}[l[0]]
 q_=np.random.default_rng(7)
 def widths(c,L):
     o=[]
-    for l in L:f='sb' if l[0]=='t' else 'xb';q=tw(c,l[1],f,l[2]);m=min(1,880/q);o.append((f,l[2]*m,q*m))
+    for l in L:f='sb' if l[0]=='t' else 'xb';q=tw(c,l[1],f,l[2]);m=min(1,815/q);o.append((f,l[2]*m,q*m))
     return o
 def chip(c,x,y,r,sd):
     R=np.random.default_rng(sd);n=9
@@ -65,7 +64,7 @@ def panel(c,t,r,n):
     if t0==cz:a_in=smooth((t-cz+.034)/.20);out=0
     al=a_in*(1-out)
     if al<=0:return
-    Q=widths(c,L);w=max(700,max(q[2] for q in Q)+120);h=sum(LH(l) for l in L)+62;x=540-w/2;y=TOP;u=max(0,t-t0);ro=0 if t0 in(0,cz) else math.radians(2.0*(1 if n%2 else -1)*math.exp(-u*5.5)*math.cos(u*17));c.save();c.translate(540,y);c.rotate(ro);c.translate(-540,-y+(-18*(1-a_in)))
+    Q=widths(c,L);w=max(700,max(q[2] for q in Q)+112);h=sum(LH(l) for l in L)+62;x=540-w/2;y=TOP;u=max(0,t-t0);ro=0 if t0 in(0,cz) else math.radians(2.0*(1 if n%2 else -1)*math.exp(-u*5.5)*math.cos(u*17));c.save();c.translate(540,y);c.rotate(ro);c.translate(-540,-y+(-18*(1-a_in)))
     for d in range(8):pill(c,x-d*3+5,y+13-d,w+d*6-6,h+d*4,20+d*3,(0,.01,.01,.055*al))
     c.push_group();rr(c,x,y,w,h,22);g=C.LinearGradient(x,y,x+w*.5,y+h);g.add_color_stop_rgb(0,.075,.150,.148);g.add_color_stop_rgb(.45,*PLT);g.add_color_stop_rgb(1,.026,.060,.062);c.set_source(g);c.fill();rr(c,x+1.5,y+1.5,w-3,h-3,21);c.set_line_width(3);c.set_source_rgba(.55,.66,.63,.55);c.stroke();rr(c,x+13,y+13,w-26,h-26,13);c.set_line_width(4);c.set_source_rgb(*WH);c.stroke()
     for k,(sx,sy) in enumerate(((x+31,y+31),(x+w-31,y+31),(x+31,y+h-31),(x+w-31,y+h-31))):
