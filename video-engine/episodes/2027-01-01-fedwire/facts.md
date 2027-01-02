@@ -59,6 +59,10 @@ Direct page reading is blocked in this cloud session (frbservices.org does not r
 | 2024: average $5.4 million, median about $18,000 | confirmed, same words | same notice |
 | Fed fee from January 1, 2027: $0.970 goes to $0.980 per transfer (tier 1), 0.300 to 0.305, 0.195 to 0.200 | confirmed in Table 14 of the notice (third search; the first two only found the page list) | federalregister.gov 2026-23289 |
 | US GDP 2025: $30,861.292 billion | confirmed as the newest version (September 30, 2026); older versions 30,767 and 30,779. Seven days ($32.15 trillion) is more than every one of them | fred.stlouisfed.org GDPA |
+| One press, 750 coins a minute | confirmed (main session, 22:11) | usmint.gov, coin production page |
+| Lynx 2025: C$371.9 billion a day, C$93.3 trillion in the year | confirmed (main session, 22:11) | Payments Canada, Lynx volume and value summary December 2025, and its industry data page |
+| 3,574 US cases, $832,965,941 lost, $507,042,623 frozen, 61% | confirmed (main session, 22:11) | FBI brochure IC3-FFKC_Domestic, January 1 to December 31, 2025 |
+| Median outgoing US wire $25 | confirmed (main session, 22:11); one older copy of the page says $20, so "may" stays | NerdWallet |
 
 ## New lines that changed the wording (covered by the rows above)
 - l1 "Every second it's open" and l19 "On a working day" say out loud that it is an average of open hours (row 1, row 20), because the film posts on a Saturday.

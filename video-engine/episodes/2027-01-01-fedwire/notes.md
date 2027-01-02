@@ -15,3 +15,44 @@
 - Fast drums cannot be interpolated: drums faster than 2.2 digits a second wear a smeared strip, so nothing visible jumps.
 - Coin faces as a square plate showed corners: `disc()`.
 - Time: two samples look the same as three (compare before you pay), sampling is 80% of the time; light tree off saves 10%.
+- Glass in front of moving things gives them the motion of the glass: the capsule ghosted and the tube tore at the edges. The bank is now cut open without a pane, and the tube is rings and rails. Cheaper too (S9 17 s, now 8.6 s).
+- Highlights on fast drums pulsed in the in-between pictures (10 times a second): S1b is rendered picture by picture.
+- The tower of coins went dark above the lamps: two lamps as tall as the tower.
+
+**Rough run of the whole film (21:54 to 22:28).** 697 small pictures, all 47 stretches, encode and checks: 2,615 frames, 78 MB, -14.1 LUFS, peak -2.8 dB, both recognisers 212 of 212 words, all words inside the safe area. Looked at neighbouring pictures of every moving shot. Afterwards S1b, S7, S9 and S15 changed and were run again through render, interpolation and composing (not through encode).
+
+**Render plan (two real full-size pictures of every shot, two samples, two workers with two threads):**
+| Shot | pictures | s each (2 threads) |
+|---|---|---|
+| S1a | 33 | 14.9 |
+| S1b | 97 | 10.1 |
+| S2 | 19 | 10.3 |
+| S3 | 21 | 9.6 |
+| S4 | 24 | 11.5 |
+| S5 | 57 | 9.6 |
+| S6 | 48 | 9.3 |
+| S7 | 26 | 14.7 |
+| S8 | 14 | 10.3 |
+| S9 | 79 | 8.6 |
+| S10 | 19 | 9.6 |
+| S11 | 16 | 11.6 |
+| S12 | 34 | 9.7 |
+| S13 | 18 | 8.8 |
+| S14 | 17 | 8.7 |
+| S15 | 28 | 3.9 |
+| S16 | 56 | 7.1 |
+| S17 | 25 | 6.9 |
+| S18 | 16 | 8.8 |
+| S19 | 31 | 8.8 |
+| S20 | 16 | 9.3 |
+| S21 | 10 | 9.3 |
+| S22 | 15 | 9.4 |
+| S23 | 37 | 13.1 |
+| S24 | 39 | 10.3 |
+| sum | 795 | 7700 s, two workers 64 min |
+
+Composing took 64 minutes of one core for 2,615 frames and is spread over the render and about 10 minutes after it; encode 2 and checks 3 minutes. Plan: about 90 minutes in all.
+**Disk.** A full-size picture is 26 to 48 MB (mean 37), 795 pictures = 29 GB; prepared pictures at most about 170 x 45 MB = 8 GB; finished stretches 2 GB. 54 GB free at the start, so about 15 GB left at the worst moment.
+
+## When it is finished
+out/fedwire.mp4, out/check.txt, out/sheet_seconds_1..5.jpg (one picture per second), out/sheet_cuts_1..3.jpg (both sides of every cut).

@@ -4,7 +4,7 @@ A machine hall that could have been built in 1930 and never was. Nothing in it m
 **World.** Petrol-green enamel, polished brass, nickel, ivory drums with black digits, dark polished stone. Lamps like warm globes. Heart of the film: one machine with two counters, one above the other, geared to the same shafts, so that one cannot go down without the other going up. Light tells the story: **honey** = your bank and the payment, **mint** = the other bank and what is safe, **red** = locked, no way back.
 **Grade.** Honey highlights, petrol shadows, teal air in the distance. Canada's machine is the only red one.
 **Type.** An American road-sign face (National Park), digits on the drums in Big Shoulders.
-**Camera.** Smooth, slightly slow, never the same angle twice: through an iris, along the drums, from above, inside a glass tube, at the foot of a tower, over a notebook.
+**Camera.** Smooth, slightly slow, never the same angle twice: through an iris, along the drums, from above, inside the payment tube, at the foot of a tower, over a notebook.
 
 ## Shots
 1. Nine steel blades under a red ring turn open. Behind them the drums race. $58 million fills the picture. Then we are through and glide along the drums.
@@ -13,9 +13,9 @@ A machine hall that could have been built in 1930 and never was. Nothing in it m
 4. A mine cart with gold bars and bundles of SPECIMEN paper rolls through a brick tunnel behind a swinging-warm lantern.
 5. Macro: a 1918 brass telegraph key keys F, E, D. Each contact sparks, the wires glow, the paper tape carries the marks away.
 6. A phone on a walnut desk, a small lit house behind it. "Send" turns honey and a capsule of light leaves the phone.
-7. The bank as a glass house, cut open: the capsule falls through every floor.
+7. The bank cut open like a doll's house: the capsule falls through every floor.
 8. Not your account. The bank's own account, on ivory drums, at the Fed.
-9. Inside the glass tube behind the capsule: take, give.
+9. Inside the tube of brass rings and rails, behind the capsule: take, give.
 10. to 12. The one action of the film, from three sides: six slow notches down, six slow notches up, one shaft. The last notch lands on "same moment".
 13. A dial that shows one second: eleven lamps, one hand, each lamp alone.
 14. and 15. One coin is $18,000. The camera looks up, and the tower of the largest transfer goes into the haze. Real proportions.

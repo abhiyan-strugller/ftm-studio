@@ -5,7 +5,7 @@ CUTS=[('S1a',0.),('S1b',2.05),('S2',s_('l2')-.12),('S3',s_('l3a')-.12),('S4',s_(
 fr=lambda t:int(round(t*30));IDS=[k for k,_ in CUTS];SHOT={k:(fr(t),fr(CUTS[i+1][1]) if i+1<len(CUTS) else FR) for i,(k,t) in enumerate(CUTS)};B={k:a/30 for k,(a,b) in SHOT.items()};E={k:b/30 for k,(a,b) in SHOT.items()}
 XF=dict(S1b=4,S9=4,S24=4)               # soft joins: half length in frames; everything else is a straight cut
 NOPIC=();BACK={};LOOP=()
-STEP=dict(S1a=2,S1b=3,S2=4,S3=5,S4=4,S5=6,S6=4,S7=3,S8=6,S9=3,S10=3,S11=3,S12=4,S13=7,S14=7,S15=4,S16=3,S17=8,S18=5,S19=5,S20=7,S21=7,S22=7,S23=5,S24=5)
+STEP=dict(S1a=2,S1b=1,S2=4,S3=5,S4=4,S5=6,S6=4,S7=2,S8=6,S9=2,S10=3,S11=3,S12=4,S13=7,S14=7,S15=4,S16=3,S17=8,S18=5,S19=5,S20=7,S21=7,S22=7,S23=5,S24=5)
 # ---------------- moments
 STOP=w_('l2','none')+.02                                   # every drum locks
 R0T,R1T=w_('l8a','rolls')-.12,w_('l9a','moment',0)+.10      # six steps of ten thousand
@@ -195,13 +195,13 @@ def S22():
     drift('S22',(1.8,-6.9,5.3,-.08,.10,.62),(.5,-6.5,5.0,-.08,.10,.62),42)
 # 7 the see-through bank
 def S7():
-    a,b=B['S7'],E['S7'];world('night',.12,(.002,.006,.007),(.006,.018,.020));gl=clearglass('gl',(.70,1.,.92),.03);br=brass('br');en=enamel('en',(.02,.13,.11));wd=walnut('wd',1.5,1.6);H=2.9;n=6;wl=paint('wl',(.50,.42,.29),.75,2.5);sb=paint('sb',(.10,.16,.14),.35)
+    a,b=B['S7'],E['S7'];world('night',.12,(.002,.006,.007),(.006,.018,.020));br=brass('br');en=enamel('en',(.02,.13,.11));wd=walnut('wd',1.5,1.6);H=2.9;n=6;wl=paint('wl',(.50,.42,.29),.75,2.5);sb=paint('sb',(.10,.16,.14),.35)
     ed=emit('ed',(.30,1.,.70),1.6);TP=(n-1)*H
     for k in range(n):
         for s in(-1,1):box('fl',(3.05,3.4,.16),(s*2.02,0,k*H),sb,.03,2);box('e',(3.05,.03,.06),(s*2.02,-1.72,k*H),ed,0)
         box('fb',(1.0,2.0,.16),(0,.72,k*H),sb,.03,2)
     for s in(-1,1):box('sw',(.12,3.4,TP),(s*3.58,0,TP/2),en,.03,2)
-    box('bw',(7.2,.12,TP),(0,1.70,TP/2),wl,0);box('fw',(7.1,.02,TP),(0,-1.74,TP/2),gl,0);R_=random.Random(9);lm=emit('lm',WARM,7.)
+    box('bw',(7.2,.12,TP),(0,1.70,TP/2),wl,0);R_=random.Random(9);lm=emit('lm',WARM,7.)
     for k in range(n-1):
         z0=k*H+.08
         for x in(-2.2,2.2):
@@ -209,7 +209,7 @@ def S7():
             cyl('lq',.20,.05,(x,-.1,k*H+H-.16),lm,.01,24);box('cab',(.72,.42,1.5),(x*1.40,1.38,z0+.75),en,.05,2)
             for j in range(3):box('hd',(.22,.05,.04),(x*1.40,1.15,z0+.35+j*.45),br,0)
             l=bpy.data.lights.new('l','POINT');l.energy=62;l.color=WARM;l.shadow_soft_size=.25;o=bpy.data.objects.new('l',l);bpy.context.collection.objects.link(o);o.location=(x,-.35,k*H+H-.55);o.visible_camera=False
-    cyl('sh',.44,TP+10,(0,-.75,-9),clearglass('tb',(.8,1.,.95),.10),0,48);rg=torus('rg',.47,.055,(0,0,0),br,(0,0,0),48,10);merge('rgs',rg,[Matrix.Translation((0,-.75,k*H*.5)) for k in range(-4,2*n-1)],br);bpy.data.objects.remove(rg)
+    [cyl('sh',.028,TP+10,(.47*math.cos(q),-.75+.47*math.sin(q),-9),br,0,10) for q in (.6,math.pi-.6,math.pi+.5,-.5)];rg=torus('rg',.47,.055,(0,0,0),br,(0,0,0),48,10);merge('rgs',rg,[Matrix.Translation((0,-.75,k*H*.5)) for k in range(-4,2*n-1)],br);bpy.data.objects.remove(rg)
     gr=paint('gr',(.040,.034,.026),.9,1.2)
     box('g1',(60,1.,9),(0,2.3,-4.58),gr,0)
     for s in(-1,1):box('g2',(24,6,9),(s*(12+3.66),0,-4.58),gr,0);box('pv',(24,6,.10),(s*(12+3.66),0,-.03),sb,.02)
@@ -225,9 +225,11 @@ def S12():
 # 9 the ride
 def S9():
     a,b=B['S9'],E['S9'];world('studio',.10,(.002,.006,.006));br=brass('br',BRS,(.12,.24));v=7.5;L=v*(b-a)+60;cx=lambda y:1.3*math.sin(y*.045)+.6*math.sin(y*.11);cz=lambda y:.9*math.sin(y*.06+1.);cen=lambda y:(cx(y),y,cz(y))
-    gl=clearglass('gl',(.65,1.,.90),.015,.16)
     def tb(u,w):y=u*L-12;th=w*2*np.pi;return np.stack([1.3*np.sin(y*.045)+.6*np.sin(y*.11)+1.55*np.cos(th),y,.9*np.sin(y*.06+1.)+1.55*np.sin(th)],1)
-    grid('tube',tb,int(L*1.2),49,gl);rg=torus('rg',1.60,.10,(0,0,0),br,(0,0,0),64,10);T=[]
+    nk=nickel('rn',(.16,.30))
+    for k in range(6):
+        w=(k+.5)/6;grid('rail%d'%k,lambda u,v,w=w:tb(u,w)+.045*np.stack([np.cos(v*2*np.pi),0*v,np.sin(v*2*np.pi)],1),int(L*.8),9,nk)
+    rg=torus('rg',1.60,.10,(0,0,0),br,(0,0,0),64,10);T=[]
     for k in range(int(L/2.5)):y=k*2.5-10;d=(Vector(cen(y+.1))-Vector(cen(y-.1))).normalized();T.append(Matrix.Translation(cen(y))@d.to_track_quat('Z','Y').to_matrix().to_4x4())
     merge('rgs',rg,T,br);bpy.data.objects.remove(rg);rl=emit('rl',(.16,.9,.62),3.2);r2=torus('r2',1.52,.022,(0,0,0),rl,(0,0,0),64,6);merge('r2s',r2,T[::2],rl);bpy.data.objects.remove(r2)
     for s,z in((-1,-1.),(1,-1.)):pass
@@ -278,8 +280,8 @@ def tower(x,y,n,seed=3,j=.03,mat=None,low=60):
     R_=random.Random(seed);m=mat or coinmat('tm');c=coinmesh(m,72);T=[Matrix.Translation((x+R_.uniform(-j,j),y+R_.uniform(-j,j),k*CT))@Matrix.Rotation(R_.uniform(0,6),4,'Z') for k in range(min(n,low))];merge('tw',c,T,m,True,seed);bpy.data.objects.remove(c)
     if n>low:c=coinmesh(m,28);merge('tw2',c,[Matrix.Translation((x+R_.uniform(-j,j),y+R_.uniform(-j,j),k*CT)) for k in range(low,n)],m,True,seed+1);bpy.data.objects.remove(c)
 def coinset(k=1.):
-    world('studio',.28,(.002,.005,.005),(.006,.016,.015),rot=20);box('fl',(400,400,.2),(0,0,-.1),polished('fl',(.012,.040,.036),(.26,.42)),0);m=coinmat('tm');tower(0,0,1,mat=m);disc('fc',.955,CT+.003,engraved());tower(4.3,6.2,2400,5,mat=m,low=140);sn=bpy.data.lights.new('sn','SUN');sn.energy=2.2;sn.angle=.35;sn.color=(1.,.80,.52);so=bpy.data.objects.new('sn',sn);bpy.context.collection.objects.link(so);so.rotation_euler=(math.radians(62),0,math.radians(-38))
-    light((-5,-5,8),(0,0,0),(3,3),650*k,WARM);light((9,-1,10),(5,7,6),(3,8),900*k,(1.,.74,.42));light((-4,10,14),(5,7,10),(4,10),900*k,COOL);light((1,7,9),(0,0,0),(8,5),900*k,WARM);P('coin',(0,-.5,CT));P('rim',(0.,-1.,CT*.5))
+    world('studio',.28,(.002,.005,.005),(.006,.016,.015),rot=20);box('fl',(400,400,.2),(0,0,-.1),polished('fl',(.012,.040,.036),(.26,.42)),0);m=coinmat('tm');tower(0,0,1,mat=m);disc('fc',.955,CT+.003,engraved());tower(4.3,6.2,2400,5,mat=m,low=700);sn=bpy.data.lights.new('sn','SUN');sn.energy=2.2;sn.angle=.35;sn.color=(1.,.80,.52);so=bpy.data.objects.new('sn',sn);bpy.context.collection.objects.link(so);so.rotation_euler=(math.radians(62),0,math.radians(-38))
+    light((-5,-5,8),(0,0,0),(3,3),650*k,WARM);light((9,-1,10),(5,7,6),(3,8),900*k,(1.,.74,.42));light((-4,10,14),(5,7,10),(4,10),900*k,COOL);light((1,7,9),(0,0,0),(8,5),900*k,WARM);light((-10,-5,52),(4.3,6.2,52),(5,96),15000*k,(1.,.76,.44));light((16,-3,60),(4.3,6.2,60),(4,80),6000*k,COOL);P('coin',(0,-.5,CT));P('rim',(0.,-1.,CT*.5))
 def S14():coinset();drift('S14',(-1.3,-4.4,2.4,.15,.15,.10),(-.6,-4.9,2.0,.30,.25,.22),40)
 def S15():
     a,b=B['S15'],E['S15'];coinset();t1=w_('l12','one',1)+.75;cam(lambda t:(lambda u,v:(-1.5-.4*u,-9.+1.0*u,1.7-.5*u,1.55+1.55*u,3.+3.*u,1.35+15.5*u**1.35+1.0*v))(sm(t,a+.55,t1),(t-a)/(b-a)),30)
