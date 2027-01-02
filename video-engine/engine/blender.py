@@ -133,9 +133,10 @@ def from_camera(distance, right, up):
 
 
 def area(loc, target, size, power, col=(1, 1, 1), shape="RECTANGLE", spread=180):
-    """a soft light; size in metres, power in watts"""
+    """a soft light; size in metres (one number or width, height), power in watts"""
     d = bpy.data.lights.new("a", "AREA")
-    d.shape, d.size, d.size_y, d.energy, d.color, d.spread = shape, size[0], size[1], power, col, rad(spread)
+    w, h = size if isinstance(size, (tuple, list)) else (size, size)
+    d.shape, d.size, d.size_y, d.energy, d.color, d.spread = shape, w, h, power, col, rad(spread)
     o = bpy.data.objects.new("a", d)
     bpy.context.collection.objects.link(o)
     o.location, o.rotation_euler = loc, _look_at(loc, target)
@@ -580,6 +581,7 @@ def _solid(bm, mat, loc, rot, angle=40):
 
 def box(size, mat, loc=(0, 0, 0), rot=(0, 0, 0), r=None, seg=4, top=1.):
     """r = radius of the edges (a 25th of the smallest side if you say nothing); top = how large the upper face is"""
+    size = size if isinstance(size, (tuple, list)) else (size,) * 3
     bm = bmesh.new()
     bmesh.ops.create_cube(bm, size=1)
     r = min(size) / 25 if r is None else r
@@ -741,7 +743,7 @@ def quad(w, h, mat, loc=(0, 0, 0), rot=(0, 0, 0)):
 
 
 def text3(s, size, mat, loc=(0, 0, 0), rot=(0, 0, 0), font="Inter-ExtraBold", th=.0003):
-    """raised letters"""
+    """raised letters; loc = the middle of the text, th = how far they stand out"""
     c = bpy.data.curves.new("text", "FONT")
     c.body, c.size, c.extrude, c.align_x, c.align_y = s, size, th / 2, "CENTER", "CENTER"
     c.font = bpy.data.fonts.load(os.path.join(os.path.dirname(HOME), "public/fonts", font + ".ttf"), check_existing=True)
