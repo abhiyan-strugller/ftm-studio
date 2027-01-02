@@ -1,0 +1,12 @@
+{
+ "l1": {
+  "text": "Take one cent, and double it every day. On day thirty, it is more than five million dollars.",
+  "script": [
+   "af_heart",
+   1.0
+  ],
+  "voice": "af_heart",
+  "speed": 0.97,
+  "seconds": 5.663
+ }
+}

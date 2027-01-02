@@ -1,0 +1,4 @@
+voice: af_heart
+speed: 1.0
+
+l1 | 3.20 | Take one cent, and double it every day. On day {thirty=30}, it is more than {five million dollars=$5 million}.

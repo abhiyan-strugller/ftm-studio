@@ -1,0 +1,7 @@
+# the unattended build: python3 video-engine/unattended.py start <this folder> --slot "2027-01-09 12:00" --slug <slug>
+# name | minutes it may take at most | command. A film of 50 seconds needs about 90 for render (news), 120 (education)
+voice | 15 | $PY ../../engine voice
+render | 20 | $PY ../../engine render
+sound | 5 | $PY ../../engine sound
+film | 15 | $PY ../../engine film
+check | 10 | $PY ../../engine check

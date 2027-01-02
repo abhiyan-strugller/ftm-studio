@@ -22,7 +22,7 @@ if curl -fsSL -m 10 -o /dev/null https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B
   $PIP torch torchaudio --index-url https://download.pytorch.org/whl/cpu && $PIP qwen-tts faster-whisper
   echo "huggingface.co is open: use the Qwen3-TTS voice, and realism/setup.sh for photo-real news pictures"
 else
-  echo "huggingface.co is blocked here: voice = Kokoro, news pictures = Blender stills with depth, speech check = code/asr.py (parakeet and whisper). Say so in the report."
+  echo "huggingface.co is blocked here: voice = Kokoro, news pictures = Blender stills with depth, speech check = parakeet and whisper, inside the command voice of engine/. Say so in the report."
 fi
 echo "PYTHON=$V/bin/python"
 echo "ASR_DIR=$M"
