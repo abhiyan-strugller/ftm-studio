@@ -1,9 +1,9 @@
 """Both recognisers on the finished film against the script, word by word. Exit 1 if a word differs in both."""
 import sys,json,re,subprocess,difflib,os
 H=os.path.dirname(os.path.abspath(__file__))+'/';S=' '.join(x['text'] for x in json.load(open(H+'lines.json')));bad=[]
-N=[('fifteen billion','15 billion'),('eighteen quintillion','18 quintillion'),('eighty-seven percent','87%'),('87 percent','87%'),('twenty twenty-seven','2027'),('four trillion dollars','$4 trillion'),('u.s.','us'),('1 out of','one out of'),('master cards','mastercards')]
+N=[('you$','you $'),('fed wire','fedwire'),('links','lynx'),('fifty-eight million dollars','$58 million'),('nineteen eighteen','1918'),('sixty thousand dollars','$60,000'),('sixty thousand','60,000'),('eighteen thousand dollars','$18,000'),('twenty-five dollars','$25'),('five billion dollars','$5 billion'),('ten billion','10 billion'),('$10 billion','10 billion'),('$60,000','60,000'),('eleven','11'),('twelve','12'),('seven working','7 working'),('one dollar','$1')]
 def n(s):
-    s=s.lower()
+    s=re.sub(r'(?<=[A-Za-z])(?=[$\d])',' ',s.lower())
     for a,b in N:s=s.replace(a,b)
     return re.sub(r"[^a-z0-9%$' ]",'',s.replace('-',' ')).split()
 for k in('parakeet','whisper'):

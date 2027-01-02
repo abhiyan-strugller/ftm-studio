@@ -15,7 +15,7 @@ def sm5(t,a,b):x=min(1,max(0,(t-a)/(b-a)));return x*x*x*(x*(6*x-15)+10)
 def lerp(a,b,u):return tuple(x+(y-x)*u for x,y in zip(a,b))
 def reset(samples=6,scale=1.0):
     bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;r=s.render;r.engine='CYCLES';c=s.cycles;c.device='CPU';c.samples=samples;c.use_adaptive_sampling=False;c.use_denoising=True;c.denoiser='OPENIMAGEDENOISE';c.denoising_input_passes='RGB_ALBEDO_NORMAL';c.denoising_prefilter='FAST'
-    c.max_bounces=4;c.diffuse_bounces=2;c.glossy_bounces=2;c.transmission_bounces=2;c.transparent_max_bounces=6;c.caustics_reflective=False;c.caustics_refractive=False;c.sample_clamp_indirect=3;c.sample_clamp_direct=20;c.blur_glossy=1.0;c.pixel_filter_type='BLACKMAN_HARRIS';c.filter_width=1.5
+    c.max_bounces=3;c.diffuse_bounces=1;c.glossy_bounces=2;c.transmission_bounces=2;c.transparent_max_bounces=6;c.caustics_reflective=False;c.caustics_refractive=False;c.sample_clamp_indirect=3;c.sample_clamp_direct=20;c.blur_glossy=1.0;c.pixel_filter_type='BLACKMAN_HARRIS';c.filter_width=1.5
     r.resolution_x,r.resolution_y=1080,1920;r.resolution_percentage=int(scale*100);r.use_motion_blur=False;r.use_persistent_data=True;v=s.view_layers[0];v.use_pass_vector=True;v.use_pass_z=True;s.view_settings.view_transform='Raw';bpy.context.preferences.edit.keyframe_new_interpolation_type='LINEAR';ANIM.clear();PTS.clear();return s
 ANIM=[];PTS={}
 def world(hdr='studio',strength=.5,cam=(.004,.006,.010),cam2=None,tint=(1,1,1),rot=0):
@@ -28,7 +28,7 @@ def steel(name='steel',col=(.52,.55,.58),rough=(.20,.36),brush=None,scale=8,bump
     m=Mat(name);n1=m.noise(scale,5,.6,.2);v=m.co(brush) if brush else None;n2=m.noise(scale*4,4,.7,0,v);d=tuple(x*.72 for x in col);m.set(Base_Color=m.ramp(n1,[(.3,d),(.65,col)]),Metallic=1.,Roughness=m.ramp(n2,[(.3,rough[0]),(.7,rough[1])]),Normal=m.bump(n2,bump,.004));return m
 def paint(name,col,rough=.42,scale=5,var=.75):
     m=Mat(name);n=m.noise(scale,6,.65,.2);return m.set(Base_Color=m.ramp(n,[(.3,tuple(x*var for x in col)),(.65,col)]),Roughness=m.ramp(n,[(.3,rough),(.7,rough+.15)]),Normal=m.bump(m.noise(scale*14,2),.04,.003))
-def emit(name,col,k):m=Mat(name);m.set(Base_Color=(0,0,0),Emission_Color=col,Emission_Strength=k);return m
+def emit(name,col,k):m=Mat(name);m.set(Base_Color=(0,0,0),Emission_Color=col,Emission_Strength=k);m.m.cycles.emission_sampling='NONE';return m
 def picture(name,path,rough=.5,emitk=0,metal=0):
     m=Mat(name);i=m.n.new('ShaderNodeTexImage');i.image=bpy.data.images.load(path);i.extension='EXTEND';m.l.new(m.tc.outputs['UV'],i.inputs[0]);m.set(Base_Color=i.outputs[0],Roughness=rough,Metallic=metal)
     if emitk:m.set(Emission_Color=i.outputs[0],Emission_Strength=emitk)

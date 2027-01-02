@@ -1,2 +1,4 @@
 #!/bin/sh
-cd "$(dirname "$0")/.."; F=out/card-chip.mp4; { date; sha256sum $F; $PY code/check.py safe; $PY code/check.py video $F; $PY code/okeys.py; $PY code/wordcheck.py $F; W=$?; $PY code/final_sheet.py $F; } > out/check.txt 2>&1; cat out/check.txt; exit $W
+# everything the yes/no check needs: out/check.txt, and contact sheets out/sheet_seconds_*.jpg (one picture per second) and out/sheet_cuts_*.jpg (last and first picture around every cut)
+cd "$(dirname "$0")/.."; PY="${PY:-/home/user/ftm-studio/video-engine/.venv/bin/python}"; F=${1:-out/fedwire.mp4}; C=${2:-out/check.txt}
+{ date; sha256sum $F; ls -l $F; echo "== words inside the safe area, tags on their part"; $PY code/check.py safe; echo "== picture, loudness, format"; $PY code/check.py video $F; echo "== voice against music"; cat audio/mix_report.txt; echo "== rendered pictures"; $PY code/okeys.py; echo "== speech recognition of the finished film"; $PY code/wordcheck.py $F; W=$?; echo "word check exit $W (0 = every word right in at least one recogniser)"; echo "== sheets"; $PY code/final_sheet.py $F; } > $C 2>&1; cat $C; exit $W

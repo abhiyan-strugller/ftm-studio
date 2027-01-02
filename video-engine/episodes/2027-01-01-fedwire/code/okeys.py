@@ -1,7 +1,7 @@
 """python okeys.py [S1 S2 ...]: loads every rendered picture and prints those that are damaged or missing (a full disk leaves broken files behind)"""
 import sys,os,glob;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from multiprocessing import Pool
-KD=os.path.dirname(os.path.abspath(__file__))+'/../frames/keys/'
+KD=os.path.dirname(os.path.abspath(__file__))+'/../'+os.environ.get('FRM','frames')+'/keys/'
 def test(f):
     import keyio as K,numpy as np
     try:

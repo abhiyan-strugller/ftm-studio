@@ -31,18 +31,17 @@ REC=[(B['S2'],E['S2'],[N("none of it moves",112,w0('l2','none'),WH)]),
  (B['S7'],E['S7'],[R_("inside",58,s_('l6'),GY),N("your bank",160,s_('l6')+.25,OG)]),
  (B['S8'],E['S8'],[R_("your bank’s own account",62,w_('l6','bank',1)-.15,WH),N("at the Fed",160,w0('l6','at'),OG)]),
  (B['S9'],s_('l7b')-.12,[N("one message",150,w0('l7a','one'),WH)]),(s_('l7b')-.12,w0('l7b','give')-.03,[R_("from your bank",62,w0('l7b','from'),GY),N("take $60,000",146,w0('l7b','take'),OG)]),(w0('l7b','give')-.03,E['S9'],[R_("to their bank",62,w0('l7b','to'),GY),N("give $60,000",146,w0('l7b','give'),MG)]),
- (B['S10'],E['S10'],[R_("your bank",62,s_('l8a')-.05,GY),N("rolls down",160,w0('l8a','rolls'),OG)]),(B['S11'],E['S11'],[R_("their bank",62,s_('l8b')-.05,GY),N("rolls up",160,w0('l8b','rolls'),MG)]),
- (B['S12'],s_('l9b')-.10,[N("same amount",132,w0('l9a','same'),WH),N("same moment",132,w0('l9a','same',1),WH)]),(s_('l9b')-.10,E['S12'],[R_("that was",62,s_('l9b')-.05,GY),N("the whole trip",140,w0('l9b','whole'),OG)]),
+ (B['S10'],E['S10'],[N("one rolls down",128,w0('l8a','one'),OG)]),(B['S11'],E['S11'],[N("the other rolls up",112,w0('l8b','other'),MG)]),
+ (B['S12'],s_('l9b')-.10,[N("same amount",116,w0('l9a','same'),WH),N("same moment",116,w0('l9a','same',1),WH)]),(s_('l9b')-.10,E['S12'],[R_("that was",62,s_('l9b')-.05,GY),N("the whole trip",140,w0('l9b','whole'),OG)]),
  (B['S13'],w0('l10','about')-.05,[N("one at a time",146,w0('l10','goes'),WH)]),(w0('l10','about')-.05,E['S13'],[N("about 11",180,w0('l10','11'),OG),R_("every second, 2025 average",62,w0('l10','every',1),WH)]),
  (B['S14'],E['S14'],[N("$18,000",200,w0('l11','$18,000'),OG),R_("half are about this, or less",62,w0('l11','or'),WH)]),
  (B['S15'],E['S15'],[R_("the most one transfer can be",60,w0('l12','biggest'),GY),N("$9,999,999,999.99",150,w_('l12','one',1)-.10,OG)]),
  (B['S16'],E['S16'],[N(lambda t:"%d day%s: $%.1f trillion"%((lambda n:(n,'' if n==1 else 's',n*4.593069))(max(1,sum(t>=d-.02 for d in Z.DROP)))),88,w0('l13','7'),OG),R_("US economy, all of 2025: $30.9 trillion",54,w0('l13',"america's"),MG)]),
- (B['S17'],E['S17'],[N("one wire, two prices",96,s_('l14a')-.05,WH)]),
  (B['S18'],E['S18'],[N("Lynx",200,w0('l15','lynx'),WH),R_("about C$372 billion a day",66,w0('l15','lynx')+.25,OG)]),
  (B['S19'],E['S19'],[R_("between the banks",62,w0('l16','between'),GY),N("no undo button",134,w0('l16','no'),RD)]),
  (B['S20'],E['S20'],[R_("before you wire",62,w0('l17a','before'),GY),N("call a number you trust",98,w0('l17a','call'),MG)]),(B['S21'],E['S21'],[N("not the one in the email",94,w0('l17b','never'),RD)]),
  (B['S22'],e_('l18')-.05,[N("call your bank",140,w0('l18','call'),MG),R_("right away",76,w0('l18','right'),WH)]),(e_('l18')-.05,E['S22'],[R_("then report it (US)",62,e_('l18')-.02,GY),N("ic3.gov",170,e_('l18')+.02,MG)]),
- (B['S23'],E['S23'],[R_("one working day, %d seconds"%round(END),62,B['S23']+.05,GY),N(lambda t:'$'+format(int(five(t)),','),150,B['S23']+.10,OG)]),
+ (B['S23'],E['S23'],[R_("%d seconds of a working day"%round(END),62,B['S23']+.05,GY),N(lambda t:'$'+format(int(five(t)),','),150,B['S23']+.10,OG)]),
  (B['S24'],E['S24'],[R_("next time",62,s_('l20')-.05,GY),N("12 coins",180,w0('l20','12'),OG),R_("every second, from one press",62,w0('l20','every'),WH)])]
 FED="Source: Federal Reserve"
 SRC=dict(S1a="2025 average, while it’s open. Our math.\n"+FED+" Financial Services",S1b="2025 average, while it’s open. Our math.\n"+FED+" Financial Services",S2="the money is a number in an account. This machine is our picture of it",S3="Source: Federal Reserve",S4="one way, not the only one. Source: New York Fed. Invented notes",S5="the tape spells F, E, D. Source: Federal Reserve History",S6="our example",S7="invented building, cut open. Our example",S8="made-up balance. Some small banks go through a bigger bank",S9="our words; the real message is a data form.\nSome wires take another route",S10="made-up balance",S11="made-up balance",S12="simplified: real balances are numbers in computers.\n"+FED,S13="869,187 a day, while it’s open. Our math. "+FED,S14="2024: middle payment about $18,000, average $5.4 million.\n"+FED,S15="to scale: 1 coin = $18,000, so 555,556 coins.\n"+FED,S16="2025. The same dollars go round many times, so this is not new wealth.\nSources: Federal Reserve, US Bureau of Economic Analysis",S17="$25: middle fee in a NerdWallet survey; it also pays your bank’s own costs.\n$0.98: Fed fee in 2027, first price tier, plus monthly fees",S18="2025 average, Canadian dollars. Source: Payments Canada",S19="final once the other bank’s account is credited. "+FED,S20="our example. Advice from the FBI and the US consumer agency",S21="our example. Advice from the FBI and the US consumer agency",S22="our example",S23="2025 average. Closed on weekends and bank holidays.\n"+FED,S24="invented coins. 750 a minute. Source: US Mint")
@@ -50,8 +49,7 @@ SRC2=[('S22',e_('l18')-.05,"2025: in 3,574 US cases the FBI team froze 61% of th
 TAGS=[('S4','gold',B['S4']+.5,E['S4']-.1,"gold",-90,-150,WH),('S4','notes',w_('l4a','cash')-.05,E['S4']-.1,"cash",80,-150,WH),
  ('S5','knob',B['S5']+.35,w_('l4b','moved'),"telegraph key",80,-210,WH),('S5','tape',w_('l4b','morse')-.1,E['S5']-.08,"Morse code",150,150,OG),
  ('S7','cap',B['S7']+.3,E['S7']-.1,"$60,000",230,-60,OG),
- ('S15','coin',B['S15']+.25,w_('l12','one',1)+.05,"$18,000",-60,170,WH),
- ('S17','big',w0('l14a','$25'),E['S17']-.1,"$25",-40,-100,OG),('S17','big',w0('l14a','bank'),E['S17']-.1,"you pay your bank",120,-210,GY),('S17','one',w0('l14b','$1'),E['S17']-.1,"$0.98",30,-250,MG),('S17','one',w0('l14b','bank'),E['S17']-.1,"your bank pays the Fed",-20,-350,GY),
+ ('S15','coin',B['S15']+.10,w_('l12','allowed?')+.15,"$18,000",-20,-190,WH),
  ('S19','pawl',B['S19']+.3,E['S19']-.1,"lets it go forward only",-60,-200,WH)]
 LH=lambda r:r[1]*(1.22 if r[4]=='rr' else 1.06)
 TOP=236
@@ -74,6 +72,11 @@ def hook(c,t):
     for r,al in((26,.18),(18,.30),(11,1.)):c.new_path();c.arc(x+44,y+38,r,0,7);c.set_source_rgba(1,.25+.35*b*(r<12),.18+.3*b*(r<12),al*a*(.25+.75*b));c.fill()
     put(c,s,x+82,y+54,'rd',z,(1.,.88,.84),a,.4);s='our animation, not a real file';q=tw(c,s,'rr',34);put(c,s,540-q/2,y+120,'rr',34,WH,a*.95)
     pop=1+.035*math.exp(-t*5)*math.cos(t*15);s='$58 million';z=200;q=tw(c,s,'rd',z);z*=960/q*pop;q=tw(c,s,'rd',z);put(c,s,540-q/2,530,'rd',z,WH,a,1.25,.5,3);s='every second';q=tw(c,s,'rd',120);put(c,s,540-q/2,662,'rd',120,OG,a,1.15,.5,1.6)
+def prices(c,t):
+    if not B['S17']<=t<E['S17']:return
+    for x,big,small,t0,t1,col in((300,'$25','you pay your bank',w0('l14a','$25'),w0('l14a','bank'),OG),(786,'$0.98','your bank pays the Fed',w0('l14b','$1'),w0('l14b','bank'),MG)):
+        for s,y,z,f,tt,cl in((small,278,46,'rr',t1,WH),(big,440,170,'rd',t0,col)):
+            k=ease((t-tt)/.26);q=tw(c,s,f,z);put(c,s,x-q/2,y+(1-k)*20,f,z,cl,k,1.,0,1.6 if f=='rd' else 0)
 def top(c,t):put(c,'Follow the Money',52,186,'rd',31,WH,.96,.8);s='Simplified model';q=tw(c,s,'rr',31);put(c,s,1028-q,186,'rr',31,WH,.92,.8)
 def source(c,t,sc,cb):
     s=SRC[sc];t0=B[sc]
@@ -125,6 +128,6 @@ def draw(t,sc,pt):
     tags(c,t,sc,pt)
     for r in REC:
         if r[0]<=t<r[1]:panel(c,t,r)
-    top(c,t);caption(c,t,cb);source(c,t,sc,cb);s.flush();b.flush();A=lambda q:np.frombuffer(q.get_data(),np.uint8).reshape(H_,W_,4).astype(np.float32)/255
+    prices(c,t);top(c,t);caption(c,t,cb);source(c,t,sc,cb);s.flush();b.flush();A=lambda q:np.frombuffer(q.get_data(),np.uint8).reshape(H_,W_,4).astype(np.float32)/255
     X,Y=A(s),A(b);al=X[...,3];q=cv2.resize(al,(W_//4,H_//4),interpolation=cv2.INTER_AREA);g=lambda sg,k:np.minimum(1,cv2.resize(cv2.GaussianBlur(q,(0,0),sg/4),(W_,H_),interpolation=cv2.INTER_LINEAR)*k)
     sh=1-(1-.62*np.minimum(1,cv2.GaussianBlur(al,(0,0),3.2)*1.5))*(1-.55*g(11,1.5))*(1-.42*g(30,1.6));Y[...,:3]*=(1-sh)[...,None];Y[...,:3]+=(sh[...,None]*np.array([.018,.005,.02],np.float32));Y[...,3]=1-(1-Y[...,3])*(1-sh);return X+Y*(1-X[...,3:])

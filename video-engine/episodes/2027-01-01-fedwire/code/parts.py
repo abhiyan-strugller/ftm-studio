@@ -26,8 +26,8 @@ def strip(marks='0123456789',col=(.93,.89,.79),ink=INK):
     def d(c,w,h):
         for k,s in enumerate(marks):
             y=h*((1-(.55-.1*k))%1)
-            c.rectangle(0,(y+h*.05)%h-2,w,4);c.set_source_rgba(.3,.25,.2,.35);c.fill();c.set_font_face(font('dg'));c.set_font_size(470);x,yb,q,hh=c.text_extents(s)[:4];c.save();k_=min(1.,(w-46)/q);c.translate(w/2,y);c.scale(k_,1);c.move_to(-q/2-x,-hh/2-yb);c.set_source_rgba(*ink);c.show_text(s);c.restore()
-    return tex('strip_'+''.join(ch if ch.isalnum() else '%x'%ord(ch) for ch in marks)+'%d'%int(col[0]*100),420,5080,d,col)
+            c.rectangle(0,(y+h*.05)%h-2,w,4);c.set_source_rgba(.3,.25,.2,.35);c.fill();c.set_font_face(font('dg'));c.set_font_size(470);x,yb,q,hh=c.text_extents(s)[:4];q=max(q,1);c.save();k_=min(1.,(w-46)/q);c.translate(w/2,y);c.scale(k_,1);c.move_to(-q/2-x,-hh/2-yb);c.set_source_rgba(*ink);c.show_text(s);c.restore()
+    return tex('strip_'+''.join(ch if ch.isalnum() else '%x'%ord(ch) for ch in ''.join(marks))[:24]+'%d'%int(col[0]*100),420,5080,d,col)
 def smear():
     """the same drum, too fast to read"""
     import cv2;f=TEX+'smear.png'
@@ -49,9 +49,9 @@ def panel(name,path,glow=0.,rough=.4,metal=0.,coat=0.,fn=None):
         m.set(Emission_Color=i.outputs[0],Emission_Strength=glow);m.m.cycles.emission_sampling='NONE'
         if fn:v=m.n.new('ShaderNodeValue');v.name='em';m.l.new(v.outputs[0],m.p.inputs['Emission Strength']);ANIM.append((v.outputs[0],lambda t:dict(em=fn(t))))
     return m
-def clearglass(name='clear',col=(.75,1.,.93),k=.10):
+def clearglass(name='clear',col=(.75,1.,.93),k=.10,f=.55):
     """thin glass without refraction: mostly see-through, bright where it turns away from us"""
-    m=Mat(name);n=m.n;l=m.l;tr=n.new('ShaderNodeBsdfTransparent');tr.inputs[0].default_value=(*(1-(1-x)*.25 for x in col),1);gl=n.new('ShaderNodeBsdfGlossy');gl.inputs['Roughness'].default_value=.06;gl.inputs[0].default_value=(*col,1);fr=n.new('ShaderNodeLayerWeight');fr.inputs[0].default_value=.28;a=m.math('ADD',m.math('MULTIPLY',fr.outputs['Facing'],.55),k,True);mx=n.new('ShaderNodeMixShader');l.new(a,mx.inputs[0]);l.new(tr.outputs[0],mx.inputs[1]);l.new(gl.outputs[0],mx.inputs[2]);l.new(mx.outputs[0],m.o.inputs[0]);return m
+    m=Mat(name);n=m.n;l=m.l;tr=n.new('ShaderNodeBsdfTransparent');tr.inputs[0].default_value=(*(1-(1-x)*.25 for x in col),1);gl=n.new('ShaderNodeBsdfGlossy');gl.inputs['Roughness'].default_value=.06;gl.inputs[0].default_value=(*col,1);fr=n.new('ShaderNodeLayerWeight');fr.inputs[0].default_value=.28;a=m.math('ADD',m.math('MULTIPLY',fr.outputs['Facing'],f),k,True);mx=n.new('ShaderNodeMixShader');l.new(a,mx.inputs[0]);l.new(tr.outputs[0],mx.inputs[1]);l.new(gl.outputs[0],mx.inputs[2]);l.new(mx.outputs[0],m.o.inputs[0]);return m
 def walnut(name='walnut',s=1.,bright=1.):
     m=Mat(name);v=m.co((.05*s,.62*s,.3*s));a=m.noise(1.,6,.62,1.6,v);b=m.noise(6.,4,.6,.4,m.co((.10*s,2.2*s,1)));k=lambda c:tuple(x*bright for x in c)
     d=m.mix(.35,m.ramp(a,[(.30,k((.030,.012,.006))),(.48,k((.105,.044,.020))),(.62,k((.20,.090,.040))),(.74,k((.085,.034,.016)))]),m.ramp(b,[(.3,k((.02,.009,.005))),(.7,k((.22,.10,.045)))]));return m.set(Base_Color=d,Roughness=m.ramp(b,[(.3,.24),(.7,.40)]),Coat_Weight=.35,Coat_Roughness=.10,Normal=m.bump(b,.10,.02/s))
@@ -84,7 +84,7 @@ def counter(par,groups,fixed,roll=None,rollat=0,fast=None,enam=None,plate=None,s
     br=mats.get('br') or brass('br');nk=mats.get('nk') or nickel('nk');en=enam or enamel('en');sk=drumskin('sk',strip());X=layout(groups);n=len(X);out=[]
     for i,x in enumerate(X):
         k=n-1-i-rollat
-        if fast is not None and i in fast and fast[i]>2.2:o=drummesh('dr',DW,drumskin('sm',smear()),br);f=(lambda t,s=fast[i],i=i:dict(loc=(x0,0,0),rot=(-(t*.37*s+i*1.3),0,0)))
+        if fast is not None and i in fast and not callable(fast[i]) and fast[i]>2.2:o=drummesh('dr',DW,drumskin('sm',smear()),br);f=(lambda t,s=fast[i],i=i:dict(loc=(x0,0,0),rot=(-(t*.37*s+i*1.3),0,0)))
         else:o=drummesh('dr',DW,sk,br)
         o.parent=par;x0=x
         if fast is not None:
@@ -95,7 +95,7 @@ def counter(par,groups,fixed,roll=None,rollat=0,fast=None,enam=None,plate=None,s
         else:o.location=(x,0,0);o.rotation_euler=(-int(fixed[i])*math.pi/5,0,0)
         out.append(o)
     if sign:
-        s=drummesh('sg',DW,drumskin('ss',strip(sign*10 if len(sign)==1 else sign)),br);s.parent=par;s.location=(X[0]-PIT-.13,0,0);X0=X[0]-PIT-.13
+        s=drummesh('sg',DW,drumskin('ss',strip([sign]*10)),br);s.parent=par;s.location=(X[0]-PIT-.13,0,0);X0=X[0]-PIT-.13
     else:X0=X[0]
     a,b=X0-DW/2-.05,X[-1]+DW/2+.05;w=b-a;cx=(a+b)/2
     kid(cyl('core',.49,w,(a,0,0),dark('cr'),0,48,(0,math.pi/2,0)),par)
@@ -107,7 +107,7 @@ def counter(par,groups,fixed,roll=None,rollat=0,fast=None,enam=None,plate=None,s
         for x in(a+.02,b-.02):
             s=1 if x<cx else -1;q=obj('ix',[(0,-1.03,.07),(0,-1.03,-.07),(s*.14,-1.03,0),(0,-1.09,.07),(0,-1.09,-.07),(s*.14,-1.09,0)],[(0,1,2),(3,5,4),(0,3,4,1),(1,4,5,2),(2,5,3,0)],br,False);q.location=(x-s*.02,0,0);kid(q,par)
         if plate:
-            f=tex('plate_'+plate.replace(' ','_'),1400,230,lambda c,W,H:(c.rectangle(14,14,W-28,H-28),c.set_source_rgba(.10,.05,.02,.9),c.set_line_width(7),c.stroke(),text(c,plate,W/2,172,172,'rd',(.10,.05,.02,1),.5)),(.86,.62,.30));q=quad('pl',1.95,.32,(cx,-.782,1.02),(math.pi/2,0,0),panel('pl',f,.02,.30,.55));kid(q,par)
+            f=tex('plate2_'+plate.replace(' ','_'),1400,230,lambda c,W,H:(c.rectangle(14,14,W-28,H-28),c.set_source_rgba(.10,.05,.02,.9),c.set_line_width(7),c.stroke(),text(c,plate,W/2,172,172,'rd',(.07,.035,.012,1),.5)),(.66,.45,.17));q=quad('pl',1.95,.32,(cx,-.782,1.02),(math.pi/2,0,0),panel('pl',f,.02,.30,.55));kid(q,par)
     return X,(a,b)
 def spin(o,ax='Y'):o.data.transform(Matrix.Rotation(math.pi/2,4,ax));o.data.update();return o
 def wheel(name,r,n,th,mat,hub=None,spokes=6,hole=.16):
@@ -119,7 +119,7 @@ def wheel(name,r,n,th,mat,hub=None,spokes=6,hole=.16):
 def capsule(par,k=1.,col=AMB,fn=None,glow=9.):
     """the payment: a small glass cartridge full of warm light"""
     lv=live('cap',col,fn or (lambda t:glow)) ;o=[];b=cyl('cp',.13*k,.50*k,(-.25*k,0,0),lv,.06*k,32,(0,math.pi/2,0),None,4);kid(b,par)
-    for s in(-1,1):kid(cyl('cr',.155*k,.09*k,(s*.27*k-.045*k,0,0),brass('cb'),.02*k,32,(0,math.pi/2,0)),par)
+    for s in(-1,1):kid(torus('cr',.135*k,.028*k,(s*.19*k,0,0),brass('cb'),(0,math.pi/2,0),32,10),par)
     l=bpy.data.lights.new('cl','POINT');l.energy=70*k*k;l.color=col;l.shadow_soft_size=.15*k;q=bpy.data.objects.new('cl',l);bpy.context.collection.objects.link(q);q.parent=par;q.visible_camera=False;return b
 def hall(n=7,w=7.5,z=-3.4,step=4.2,y0=5.,lamp=3.2):
     """a long machine hall: ribs, lamps, polished floor; distance dissolves in comp"""
@@ -132,3 +132,6 @@ def hall(n=7,w=7.5,z=-3.4,step=4.2,y0=5.,lamp=3.2):
         A.append(Matrix.Translation((0,y,z+10.)))
     merge('ribs',rib,T,en);merge('arcs',arch,A,en);L=emit('lamp',WARM,lamp);merge('lamps',g,G,L)
     for o in(rib,arch,g):bpy.data.objects.remove(o)
+
+def disc(name,r,z,mat,seg=96):
+    V=[(0,0,z)]+[(r*math.cos(2*math.pi*k/seg),r*math.sin(2*math.pi*k/seg),z) for k in range(seg)];return obj(name,V,[(0,1+k,1+(k+1)%seg) for k in range(seg)],mat,False,uv=[(.5+x/r/2,.5+y/r/2) for x,y,_ in V])

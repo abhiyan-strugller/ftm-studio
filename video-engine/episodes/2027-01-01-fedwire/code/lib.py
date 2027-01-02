@@ -42,7 +42,7 @@ class Mat:
     def co(s,scale=(1,1,1),rot=(0,0,0),kind='Object',loc=(0,0,0)):
         q=s.n.new('ShaderNodeMapping');q.inputs['Scale'].default_value=scale;q.inputs['Rotation'].default_value=rot;q.inputs['Location'].default_value=loc;s.l.new(s.tc.outputs[kind],q.inputs[0]);return q.outputs[0]
     def noise(s,scale,detail=4,rough=.55,dist=0,v=None):
-        q=s.n.new('ShaderNodeTexNoise');q.inputs['Scale'].default_value=scale;q.inputs['Detail'].default_value=detail;q.inputs['Roughness'].default_value=rough;q.inputs['Distortion'].default_value=dist;s.l.new(v or s.tc.outputs['Object'],q.inputs['Vector']);return q.outputs[0]
+        q=s.n.new('ShaderNodeTexNoise');q.inputs['Scale'].default_value=scale;q.inputs['Detail'].default_value=min(detail,float(os.environ.get('ND','9')));q.inputs['Roughness'].default_value=rough;q.inputs['Distortion'].default_value=dist;s.l.new(v or s.tc.outputs['Object'],q.inputs['Vector']);return q.outputs[0]
     def vor(s,scale,out='Distance',feature='F1',v=None,rand=1):
         q=s.n.new('ShaderNodeTexVoronoi');q.feature=feature;q.inputs['Scale'].default_value=scale;q.inputs['Randomness'].default_value=rand;s.l.new(v or s.tc.outputs['Object'],q.inputs['Vector']);return q.outputs[out]
     def ramp(s,f,stops,interp='LINEAR'):

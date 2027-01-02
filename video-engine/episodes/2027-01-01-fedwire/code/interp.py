@@ -2,7 +2,7 @@
 python interp.py prep S1 S2 ...   (waits for keys and prepares each one as soon as its neighbours exist)"""
 import sys,os,math,json,bisect,numpy as np,cv2;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import keyio as K,film as Z
-H,W=1920,1080;KD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','frames',os.environ.get('KEYS','keys'));PD=KD+'/../prep';os.makedirs(PD,exist_ok=True)
+H,W=1920,1080;KD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..',os.environ.get('FRM','frames'),os.environ.get('KEYS','keys'));PD=KD+'/../prep';os.makedirs(PD,exist_ok=True)
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
 rm=lambda a,fx,fy,m=1:cv2.remap(a,xx+fx,yy+fy,m,borderMode=cv2.BORDER_REPLICATE)
 LU=np.array([.114,.587,.299],np.float32)

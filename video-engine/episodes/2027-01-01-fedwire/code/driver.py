@@ -1,7 +1,7 @@
 """Prepares pictures as they arrive and composes every stretch of film as soon as its shots are complete. Gentle while rendering runs, all cores afterwards."""
 import os,sys,time,subprocess,glob
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);import film as Z
-F=H+'/../frames/';PY=sys.executable;ids=Z.IDS;P=[]
+F=H+'/../'+os.environ.get('FRM','frames')+'/';PY=sys.executable;ids=Z.IDS;P=[]
 for i,k in enumerate(ids):
     a=0 if i==0 else Z.SHOT[k][0]-Z.XF.get(k,0);b=Z.SHOT[ids[i+1]][0]-Z.XF.get(ids[i+1],0) if i+1<len(ids) else Z.FR;n=max(1,round((b-a)/60));e=[a+(b-a)*j//n for j in range(n+1)];P+=[(e[j],e[j+1],{ids[max(0,i-1)],k} if j==0 and Z.XF.get(k) else {k}) for j in range(n)]
 src=lambda k:Z.BACK.get(k,k)
@@ -23,7 +23,7 @@ while P or R:
                 if R[a].returncode==0:os.replace(F+f'tmp_{a}.mp4',F+f'part_{a}.mp4')
                 else:print('FAILED',a,flush=True)
             del D_[a]
-    live=int(subprocess.run('pgrep -fc "[r]ender.py keys"',shell=True,capture_output=True,text=True).stdout or 0);N=1 if live>=2 else 2 if live==1 else 4
+    live=int(subprocess.run('pgrep -fc "[c]ode/render.py keys"',shell=True,capture_output=True,text=True).stdout or 0);N=1 if live>=2 else 2 if live==1 else 4
     # compose first, then prepare the next shot: never more than about 130 prepared pictures (5 GB) at once
     for q in list(P):
         if len(R)+len(Q)>=N:break
